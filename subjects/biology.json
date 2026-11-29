@@ -256,5 +256,263 @@
         "note": "Basking allows reptiles such as lizards to absorb environmental heat and raise body temperature. Hibernation during cold periods and aestivation during hot or dry periods reduce activity when conditions are unfavourable."
       }
     ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Internal Structure of Flowering Plants and Mammals",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A flowering plant has organs such as roots, stems and leaves. Each organ contains tissues arranged to perform functions including absorption, support, transport, photosynthesis and reproduction."
+      },
+      {
+        "card": 2,
+        "note": "The epidermis is the outer protective tissue of a plant. The root epidermis may form root hairs, while the leaf epidermis is covered by a cuticle that helps reduce water loss."
+      },
+      {
+        "card": 3,
+        "note": "The cortex lies between the epidermis and vascular tissues in many roots and stems. It commonly stores food and may provide support or allow movement of water and dissolved substances."
+      },
+      {
+        "card": 4,
+        "note": "The endodermis is the innermost layer of the root cortex. Its Casparian strip controls the movement of water and dissolved minerals into the vascular cylinder."
+      },
+      {
+        "card": 5,
+        "note": "Xylem transports water and dissolved mineral salts from roots towards aerial parts. Vessel elements and tracheids are generally dead at maturity and have strengthened, lignified walls."
+      },
+      {
+        "card": 6,
+        "note": "Phloem transports organic solutes, especially sucrose, between sources and sinks. Sieve tube elements work with companion cells and remain living at maturity."
+      },
+      {
+        "card": 7,
+        "note": "Monocot stems commonly have vascular bundles scattered through ground tissue, while dicot stems commonly have bundles arranged in a ring. This is a useful comparative anatomical feature."
+      },
+      {
+        "card": 8,
+        "note": "Many dicot roots have a central star-shaped xylem with phloem between its arms. In many monocot roots, xylem and phloem occur in a ring around a central pith."
+      },
+      {
+        "card": 9,
+        "note": "A leaf is adapted for photosynthesis: its broad lamina captures light, thin structure shortens diffusion distance, and stomata permit gas exchange."
+      },
+      {
+        "card": 10,
+        "note": "Palisade mesophyll cells contain many chloroplasts and are specialised for photosynthesis. Spongy mesophyll has air spaces that facilitate diffusion of carbon dioxide and oxygen."
+      },
+      {
+        "card": 11,
+        "note": "Stomata are pores in the epidermis controlled by guard cells. Their opening allows carbon dioxide entry and water vapour loss; guard-cell turgor changes regulate aperture."
+      },
+      {
+        "card": 12,
+        "note": "Secondary growth in many woody dicots increases stem and root thickness. Vascular cambium produces secondary xylem inward and secondary phloem outward."
+      },
+      {
+        "card": 13,
+        "note": "Mammalian tissues include epithelial, connective, muscular and nervous tissues. Each tissue type has specialised cells and extracellular arrangements suited to its functions."
+      },
+      {
+        "card": 14,
+        "note": "Epithelial tissue covers body surfaces, lines cavities and forms glands. Its cells are closely packed and may be adapted for protection, absorption, secretion or exchange."
+      },
+      {
+        "card": 15,
+        "note": "Connective tissue supports, binds and protects body structures. Examples include bone, cartilage, blood, adipose tissue, tendons and ligaments."
+      },
+      {
+        "card": 16,
+        "note": "Muscle tissue contracts to produce movement. Skeletal muscle is usually voluntary and striated, smooth muscle is involuntary, and cardiac muscle forms the heart wall."
+      },
+      {
+        "card": 17,
+        "note": "Nervous tissue contains neurones and supporting cells. Neurones receive and transmit electrical signals, enabling rapid communication and coordination."
+      },
+      {
+        "card": 18,
+        "note": "The mammalian digestive tract is a muscular tube extending from mouth to anus. Its wall includes mucosa, submucosa, muscular layers and an outer covering, with regional specialisations."
+      },
+      {
+        "card": 19,
+        "note": "The mammalian respiratory system includes airways and lungs. The trachea is supported by cartilage, while bronchi branch into bronchioles ending in alveoli for gas exchange."
+      },
+      {
+        "card": 20,
+        "note": "The mammalian circulatory system includes the heart and blood vessels. Arteries carry blood away from the heart, veins return blood, and capillaries provide thin exchange surfaces."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Nutrition",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Nutrition is the process by which organisms obtain and use nutrients for energy, growth, repair and regulation. Nutrients include carbohydrates, proteins, lipids, vitamins, minerals and water."
+      },
+      {
+        "card": 2,
+        "note": "Autotrophic nutrition is the manufacture of organic food from inorganic substances. Photosynthetic organisms use light energy, while some bacteria use chemical energy in chemosynthesis."
+      },
+      {
+        "card": 3,
+        "note": "Heterotrophic nutrition involves obtaining ready-made organic substances from other organisms or their products. Animals, fungi and many bacteria are heterotrophs."
+      },
+      {
+        "card": 4,
+        "note": "Photosynthesis converts light energy into chemical energy stored in organic molecules. In green plants it occurs mainly in chloroplasts, using carbon dioxide and water and releasing oxygen."
+      },
+      {
+        "card": 5,
+        "note": "The overall simplified photosynthesis equation is 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, in the presence of light and chlorophyll. The oxygen released originates from water."
+      },
+      {
+        "card": 6,
+        "note": "Chlorophyll absorbs light energy, especially in blue and red regions of the visible spectrum. Green light is reflected or transmitted more strongly, making many leaves appear green."
+      },
+      {
+        "card": 7,
+        "note": "Photosynthesis has light-dependent reactions in thylakoid membranes and carbon-fixation reactions in the stroma. Light reactions produce ATP and reduced NADP; the Calvin cycle uses them to fix carbon dioxide."
+      },
+      {
+        "card": 8,
+        "note": "Factors affecting photosynthesis include light intensity, carbon dioxide concentration, temperature, water availability and chlorophyll content. A limiting factor is the factor in shortest supply relative to demand."
+      },
+      {
+        "card": 9,
+        "note": "Starch testing in a leaf involves removing chlorophyll with warm ethanol and adding iodine solution. A blue-black colour indicates starch; ethanol is flammable and must be handled using safe laboratory procedures."
+      },
+      {
+        "card": 10,
+        "note": "Mineral nutrition is essential for plant growth. Nitrate ions are needed to make amino acids, magnesium is part of chlorophyll, and phosphate is needed for ATP, nucleic acids and membranes."
+      },
+      {
+        "card": 11,
+        "note": "Nitrogen deficiency commonly causes poor growth and yellowing of older leaves because nitrogen is mobile within the plant. Magnesium deficiency can cause chlorosis because magnesium is part of chlorophyll."
+      },
+      {
+        "card": 12,
+        "note": "Balanced diets contain appropriate proportions of energy-giving and body-building nutrients, protective vitamins and minerals, fibre and water. Requirements vary with age, activity and physiological state."
+      },
+      {
+        "card": 13,
+        "note": "Carbohydrates provide a major energy source. Starch and glycogen are storage polysaccharides, while glucose is a monosaccharide that can enter cellular respiration."
+      },
+      {
+        "card": 14,
+        "note": "Proteins are polymers of amino acids joined by peptide bonds. They are needed for growth and tissue repair and form enzymes, antibodies, transport molecules and some hormones."
+      },
+      {
+        "card": 15,
+        "note": "Lipids provide concentrated energy storage, insulation and membrane components. Fats are composed mainly of glycerol and fatty acids, while phospholipids form cell membranes."
+      },
+      {
+        "card": 16,
+        "note": "Vitamins are organic micronutrients required in small quantities. Vitamin A supports vision, vitamin C is needed for collagen formation, and vitamin D supports calcium absorption and bone health."
+      },
+      {
+        "card": 17,
+        "note": "Mineral salts have specific functions: iron is needed for haemoglobin, calcium for bones and clotting, iodine for thyroid hormone production, and sodium and potassium for nerve and fluid balance."
+      },
+      {
+        "card": 18,
+        "note": "Mechanical digestion physically breaks food into smaller pieces, increasing surface area. Chemical digestion uses enzymes to hydrolyse large insoluble molecules into smaller absorbable molecules."
+      },
+      {
+        "card": 19,
+        "note": "Enzymes are biological catalysts, mostly proteins, that lower activation energy. Their activity depends on temperature, pH, substrate concentration and enzyme concentration."
+      },
+      {
+        "card": 20,
+        "note": "Human digestion begins in the mouth, where teeth mechanically break food and salivary amylase starts starch digestion. The tongue mixes food and forms a bolus for swallowing."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Transport",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Transport is the movement of substances within an organism. It supplies cells with nutrients and oxygen and removes metabolic products; large multicellular organisms need specialised transport systems."
+      },
+      {
+        "card": 2,
+        "note": "Diffusion is the net movement of particles from a region of higher concentration to lower concentration due to random motion. It requires no metabolic energy and continues until equilibrium is reached."
+      },
+      {
+        "card": 3,
+        "note": "Osmosis is the net movement of water molecules through a selectively permeable membrane from higher water potential to lower water potential."
+      },
+      {
+        "card": 4,
+        "note": "Active transport moves substances against a concentration or electrochemical gradient using energy, commonly from ATP, and membrane carrier proteins or pumps."
+      },
+      {
+        "card": 5,
+        "note": "Facilitated diffusion uses membrane channel or carrier proteins to move substances down their concentration gradient without direct energy expenditure."
+      },
+      {
+        "card": 6,
+        "note": "Unicellular organisms exchange gases and dissolved substances across the cell surface membrane. Their large surface-area-to-volume ratio makes diffusion adequate for many exchange needs."
+      },
+      {
+        "card": 7,
+        "note": "Vascular plants transport water and mineral ions mainly through xylem and transport sugars and other organic solutes through phloem."
+      },
+      {
+        "card": 8,
+        "note": "Root hair cells provide a large surface area for absorption of water and mineral ions. Their thin walls and close contact with soil water assist uptake."
+      },
+      {
+        "card": 9,
+        "note": "Water enters root hair cells by osmosis when the soil solution has a higher water potential than the cell sap. Mineral ions may enter by active transport when required."
+      },
+      {
+        "card": 10,
+        "note": "Water moves across the root through apoplast and symplast pathways. The Casparian strip in the endodermis helps regulate entry into the xylem."
+      },
+      {
+        "card": 11,
+        "note": "Transpiration is the loss of water vapour from aerial parts of plants, mainly through stomata. Evaporation from mesophyll cell surfaces and diffusion through stomata drive the process."
+      },
+      {
+        "card": 12,
+        "note": "Transpiration pull is a major force drawing water up xylem. Cohesion between water molecules and adhesion to xylem walls help maintain a continuous water column."
+      },
+      {
+        "card": 13,
+        "note": "High temperature, wind and low humidity generally increase transpiration, while high humidity and reduced air movement generally lower it. Stomatal closure reduces water loss."
+      },
+      {
+        "card": 14,
+        "note": "Translocation is the movement of organic solutes through phloem from sources to sinks. A source exports sugars, while a sink uses or stores them."
+      },
+      {
+        "card": 15,
+        "note": "The pressure-flow hypothesis explains phloem translocation: sugar loading lowers water potential at a source, water enters from xylem, and hydrostatic pressure drives sap towards sinks."
+      },
+      {
+        "card": 16,
+        "note": "Blood is a fluid connective tissue consisting of plasma, red blood cells, white blood cells and platelets. It transports materials and contributes to defence, clotting and temperature regulation."
+      },
+      {
+        "card": 17,
+        "note": "Red blood cells contain haemoglobin, which reversibly binds oxygen. Their biconcave shape provides a large surface area and short diffusion distance; mature mammalian red cells lack nuclei."
+      },
+      {
+        "card": 18,
+        "note": "White blood cells defend the body. Phagocytes engulf pathogens, while lymphocytes produce antibodies or coordinate specific immune responses."
+      },
+      {
+        "card": 19,
+        "note": "Arteries have thick, elastic and muscular walls to withstand high pressure. Veins have thinner walls and often contain valves that help prevent backflow; capillaries have walls one cell thick."
+      },
+      {
+        "card": 20,
+        "note": "The mammalian heart has four chambers. The right side pumps blood to the lungs for oxygenation, while the left side pumps oxygenated blood to the rest of the body; valves maintain one-way flow."
+      }
+    ]
   }
 ]
