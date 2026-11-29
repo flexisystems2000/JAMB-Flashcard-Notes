@@ -1460,5 +1460,349 @@
         "note": "Pasture conservation helps provide feed during dry seasons when fresh forage is scarce."
       }
     ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Floriculture",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Floriculture is the branch of horticulture concerned with growing flowers and ornamental plants for decoration and commercial use."
+      },
+      {
+        "card": 2,
+        "note": "Ornamental plants are cultivated mainly for beauty, shade, fragrance, screening or landscape value."
+      },
+      {
+        "card": 3,
+        "note": "Ornamental plants include flowering annuals, perennials, shrubs, trees, climbers and foliage plants."
+      },
+      {
+        "card": 4,
+        "note": "Hibiscus is a flowering shrub commonly grown as an ornamental hedge or garden plant in tropical areas."
+      },
+      {
+        "card": 5,
+        "note": "Bougainvillea is a woody climber valued for colourful bracts and tolerance of sunny conditions."
+      },
+      {
+        "card": 6,
+        "note": "Ixora is a tropical shrub grown for clusters of flowers and use in garden borders and hedges."
+      },
+      {
+        "card": 7,
+        "note": "Croton is valued mainly for colourful foliage and is commonly used in ornamental landscaping."
+      },
+      {
+        "card": 8,
+        "note": "Allamanda is a flowering ornamental climber or shrub with conspicuous trumpet-shaped flowers."
+      },
+      {
+        "card": 9,
+        "note": "Ornamental trees provide shade, wind protection, avenue planting and visual structure in landscapes."
+      },
+      {
+        "card": 10,
+        "note": "Shrubs are woody plants generally shorter than trees and may be used for borders, hedges and screens."
+      },
+      {
+        "card": 11,
+        "note": "Ground-cover plants spread across soil and help reduce bare ground and erosion in landscaped areas."
+      },
+      {
+        "card": 12,
+        "note": "A suitable ornamental site should match the light, drainage, soil and moisture needs of the selected species."
+      },
+      {
+        "card": 13,
+        "note": "Ornamentals may be propagated by seeds, cuttings, layering, budding or grafting depending on the species."
+      },
+      {
+        "card": 14,
+        "note": "Pruning removes selected shoots or branches to shape plants, encourage branching and remove damaged growth."
+      },
+      {
+        "card": 15,
+        "note": "Deadheading removes spent flowers and may encourage further flowering in some ornamental species."
+      },
+      {
+        "card": 16,
+        "note": "Mulching around ornamentals conserves moisture, suppresses weeds and moderates soil temperature."
+      },
+      {
+        "card": 17,
+        "note": "Regular watering is important during establishment, but waterlogged soil can damage roots of many ornamentals."
+      },
+      {
+        "card": 18,
+        "note": "Compost and suitable fertilisers support ornamental growth, but excessive nitrogen may favour foliage over flowers."
+      },
+      {
+        "card": 19,
+        "note": "Pests and diseases should be identified before control measures are selected to avoid unnecessary treatment."
+      },
+      {
+        "card": 20,
+        "note": "Ornamental plants beautify homes and public spaces and support nursery, landscaping and floristry businesses."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Weeds",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A weed is a plant growing where it is not wanted and interfering with the intended use of land or water."
+      },
+      {
+        "card": 2,
+        "note": "Weeds compete with crops for light, water, nutrients and space, reducing crop growth and yield."
+      },
+      {
+        "card": 3,
+        "note": "Some weeds serve as alternate hosts for crop pests and diseases between cropping seasons."
+      },
+      {
+        "card": 4,
+        "note": "Weeds can obstruct harvesting, irrigation channels, drainage and movement of farm machinery."
+      },
+      {
+        "card": 5,
+        "note": "Annual weeds complete their life cycle within one year or growing season, while perennial weeds live for several years."
+      },
+      {
+        "card": 6,
+        "note": "Broad-leaved weeds commonly have broad blades and net-like venation, while grasses usually have narrow leaves and parallel venation."
+      },
+      {
+        "card": 7,
+        "note": "Sedges commonly have solid stems that are triangular in cross-section, helping distinguish them from many grasses."
+      },
+      {
+        "card": 8,
+        "note": "Seeds are a major means of weed reproduction and dispersal; some weeds also reproduce through rhizomes, stolons or tubers."
+      },
+      {
+        "card": 9,
+        "note": "Wind dispersal is aided by light seeds or fruits with hairs or wings."
+      },
+      {
+        "card": 10,
+        "note": "Water dispersal occurs when seeds or plant fragments are carried by flowing water or irrigation."
+      },
+      {
+        "card": 11,
+        "note": "Animals disperse weed seeds externally on fur or internally after seeds are eaten."
+      },
+      {
+        "card": 12,
+        "note": "Farm machinery, contaminated crop seed and soil movement can spread weed seeds between fields."
+      },
+      {
+        "card": 13,
+        "note": "Hand pulling and hoeing are manual control methods suited to small areas or scattered weeds."
+      },
+      {
+        "card": 14,
+        "note": "Mechanical cultivation controls weeds by cutting, uprooting or burying them, but may disturb soil."
+      },
+      {
+        "card": 15,
+        "note": "Mulching blocks light from reaching weed seedlings and can reduce weed emergence."
+      },
+      {
+        "card": 16,
+        "note": "Cover crops suppress weeds by occupying space and intercepting light while protecting soil."
+      },
+      {
+        "card": 17,
+        "note": "Crop rotation changes planting dates and crop competition, disrupting the life cycles of particular weeds."
+      },
+      {
+        "card": 18,
+        "note": "Selective herbicides control certain weed groups while causing less injury to the crop when correctly selected and applied."
+      },
+      {
+        "card": 19,
+        "note": "Non-selective herbicides affect a wide range of plants and require careful use to avoid damaging desirable vegetation."
+      },
+      {
+        "card": 20,
+        "note": "Integrated weed management combines preventive, cultural, mechanical and chemical methods according to field conditions."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Crop Diseases",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A plant disease is a harmful disturbance of normal plant structure or function caused by a pathogen or an unfavourable environment."
+      },
+      {
+        "card": 2,
+        "note": "Fungi cause many crop diseases and may spread through spores carried by wind, water, soil, seed or plant material."
+      },
+      {
+        "card": 3,
+        "note": "Bacteria can cause leaf spots, wilts, soft rots and blights, often entering through wounds or natural openings."
+      },
+      {
+        "card": 4,
+        "note": "Plant viruses depend on living host cells for multiplication and are commonly spread by insect vectors or infected planting materials."
+      },
+      {
+        "card": 5,
+        "note": "Plant-parasitic nematodes are microscopic roundworms that feed on roots and may cause galls, lesions and poor growth."
+      },
+      {
+        "card": 6,
+        "note": "Cassava mosaic disease is a viral disease commonly spread by whiteflies and infected stem cuttings."
+      },
+      {
+        "card": 7,
+        "note": "Cassava bacterial blight can cause leaf blight, wilting and stem lesions under favourable conditions."
+      },
+      {
+        "card": 8,
+        "note": "Maize rust produces reddish-brown pustules on leaves and is caused by a fungal pathogen."
+      },
+      {
+        "card": 9,
+        "note": "Rice blast causes lesions on leaves and may damage nodes and panicles, reducing grain production."
+      },
+      {
+        "card": 10,
+        "note": "Groundnut leaf spot causes dark lesions and premature leaf loss, which can reduce pod yield."
+      },
+      {
+        "card": 11,
+        "note": "Cocoa black pod disease is caused by Phytophthora species and produces rotting of cocoa pods."
+      },
+      {
+        "card": 12,
+        "note": "Tomato early blight produces target-like leaf lesions and can cause defoliation and fruit losses."
+      },
+      {
+        "card": 13,
+        "note": "Damping-off attacks seeds or young seedlings, causing rotting before emergence or collapse after emergence."
+      },
+      {
+        "card": 14,
+        "note": "Disease symptoms are visible plant responses such as wilting, chlorosis, necrosis, rotting, cankers or abnormal growth."
+      },
+      {
+        "card": 15,
+        "note": "Disease signs are visible parts or products of a pathogen, such as fungal mycelium, spores or bacterial ooze."
+      },
+      {
+        "card": 16,
+        "note": "A disease triangle requires a susceptible host, a disease-causing pathogen and a favourable environment together."
+      },
+      {
+        "card": 17,
+        "note": "Crop rotation can reduce diseases caused by pathogens that survive mainly in soil or host-specific crop residues."
+      },
+      {
+        "card": 18,
+        "note": "Healthy certified planting materials reduce the chance of introducing seed-borne or cutting-borne pathogens."
+      },
+      {
+        "card": 19,
+        "note": "Field sanitation removes infected residues and volunteer host plants that may carry pathogens between seasons."
+      },
+      {
+        "card": 20,
+        "note": "Disease management combines resistant varieties, clean planting material, sanitation, suitable practices and approved treatments."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Crop Pests",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A crop pest is an organism that damages crops or stored produce and causes economic loss."
+      },
+      {
+        "card": 2,
+        "note": "Field pests attack crops while they are growing, whereas storage pests damage harvested produce in stores."
+      },
+      {
+        "card": 3,
+        "note": "Grasshoppers have biting and chewing mouthparts and damage leaves, shoots and young plants."
+      },
+      {
+        "card": 4,
+        "note": "Aphids are small sap-sucking insects that weaken plants and may transmit plant viruses."
+      },
+      {
+        "card": 5,
+        "note": "Cotton stainers feed on developing cotton seeds and can reduce seed and lint quality."
+      },
+      {
+        "card": 6,
+        "note": "Stem borers tunnel into stems, weakening plants and sometimes causing dead hearts or broken stems."
+      },
+      {
+        "card": 7,
+        "note": "Weevils are beetles with elongated snouts; some species bore into grains or other stored products."
+      },
+      {
+        "card": 8,
+        "note": "The maize weevil attacks stored maize grains, reducing weight, quality and seed viability."
+      },
+      {
+        "card": 9,
+        "note": "The larger grain borer can cause serious damage to stored maize and dried cassava products."
+      },
+      {
+        "card": 10,
+        "note": "Rodents contaminate and consume stored produce and may damage bags and storage structures."
+      },
+      {
+        "card": 11,
+        "note": "Birds can feed on ripening grains and fruits, causing direct field losses."
+      },
+      {
+        "card": 12,
+        "note": "Nematodes attack roots and may cause galls, lesions and reduced uptake of water and nutrients."
+      },
+      {
+        "card": 13,
+        "note": "Complete metamorphosis includes egg, larva, pupa and adult stages, as seen in many beetles and butterflies."
+      },
+      {
+        "card": 14,
+        "note": "Incomplete metamorphosis usually includes egg, nymph and adult stages, as seen in grasshoppers and aphids."
+      },
+      {
+        "card": 15,
+        "note": "Knowing a pest's life cycle helps identify vulnerable stages for monitoring and control."
+      },
+      {
+        "card": 16,
+        "note": "Cultural control includes timely planting, field sanitation, crop rotation and destruction of infested residues."
+      },
+      {
+        "card": 17,
+        "note": "Physical control includes hand picking, trapping, screening stores and removing infested produce."
+      },
+      {
+        "card": 18,
+        "note": "Biological control uses natural enemies such as predators, parasitoids and pathogens to suppress pest populations."
+      },
+      {
+        "card": 19,
+        "note": "Pesticides include insecticides, acaricides, rodenticides and other products aimed at particular pest groups."
+      },
+      {
+        "card": 20,
+        "note": "Pesticide misuse can cause residues, poisoning of non-target organisms, resistance and environmental contamination."
+      }
+    ]
   }
 ]
