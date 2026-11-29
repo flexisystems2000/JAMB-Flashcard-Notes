@@ -17,7 +17,7 @@
     },
     {
       "name": "Biology",
-      "status": "planned"
+      "status": "complete"
     },
     {
       "name": "Chemistry",
@@ -105,7 +105,8 @@
     }
   ],
   "completed_subjects": [
-    "Physics"
+    "Physics",
+    "Biology"
   ],
-  "notes": "Physics covers all 40 syllabus topics in the first release. Other subjects are not yet populated."
+  "notes": "Physics and Biology syllabus note sets are populated. Biology includes all 24 JAMB syllabus topics with 20 study-note cards per topic."
 }
