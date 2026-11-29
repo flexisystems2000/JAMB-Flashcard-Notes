@@ -1,0 +1,604 @@
+[
+  {
+    "subject": "Agricultural Science",
+    "topic": "Meaning and Scope of Agriculture",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Agriculture is the science, art and business of cultivating land, rearing animals and using biological resources to produce food, fibre and other useful materials."
+      },
+      {
+        "card": 2,
+        "note": "Modern agriculture covers the full value chain: input supply, production, harvesting, processing, storage, transport and marketing."
+      },
+      {
+        "card": 3,
+        "note": "Crop production involves growing plants for food, industrial raw materials, animal feed, medicines and ornamentals."
+      },
+      {
+        "card": 4,
+        "note": "Animal production is the controlled breeding, feeding and management of livestock for meat, milk, eggs, hides, fibre and services."
+      },
+      {
+        "card": 5,
+        "note": "Fishery deals with the breeding, catching, processing and conservation of fish and other aquatic organisms."
+      },
+      {
+        "card": 6,
+        "note": "Forestry is the establishment, management and use of forests and forest products while maintaining ecological functions."
+      },
+      {
+        "card": 7,
+        "note": "Agricultural economics studies how scarce resources are allocated in farming, including costs, prices, markets and farm profits."
+      },
+      {
+        "card": 8,
+        "note": "Agricultural engineering applies engineering principles to farm machinery, irrigation, structures, processing and storage."
+      },
+      {
+        "card": 9,
+        "note": "Agricultural extension communicates useful research findings and improved practices to farmers."
+      },
+      {
+        "card": 10,
+        "note": "Subsistence agriculture is mainly organised to meet the food and basic needs of the farm household."
+      },
+      {
+        "card": 11,
+        "note": "Commercial agriculture is production primarily for sale and profit, often using specialised inputs and larger markets."
+      },
+      {
+        "card": 12,
+        "note": "Small-scale farming commonly uses family labour and relatively limited land, capital and machinery."
+      },
+      {
+        "card": 13,
+        "note": "Large-scale farming usually operates on extensive land areas and may use specialised labour, mechanisation and formal management."
+      },
+      {
+        "card": 14,
+        "note": "Intensive farming obtains high output from a limited area through substantial labour, capital or purchased inputs."
+      },
+      {
+        "card": 15,
+        "note": "Extensive farming uses relatively large areas with lower inputs per unit of land."
+      },
+      {
+        "card": 16,
+        "note": "Mixed farming combines crop cultivation and livestock rearing on the same farm or within one farm enterprise."
+      },
+      {
+        "card": 17,
+        "note": "Specialised farming concentrates resources on one major crop, animal or agricultural product."
+      },
+      {
+        "card": 18,
+        "note": "Organic farming emphasises ecological processes and restricts many synthetic fertilisers and pesticides under recognised standards."
+      },
+      {
+        "card": 19,
+        "note": "Urban agriculture includes crop and livestock production within or around towns and cities."
+      },
+      {
+        "card": 20,
+        "note": "Agroforestry deliberately combines trees with crops and/or livestock to obtain complementary production and environmental benefits."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Importance of Agriculture",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Agriculture supplies food energy and nutrients through cereals, roots, tubers, legumes, fruits, vegetables, meat, milk and eggs."
+      },
+      {
+        "card": 2,
+        "note": "Farm produce supplies raw materials to industries such as textiles, food processing, beverages, leather, pharmaceuticals and soap manufacture."
+      },
+      {
+        "card": 3,
+        "note": "Farming creates direct employment in crop production, livestock care, fisheries, forestry and farm management."
+      },
+      {
+        "card": 4,
+        "note": "Indirect agricultural jobs occur in input distribution, transport, storage, processing, equipment repair and produce marketing."
+      },
+      {
+        "card": 5,
+        "note": "Agriculture contributes to national income through farm output, agro-processing and related services."
+      },
+      {
+        "card": 6,
+        "note": "Exports of cocoa, cashew, sesame, rubber and other produce can earn foreign exchange when quality and market requirements are met."
+      },
+      {
+        "card": 7,
+        "note": "Domestic agricultural production can reduce dependence on imported food and improve food availability."
+      },
+      {
+        "card": 8,
+        "note": "Farming supports rural development by creating demand for roads, electricity, water, markets, schools and health services."
+      },
+      {
+        "card": 9,
+        "note": "Farm income provides purchasing power for rural households and supports local businesses."
+      },
+      {
+        "card": 10,
+        "note": "Agriculture supplies feed ingredients for poultry, cattle, sheep, goats, pigs and fish production."
+      },
+      {
+        "card": 11,
+        "note": "Crop residues and animal by-products can be converted into compost, feed, energy or industrial materials."
+      },
+      {
+        "card": 12,
+        "note": "Tree crops and forests protect watersheds, store carbon, provide shade and support biodiversity."
+      },
+      {
+        "card": 13,
+        "note": "Well-managed farming can improve soil cover and reduce erosion, while poor practices can degrade land and water."
+      },
+      {
+        "card": 14,
+        "note": "Agriculture provides opportunities for entrepreneurship in seed production, nurseries, mechanisation, processing and distribution."
+      },
+      {
+        "card": 15,
+        "note": "Women and young people participate across production and value chains, although access to land, finance and technology may differ."
+      },
+      {
+        "card": 16,
+        "note": "Reliable food production supports nutrition, public health and national stability."
+      },
+      {
+        "card": 17,
+        "note": "Agro-allied industries add value to raw produce, create jobs and reduce post-harvest losses."
+      },
+      {
+        "card": 18,
+        "note": "Livestock provides manure that can return nutrients and organic matter to crop fields."
+      },
+      {
+        "card": 19,
+        "note": "Farming can supply renewable materials such as cotton fibre, timber, rubber and plant oils."
+      },
+      {
+        "card": 20,
+        "note": "Agricultural growth can stimulate other sectors because farmers purchase goods and services and spend income in local economies."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Agricultural Ecology",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Agricultural ecology examines how crops, livestock, organisms, climate, soil and water interact within a farming environment."
+      },
+      {
+        "card": 2,
+        "note": "An ecological zone is an area with broadly similar climate, vegetation and environmental conditions that influence farming."
+      },
+      {
+        "card": 3,
+        "note": "West Africa includes humid coastal and forest zones, derived savanna, Guinea savanna, Sudan savanna and Sahelian environments."
+      },
+      {
+        "card": 4,
+        "note": "The mangrove swamp occurs along parts of the coast and is influenced by tidal salt water and waterlogged soils."
+      },
+      {
+        "card": 5,
+        "note": "Freshwater swamp areas are seasonally or permanently wet and may support rice, fishing and wetland crops."
+      },
+      {
+        "card": 6,
+        "note": "Tropical rainforest areas have high rainfall and support tree crops such as cocoa, oil palm and rubber where conditions are suitable."
+      },
+      {
+        "card": 7,
+        "note": "Derived savanna is grassland that has developed partly through human activities such as clearing and repeated cultivation."
+      },
+      {
+        "card": 8,
+        "note": "Guinea savanna has a longer rainy season than the drier northern savannas and supports crops such as yam, maize and rice."
+      },
+      {
+        "card": 9,
+        "note": "Sudan savanna has a shorter rainy season and supports drought-tolerant crops including millet, sorghum and groundnut."
+      },
+      {
+        "card": 10,
+        "note": "Sahelian conditions are relatively dry, with short growing seasons and a high risk of drought."
+      },
+      {
+        "card": 11,
+        "note": "Rainfall amount, distribution and reliability determine planting dates, crop choice and the length of the growing season."
+      },
+      {
+        "card": 12,
+        "note": "Temperature affects seed germination, photosynthesis, respiration, flowering, fruit set and animal comfort."
+      },
+      {
+        "card": 13,
+        "note": "Light intensity and day length influence photosynthesis and flowering responses in some crop varieties."
+      },
+      {
+        "card": 14,
+        "note": "Relative humidity affects transpiration, drying of produce and the spread of certain fungal diseases."
+      },
+      {
+        "card": 15,
+        "note": "Wind can aid pollination and seed dispersal but strong winds may cause lodging, abrasion and soil erosion."
+      },
+      {
+        "card": 16,
+        "note": "Relief and slope influence drainage, erosion risk, soil depth and the suitability of land for mechanised cultivation."
+      },
+      {
+        "card": 17,
+        "note": "Soil texture and fertility influence water storage, root development and the nutrients available to crops."
+      },
+      {
+        "card": 18,
+        "note": "Biotic factors include pests, diseases, weeds, pollinators, decomposers and organisms that compete with crops."
+      },
+      {
+        "card": 19,
+        "note": "Abiotic factors include rainfall, temperature, light, wind, soil, water availability and topography."
+      },
+      {
+        "card": 20,
+        "note": "Matching crops and livestock to local ecological conditions reduces production risk and improves resource use."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Agricultural Genetics",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Genetics is the study of heredity and variation, explaining how characteristics pass from parents to offspring."
+      },
+      {
+        "card": 2,
+        "note": "A gene is a unit of heredity located at a particular position on a chromosome."
+      },
+      {
+        "card": 3,
+        "note": "Alleles are alternative forms of the same gene that may produce different expressions of a trait."
+      },
+      {
+        "card": 4,
+        "note": "The genotype is the genetic constitution of an organism, while phenotype is its observable characteristics."
+      },
+      {
+        "card": 5,
+        "note": "Homozygous individuals carry two identical alleles for a gene; heterozygous individuals carry two different alleles."
+      },
+      {
+        "card": 6,
+        "note": "A dominant allele is expressed in a heterozygote, whereas a recessive allele is masked by a dominant allele."
+      },
+      {
+        "card": 7,
+        "note": "Mendel's law of segregation states that paired alleles separate during gamete formation, so each gamete receives one allele."
+      },
+      {
+        "card": 8,
+        "note": "Mendel's law of independent assortment applies to genes that assort independently during gamete formation."
+      },
+      {
+        "card": 9,
+        "note": "A monohybrid cross follows inheritance of one trait and commonly gives a 3:1 phenotypic ratio in a simple heterozygous cross with complete dominance."
+      },
+      {
+        "card": 10,
+        "note": "A test cross uses a homozygous recessive individual to help determine the genotype of an individual showing a dominant phenotype."
+      },
+      {
+        "card": 11,
+        "note": "Probability ratios predict expected outcomes over many offspring; actual small family or litter counts may differ by chance."
+      },
+      {
+        "card": 12,
+        "note": "Mitosis produces genetically similar daughter cells for growth, repair and asexual reproduction."
+      },
+      {
+        "card": 13,
+        "note": "Meiosis halves chromosome number and produces genetically varied gametes for sexual reproduction."
+      },
+      {
+        "card": 14,
+        "note": "Crossing over during meiosis can exchange chromosome segments and increase genetic variation."
+      },
+      {
+        "card": 15,
+        "note": "Selection chooses parent plants or animals with desirable inherited characteristics for breeding."
+      },
+      {
+        "card": 16,
+        "note": "Introduction brings a crop variety or animal breed from another area for evaluation and possible use."
+      },
+      {
+        "card": 17,
+        "note": "Hybridisation crosses genetically different parents to combine useful traits, while performance depends on the particular cross."
+      },
+      {
+        "card": 18,
+        "note": "Crop improvement targets traits such as yield, maturity period, disease resistance, drought tolerance and product quality."
+      },
+      {
+        "card": 19,
+        "note": "Animal improvement may use selection, crossbreeding, line-breeding and artificial insemination to improve herd performance."
+      },
+      {
+        "card": 20,
+        "note": "Quarantine prevents the introduction and spread of pests and diseases when seeds, plants or animals are moved."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Farm Inputs",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Farm inputs are resources used in agricultural production, including land, labour, capital, management, materials and services."
+      },
+      {
+        "card": 2,
+        "note": "Planting materials include seeds, seedlings, cuttings, suckers, bulbs, tubers and other propagules used to establish crops."
+      },
+      {
+        "card": 3,
+        "note": "Certified seed is produced and inspected under quality standards for varietal identity, purity and germination performance."
+      },
+      {
+        "card": 4,
+        "note": "Good seed should be viable, vigorous, reasonably uniform, true to type and free from serious seed-borne pests and diseases."
+      },
+      {
+        "card": 5,
+        "note": "Fertilisers supply essential mineral nutrients to crops and may be organic or inorganic."
+      },
+      {
+        "card": 6,
+        "note": "Organic manures include compost, farmyard manure and green manure; they add nutrients and organic matter."
+      },
+      {
+        "card": 7,
+        "note": "Inorganic fertilisers contain manufactured or mined nutrient compounds with stated nutrient percentages."
+      },
+      {
+        "card": 8,
+        "note": "Agrochemicals include pesticides, herbicides, fungicides and other chemical products used for specific farm purposes."
+      },
+      {
+        "card": 9,
+        "note": "Herbicides are used to manage weeds; selective products affect certain plants more than others when correctly applied."
+      },
+      {
+        "card": 10,
+        "note": "Insecticides target insect pests, while fungicides are used against fungal diseases."
+      },
+      {
+        "card": 11,
+        "note": "Animal feed inputs include energy feeds, protein supplements, minerals, vitamins and clean water."
+      },
+      {
+        "card": 12,
+        "note": "Veterinary inputs include vaccines, diagnostic materials and approved medicines used under appropriate professional guidance."
+      },
+      {
+        "card": 13,
+        "note": "Farm machinery and tools are capital inputs that can improve the speed and consistency of farm operations."
+      },
+      {
+        "card": 14,
+        "note": "Irrigation water is an input where rainfall is insufficient or poorly distributed."
+      },
+      {
+        "card": 15,
+        "note": "Fuel and electricity provide energy for tractors, pumps, processing equipment and farm buildings."
+      },
+      {
+        "card": 16,
+        "note": "Labour may be family, hired, permanent, casual or seasonal depending on the enterprise and work pattern."
+      },
+      {
+        "card": 17,
+        "note": "Credit allows farmers to purchase inputs before harvest, but repayment obligations create financial risk."
+      },
+      {
+        "card": 18,
+        "note": "Farm records and management information are inputs that help farmers plan, monitor and evaluate production."
+      },
+      {
+        "card": 19,
+        "note": "Input quality, timing and correct application influence crop yield, livestock performance and production costs."
+      },
+      {
+        "card": 20,
+        "note": "Farmers should store inputs securely, follow product labels and avoid contaminating food, water and the environment."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "History of Agricultural Development in West Africa",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Traditional West African agriculture relied heavily on family labour, hand tools, local knowledge and rainfall."
+      },
+      {
+        "card": 2,
+        "note": "Shifting cultivation involves clearing and cultivating a plot for a period before moving to another plot as fertility declines."
+      },
+      {
+        "card": 3,
+        "note": "Bush fallowing allows previously cultivated land to rest and recover vegetation and some soil fertility."
+      },
+      {
+        "card": 4,
+        "note": "Crop rotation is the planned sequence of different crops on the same field over successive seasons."
+      },
+      {
+        "card": 5,
+        "note": "Mixed cropping has long been used to spread risk and produce several crops on one plot."
+      },
+      {
+        "card": 6,
+        "note": "Traditional livestock systems include pastoralism, transhumance and mixed crop-livestock production."
+      },
+      {
+        "card": 7,
+        "note": "Colonial administrations promoted selected export crops and transport links, often shaping regional agricultural specialisation."
+      },
+      {
+        "card": 8,
+        "note": "Railways and roads expanded the movement of cocoa, groundnuts, palm products and other commodities to ports and markets."
+      },
+      {
+        "card": 9,
+        "note": "Cooperative societies developed to support collective marketing, savings, input supply and farmer representation."
+      },
+      {
+        "card": 10,
+        "note": "National agricultural research institutes conduct research on crops, livestock, soils, fisheries and processing."
+      },
+      {
+        "card": 11,
+        "note": "IITA focuses on improving tropical agriculture, including important food crops such as cassava, maize, cowpea and yam."
+      },
+      {
+        "card": 12,
+        "note": "IITA is headquartered in Ibadan, Nigeria, and works with partners across Africa."
+      },
+      {
+        "card": 13,
+        "note": "National Cereals Research Institute works on cereal crops and related production technologies."
+      },
+      {
+        "card": 14,
+        "note": "National Root Crops Research Institute conducts research on root and tuber crops such as cassava, yam and cocoyam."
+      },
+      {
+        "card": 15,
+        "note": "Cocoa Research Institute of Nigeria supports research and development relating to cocoa and other tree crops within its mandate."
+      },
+      {
+        "card": 16,
+        "note": "National Institute for Oil Palm Research conducts research on oil palm and related palm products."
+      },
+      {
+        "card": 17,
+        "note": "Forestry Research Institute of Nigeria undertakes research on forestry, forest products and related environmental resources."
+      },
+      {
+        "card": 18,
+        "note": "Agricultural Development Programmes were established to improve extension delivery, farm inputs and rural agricultural services."
+      },
+      {
+        "card": 19,
+        "note": "FADAMA initiatives have supported the development of lowland and water-related agricultural resources for production."
+      },
+      {
+        "card": 20,
+        "note": "National programmes such as Operation Feed the Nation and the Green Revolution sought to increase food production, with outcomes influenced by implementation and resources."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Roles of Government and NGOs in Agricultural Development",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Government influences agriculture through laws, public investment, research, extension, infrastructure and market regulation."
+      },
+      {
+        "card": 2,
+        "note": "Fiscal policies such as import duties and import restrictions can affect the prices and availability of agricultural goods and inputs."
+      },
+      {
+        "card": 3,
+        "note": "Subsidies reduce the effective cost of selected inputs or services, but poor targeting can waste public funds."
+      },
+      {
+        "card": 4,
+        "note": "Public agricultural credit schemes aim to improve farmers' access to finance for production and investment."
+      },
+      {
+        "card": 5,
+        "note": "Government-supported irrigation projects can extend production beyond the rainy season where water and management are adequate."
+      },
+      {
+        "card": 6,
+        "note": "Rural roads reduce transport time, post-harvest losses and the cost of moving inputs and produce."
+      },
+      {
+        "card": 7,
+        "note": "Electricity and communications infrastructure support irrigation, processing, cold storage, information access and marketing."
+      },
+      {
+        "card": 8,
+        "note": "The Land Use Act of 1978 vests land in each state in the Governor to hold in trust for the people, subject to its provisions."
+      },
+      {
+        "card": 9,
+        "note": "Land tenure arrangements influence farmers' security, investment decisions, access to credit and willingness to improve land."
+      },
+      {
+        "card": 10,
+        "note": "Plant health regulations and quarantine rules help prevent the introduction and spread of crop pests and diseases."
+      },
+      {
+        "card": 11,
+        "note": "Livestock movement controls and veterinary regulations help manage animal disease risks."
+      },
+      {
+        "card": 12,
+        "note": "Government research funding supports improved varieties, production practices, pest management and climate adaptation."
+      },
+      {
+        "card": 13,
+        "note": "Public extension services translate research findings into practical information for farmers."
+      },
+      {
+        "card": 14,
+        "note": "NGOs may support farmer training, access to inputs, community organisation, nutrition, conservation and rural livelihoods."
+      },
+      {
+        "card": 15,
+        "note": "Farmer cooperatives can improve bargaining power and collective access to credit, equipment and markets."
+      },
+      {
+        "card": 16,
+        "note": "International development organisations may provide technical assistance and funding for agricultural programmes."
+      },
+      {
+        "card": 17,
+        "note": "Public-private partnerships can combine government oversight with private investment and technical expertise."
+      },
+      {
+        "card": 18,
+        "note": "Monitoring and evaluation help determine whether agricultural programmes reach intended farmers and improve outcomes."
+      },
+      {
+        "card": 19,
+        "note": "Transparent beneficiary selection reduces political favouritism and improves fairness in distributing public support."
+      },
+      {
+        "card": 20,
+        "note": "Effective policy requires farmer participation, reliable data, adequate funding and continuity beyond short political cycles."
+      }
+    ]
+  }
+]
