@@ -39,7 +39,8 @@
     },
     {
       "name": "Economics",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/economics.json"
     },
     {
       "name": "English Language",
@@ -111,7 +112,8 @@
     "Biology",
     "Chemistry",
     "Christian Religious Studies",
-    "Commerce"
+    "Commerce",
+    "Economics"
   ],
-  "notes": "Commerce added: 16 JAMB syllabus topic blocks with 20 numbered study notes per topic."
+  "notes": "Economics added: 23 official JAMB topic headings with 20 numbered study notes per topic."
 }
