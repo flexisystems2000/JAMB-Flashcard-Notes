@@ -56,7 +56,8 @@
     },
     {
       "name": "Government",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/government.json"
     },
     {
       "name": "Hausa",
@@ -113,7 +114,8 @@
     "Chemistry",
     "Christian Religious Studies",
     "Commerce",
-    "Economics"
+    "Economics",
+    "Government"
   ],
-  "notes": "Economics added: 23 official JAMB topic headings with 20 numbered study notes per topic."
+  "notes": "Government added: 33 official JAMB syllabus topic headings with 20 numbered study notes per topic."
 }
