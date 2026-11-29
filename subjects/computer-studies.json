@@ -1,775 +1,3097 @@
 [
   {
     "subject": "Computer Studies",
-    "topic": "Evolution of Computing",
+    "topic": "History of Computing",
     "cards": [
       {
         "card": 1,
-        "note": "An abacus is an early calculating aid that uses movable counters to represent numbers."
+        "note": "The abacus represents quantities with movable counters and supports place-value arithmetic."
       },
       {
         "card": 2,
-        "note": "Mechanical calculating devices used gears and levers to perform arithmetic operations."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The abacus represents quantities with movable counters and supports place-value arithmetic."
       },
       {
         "card": 3,
-        "note": "Charles Babbage designed the Difference Engine and Analytical Engine, important milestones in computing history."
+        "note": "Napier's bones used numbered rods to simplify multiplication and division."
       },
       {
         "card": 4,
-        "note": "Ada Lovelace is associated with early ideas about instructions for the Analytical Engine."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Napier's bones used numbered rods to simplify multiplication and division."
       },
       {
         "card": 5,
-        "note": "Early electronic computers used vacuum tubes and were large, expensive and power-intensive."
+        "note": "Pascal's mechanical calculator used geared wheels to add and subtract."
       },
       {
         "card": 6,
-        "note": "Transistors replaced vacuum tubes in later computer generations and improved reliability and size."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Pascal's mechanical calculator used geared wheels to add and subtract."
       },
       {
         "card": 7,
-        "note": "Integrated circuits placed multiple electronic components on a small semiconductor chip."
+        "note": "Leibniz developed a stepped-drum calculator capable of multiplication and division."
       },
       {
         "card": 8,
-        "note": "Microprocessors placed the central processing unit functions on a single chip."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Leibniz developed a stepped-drum calculator capable of multiplication and division."
       },
       {
         "card": 9,
-        "note": "Computer generations are commonly distinguished by major changes in electronic technology."
+        "note": "Babbage designed the Difference Engine and the programmable Analytical Engine."
       },
       {
         "card": 10,
-        "note": "First-generation computers commonly used vacuum tubes and machine-level programming."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Babbage designed the Difference Engine and the programmable Analytical Engine."
       },
       {
         "card": 11,
-        "note": "Second-generation computers used transistors and generally became smaller and more reliable."
+        "note": "Ada Lovelace described an instruction sequence for the Analytical Engine and is associated with early programming."
       },
       {
         "card": 12,
-        "note": "Third-generation computers used integrated circuits and supported more advanced operating systems."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Ada Lovelace described an instruction sequence for the Analytical Engine and is associated with early programming."
       },
       {
         "card": 13,
-        "note": "Fourth-generation computers are associated with microprocessors and the growth of personal computing."
+        "note": "Hollerith used punched cards and electromechanical tabulators to process census data."
       },
       {
         "card": 14,
-        "note": "Modern computing includes parallel processing, mobile devices, cloud services and intelligent systems."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Hollerith used punched cards and electromechanical tabulators to process census data."
       },
       {
         "card": 15,
-        "note": "Analog computers process continuously varying physical quantities, while digital computers process discrete values."
+        "note": "First-generation electronic computers used vacuum tubes and required much space and electricity."
       },
       {
         "card": 16,
-        "note": "Hybrid computers combine features of analog and digital systems for specialised applications."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: First-generation electronic computers used vacuum tubes and required much space and electricity."
       },
       {
         "card": 17,
-        "note": "Supercomputers are designed for extremely demanding calculations such as modelling and scientific simulation."
+        "note": "Second-generation computers used smaller, cooler and more reliable transistors."
       },
       {
         "card": 18,
-        "note": "Mainframe computers support large-scale transaction processing and many simultaneous users."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Second-generation computers used smaller, cooler and more reliable transistors."
       },
       {
         "card": 19,
-        "note": "Personal computers are designed primarily for individual use and general-purpose tasks."
+        "note": "Integrated circuits characterised third-generation computers; microprocessors drove the fourth generation."
       },
       {
         "card": 20,
-        "note": "The history of computing shows a trend towards greater processing capacity, accessibility and integration."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Integrated circuits characterised third-generation computers; microprocessors drove the fourth generation."
       }
     ]
   },
   {
     "subject": "Computer Studies",
-    "topic": "Fundamentals of Computing",
+    "topic": "Classification of Computing Devices",
     "cards": [
       {
         "card": 1,
-        "note": "A computer is an electronic device that accepts data, processes it according to instructions, stores it and produces information."
+        "note": "Analog computers process continuously changing quantities such as voltage or temperature."
       },
       {
         "card": 2,
-        "note": "Data are raw facts or observations; information is data processed into a meaningful form."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Analog computers process continuously changing quantities such as voltage or temperature."
       },
       {
         "card": 3,
-        "note": "The input-process-output cycle describes the basic operation of a computer system."
+        "note": "Digital computers process discrete values, commonly represented in binary."
       },
       {
         "card": 4,
-        "note": "Hardware refers to the physical components of a computer that can be seen and touched."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Digital computers process discrete values, commonly represented in binary."
       },
       {
         "card": 5,
-        "note": "Software consists of programs and related instructions that direct computer hardware."
+        "note": "Hybrid computers combine analog measurement with digital processing."
       },
       {
         "card": 6,
-        "note": "Peopleware refers to the people who develop, operate, maintain or use computer systems."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Hybrid computers combine analog measurement with digital processing."
       },
       {
         "card": 7,
-        "note": "Input devices allow users or other systems to enter data and instructions."
+        "note": "Microcomputers are relatively small computers designed mainly for individual users."
       },
       {
         "card": 8,
-        "note": "Output devices present processed information in forms people or other systems can use."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Microcomputers are relatively small computers designed mainly for individual users."
       },
       {
         "card": 9,
-        "note": "The central processing unit executes instructions and coordinates many computer operations."
+        "note": "Minicomputers historically served departments and multiple users."
       },
       {
         "card": 10,
-        "note": "The control unit directs the flow of instructions and data within the processor."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Minicomputers historically served departments and multiple users."
       },
       {
         "card": 11,
-        "note": "The arithmetic logic unit performs arithmetic calculations and logical comparisons."
+        "note": "Mainframes support large-scale transaction processing and many simultaneous users."
       },
       {
         "card": 12,
-        "note": "Primary memory provides the processor with fast access to instructions and data currently in use."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Mainframes support large-scale transaction processing and many simultaneous users."
       },
       {
         "card": 13,
-        "note": "RAM is volatile memory, so its contents are normally lost when power is removed."
+        "note": "Supercomputers perform extremely demanding scientific and mathematical calculations."
       },
       {
         "card": 14,
-        "note": "ROM is non-volatile memory commonly used to store firmware or essential startup instructions."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Supercomputers perform extremely demanding scientific and mathematical calculations."
       },
       {
         "card": 15,
-        "note": "Secondary storage retains data for later use and includes solid-state drives and hard disk drives."
+        "note": "General-purpose computers run many different types of applications."
       },
       {
         "card": 16,
-        "note": "An operating system manages hardware resources and provides services for application programs."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: General-purpose computers run many different types of applications."
       },
       {
         "card": 17,
-        "note": "Booting is the process of starting a computer and loading the operating system."
+        "note": "Special-purpose computers are designed for a defined task such as traffic control."
       },
       {
         "card": 18,
-        "note": "Binary notation represents data using two digits, 0 and 1."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Special-purpose computers are designed for a defined task such as traffic control."
       },
       {
         "card": 19,
-        "note": "A bit is a binary digit; a byte commonly consists of eight bits."
+        "note": "Embedded computers are built into larger devices to perform dedicated control functions."
       },
       {
         "card": 20,
-        "note": "Computer performance depends on several factors, including processor design, memory, storage and workload."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Embedded computers are built into larger devices to perform dedicated control functions."
       }
     ]
   },
   {
     "subject": "Computer Studies",
-    "topic": "Computer Application Packages",
+    "topic": "Overview of Computing Systems",
     "cards": [
       {
         "card": 1,
-        "note": "Application software helps users perform tasks such as word processing, calculation, presentation and data management."
+        "note": "A computer system accepts data, processes it, stores it and produces information."
       },
       {
         "card": 2,
-        "note": "A word processor is used to create, edit, format, save and print text documents."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A computer system accepts data, processes it, stores it and produces information."
       },
       {
         "card": 3,
-        "note": "Word-processing features include spell checking, find and replace, page layout and styles."
+        "note": "Hardware consists of physical components such as the keyboard, processor and monitor."
       },
       {
         "card": 4,
-        "note": "Mail merge combines a standard document with a data source to produce personalised copies."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Hardware consists of physical components such as the keyboard, processor and monitor."
       },
       {
         "card": 5,
-        "note": "A spreadsheet organises information in rows and columns and supports calculations and analysis."
+        "note": "Software consists of programs and instructions that direct computer hardware."
       },
       {
         "card": 6,
-        "note": "A cell is the intersection of a row and a column in a spreadsheet."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Software consists of programs and instructions that direct computer hardware."
       },
       {
         "card": 7,
-        "note": "A cell reference identifies a cell by its column letter and row number."
+        "note": "Peopleware includes users and specialists who operate and maintain systems."
       },
       {
         "card": 8,
-        "note": "A formula performs a calculation and commonly begins with an equals sign."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Peopleware includes users and specialists who operate and maintain systems."
       },
       {
         "card": 9,
-        "note": "A spreadsheet function is a predefined formula such as SUM, AVERAGE, MIN or MAX."
+        "note": "Data are raw facts, while information is data processed into meaningful form."
       },
       {
         "card": 10,
-        "note": "Relative cell references change when a formula is copied to another location."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Data are raw facts, while information is data processed into meaningful form."
       },
       {
         "card": 11,
-        "note": "Absolute cell references remain fixed when a formula is copied."
+        "note": "Input devices convert actions or signals into data for processing."
       },
       {
         "card": 12,
-        "note": "Charts present numerical information visually and help users identify patterns."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Input devices convert actions or signals into data for processing."
       },
       {
         "card": 13,
-        "note": "Presentation software organises information into slides for an audience."
+        "note": "The CPU coordinates processing and includes the control unit, ALU and registers."
       },
       {
         "card": 14,
-        "note": "Good presentation design uses readable text, consistent layout and relevant visuals."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The CPU coordinates processing and includes the control unit, ALU and registers."
       },
       {
         "card": 15,
-        "note": "Database software stores organised records and supports searching, sorting and reporting."
+        "note": "Primary memory provides fast access to instructions and data currently in use."
       },
       {
         "card": 16,
-        "note": "A database table contains records arranged in fields."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Primary memory provides fast access to instructions and data currently in use."
       },
       {
         "card": 17,
-        "note": "A primary key uniquely identifies each record in a table."
+        "note": "Secondary storage retains programs and files when power is off."
       },
       {
         "card": 18,
-        "note": "Validation rules help prevent unsuitable data from being entered into a field."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Secondary storage retains programs and files when power is off."
       },
       {
         "card": 19,
-        "note": "Desktop publishing combines text and graphics to produce materials such as brochures and newsletters."
+        "note": "Output devices present results as text, sound, images or printed documents."
       },
       {
         "card": 20,
-        "note": "Choose an application package according to the task, required output and available features."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Output devices present results as text, sound, images or printed documents."
       }
     ]
   },
   {
     "subject": "Computer Studies",
-    "topic": "Managing Computer Files",
+    "topic": "Data and Information",
     "cards": [
       {
         "card": 1,
-        "note": "A file is a named collection of data stored on a computer or storage device."
+        "note": "Data may consist of numbers, words, symbols, images, audio or measurements."
       },
       {
         "card": 2,
-        "note": "A folder or directory groups files and other folders to make storage easier to organise."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Data may consist of numbers, words, symbols, images, audio or measurements."
       },
       {
         "card": 3,
-        "note": "A file name usually includes a name and an extension that indicates its type."
+        "note": "Information is organised data that answers a question or supports a decision."
       },
       {
         "card": 4,
-        "note": "Common file extensions include .txt, .pdf, .docx, .xlsx, .pptx, .jpg and .png."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Information is organised data that answers a question or supports a decision."
       },
       {
         "card": 5,
-        "note": "Saving stores current work in a file so it can be retrieved later."
+        "note": "Data processing can involve collection, validation, classification, sorting and calculation."
       },
       {
         "card": 6,
-        "note": "Save As creates a file under a chosen name, location or format."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Data processing can involve collection, validation, classification, sorting and calculation."
       },
       {
         "card": 7,
-        "note": "Copying creates another instance of a file while leaving the original in place."
+        "note": "Accuracy means recorded values correctly represent the facts they describe."
       },
       {
         "card": 8,
-        "note": "Moving changes a file's location without intending to create a second copy."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Accuracy means recorded values correctly represent the facts they describe."
       },
       {
         "card": 9,
-        "note": "Renaming changes a file or folder's name without necessarily changing its contents."
+        "note": "Completeness means required fields and records are present."
       },
       {
         "card": 10,
-        "note": "Deleting usually moves a file to a recycle or trash area before permanent removal."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Completeness means required fields and records are present."
       },
       {
         "card": 11,
-        "note": "File paths identify the location of files within a storage hierarchy."
+        "note": "Timeliness means information is available early enough to be useful."
       },
       {
         "card": 12,
-        "note": "An absolute path identifies a location from the root of a file system."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Timeliness means information is available early enough to be useful."
       },
       {
         "card": 13,
-        "note": "A relative path identifies a location in relation to the current working directory."
+        "note": "Relevance means information relates directly to the user's task or decision."
       },
       {
         "card": 14,
-        "note": "File compression reduces storage requirements or combines files for easier transfer."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Relevance means information relates directly to the user's task or decision."
       },
       {
         "card": 15,
-        "note": "Backups create additional copies of important data to support recovery after loss or damage."
+        "note": "Validity checks whether data follows acceptable rules, formats or ranges."
       },
       {
         "card": 16,
-        "note": "Versioning helps users distinguish earlier and later versions of a document."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Validity checks whether data follows acceptable rules, formats or ranges."
       },
       {
         "card": 17,
-        "note": "File permissions determine who may read, modify or execute particular files."
+        "note": "Verification compares entered data with its original source."
       },
       {
         "card": 18,
-        "note": "Good file organisation uses meaningful names and a consistent folder structure."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Verification compares entered data with its original source."
       },
       {
         "card": 19,
-        "note": "External storage can be used to transfer files, but devices should be safely ejected when required."
+        "note": "High-quality information is accurate, complete, consistent, relevant and understandable."
       },
       {
         "card": 20,
-        "note": "Regular backups and careful file management reduce the risk of accidental data loss."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: High-quality information is accurate, complete, consistent, relevant and understandable."
       }
     ]
   },
   {
     "subject": "Computer Studies",
-    "topic": "Computer Maintenance and Safety",
+    "topic": "Word Processing Package",
     "cards": [
       {
         "card": 1,
-        "note": "Preventive maintenance aims to reduce faults through regular inspection and care."
+        "note": "A word processor creates, edits, formats, saves and prints text documents."
       },
       {
         "card": 2,
-        "note": "Keep computer equipment in a clean, dry and well-ventilated environment."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A word processor creates, edits, formats, saves and prints text documents."
       },
       {
         "card": 3,
-        "note": "Dust can obstruct cooling and contribute to overheating when it accumulates inside equipment."
+        "note": "Editing changes existing text by inserting, deleting, moving or replacing content."
       },
       {
         "card": 4,
-        "note": "Use suitable cleaning materials and follow manufacturer guidance for screens and equipment."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Editing changes existing text by inserting, deleting, moving or replacing content."
       },
       {
         "card": 5,
-        "note": "Do not eat or drink close to computer equipment because spills can cause damage."
+        "note": "Character formatting changes font, size, colour, bold, italic and underline."
       },
       {
         "card": 6,
-        "note": "Ensure ventilation openings are not blocked during computer operation."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Character formatting changes font, size, colour, bold, italic and underline."
       },
       {
         "card": 7,
-        "note": "Surge protection can reduce risks from certain voltage fluctuations."
+        "note": "Paragraph formatting controls alignment, indentation and line spacing."
       },
       {
         "card": 8,
-        "note": "An uninterruptible power supply provides temporary power and may help protect work during an outage."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Paragraph formatting controls alignment, indentation and line spacing."
       },
       {
         "card": 9,
-        "note": "Shut down equipment properly to reduce the risk of data corruption."
+        "note": "Page layout settings include paper size, orientation, margins and columns."
       },
       {
         "card": 10,
-        "note": "Keep operating systems and applications updated to address faults and security weaknesses."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Page layout settings include paper size, orientation, margins and columns."
       },
       {
         "card": 11,
-        "note": "Anti-malware tools can help detect and remove malicious software."
+        "note": "Headers and footers place repeated information at page edges."
       },
       {
         "card": 12,
-        "note": "Back up important files before major maintenance or system changes."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Headers and footers place repeated information at page edges."
       },
       {
         "card": 13,
-        "note": "Use appropriate posture and screen positioning to reduce discomfort during computer work."
+        "note": "Spell check identifies possible spelling errors; grammar tools flag language issues."
       },
       {
         "card": 14,
-        "note": "Take regular breaks and vary tasks during extended periods of screen use."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Spell check identifies possible spelling errors; grammar tools flag language issues."
       },
       {
         "card": 15,
-        "note": "Electrical equipment should be inspected and repaired by appropriately qualified personnel."
+        "note": "Find locates text and Replace substitutes specified text in a document."
       },
       {
         "card": 16,
-        "note": "Never handle exposed electrical components while equipment is connected to power."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Find locates text and Replace substitutes specified text in a document."
       },
       {
         "card": 17,
-        "note": "Report damaged cables, unusual smells, overheating or other equipment faults promptly."
+        "note": "Mail merge combines a main document with a data source to create personalised documents."
       },
       {
         "card": 18,
-        "note": "Use a suitable carrying case when transporting laptops and portable devices."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Mail merge combines a main document with a data source to create personalised documents."
       },
       {
         "card": 19,
-        "note": "Keep liquids away from power outlets and electronic equipment."
+        "note": "Print preview helps inspect page arrangement before printing."
       },
       {
         "card": 20,
-        "note": "Safe maintenance combines careful handling, correct procedures, environmental control and data protection."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Print preview helps inspect page arrangement before printing."
       }
     ]
   },
   {
     "subject": "Computer Studies",
-    "topic": "Information and Communication Technology",
+    "topic": "Spreadsheet Package",
     "cards": [
       {
         "card": 1,
-        "note": "ICT refers to technologies used to create, process, store and communicate information."
+        "note": "A spreadsheet stores data in a grid of rows and columns."
       },
       {
         "card": 2,
-        "note": "A computer network connects devices so that they can exchange data and share resources."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A spreadsheet stores data in a grid of rows and columns."
       },
       {
         "card": 3,
-        "note": "A local area network connects devices within a limited area such as a school or office."
+        "note": "A cell is the intersection of a row and column; its address combines both labels."
       },
       {
         "card": 4,
-        "note": "A wide area network connects networks over large geographical distances."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A cell is the intersection of a row and column; its address combines both labels."
       },
       {
         "card": 5,
-        "note": "The internet is a global network of interconnected networks that use common communication protocols."
+        "note": "Text labels describe entries, while numeric values can be calculated."
       },
       {
         "card": 6,
-        "note": "The World Wide Web is a system of linked resources accessed over the internet."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Text labels describe entries, while numeric values can be calculated."
       },
       {
         "card": 7,
-        "note": "A web browser retrieves and displays web pages and other online content."
+        "note": "A formula begins with an equals sign and combines references, values and operators."
       },
       {
         "card": 8,
-        "note": "A search engine indexes online information and helps users locate relevant resources."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A formula begins with an equals sign and combines references, values and operators."
       },
       {
         "card": 9,
-        "note": "An email system allows users to exchange electronic messages and attachments."
+        "note": "Functions are predefined formulas such as SUM, AVERAGE, MIN, MAX and COUNT."
       },
       {
         "card": 10,
-        "note": "A URL identifies the location of a resource on the web."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Functions are predefined formulas such as SUM, AVERAGE, MIN, MAX and COUNT."
       },
       {
         "card": 11,
-        "note": "An IP address identifies a device or network interface for communication using Internet Protocol."
+        "note": "Relative references adjust when a formula is copied to another cell."
       },
       {
         "card": 12,
-        "note": "A router forwards data between networks and commonly connects a local network to the internet."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Relative references adjust when a formula is copied to another cell."
       },
       {
         "card": 13,
-        "note": "A switch connects devices within a local network and forwards frames to the appropriate destination."
+        "note": "Absolute references such as $A$1 remain fixed when copied."
       },
       {
         "card": 14,
-        "note": "Wi-Fi provides wireless network access using radio communication standards."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Absolute references such as $A$1 remain fixed when copied."
       },
       {
         "card": 15,
-        "note": "Bandwidth describes the data-carrying capacity of a communication link."
+        "note": "Sorting arranges records; filtering displays only records that meet selected criteria."
       },
       {
         "card": 16,
-        "note": "Cloud computing provides computing resources or services over a network on demand."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Sorting arranges records; filtering displays only records that meet selected criteria."
       },
       {
         "card": 17,
-        "note": "Video conferencing supports real-time audio and visual communication between participants in different locations."
+        "note": "Charts display worksheet data visually as bar, line or pie charts."
       },
       {
         "card": 18,
-        "note": "Digital collaboration tools allow people to share documents, messages and project information."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Charts display worksheet data visually as bar, line or pie charts."
       },
       {
         "card": 19,
-        "note": "Netiquette refers to respectful and responsible behaviour when communicating online."
+        "note": "Spreadsheets support budgeting, payroll, stock control and numerical analysis."
       },
       {
         "card": 20,
-        "note": "Users should verify online information, protect personal data and consider the reliability of sources."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Spreadsheets support budgeting, payroll, stock control and numerical analysis."
       }
     ]
   },
   {
     "subject": "Computer Studies",
-    "topic": "Developing Problem-Solving Skills",
+    "topic": "Database Package",
     "cards": [
       {
         "card": 1,
-        "note": "Problem solving begins by defining the problem clearly and identifying the desired result."
+        "note": "A database is an organised collection of related data."
       },
       {
         "card": 2,
-        "note": "An algorithm is a finite sequence of clear steps for solving a problem or completing a task."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A database is an organised collection of related data."
       },
       {
         "card": 3,
-        "note": "A flowchart represents an algorithm using standard symbols connected by arrows."
+        "note": "A DBMS provides tools to define, query, update, secure and maintain databases."
       },
       {
         "card": 4,
-        "note": "The terminal symbol marks the beginning or end of a flowchart."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A DBMS provides tools to define, query, update, secure and maintain databases."
       },
       {
         "card": 5,
-        "note": "A process symbol represents an operation or instruction."
+        "note": "A table stores related records in rows and attributes in columns."
       },
       {
         "card": 6,
-        "note": "An input/output symbol represents data entering or leaving a process."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A table stores related records in rows and attributes in columns."
       },
       {
         "card": 7,
-        "note": "A decision symbol represents a condition that leads to alternative paths."
+        "note": "A field is an attribute; a record is a complete set of field values."
       },
       {
         "card": 8,
-        "note": "Pseudocode describes an algorithm in structured language without requiring a particular programming syntax."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A field is an attribute; a record is a complete set of field values."
       },
       {
         "card": 9,
-        "note": "Sequence means instructions are carried out in the order specified."
+        "note": "A primary key uniquely identifies each record and should not be duplicated."
       },
       {
         "card": 10,
-        "note": "Selection allows a program to choose between paths according to a condition."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A primary key uniquely identifies each record and should not be duplicated."
       },
       {
         "card": 11,
-        "note": "Iteration repeats a set of instructions while a condition remains true or for a defined number of times."
+        "note": "A foreign key links a field in one table to a key in another table."
       },
       {
         "card": 12,
-        "note": "A variable is a named storage location whose value can change during program execution."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A foreign key links a field in one table to a key in another table."
       },
       {
         "card": 13,
-        "note": "A constant represents a value intended to remain unchanged during a program's execution."
+        "note": "Data types define acceptable values such as text, integer, date or currency."
       },
       {
         "card": 14,
-        "note": "A data type defines the kind of value a variable can hold and the operations that are appropriate for it."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Data types define acceptable values such as text, integer, date or currency."
       },
       {
         "card": 15,
-        "note": "An operator performs an operation on one or more values, such as addition or comparison."
+        "note": "Queries retrieve or manipulate records according to specified criteria."
       },
       {
         "card": 16,
-        "note": "Debugging is the process of identifying, locating and correcting errors in a program."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Queries retrieve or manipulate records according to specified criteria."
       },
       {
         "card": 17,
-        "note": "Syntax errors violate the rules of a programming language."
+        "note": "Forms provide an interface for entering, viewing and editing records."
       },
       {
         "card": 18,
-        "note": "Logic errors cause a program to produce an incorrect result even when it runs."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Forms provide an interface for entering, viewing and editing records."
       },
       {
         "card": 19,
-        "note": "Testing checks whether a solution behaves as expected for normal, boundary and unusual inputs."
+        "note": "Reports organise database results for presentation or printing."
       },
       {
         "card": 20,
-        "note": "Decomposition breaks a complex problem into smaller parts that are easier to understand and solve."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Reports organise database results for presentation or printing."
       }
     ]
   },
   {
     "subject": "Computer Studies",
-    "topic": "Artificial Intelligence and Robotics",
+    "topic": "Graphics Package",
     "cards": [
       {
         "card": 1,
-        "note": "Artificial intelligence refers to computer systems designed to perform tasks that normally require aspects of human intelligence."
+        "note": "Graphics software creates and edits drawings, diagrams, logos and illustrations."
       },
       {
         "card": 2,
-        "note": "Machine learning is an approach in which systems learn patterns from data rather than relying only on fixed hand-written rules."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Graphics software creates and edits drawings, diagrams, logos and illustrations."
       },
       {
         "card": 3,
-        "note": "Training data are examples used to develop or adjust a machine-learning model."
+        "note": "Raster graphics store images as pixels and may become pixelated when enlarged."
       },
       {
         "card": 4,
-        "note": "An inference is a prediction or decision produced by a trained model using new input."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Raster graphics store images as pixels and may become pixelated when enlarged."
       },
       {
         "card": 5,
-        "note": "Supervised learning uses labelled examples that include the expected outputs."
+        "note": "Vector graphics store mathematical shapes and can be resized without losing sharpness."
       },
       {
         "card": 6,
-        "note": "Unsupervised learning looks for patterns or groupings in data without supplied labels."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Vector graphics store mathematical shapes and can be resized without losing sharpness."
       },
       {
         "card": 7,
-        "note": "Natural language processing enables computer systems to analyse or generate human language."
+        "note": "Resolution describes image detail and may be expressed in pixels or pixels per inch."
       },
       {
         "card": 8,
-        "note": "Computer vision enables systems to interpret information from images or video."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Resolution describes image detail and may be expressed in pixels or pixels per inch."
       },
       {
         "card": 9,
-        "note": "Speech recognition converts spoken language into a form that a computer can process."
+        "note": "RGB is commonly used for screen display; CMYK is commonly used for colour printing."
       },
       {
         "card": 10,
-        "note": "Robotics combines mechanical structures, sensors, control systems and computing to perform physical tasks."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: RGB is commonly used for screen display; CMYK is commonly used for colour printing."
       },
       {
         "card": 11,
-        "note": "A robot sensor gathers information about its surroundings or internal state."
+        "note": "Selection tools isolate objects or regions for editing."
       },
       {
         "card": 12,
-        "note": "An actuator produces movement or another physical action in a robotic system."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Selection tools isolate objects or regions for editing."
       },
       {
         "card": 13,
-        "note": "A controller processes sensor information and directs the robot's actions."
+        "note": "Layers keep visual elements separate so they can be edited independently."
       },
       {
         "card": 14,
-        "note": "Automation uses technology to perform tasks with reduced direct human intervention."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Layers keep visual elements separate so they can be edited independently."
       },
       {
         "card": 15,
-        "note": "Expert systems use encoded knowledge and rules to provide recommendations in a specialised domain."
+        "note": "Cropping removes outer areas; resizing changes image dimensions."
       },
       {
         "card": 16,
-        "note": "AI systems can make mistakes when their data are incomplete, biased or poorly matched to the task."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Cropping removes outer areas; resizing changes image dimensions."
       },
       {
         "card": 17,
-        "note": "Bias in training data can lead to unfair or unreliable model outcomes."
+        "note": "JPEG is common for photographs, PNG supports lossless images and GIF supports simple animation."
       },
       {
         "card": 18,
-        "note": "Human oversight is important when automated decisions affect people's rights, safety or opportunities."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: JPEG is common for photographs, PNG supports lossless images and GIF supports simple animation."
       },
       {
         "card": 19,
-        "note": "AI systems should be assessed for accuracy, privacy, transparency, security and social impact."
+        "note": "Graphics packages support advertising, publishing, education and technical illustration."
       },
       {
         "card": 20,
-        "note": "Robots and AI tools are most useful when their capabilities and limitations are understood by their operators."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Graphics packages support advertising, publishing, education and technical illustration."
       }
     ]
   },
   {
     "subject": "Computer Studies",
-    "topic": "Computer Ethics, Security and Human Issues",
+    "topic": "Presentation Package",
     "cards": [
       {
         "card": 1,
-        "note": "Computer ethics concerns responsible behaviour when creating, accessing and using digital systems."
+        "note": "Presentation software organises information into a sequence of slides."
       },
       {
         "card": 2,
-        "note": "Privacy is the ability of individuals to control appropriate access to information about themselves."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Presentation software organises information into a sequence of slides."
       },
       {
         "card": 3,
-        "note": "Personal data should be collected and shared only for legitimate purposes and handled carefully."
+        "note": "A slide layout arranges placeholders for titles, text and media."
       },
       {
         "card": 4,
-        "note": "Copyright protects qualifying original creative works and limits unauthorised copying or distribution."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A slide layout arranges placeholders for titles, text and media."
       },
       {
         "card": 5,
-        "note": "Plagiarism occurs when a person presents another person's work or ideas as their own without proper acknowledgement."
+        "note": "A theme applies coordinated colours, fonts and effects."
       },
       {
         "card": 6,
-        "note": "Software licensing sets the conditions under which software may be installed, copied or used."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A theme applies coordinated colours, fonts and effects."
       },
       {
         "card": 7,
-        "note": "Open-source software makes source code available under a licence that grants specified rights."
+        "note": "Slide masters control repeated design elements across slides."
       },
       {
         "card": 8,
-        "note": "Malware is software designed to disrupt, damage, spy on or gain unauthorised access to systems."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Slide masters control repeated design elements across slides."
       },
       {
         "card": 9,
-        "note": "A computer virus is malicious code that attaches to other files or programs and spreads when they are run."
+        "note": "Transitions control how one slide changes to another."
       },
       {
         "card": 10,
-        "note": "A worm can spread between systems without needing to attach itself to a host file."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Transitions control how one slide changes to another."
       },
       {
         "card": 11,
-        "note": "A Trojan horse disguises malicious functionality as legitimate or useful software."
+        "note": "Animations control how objects enter, move, receive emphasis or exit."
       },
       {
         "card": 12,
-        "note": "Phishing uses deceptive messages or websites to trick people into revealing information or taking unsafe actions."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Animations control how objects enter, move, receive emphasis or exit."
       },
       {
         "card": 13,
-        "note": "Strong, unique passwords reduce the risk that one exposed password will compromise several accounts."
+        "note": "Speaker notes provide prompts for the presenter."
       },
       {
         "card": 14,
-        "note": "Multi-factor authentication uses more than one type of evidence to verify a user's identity."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Speaker notes provide prompts for the presenter."
       },
       {
         "card": 15,
-        "note": "Encryption transforms readable data into a protected form that requires an appropriate key to recover."
+        "note": "Charts, diagrams, audio and video communicate information visually or audibly."
       },
       {
         "card": 16,
-        "note": "A firewall monitors and controls network traffic according to defined security rules."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Charts, diagrams, audio and video communicate information visually or audibly."
       },
       {
         "card": 17,
-        "note": "Social engineering manipulates people into disclosing information or performing actions that weaken security."
+        "note": "Readable slides use concise text, contrast and consistent alignment."
       },
       {
         "card": 18,
-        "note": "Digital footprints are traces of activity that a person leaves when using digital services."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Readable slides use concise text, contrast and consistent alignment."
       },
       {
         "card": 19,
-        "note": "Responsible technology use considers accessibility, health, environmental impact and effects on other people."
+        "note": "Rehearsal and slide-show testing help check timing and navigation."
       },
       {
         "card": 20,
-        "note": "Report suspected cyber incidents through appropriate channels and preserve relevant information without spreading harmful content."
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Rehearsal and slide-show testing help check timing and navigation."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Web Design Package",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Web design plans the structure, appearance, content and usability of web pages."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Web design plans the structure, appearance, content and usability of web pages."
+      },
+      {
+        "card": 3,
+        "note": "HTML provides structure for headings, paragraphs, links, images, lists and forms."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: HTML provides structure for headings, paragraphs, links, images, lists and forms."
+      },
+      {
+        "card": 5,
+        "note": "CSS controls colours, spacing, typography and page layout."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: CSS controls colours, spacing, typography and page layout."
+      },
+      {
+        "card": 7,
+        "note": "JavaScript adds interaction and dynamic behaviour to web pages."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: JavaScript adds interaction and dynamic behaviour to web pages."
+      },
+      {
+        "card": 9,
+        "note": "A browser requests and displays web resources by interpreting page code."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A browser requests and displays web resources by interpreting page code."
+      },
+      {
+        "card": 11,
+        "note": "Hyperlinks connect pages, files, external sites or email addresses."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Hyperlinks connect pages, files, external sites or email addresses."
+      },
+      {
+        "card": 13,
+        "note": "Semantic HTML describes page regions and improves accessibility."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Semantic HTML describes page regions and improves accessibility."
+      },
+      {
+        "card": 15,
+        "note": "Responsive design adapts layouts to different screen sizes."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Responsive design adapts layouts to different screen sizes."
+      },
+      {
+        "card": 17,
+        "note": "Accessibility includes alternative text, keyboard access, labels and colour contrast."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Accessibility includes alternative text, keyboard access, labels and colour contrast."
+      },
+      {
+        "card": 19,
+        "note": "Website testing checks links, browser compatibility and mobile layouts."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Website testing checks links, browser compatibility and mobile layouts."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Concept of Computer Files",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A file is a named collection of related data stored on a medium."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A file is a named collection of related data stored on a medium."
+      },
+      {
+        "card": 3,
+        "note": "A filename identifies a file; its extension commonly indicates its format."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A filename identifies a file; its extension commonly indicates its format."
+      },
+      {
+        "card": 5,
+        "note": "Extensions such as .txt, .docx, .xlsx, .jpg and .pdf identify common file types."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Extensions such as .txt, .docx, .xlsx, .jpg and .pdf identify common file types."
+      },
+      {
+        "card": 7,
+        "note": "A folder groups files and other folders into an organised structure."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A folder groups files and other folders into an organised structure."
+      },
+      {
+        "card": 9,
+        "note": "A file path describes a file's location in the storage hierarchy."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A file path describes a file's location in the storage hierarchy."
+      },
+      {
+        "card": 11,
+        "note": "File properties may include name, type, size, location and modification date."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: File properties may include name, type, size, location and modification date."
+      },
+      {
+        "card": 13,
+        "note": "Executable files contain instructions that can be run by a computer."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Executable files contain instructions that can be run by a computer."
+      },
+      {
+        "card": 15,
+        "note": "Data files store content used by applications."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Data files store content used by applications."
+      },
+      {
+        "card": 17,
+        "note": "File permissions determine who may read, modify or execute a file."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: File permissions determine who may read, modify or execute a file."
+      },
+      {
+        "card": 19,
+        "note": "Consistent naming conventions make files easier to identify and maintain."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Consistent naming conventions make files easier to identify and maintain."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Handling Computer Files",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Creating a file establishes a new named item in a folder or application."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Creating a file establishes a new named item in a folder or application."
+      },
+      {
+        "card": 3,
+        "note": "Save writes changes to storage; Save As creates a copy or changes name or location."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Save writes changes to storage; Save As creates a copy or changes name or location."
+      },
+      {
+        "card": 5,
+        "note": "Copying creates another instance while leaving the original unchanged."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Copying creates another instance while leaving the original unchanged."
+      },
+      {
+        "card": 7,
+        "note": "Moving changes a file's location without intentionally creating a second copy."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Moving changes a file's location without intentionally creating a second copy."
+      },
+      {
+        "card": 9,
+        "note": "Renaming changes the file's name but normally not its content."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Renaming changes the file's name but normally not its content."
+      },
+      {
+        "card": 11,
+        "note": "Deleting may move an item to a recycle or trash area before permanent removal."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Deleting may move an item to a recycle or trash area before permanent removal."
+      },
+      {
+        "card": 13,
+        "note": "Restoring retrieves an item from the recycle or trash area."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Restoring retrieves an item from the recycle or trash area."
+      },
+      {
+        "card": 15,
+        "note": "Searching by name, extension, date or content helps locate files."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Searching by name, extension, date or content helps locate files."
+      },
+      {
+        "card": 17,
+        "note": "Sorting by name, size, type or date makes folders easier to inspect."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Sorting by name, size, type or date makes folders easier to inspect."
+      },
+      {
+        "card": 19,
+        "note": "Backups provide additional copies for recovery after accidental loss or device failure."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Backups provide additional copies for recovery after accidental loss or device failure."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Booting and Shutting Down Process",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Booting is the sequence that starts a computer and loads its operating system."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Booting is the sequence that starts a computer and loads its operating system."
+      },
+      {
+        "card": 3,
+        "note": "Cold booting starts a computer from a powered-off state."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Cold booting starts a computer from a powered-off state."
+      },
+      {
+        "card": 5,
+        "note": "Warm booting restarts a computer without a complete power-off."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Warm booting restarts a computer without a complete power-off."
+      },
+      {
+        "card": 7,
+        "note": "POST checks essential hardware during startup."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: POST checks essential hardware during startup."
+      },
+      {
+        "card": 9,
+        "note": "BIOS or UEFI firmware initialises hardware and locates a bootable device."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: BIOS or UEFI firmware initialises hardware and locates a bootable device."
+      },
+      {
+        "card": 11,
+        "note": "The boot loader begins loading the operating system."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The boot loader begins loading the operating system."
+      },
+      {
+        "card": 13,
+        "note": "The operating system loads drivers and services before presenting its interface."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The operating system loads drivers and services before presenting its interface."
+      },
+      {
+        "card": 15,
+        "note": "A boot device may be an internal drive or configured removable device."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A boot device may be an internal drive or configured removable device."
+      },
+      {
+        "card": 17,
+        "note": "Proper shutdown closes applications and allows pending data to be written."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Proper shutdown closes applications and allows pending data to be written."
+      },
+      {
+        "card": 19,
+        "note": "Forced power-off can cause loss of unsaved work or file-system problems."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Forced power-off can cause loss of unsaved work or file-system problems."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Computer Maintenance",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Preventive maintenance is planned care intended to reduce faults before they occur."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Preventive maintenance is planned care intended to reduce faults before they occur."
+      },
+      {
+        "card": 3,
+        "note": "Corrective maintenance repairs faults after a problem has occurred."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Corrective maintenance repairs faults after a problem has occurred."
+      },
+      {
+        "card": 5,
+        "note": "Clear vents support airflow and help prevent overheating."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Clear vents support airflow and help prevent overheating."
+      },
+      {
+        "card": 7,
+        "note": "Dust can obstruct fans and vents, so equipment needs safe periodic cleaning."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Dust can obstruct fans and vents, so equipment needs safe periodic cleaning."
+      },
+      {
+        "card": 9,
+        "note": "Software updates may fix security weaknesses, bugs and compatibility issues."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Software updates may fix security weaknesses, bugs and compatibility issues."
+      },
+      {
+        "card": 11,
+        "note": "Antivirus tools help detect and respond to malicious software."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Antivirus tools help detect and respond to malicious software."
+      },
+      {
+        "card": 13,
+        "note": "Regular backups protect files against deletion, failure and other data loss."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Regular backups protect files against deletion, failure and other data loss."
+      },
+      {
+        "card": 15,
+        "note": "Storage-management tools help monitor drive space and condition."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Storage-management tools help monitor drive space and condition."
+      },
+      {
+        "card": 17,
+        "note": "Surge protectors and UPS devices reduce risks from unstable electricity."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Surge protectors and UPS devices reduce risks from unstable electricity."
+      },
+      {
+        "card": 19,
+        "note": "Maintenance records document faults, repairs, dates and replaced parts."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Maintenance records document faults, repairs, dates and replaced parts."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Computer Room Management",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A computer room needs enough space for safe movement and equipment access."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A computer room needs enough space for safe movement and equipment access."
+      },
+      {
+        "card": 3,
+        "note": "Ventilation and temperature control help equipment operate safely."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Ventilation and temperature control help equipment operate safely."
+      },
+      {
+        "card": 5,
+        "note": "Stable power and properly arranged electrical connections reduce interruptions."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Stable power and properly arranged electrical connections reduce interruptions."
+      },
+      {
+        "card": 7,
+        "note": "Cables should be routed neatly to reduce trips and accidental disconnection."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Cables should be routed neatly to reduce trips and accidental disconnection."
+      },
+      {
+        "card": 9,
+        "note": "Food and liquids should be kept away from computer equipment."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Food and liquids should be kept away from computer equipment."
+      },
+      {
+        "card": 11,
+        "note": "Access control restricts equipment use to authorised people."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Access control restricts equipment use to authorised people."
+      },
+      {
+        "card": 13,
+        "note": "Usage rules explain acceptable internet, printing and equipment practices."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Usage rules explain acceptable internet, printing and equipment practices."
+      },
+      {
+        "card": 15,
+        "note": "Ergonomic seating, monitor placement and lighting support comfortable use."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Ergonomic seating, monitor placement and lighting support comfortable use."
+      },
+      {
+        "card": 17,
+        "note": "Fire-safety arrangements should suit electrical equipment and facility rules."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Fire-safety arrangements should suit electrical equipment and facility rules."
+      },
+      {
+        "card": 19,
+        "note": "An inventory records equipment details, location, condition and assigned users."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: An inventory records equipment details, location, condition and assigned users."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Communication Systems",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A communication system transfers information from a sender to a receiver."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A communication system transfers information from a sender to a receiver."
+      },
+      {
+        "card": 3,
+        "note": "The sender originates a message and encodes it as a signal."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The sender originates a message and encodes it as a signal."
+      },
+      {
+        "card": 5,
+        "note": "A channel is the path through which a signal travels."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A channel is the path through which a signal travels."
+      },
+      {
+        "card": 7,
+        "note": "The receiver accepts and decodes the signal into usable information."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The receiver accepts and decodes the signal into usable information."
+      },
+      {
+        "card": 9,
+        "note": "Protocols define rules for formatting, addressing, timing and error handling."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Protocols define rules for formatting, addressing, timing and error handling."
+      },
+      {
+        "card": 11,
+        "note": "Simplex communication sends information in one direction only."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Simplex communication sends information in one direction only."
+      },
+      {
+        "card": 13,
+        "note": "Half-duplex communication allows both ends to transmit, but not simultaneously."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Half-duplex communication allows both ends to transmit, but not simultaneously."
+      },
+      {
+        "card": 15,
+        "note": "Full-duplex communication allows simultaneous transmission in both directions."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Full-duplex communication allows simultaneous transmission in both directions."
+      },
+      {
+        "card": 17,
+        "note": "Noise and interference can distort signals and reduce reliability."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Noise and interference can distort signals and reduce reliability."
+      },
+      {
+        "card": 19,
+        "note": "Bandwidth describes channel capacity and affects data-transfer rates."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Bandwidth describes channel capacity and affects data-transfer rates."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Application Areas of ICT",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Education uses ICT for digital learning, research, online classes and administration."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Education uses ICT for digital learning, research, online classes and administration."
+      },
+      {
+        "card": 3,
+        "note": "Healthcare uses systems for patient records, appointments and diagnostic support."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Healthcare uses systems for patient records, appointments and diagnostic support."
+      },
+      {
+        "card": 5,
+        "note": "Banks use ICT for accounts, electronic transfers, ATMs and transaction processing."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Banks use ICT for accounts, electronic transfers, ATMs and transaction processing."
+      },
+      {
+        "card": 7,
+        "note": "Businesses use ICT for inventory, payroll, accounting and online sales."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Businesses use ICT for inventory, payroll, accounting and online sales."
+      },
+      {
+        "card": 9,
+        "note": "Government agencies use information systems for records and public services."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Government agencies use information systems for records and public services."
+      },
+      {
+        "card": 11,
+        "note": "Agriculture uses digital weather, market and farm-management information."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Agriculture uses digital weather, market and farm-management information."
+      },
+      {
+        "card": 13,
+        "note": "Transport systems use ICT for reservations, navigation and traffic monitoring."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Transport systems use ICT for reservations, navigation and traffic monitoring."
+      },
+      {
+        "card": 15,
+        "note": "Manufacturing uses computer control to monitor and coordinate production."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Manufacturing uses computer control to monitor and coordinate production."
+      },
+      {
+        "card": 17,
+        "note": "Media organisations use ICT to create, edit, store and distribute content."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Media organisations use ICT to create, edit, store and distribute content."
+      },
+      {
+        "card": 19,
+        "note": "Collaboration tools allow people in different locations to share information and work together."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Collaboration tools allow people in different locations to share information and work together."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Internet",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The Internet is a worldwide network of interconnected networks using common protocols."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The Internet is a worldwide network of interconnected networks using common protocols."
+      },
+      {
+        "card": 3,
+        "note": "An Internet service provider supplies access to Internet services."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: An Internet service provider supplies access to Internet services."
+      },
+      {
+        "card": 5,
+        "note": "An IP address identifies a device or interface for network communication."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: An IP address identifies a device or interface for network communication."
+      },
+      {
+        "card": 7,
+        "note": "Domain names provide readable names for Internet resources."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Domain names provide readable names for Internet resources."
+      },
+      {
+        "card": 9,
+        "note": "DNS translates domain names into IP addresses."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: DNS translates domain names into IP addresses."
+      },
+      {
+        "card": 11,
+        "note": "Internet services include the web, email, file transfer and online collaboration."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Internet services include the web, email, file transfer and online collaboration."
+      },
+      {
+        "card": 13,
+        "note": "A browser requests and displays web pages and other resources."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A browser requests and displays web pages and other resources."
+      },
+      {
+        "card": 15,
+        "note": "Search engines help users discover web content through queries."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Search engines help users discover web content through queries."
+      },
+      {
+        "card": 17,
+        "note": "HTTPS uses encryption through TLS to protect browser-server exchanges."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: HTTPS uses encryption through TLS to protect browser-server exchanges."
+      },
+      {
+        "card": 19,
+        "note": "Responsible Internet use includes source evaluation and protection of personal information."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Responsible Internet use includes source evaluation and protection of personal information."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Electronic Mail",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Email sends digital messages between users over computer networks."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Email sends digital messages between users over computer networks."
+      },
+      {
+        "card": 3,
+        "note": "An email address contains a local part, the @ symbol and a domain."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: An email address contains a local part, the @ symbol and a domain."
+      },
+      {
+        "card": 5,
+        "note": "The To field identifies the main recipient or recipients."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The To field identifies the main recipient or recipients."
+      },
+      {
+        "card": 7,
+        "note": "CC sends visible copies; BCC hides copied recipients from other viewers."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: CC sends visible copies; BCC hides copied recipients from other viewers."
+      },
+      {
+        "card": 9,
+        "note": "The subject line briefly identifies the message purpose."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The subject line briefly identifies the message purpose."
+      },
+      {
+        "card": 11,
+        "note": "Attachments send files such as documents and images with a message."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Attachments send files such as documents and images with a message."
+      },
+      {
+        "card": 13,
+        "note": "Email clients and webmail provide tools to compose and organise messages."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Email clients and webmail provide tools to compose and organise messages."
+      },
+      {
+        "card": 15,
+        "note": "SMTP is commonly used to send outgoing email."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: SMTP is commonly used to send outgoing email."
+      },
+      {
+        "card": 17,
+        "note": "IMAP synchronises messages with a server; POP retrieves messages to a client."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: IMAP synchronises messages with a server; POP retrieves messages to a client."
+      },
+      {
+        "card": 19,
+        "note": "Unexpected links and attachments should be treated cautiously because email can carry scams and malware."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Unexpected links and attachments should be treated cautiously because email can carry scams and malware."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Networking",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A computer network connects devices to exchange data and share resources."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A computer network connects devices to exchange data and share resources."
+      },
+      {
+        "card": 3,
+        "note": "A LAN covers a limited area such as a home, office or school."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A LAN covers a limited area such as a home, office or school."
+      },
+      {
+        "card": 5,
+        "note": "A WAN spans large geographical areas and connects distant networks."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A WAN spans large geographical areas and connects distant networks."
+      },
+      {
+        "card": 7,
+        "note": "A PAN connects personal devices over a short range."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A PAN connects personal devices over a short range."
+      },
+      {
+        "card": 9,
+        "note": "A MAN covers a metropolitan area."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A MAN covers a metropolitan area."
+      },
+      {
+        "card": 11,
+        "note": "Network topology describes how devices and links are arranged."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Network topology describes how devices and links are arranged."
+      },
+      {
+        "card": 13,
+        "note": "Star topology connects devices to a central switch or hub."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Star topology connects devices to a central switch or hub."
+      },
+      {
+        "card": 15,
+        "note": "Bus topology uses a shared backbone; ring topology connects devices in a closed path."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Bus topology uses a shared backbone; ring topology connects devices in a closed path."
+      },
+      {
+        "card": 17,
+        "note": "A switch forwards frames within a LAN using hardware addresses."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A switch forwards frames within a LAN using hardware addresses."
+      },
+      {
+        "card": 19,
+        "note": "A router connects networks and forwards packets using network addresses."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A router connects networks and forwards packets using network addresses."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "World Wide Web (WWW)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The WWW is an Internet service providing linked documents and resources."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The WWW is an Internet service providing linked documents and resources."
+      },
+      {
+        "card": 3,
+        "note": "A web page is a document retrieved and displayed by a browser."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A web page is a document retrieved and displayed by a browser."
+      },
+      {
+        "card": 5,
+        "note": "A website is a collection of related pages and resources."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A website is a collection of related pages and resources."
+      },
+      {
+        "card": 7,
+        "note": "A URL identifies a resource and may contain scheme, domain, path and query."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A URL identifies a resource and may contain scheme, domain, path and query."
+      },
+      {
+        "card": 9,
+        "note": "HTTP defines request-and-response communication between browsers and servers."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: HTTP defines request-and-response communication between browsers and servers."
+      },
+      {
+        "card": 11,
+        "note": "HTML structures web content using elements and attributes."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: HTML structures web content using elements and attributes."
+      },
+      {
+        "card": 13,
+        "note": "Hypertext links enable navigation between connected resources."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Hypertext links enable navigation between connected resources."
+      },
+      {
+        "card": 15,
+        "note": "A web server stores or generates resources and responds to browser requests."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A web server stores or generates resources and responds to browser requests."
+      },
+      {
+        "card": 17,
+        "note": "Static pages are largely delivered as stored; dynamic pages may be generated from data."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Static pages are largely delivered as stored; dynamic pages may be generated from data."
+      },
+      {
+        "card": 19,
+        "note": "Cookies can maintain preferences or sessions and should be handled with privacy awareness."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Cookies can maintain preferences or sessions and should be handled with privacy awareness."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Cables and Connectors",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Twisted-pair cable uses copper wire pairs twisted to reduce interference."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Twisted-pair cable uses copper wire pairs twisted to reduce interference."
+      },
+      {
+        "card": 3,
+        "note": "Unshielded twisted pair is common in Ethernet LANs because it is flexible and inexpensive."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Unshielded twisted pair is common in Ethernet LANs because it is flexible and inexpensive."
+      },
+      {
+        "card": 5,
+        "note": "Shielded twisted pair adds shielding against external interference."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Shielded twisted pair adds shielding against external interference."
+      },
+      {
+        "card": 7,
+        "note": "Coaxial cable has a central conductor, insulation and shielding."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Coaxial cable has a central conductor, insulation and shielding."
+      },
+      {
+        "card": 9,
+        "note": "Fibre-optic cable carries information as light and supports high bandwidth."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Fibre-optic cable carries information as light and supports high bandwidth."
+      },
+      {
+        "card": 11,
+        "note": "Single-mode fibre is suited to long-distance links."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Single-mode fibre is suited to long-distance links."
+      },
+      {
+        "card": 13,
+        "note": "Multimode fibre is commonly used for shorter links."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Multimode fibre is commonly used for shorter links."
+      },
+      {
+        "card": 15,
+        "note": "RJ45-style connectors are commonly associated with Ethernet twisted-pair cabling."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: RJ45-style connectors are commonly associated with Ethernet twisted-pair cabling."
+      },
+      {
+        "card": 17,
+        "note": "SC and LC are examples of fibre-optic connector types."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: SC and LC are examples of fibre-optic connector types."
+      },
+      {
+        "card": 19,
+        "note": "Cable choice depends on distance, bandwidth, interference, cost and equipment compatibility."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Cable choice depends on distance, bandwidth, interference, cost and equipment compatibility."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Programming Language (PL)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A programming language expresses instructions that a computer can execute."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A programming language expresses instructions that a computer can execute."
+      },
+      {
+        "card": 3,
+        "note": "Machine language consists of binary instructions understood by a processor."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Machine language consists of binary instructions understood by a processor."
+      },
+      {
+        "card": 5,
+        "note": "Assembly language uses mnemonic codes corresponding closely to machine instructions."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Assembly language uses mnemonic codes corresponding closely to machine instructions."
+      },
+      {
+        "card": 7,
+        "note": "High-level languages use abstractions that make programming easier for people."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: High-level languages use abstractions that make programming easier for people."
+      },
+      {
+        "card": 9,
+        "note": "A compiler translates source code into another form, often machine code."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A compiler translates source code into another form, often machine code."
+      },
+      {
+        "card": 11,
+        "note": "An interpreter executes instructions through a runtime environment."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: An interpreter executes instructions through a runtime environment."
+      },
+      {
+        "card": 13,
+        "note": "An assembler translates assembly instructions into machine code."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: An assembler translates assembly instructions into machine code."
+      },
+      {
+        "card": 15,
+        "note": "Syntax describes the formal structure of valid program statements."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Syntax describes the formal structure of valid program statements."
+      },
+      {
+        "card": 17,
+        "note": "Semantics concerns the meaning and behaviour of program statements."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Semantics concerns the meaning and behaviour of program statements."
+      },
+      {
+        "card": 19,
+        "note": "Programs use variables, operators, input, processing and output to solve problems."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Programs use variables, operators, input, processing and output to solve problems."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "High Level Languages (HLL)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "High-level languages reduce the need to manage individual processor instructions."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: High-level languages reduce the need to manage individual processor instructions."
+      },
+      {
+        "card": 3,
+        "note": "Procedural languages organise programs around procedures and functions."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Procedural languages organise programs around procedures and functions."
+      },
+      {
+        "card": 5,
+        "note": "Object-oriented languages organise software around objects containing data and behaviour."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Object-oriented languages organise software around objects containing data and behaviour."
+      },
+      {
+        "card": 7,
+        "note": "Declarative languages describe desired results or relationships."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Declarative languages describe desired results or relationships."
+      },
+      {
+        "card": 9,
+        "note": "Python is used in education, automation, data work and application development."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Python is used in education, automation, data work and application development."
+      },
+      {
+        "card": 11,
+        "note": "Java is used for cross-platform and enterprise applications."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Java is used for cross-platform and enterprise applications."
+      },
+      {
+        "card": 13,
+        "note": "C supports structured programming and relatively direct control of system resources."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: C supports structured programming and relatively direct control of system resources."
+      },
+      {
+        "card": 15,
+        "note": "JavaScript adds behaviour to web pages and also runs on servers."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: JavaScript adds behaviour to web pages and also runs on servers."
+      },
+      {
+        "card": 17,
+        "note": "Portability depends on language design, runtime support and platform dependencies."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Portability depends on language design, runtime support and platform dependencies."
+      },
+      {
+        "card": 19,
+        "note": "Readable names, indentation, comments and modular design improve maintainability."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Readable names, indentation, comments and modular design improve maintainability."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Algorithm and Flowcharts",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An algorithm is a finite, ordered set of unambiguous steps for solving a problem."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: An algorithm is a finite, ordered set of unambiguous steps for solving a problem."
+      },
+      {
+        "card": 3,
+        "note": "A well-designed algorithm identifies required input, processing and output."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A well-designed algorithm identifies required input, processing and output."
+      },
+      {
+        "card": 5,
+        "note": "Finiteness means an algorithm terminates after a limited number of steps."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Finiteness means an algorithm terminates after a limited number of steps."
+      },
+      {
+        "card": 7,
+        "note": "Definiteness means every instruction is precise and unambiguous."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Definiteness means every instruction is precise and unambiguous."
+      },
+      {
+        "card": 9,
+        "note": "Effectiveness means each step can be carried out using available operations."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Effectiveness means each step can be carried out using available operations."
+      },
+      {
+        "card": 11,
+        "note": "Pseudocode expresses algorithm steps in structured plain language."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Pseudocode expresses algorithm steps in structured plain language."
+      },
+      {
+        "card": 13,
+        "note": "A flowchart represents an algorithm graphically using standard symbols."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A flowchart represents an algorithm graphically using standard symbols."
+      },
+      {
+        "card": 15,
+        "note": "The oval symbol commonly represents the start or end of a flowchart."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The oval symbol commonly represents the start or end of a flowchart."
+      },
+      {
+        "card": 17,
+        "note": "The parallelogram commonly represents input or output; a rectangle represents processing."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The parallelogram commonly represents input or output; a rectangle represents processing."
+      },
+      {
+        "card": 19,
+        "note": "A diamond represents a decision with alternative paths such as Yes and No."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A diamond represents a decision with alternative paths such as Yes and No."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Programming Language Structure",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Identifiers are names assigned to variables, functions and other program elements."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Identifiers are names assigned to variables, functions and other program elements."
+      },
+      {
+        "card": 3,
+        "note": "Keywords are reserved words with predefined meanings."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Keywords are reserved words with predefined meanings."
+      },
+      {
+        "card": 5,
+        "note": "Variables refer to named values that may change during execution."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Variables refer to named values that may change during execution."
+      },
+      {
+        "card": 7,
+        "note": "Constants represent values intended not to change within their scope."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Constants represent values intended not to change within their scope."
+      },
+      {
+        "card": 9,
+        "note": "Data types classify values and determine suitable operations."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Data types classify values and determine suitable operations."
+      },
+      {
+        "card": 11,
+        "note": "Operators perform arithmetic, comparison, logical and assignment operations."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Operators perform arithmetic, comparison, logical and assignment operations."
+      },
+      {
+        "card": 13,
+        "note": "Expressions combine values, variables and operators to produce results."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Expressions combine values, variables and operators to produce results."
+      },
+      {
+        "card": 15,
+        "note": "Sequence executes statements in their written order."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Sequence executes statements in their written order."
+      },
+      {
+        "card": 17,
+        "note": "Selection chooses alternative paths based on a condition."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Selection chooses alternative paths based on a condition."
+      },
+      {
+        "card": 19,
+        "note": "Iteration repeats instructions while a condition holds or for a specified number of cycles."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Iteration repeats instructions while a condition holds or for a specified number of cycles."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Program Development",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Problem definition states the program's purpose, users and constraints."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Problem definition states the program's purpose, users and constraints."
+      },
+      {
+        "card": 3,
+        "note": "Requirements analysis identifies inputs, outputs, processing rules and expected behaviour."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Requirements analysis identifies inputs, outputs, processing rules and expected behaviour."
+      },
+      {
+        "card": 5,
+        "note": "Program design plans algorithms, data structures, modules and interfaces."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Program design plans algorithms, data structures, modules and interfaces."
+      },
+      {
+        "card": 7,
+        "note": "Coding translates the design into instructions in a programming language."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Coding translates the design into instructions in a programming language."
+      },
+      {
+        "card": 9,
+        "note": "Testing checks behaviour using normal, boundary and invalid inputs."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Testing checks behaviour using normal, boundary and invalid inputs."
+      },
+      {
+        "card": 11,
+        "note": "Debugging locates, analyses and corrects errors."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Debugging locates, analyses and corrects errors."
+      },
+      {
+        "card": 13,
+        "note": "A syntax error violates language grammar and may be detected before execution."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A syntax error violates language grammar and may be detected before execution."
+      },
+      {
+        "card": 15,
+        "note": "A logic error allows execution but produces an incorrect result."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A logic error allows execution but produces an incorrect result."
+      },
+      {
+        "card": 17,
+        "note": "A runtime error occurs while a program is executing."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A runtime error occurs while a program is executing."
+      },
+      {
+        "card": 19,
+        "note": "Documentation explains operation, design and maintenance for users and developers."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Documentation explains operation, design and maintenance for users and developers."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "System Development Life Cycle (SDLC)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The SDLC structures the planning, building, testing, deployment and maintenance of systems."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: The SDLC structures the planning, building, testing, deployment and maintenance of systems."
+      },
+      {
+        "card": 3,
+        "note": "Preliminary investigation identifies the problem, objectives, scope and stakeholders."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Preliminary investigation identifies the problem, objectives, scope and stakeholders."
+      },
+      {
+        "card": 5,
+        "note": "A feasibility study considers technical, economic, operational and legal practicality."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A feasibility study considers technical, economic, operational and legal practicality."
+      },
+      {
+        "card": 7,
+        "note": "Requirements analysis documents user needs and system constraints."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Requirements analysis documents user needs and system constraints."
+      },
+      {
+        "card": 9,
+        "note": "System design specifies architecture, data, interfaces, processes and security controls."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: System design specifies architecture, data, interfaces, processes and security controls."
+      },
+      {
+        "card": 11,
+        "note": "Implementation converts the design into working software and configured components."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Implementation converts the design into working software and configured components."
+      },
+      {
+        "card": 13,
+        "note": "Testing checks components and the integrated system against requirements."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Testing checks components and the integrated system against requirements."
+      },
+      {
+        "card": 15,
+        "note": "Deployment makes the system available, sometimes through a pilot or phased changeover."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Deployment makes the system available, sometimes through a pilot or phased changeover."
+      },
+      {
+        "card": 17,
+        "note": "Maintenance corrects faults, adapts the system and improves performance or security."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Maintenance corrects faults, adapts the system and improves performance or security."
+      },
+      {
+        "card": 19,
+        "note": "Evaluation compares the delivered system with its objectives and gathers feedback."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Evaluation compares the delivered system with its objectives and gathers feedback."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Definition of AI",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Artificial intelligence studies systems that perform tasks associated with aspects of human intelligence."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Artificial intelligence studies systems that perform tasks associated with aspects of human intelligence."
+      },
+      {
+        "card": 3,
+        "note": "AI systems may recognise patterns, predict outcomes, interpret language or analyse images."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: AI systems may recognise patterns, predict outcomes, interpret language or analyse images."
+      },
+      {
+        "card": 5,
+        "note": "Machine learning enables systems to learn patterns from data rather than relying only on fixed rules."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Machine learning enables systems to learn patterns from data rather than relying only on fixed rules."
+      },
+      {
+        "card": 7,
+        "note": "Training data are examples used to adjust a machine-learning model."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Training data are examples used to adjust a machine-learning model."
+      },
+      {
+        "card": 9,
+        "note": "Inference uses a trained model to produce an output from new input."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Inference uses a trained model to produce an output from new input."
+      },
+      {
+        "card": 11,
+        "note": "Natural language processing analyses or generates human language."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Natural language processing analyses or generates human language."
+      },
+      {
+        "card": 13,
+        "note": "Computer vision extracts information from images and video."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Computer vision extracts information from images and video."
+      },
+      {
+        "card": 15,
+        "note": "Speech recognition converts spoken language into text or commands."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Speech recognition converts spoken language into text or commands."
+      },
+      {
+        "card": 17,
+        "note": "Rule-based systems apply encoded rules to facts to reach conclusions."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Rule-based systems apply encoded rules to facts to reach conclusions."
+      },
+      {
+        "card": 19,
+        "note": "AI performance is task-dependent and does not automatically imply general human understanding."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: AI performance is task-dependent and does not automatically imply general human understanding."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Branches of AI",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Machine learning develops models that identify patterns and make predictions or classifications."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Machine learning develops models that identify patterns and make predictions or classifications."
+      },
+      {
+        "card": 3,
+        "note": "Deep learning uses multi-layer neural networks to learn complex representations."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Deep learning uses multi-layer neural networks to learn complex representations."
+      },
+      {
+        "card": 5,
+        "note": "Natural language processing focuses on understanding and generating language."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Natural language processing focuses on understanding and generating language."
+      },
+      {
+        "card": 7,
+        "note": "Computer vision interprets visual information from images and video."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Computer vision interprets visual information from images and video."
+      },
+      {
+        "card": 9,
+        "note": "Robotics combines sensing, control, computation and mechanical systems."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Robotics combines sensing, control, computation and mechanical systems."
+      },
+      {
+        "card": 11,
+        "note": "Expert systems use a knowledge base and inference rules to advise in a specialised area."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Expert systems use a knowledge base and inference rules to advise in a specialised area."
+      },
+      {
+        "card": 13,
+        "note": "Knowledge representation organises facts and relationships for machine reasoning."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Knowledge representation organises facts and relationships for machine reasoning."
+      },
+      {
+        "card": 15,
+        "note": "AI planning selects action sequences intended to reach a goal."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: AI planning selects action sequences intended to reach a goal."
+      },
+      {
+        "card": 17,
+        "note": "Speech technologies include speech recognition and speech synthesis."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Speech technologies include speech recognition and speech synthesis."
+      },
+      {
+        "card": 19,
+        "note": "Search and optimisation methods explore possible solutions against an objective."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Search and optimisation methods explore possible solutions against an objective."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Applications of AI",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Healthcare AI may support image analysis, monitoring, administration and research with human oversight."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Healthcare AI may support image analysis, monitoring, administration and research with human oversight."
+      },
+      {
+        "card": 3,
+        "note": "Agricultural AI analyses crop images, weather and soil data to support farm decisions."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Agricultural AI analyses crop images, weather and soil data to support farm decisions."
+      },
+      {
+        "card": 5,
+        "note": "Education tools may adapt practice, provide feedback and support learning."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Education tools may adapt practice, provide feedback and support learning."
+      },
+      {
+        "card": 7,
+        "note": "Financial models can help identify unusual transactions and assess selected risks."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Financial models can help identify unusual transactions and assess selected risks."
+      },
+      {
+        "card": 9,
+        "note": "Transport systems use AI for route prediction, traffic analysis and driver assistance."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Transport systems use AI for route prediction, traffic analysis and driver assistance."
+      },
+      {
+        "card": 11,
+        "note": "Manufacturing uses AI for visual inspection and predictive maintenance."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Manufacturing uses AI for visual inspection and predictive maintenance."
+      },
+      {
+        "card": 13,
+        "note": "Customer-service chatbots can answer routine questions and route complex cases."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Customer-service chatbots can answer routine questions and route complex cases."
+      },
+      {
+        "card": 15,
+        "note": "Accessibility tools can generate captions, describe images and support communication."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Accessibility tools can generate captions, describe images and support communication."
+      },
+      {
+        "card": 17,
+        "note": "Environmental monitoring can analyse satellite images and sensor readings."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Environmental monitoring can analyse satellite images and sensor readings."
+      },
+      {
+        "card": 19,
+        "note": "AI outputs require checks for accuracy, fairness, privacy and suitability."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: AI outputs require checks for accuracy, fairness, privacy and suitability."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Fundamentals of Robotics",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A robot is a programmable machine that senses or interacts with its environment to perform tasks."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A robot is a programmable machine that senses or interacts with its environment to perform tasks."
+      },
+      {
+        "card": 3,
+        "note": "A robot's mechanical structure provides its body, joints, links and tools."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A robot's mechanical structure provides its body, joints, links and tools."
+      },
+      {
+        "card": 5,
+        "note": "Sensors collect information about surroundings or internal state."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Sensors collect information about surroundings or internal state."
+      },
+      {
+        "card": 7,
+        "note": "Actuators convert control signals into movement or physical action."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Actuators convert control signals into movement or physical action."
+      },
+      {
+        "card": 9,
+        "note": "A controller processes sensor information and commands actuators."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A controller processes sensor information and commands actuators."
+      },
+      {
+        "card": 11,
+        "note": "An end effector interacts with objects and may be a gripper or tool."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: An end effector interacts with objects and may be a gripper or tool."
+      },
+      {
+        "card": 13,
+        "note": "Degrees of freedom describe independent movements available to a mechanism."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Degrees of freedom describe independent movements available to a mechanism."
+      },
+      {
+        "card": 15,
+        "note": "Industrial robots perform tasks such as welding, painting and assembly."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Industrial robots perform tasks such as welding, painting and assembly."
+      },
+      {
+        "card": 17,
+        "note": "Mobile robots use wheels, tracks or legs to move through an environment."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Mobile robots use wheels, tracks or legs to move through an environment."
+      },
+      {
+        "card": 19,
+        "note": "Robots need suitable programming, calibration, safety measures and maintenance."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Robots need suitable programming, calibration, safety measures and maintenance."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Ethical Issues",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Computer ethics concerns responsible behaviour in designing and using information systems."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Computer ethics concerns responsible behaviour in designing and using information systems."
+      },
+      {
+        "card": 3,
+        "note": "Privacy requires careful handling of personal information and respect for people's rights."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Privacy requires careful handling of personal information and respect for people's rights."
+      },
+      {
+        "card": 5,
+        "note": "Confidentiality prevents unauthorised disclosure of entrusted information."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Confidentiality prevents unauthorised disclosure of entrusted information."
+      },
+      {
+        "card": 7,
+        "note": "Intellectual property protects creations such as software, writing, music and inventions."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Intellectual property protects creations such as software, writing, music and inventions."
+      },
+      {
+        "card": 9,
+        "note": "Software piracy is unauthorised copying, distribution or use of software."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Software piracy is unauthorised copying, distribution or use of software."
+      },
+      {
+        "card": 11,
+        "note": "Plagiarism presents another person's work or ideas as one's own without acknowledgement."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Plagiarism presents another person's work or ideas as one's own without acknowledgement."
+      },
+      {
+        "card": 13,
+        "note": "Digital communication should avoid harassment, impersonation and deliberately harmful content."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Digital communication should avoid harassment, impersonation and deliberately harmful content."
+      },
+      {
+        "card": 15,
+        "note": "Accessibility aims to make digital services usable by people with different abilities."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Accessibility aims to make digital services usable by people with different abilities."
+      },
+      {
+        "card": 17,
+        "note": "Algorithmic bias can cause unfair outcomes because of data or design choices."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Algorithmic bias can cause unfair outcomes because of data or design choices."
+      },
+      {
+        "card": 19,
+        "note": "Responsible use includes checking information, respecting licences and protecting accounts."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Responsible use includes checking information, respecting licences and protecting accounts."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Computer Security",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Computer security protects devices, networks, programs and data from unauthorised access or disruption."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Computer security protects devices, networks, programs and data from unauthorised access or disruption."
+      },
+      {
+        "card": 3,
+        "note": "Confidentiality limits information access to authorised people or systems."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Confidentiality limits information access to authorised people or systems."
+      },
+      {
+        "card": 5,
+        "note": "Integrity protects information against unauthorised or improper alteration."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Integrity protects information against unauthorised or improper alteration."
+      },
+      {
+        "card": 7,
+        "note": "Availability keeps systems and information accessible when needed by authorised users."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Availability keeps systems and information accessible when needed by authorised users."
+      },
+      {
+        "card": 9,
+        "note": "Authentication checks a claimed identity."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Authentication checks a claimed identity."
+      },
+      {
+        "card": 11,
+        "note": "Authorisation determines which resources an authenticated user may access."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Authorisation determines which resources an authenticated user may access."
+      },
+      {
+        "card": 13,
+        "note": "Strong unique passwords reduce the risk of one exposed password compromising several accounts."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Strong unique passwords reduce the risk of one exposed password compromising several accounts."
+      },
+      {
+        "card": 15,
+        "note": "Multi-factor authentication requires more than one type of identity evidence."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Multi-factor authentication requires more than one type of identity evidence."
+      },
+      {
+        "card": 17,
+        "note": "Encryption transforms readable information into ciphertext that requires a key to recover."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Encryption transforms readable information into ciphertext that requires a key to recover."
+      },
+      {
+        "card": 19,
+        "note": "Updates, backups, access controls and monitoring strengthen security."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Updates, backups, access controls and monitoring strengthen security."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Cyber Risks and Protection",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Malware is software designed to disrupt, damage, spy on or access systems without authorisation."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Malware is software designed to disrupt, damage, spy on or access systems without authorisation."
+      },
+      {
+        "card": 3,
+        "note": "A virus attaches to a host file or program and may spread when it runs."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A virus attaches to a host file or program and may spread when it runs."
+      },
+      {
+        "card": 5,
+        "note": "A worm can replicate and spread across systems without attaching to another program."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A worm can replicate and spread across systems without attaching to another program."
+      },
+      {
+        "card": 7,
+        "note": "A Trojan disguises itself as legitimate software while carrying out unwanted actions."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: A Trojan disguises itself as legitimate software while carrying out unwanted actions."
+      },
+      {
+        "card": 9,
+        "note": "Ransomware can deny access to data or systems and demand payment."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Ransomware can deny access to data or systems and demand payment."
+      },
+      {
+        "card": 11,
+        "note": "Phishing uses deceptive messages or websites to obtain information or prompt unsafe actions."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Phishing uses deceptive messages or websites to obtain information or prompt unsafe actions."
+      },
+      {
+        "card": 13,
+        "note": "Social engineering manipulates people into disclosing information or bypassing procedures."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Social engineering manipulates people into disclosing information or bypassing procedures."
+      },
+      {
+        "card": 15,
+        "note": "Software vulnerabilities are weaknesses that attackers may exploit."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Software vulnerabilities are weaknesses that attackers may exploit."
+      },
+      {
+        "card": 17,
+        "note": "Firewalls filter network traffic according to rules and help control connections."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Firewalls filter network traffic according to rules and help control connections."
+      },
+      {
+        "card": 19,
+        "note": "Protection includes updates, cautious link handling, security tools, authentication and tested backups."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Protection includes updates, cautious link handling, security tools, authentication and tested backups."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Potentials for Higher Studies in Computing",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Computer science studies computation, algorithms, programming and data structures."
+      },
+      {
+        "card": 2,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Computer science studies computation, algorithms, programming and data structures."
+      },
+      {
+        "card": 3,
+        "note": "Software engineering focuses on building, testing and maintaining reliable software."
+      },
+      {
+        "card": 4,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Software engineering focuses on building, testing and maintaining reliable software."
+      },
+      {
+        "card": 5,
+        "note": "Computer engineering combines computing with electronic and hardware-system design."
+      },
+      {
+        "card": 6,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Computer engineering combines computing with electronic and hardware-system design."
+      },
+      {
+        "card": 7,
+        "note": "Information technology focuses on operating, securing and supporting technology in organisations."
+      },
+      {
+        "card": 8,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Information technology focuses on operating, securing and supporting technology in organisations."
+      },
+      {
+        "card": 9,
+        "note": "Information systems examines how people, processes and technology support organisational goals."
+      },
+      {
+        "card": 10,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Information systems examines how people, processes and technology support organisational goals."
+      },
+      {
+        "card": 11,
+        "note": "Cybersecurity studies protection of devices, networks, applications and information."
+      },
+      {
+        "card": 12,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Cybersecurity studies protection of devices, networks, applications and information."
+      },
+      {
+        "card": 13,
+        "note": "Data science combines statistics, computing and subject knowledge to extract insight from data."
+      },
+      {
+        "card": 14,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Data science combines statistics, computing and subject knowledge to extract insight from data."
+      },
+      {
+        "card": 15,
+        "note": "AI and machine learning study systems that learn, reason, perceive or generate outputs."
+      },
+      {
+        "card": 16,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: AI and machine learning study systems that learn, reason, perceive or generate outputs."
+      },
+      {
+        "card": 17,
+        "note": "Networking and telecommunications focus on data communication and connected infrastructure."
+      },
+      {
+        "card": 18,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Networking and telecommunications focus on data communication and connected infrastructure."
+      },
+      {
+        "card": 19,
+        "note": "Computing careers benefit from problem-solving, mathematics, communication, ethics and continuous learning."
+      },
+      {
+        "card": 20,
+        "note": "In applying this concept, identify its purpose, the principle on which it works and the result it produces: Computing careers benefit from problem-solving, mathematics, communication, ethics and continuous learning."
       }
     ]
   }
