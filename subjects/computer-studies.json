@@ -1,0 +1,776 @@
+[
+  {
+    "subject": "Computer Studies",
+    "topic": "Evolution of Computing",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An abacus is an early calculating aid that uses movable counters to represent numbers."
+      },
+      {
+        "card": 2,
+        "note": "Mechanical calculating devices used gears and levers to perform arithmetic operations."
+      },
+      {
+        "card": 3,
+        "note": "Charles Babbage designed the Difference Engine and Analytical Engine, important milestones in computing history."
+      },
+      {
+        "card": 4,
+        "note": "Ada Lovelace is associated with early ideas about instructions for the Analytical Engine."
+      },
+      {
+        "card": 5,
+        "note": "Early electronic computers used vacuum tubes and were large, expensive and power-intensive."
+      },
+      {
+        "card": 6,
+        "note": "Transistors replaced vacuum tubes in later computer generations and improved reliability and size."
+      },
+      {
+        "card": 7,
+        "note": "Integrated circuits placed multiple electronic components on a small semiconductor chip."
+      },
+      {
+        "card": 8,
+        "note": "Microprocessors placed the central processing unit functions on a single chip."
+      },
+      {
+        "card": 9,
+        "note": "Computer generations are commonly distinguished by major changes in electronic technology."
+      },
+      {
+        "card": 10,
+        "note": "First-generation computers commonly used vacuum tubes and machine-level programming."
+      },
+      {
+        "card": 11,
+        "note": "Second-generation computers used transistors and generally became smaller and more reliable."
+      },
+      {
+        "card": 12,
+        "note": "Third-generation computers used integrated circuits and supported more advanced operating systems."
+      },
+      {
+        "card": 13,
+        "note": "Fourth-generation computers are associated with microprocessors and the growth of personal computing."
+      },
+      {
+        "card": 14,
+        "note": "Modern computing includes parallel processing, mobile devices, cloud services and intelligent systems."
+      },
+      {
+        "card": 15,
+        "note": "Analog computers process continuously varying physical quantities, while digital computers process discrete values."
+      },
+      {
+        "card": 16,
+        "note": "Hybrid computers combine features of analog and digital systems for specialised applications."
+      },
+      {
+        "card": 17,
+        "note": "Supercomputers are designed for extremely demanding calculations such as modelling and scientific simulation."
+      },
+      {
+        "card": 18,
+        "note": "Mainframe computers support large-scale transaction processing and many simultaneous users."
+      },
+      {
+        "card": 19,
+        "note": "Personal computers are designed primarily for individual use and general-purpose tasks."
+      },
+      {
+        "card": 20,
+        "note": "The history of computing shows a trend towards greater processing capacity, accessibility and integration."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Fundamentals of Computing",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A computer is an electronic device that accepts data, processes it according to instructions, stores it and produces information."
+      },
+      {
+        "card": 2,
+        "note": "Data are raw facts or observations; information is data processed into a meaningful form."
+      },
+      {
+        "card": 3,
+        "note": "The input-process-output cycle describes the basic operation of a computer system."
+      },
+      {
+        "card": 4,
+        "note": "Hardware refers to the physical components of a computer that can be seen and touched."
+      },
+      {
+        "card": 5,
+        "note": "Software consists of programs and related instructions that direct computer hardware."
+      },
+      {
+        "card": 6,
+        "note": "Peopleware refers to the people who develop, operate, maintain or use computer systems."
+      },
+      {
+        "card": 7,
+        "note": "Input devices allow users or other systems to enter data and instructions."
+      },
+      {
+        "card": 8,
+        "note": "Output devices present processed information in forms people or other systems can use."
+      },
+      {
+        "card": 9,
+        "note": "The central processing unit executes instructions and coordinates many computer operations."
+      },
+      {
+        "card": 10,
+        "note": "The control unit directs the flow of instructions and data within the processor."
+      },
+      {
+        "card": 11,
+        "note": "The arithmetic logic unit performs arithmetic calculations and logical comparisons."
+      },
+      {
+        "card": 12,
+        "note": "Primary memory provides the processor with fast access to instructions and data currently in use."
+      },
+      {
+        "card": 13,
+        "note": "RAM is volatile memory, so its contents are normally lost when power is removed."
+      },
+      {
+        "card": 14,
+        "note": "ROM is non-volatile memory commonly used to store firmware or essential startup instructions."
+      },
+      {
+        "card": 15,
+        "note": "Secondary storage retains data for later use and includes solid-state drives and hard disk drives."
+      },
+      {
+        "card": 16,
+        "note": "An operating system manages hardware resources and provides services for application programs."
+      },
+      {
+        "card": 17,
+        "note": "Booting is the process of starting a computer and loading the operating system."
+      },
+      {
+        "card": 18,
+        "note": "Binary notation represents data using two digits, 0 and 1."
+      },
+      {
+        "card": 19,
+        "note": "A bit is a binary digit; a byte commonly consists of eight bits."
+      },
+      {
+        "card": 20,
+        "note": "Computer performance depends on several factors, including processor design, memory, storage and workload."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Computer Application Packages",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Application software helps users perform tasks such as word processing, calculation, presentation and data management."
+      },
+      {
+        "card": 2,
+        "note": "A word processor is used to create, edit, format, save and print text documents."
+      },
+      {
+        "card": 3,
+        "note": "Word-processing features include spell checking, find and replace, page layout and styles."
+      },
+      {
+        "card": 4,
+        "note": "Mail merge combines a standard document with a data source to produce personalised copies."
+      },
+      {
+        "card": 5,
+        "note": "A spreadsheet organises information in rows and columns and supports calculations and analysis."
+      },
+      {
+        "card": 6,
+        "note": "A cell is the intersection of a row and a column in a spreadsheet."
+      },
+      {
+        "card": 7,
+        "note": "A cell reference identifies a cell by its column letter and row number."
+      },
+      {
+        "card": 8,
+        "note": "A formula performs a calculation and commonly begins with an equals sign."
+      },
+      {
+        "card": 9,
+        "note": "A spreadsheet function is a predefined formula such as SUM, AVERAGE, MIN or MAX."
+      },
+      {
+        "card": 10,
+        "note": "Relative cell references change when a formula is copied to another location."
+      },
+      {
+        "card": 11,
+        "note": "Absolute cell references remain fixed when a formula is copied."
+      },
+      {
+        "card": 12,
+        "note": "Charts present numerical information visually and help users identify patterns."
+      },
+      {
+        "card": 13,
+        "note": "Presentation software organises information into slides for an audience."
+      },
+      {
+        "card": 14,
+        "note": "Good presentation design uses readable text, consistent layout and relevant visuals."
+      },
+      {
+        "card": 15,
+        "note": "Database software stores organised records and supports searching, sorting and reporting."
+      },
+      {
+        "card": 16,
+        "note": "A database table contains records arranged in fields."
+      },
+      {
+        "card": 17,
+        "note": "A primary key uniquely identifies each record in a table."
+      },
+      {
+        "card": 18,
+        "note": "Validation rules help prevent unsuitable data from being entered into a field."
+      },
+      {
+        "card": 19,
+        "note": "Desktop publishing combines text and graphics to produce materials such as brochures and newsletters."
+      },
+      {
+        "card": 20,
+        "note": "Choose an application package according to the task, required output and available features."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Managing Computer Files",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A file is a named collection of data stored on a computer or storage device."
+      },
+      {
+        "card": 2,
+        "note": "A folder or directory groups files and other folders to make storage easier to organise."
+      },
+      {
+        "card": 3,
+        "note": "A file name usually includes a name and an extension that indicates its type."
+      },
+      {
+        "card": 4,
+        "note": "Common file extensions include .txt, .pdf, .docx, .xlsx, .pptx, .jpg and .png."
+      },
+      {
+        "card": 5,
+        "note": "Saving stores current work in a file so it can be retrieved later."
+      },
+      {
+        "card": 6,
+        "note": "Save As creates a file under a chosen name, location or format."
+      },
+      {
+        "card": 7,
+        "note": "Copying creates another instance of a file while leaving the original in place."
+      },
+      {
+        "card": 8,
+        "note": "Moving changes a file's location without intending to create a second copy."
+      },
+      {
+        "card": 9,
+        "note": "Renaming changes a file or folder's name without necessarily changing its contents."
+      },
+      {
+        "card": 10,
+        "note": "Deleting usually moves a file to a recycle or trash area before permanent removal."
+      },
+      {
+        "card": 11,
+        "note": "File paths identify the location of files within a storage hierarchy."
+      },
+      {
+        "card": 12,
+        "note": "An absolute path identifies a location from the root of a file system."
+      },
+      {
+        "card": 13,
+        "note": "A relative path identifies a location in relation to the current working directory."
+      },
+      {
+        "card": 14,
+        "note": "File compression reduces storage requirements or combines files for easier transfer."
+      },
+      {
+        "card": 15,
+        "note": "Backups create additional copies of important data to support recovery after loss or damage."
+      },
+      {
+        "card": 16,
+        "note": "Versioning helps users distinguish earlier and later versions of a document."
+      },
+      {
+        "card": 17,
+        "note": "File permissions determine who may read, modify or execute particular files."
+      },
+      {
+        "card": 18,
+        "note": "Good file organisation uses meaningful names and a consistent folder structure."
+      },
+      {
+        "card": 19,
+        "note": "External storage can be used to transfer files, but devices should be safely ejected when required."
+      },
+      {
+        "card": 20,
+        "note": "Regular backups and careful file management reduce the risk of accidental data loss."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Computer Maintenance and Safety",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Preventive maintenance aims to reduce faults through regular inspection and care."
+      },
+      {
+        "card": 2,
+        "note": "Keep computer equipment in a clean, dry and well-ventilated environment."
+      },
+      {
+        "card": 3,
+        "note": "Dust can obstruct cooling and contribute to overheating when it accumulates inside equipment."
+      },
+      {
+        "card": 4,
+        "note": "Use suitable cleaning materials and follow manufacturer guidance for screens and equipment."
+      },
+      {
+        "card": 5,
+        "note": "Do not eat or drink close to computer equipment because spills can cause damage."
+      },
+      {
+        "card": 6,
+        "note": "Ensure ventilation openings are not blocked during computer operation."
+      },
+      {
+        "card": 7,
+        "note": "Surge protection can reduce risks from certain voltage fluctuations."
+      },
+      {
+        "card": 8,
+        "note": "An uninterruptible power supply provides temporary power and may help protect work during an outage."
+      },
+      {
+        "card": 9,
+        "note": "Shut down equipment properly to reduce the risk of data corruption."
+      },
+      {
+        "card": 10,
+        "note": "Keep operating systems and applications updated to address faults and security weaknesses."
+      },
+      {
+        "card": 11,
+        "note": "Anti-malware tools can help detect and remove malicious software."
+      },
+      {
+        "card": 12,
+        "note": "Back up important files before major maintenance or system changes."
+      },
+      {
+        "card": 13,
+        "note": "Use appropriate posture and screen positioning to reduce discomfort during computer work."
+      },
+      {
+        "card": 14,
+        "note": "Take regular breaks and vary tasks during extended periods of screen use."
+      },
+      {
+        "card": 15,
+        "note": "Electrical equipment should be inspected and repaired by appropriately qualified personnel."
+      },
+      {
+        "card": 16,
+        "note": "Never handle exposed electrical components while equipment is connected to power."
+      },
+      {
+        "card": 17,
+        "note": "Report damaged cables, unusual smells, overheating or other equipment faults promptly."
+      },
+      {
+        "card": 18,
+        "note": "Use a suitable carrying case when transporting laptops and portable devices."
+      },
+      {
+        "card": 19,
+        "note": "Keep liquids away from power outlets and electronic equipment."
+      },
+      {
+        "card": 20,
+        "note": "Safe maintenance combines careful handling, correct procedures, environmental control and data protection."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Information and Communication Technology",
+    "cards": [
+      {
+        "card": 1,
+        "note": "ICT refers to technologies used to create, process, store and communicate information."
+      },
+      {
+        "card": 2,
+        "note": "A computer network connects devices so that they can exchange data and share resources."
+      },
+      {
+        "card": 3,
+        "note": "A local area network connects devices within a limited area such as a school or office."
+      },
+      {
+        "card": 4,
+        "note": "A wide area network connects networks over large geographical distances."
+      },
+      {
+        "card": 5,
+        "note": "The internet is a global network of interconnected networks that use common communication protocols."
+      },
+      {
+        "card": 6,
+        "note": "The World Wide Web is a system of linked resources accessed over the internet."
+      },
+      {
+        "card": 7,
+        "note": "A web browser retrieves and displays web pages and other online content."
+      },
+      {
+        "card": 8,
+        "note": "A search engine indexes online information and helps users locate relevant resources."
+      },
+      {
+        "card": 9,
+        "note": "An email system allows users to exchange electronic messages and attachments."
+      },
+      {
+        "card": 10,
+        "note": "A URL identifies the location of a resource on the web."
+      },
+      {
+        "card": 11,
+        "note": "An IP address identifies a device or network interface for communication using Internet Protocol."
+      },
+      {
+        "card": 12,
+        "note": "A router forwards data between networks and commonly connects a local network to the internet."
+      },
+      {
+        "card": 13,
+        "note": "A switch connects devices within a local network and forwards frames to the appropriate destination."
+      },
+      {
+        "card": 14,
+        "note": "Wi-Fi provides wireless network access using radio communication standards."
+      },
+      {
+        "card": 15,
+        "note": "Bandwidth describes the data-carrying capacity of a communication link."
+      },
+      {
+        "card": 16,
+        "note": "Cloud computing provides computing resources or services over a network on demand."
+      },
+      {
+        "card": 17,
+        "note": "Video conferencing supports real-time audio and visual communication between participants in different locations."
+      },
+      {
+        "card": 18,
+        "note": "Digital collaboration tools allow people to share documents, messages and project information."
+      },
+      {
+        "card": 19,
+        "note": "Netiquette refers to respectful and responsible behaviour when communicating online."
+      },
+      {
+        "card": 20,
+        "note": "Users should verify online information, protect personal data and consider the reliability of sources."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Developing Problem-Solving Skills",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Problem solving begins by defining the problem clearly and identifying the desired result."
+      },
+      {
+        "card": 2,
+        "note": "An algorithm is a finite sequence of clear steps for solving a problem or completing a task."
+      },
+      {
+        "card": 3,
+        "note": "A flowchart represents an algorithm using standard symbols connected by arrows."
+      },
+      {
+        "card": 4,
+        "note": "The terminal symbol marks the beginning or end of a flowchart."
+      },
+      {
+        "card": 5,
+        "note": "A process symbol represents an operation or instruction."
+      },
+      {
+        "card": 6,
+        "note": "An input/output symbol represents data entering or leaving a process."
+      },
+      {
+        "card": 7,
+        "note": "A decision symbol represents a condition that leads to alternative paths."
+      },
+      {
+        "card": 8,
+        "note": "Pseudocode describes an algorithm in structured language without requiring a particular programming syntax."
+      },
+      {
+        "card": 9,
+        "note": "Sequence means instructions are carried out in the order specified."
+      },
+      {
+        "card": 10,
+        "note": "Selection allows a program to choose between paths according to a condition."
+      },
+      {
+        "card": 11,
+        "note": "Iteration repeats a set of instructions while a condition remains true or for a defined number of times."
+      },
+      {
+        "card": 12,
+        "note": "A variable is a named storage location whose value can change during program execution."
+      },
+      {
+        "card": 13,
+        "note": "A constant represents a value intended to remain unchanged during a program's execution."
+      },
+      {
+        "card": 14,
+        "note": "A data type defines the kind of value a variable can hold and the operations that are appropriate for it."
+      },
+      {
+        "card": 15,
+        "note": "An operator performs an operation on one or more values, such as addition or comparison."
+      },
+      {
+        "card": 16,
+        "note": "Debugging is the process of identifying, locating and correcting errors in a program."
+      },
+      {
+        "card": 17,
+        "note": "Syntax errors violate the rules of a programming language."
+      },
+      {
+        "card": 18,
+        "note": "Logic errors cause a program to produce an incorrect result even when it runs."
+      },
+      {
+        "card": 19,
+        "note": "Testing checks whether a solution behaves as expected for normal, boundary and unusual inputs."
+      },
+      {
+        "card": 20,
+        "note": "Decomposition breaks a complex problem into smaller parts that are easier to understand and solve."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Artificial Intelligence and Robotics",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Artificial intelligence refers to computer systems designed to perform tasks that normally require aspects of human intelligence."
+      },
+      {
+        "card": 2,
+        "note": "Machine learning is an approach in which systems learn patterns from data rather than relying only on fixed hand-written rules."
+      },
+      {
+        "card": 3,
+        "note": "Training data are examples used to develop or adjust a machine-learning model."
+      },
+      {
+        "card": 4,
+        "note": "An inference is a prediction or decision produced by a trained model using new input."
+      },
+      {
+        "card": 5,
+        "note": "Supervised learning uses labelled examples that include the expected outputs."
+      },
+      {
+        "card": 6,
+        "note": "Unsupervised learning looks for patterns or groupings in data without supplied labels."
+      },
+      {
+        "card": 7,
+        "note": "Natural language processing enables computer systems to analyse or generate human language."
+      },
+      {
+        "card": 8,
+        "note": "Computer vision enables systems to interpret information from images or video."
+      },
+      {
+        "card": 9,
+        "note": "Speech recognition converts spoken language into a form that a computer can process."
+      },
+      {
+        "card": 10,
+        "note": "Robotics combines mechanical structures, sensors, control systems and computing to perform physical tasks."
+      },
+      {
+        "card": 11,
+        "note": "A robot sensor gathers information about its surroundings or internal state."
+      },
+      {
+        "card": 12,
+        "note": "An actuator produces movement or another physical action in a robotic system."
+      },
+      {
+        "card": 13,
+        "note": "A controller processes sensor information and directs the robot's actions."
+      },
+      {
+        "card": 14,
+        "note": "Automation uses technology to perform tasks with reduced direct human intervention."
+      },
+      {
+        "card": 15,
+        "note": "Expert systems use encoded knowledge and rules to provide recommendations in a specialised domain."
+      },
+      {
+        "card": 16,
+        "note": "AI systems can make mistakes when their data are incomplete, biased or poorly matched to the task."
+      },
+      {
+        "card": 17,
+        "note": "Bias in training data can lead to unfair or unreliable model outcomes."
+      },
+      {
+        "card": 18,
+        "note": "Human oversight is important when automated decisions affect people's rights, safety or opportunities."
+      },
+      {
+        "card": 19,
+        "note": "AI systems should be assessed for accuracy, privacy, transparency, security and social impact."
+      },
+      {
+        "card": 20,
+        "note": "Robots and AI tools are most useful when their capabilities and limitations are understood by their operators."
+      }
+    ]
+  },
+  {
+    "subject": "Computer Studies",
+    "topic": "Computer Ethics, Security and Human Issues",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Computer ethics concerns responsible behaviour when creating, accessing and using digital systems."
+      },
+      {
+        "card": 2,
+        "note": "Privacy is the ability of individuals to control appropriate access to information about themselves."
+      },
+      {
+        "card": 3,
+        "note": "Personal data should be collected and shared only for legitimate purposes and handled carefully."
+      },
+      {
+        "card": 4,
+        "note": "Copyright protects qualifying original creative works and limits unauthorised copying or distribution."
+      },
+      {
+        "card": 5,
+        "note": "Plagiarism occurs when a person presents another person's work or ideas as their own without proper acknowledgement."
+      },
+      {
+        "card": 6,
+        "note": "Software licensing sets the conditions under which software may be installed, copied or used."
+      },
+      {
+        "card": 7,
+        "note": "Open-source software makes source code available under a licence that grants specified rights."
+      },
+      {
+        "card": 8,
+        "note": "Malware is software designed to disrupt, damage, spy on or gain unauthorised access to systems."
+      },
+      {
+        "card": 9,
+        "note": "A computer virus is malicious code that attaches to other files or programs and spreads when they are run."
+      },
+      {
+        "card": 10,
+        "note": "A worm can spread between systems without needing to attach itself to a host file."
+      },
+      {
+        "card": 11,
+        "note": "A Trojan horse disguises malicious functionality as legitimate or useful software."
+      },
+      {
+        "card": 12,
+        "note": "Phishing uses deceptive messages or websites to trick people into revealing information or taking unsafe actions."
+      },
+      {
+        "card": 13,
+        "note": "Strong, unique passwords reduce the risk that one exposed password will compromise several accounts."
+      },
+      {
+        "card": 14,
+        "note": "Multi-factor authentication uses more than one type of evidence to verify a user's identity."
+      },
+      {
+        "card": 15,
+        "note": "Encryption transforms readable data into a protected form that requires an appropriate key to recover."
+      },
+      {
+        "card": 16,
+        "note": "A firewall monitors and controls network traffic according to defined security rules."
+      },
+      {
+        "card": 17,
+        "note": "Social engineering manipulates people into disclosing information or performing actions that weaken security."
+      },
+      {
+        "card": 18,
+        "note": "Digital footprints are traces of activity that a person leaves when using digital services."
+      },
+      {
+        "card": 19,
+        "note": "Responsible technology use considers accessibility, health, environmental impact and effects on other people."
+      },
+      {
+        "card": 20,
+        "note": "Report suspected cyber incidents through appropriate channels and preserve relevant information without spreading harmful content."
+      }
+    ]
+  }
+]
