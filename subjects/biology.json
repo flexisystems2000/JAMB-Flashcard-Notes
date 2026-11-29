@@ -1,0 +1,260 @@
+[
+  {
+    "subject": "Biology",
+    "topic": "Living Organisms",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Biology is the scientific study of living organisms, including their structure, functions, growth, origin, evolution, distribution and relationships with one another and their environment."
+      },
+      {
+        "card": 2,
+        "note": "Living organisms carry out nutrition: they obtain or manufacture materials needed for energy, growth, repair and maintenance. Green plants make organic food by photosynthesis, while animals obtain food by feeding."
+      },
+      {
+        "card": 3,
+        "note": "Respiration is the cellular process by which energy is released from food molecules. It occurs in all living cells and is distinct from breathing, which is the movement of air into and out of respiratory surfaces."
+      },
+      {
+        "card": 4,
+        "note": "Movement is a characteristic of life. Animals commonly move from place to place, while plants show movements such as growth towards light, root growth towards gravity and opening or closing of leaves."
+      },
+      {
+        "card": 5,
+        "note": "Growth is a permanent increase in size, dry mass or number of cells. In multicellular organisms it usually involves cell division and enlargement; growth in plants continues at meristems."
+      },
+      {
+        "card": 6,
+        "note": "Reproduction is the process by which organisms produce offspring. It may be sexual, involving fusion of gametes, or asexual, involving one parent and no fusion of gametes."
+      },
+      {
+        "card": 7,
+        "note": "Excretion is the removal of metabolic waste products, such as carbon dioxide, urea and excess salts or water. It is different from egestion, which is the removal of undigested food from the gut."
+      },
+      {
+        "card": 8,
+        "note": "Respiration, nutrition, excretion and other life processes are coordinated to maintain internal conditions and support survival. Sensitivity is the ability to detect and respond to changes called stimuli."
+      },
+      {
+        "card": 9,
+        "note": "Cells are the basic structural and functional units of life. Some organisms, such as Amoeba and bacteria, consist of one cell; plants and animals consist of many specialised cells."
+      },
+      {
+        "card": 10,
+        "note": "The cell theory states that living organisms are composed of cells, the cell is the basic unit of life, and new cells arise from pre-existing cells through cell division."
+      },
+      {
+        "card": 11,
+        "note": "The cell surface membrane is a selectively permeable boundary that regulates movement of substances into and out of the cell. It is mainly a phospholipid bilayer containing proteins."
+      },
+      {
+        "card": 12,
+        "note": "The cytoplasm is the semi-fluid region in which many metabolic reactions occur. It contains organelles and dissolved substances and is enclosed by the cell surface membrane."
+      },
+      {
+        "card": 13,
+        "note": "The nucleus contains most of a eukaryotic cell's genetic material as DNA. It controls many cell activities by regulating gene expression and is surrounded by a nuclear envelope with pores."
+      },
+      {
+        "card": 14,
+        "note": "Mitochondria are sites of most aerobic ATP production. Their folded inner membranes form cristae, which increase the surface area for reactions of aerobic respiration."
+      },
+      {
+        "card": 15,
+        "note": "Ribosomes are structures where proteins are synthesised. They may occur freely in the cytoplasm or be attached to rough endoplasmic reticulum."
+      },
+      {
+        "card": 16,
+        "note": "The endoplasmic reticulum is a membrane network. Rough ER has ribosomes and helps make and transport proteins; smooth ER helps synthesise lipids and is involved in detoxification."
+      },
+      {
+        "card": 17,
+        "note": "The Golgi apparatus modifies, sorts and packages proteins and lipids into vesicles for transport or secretion. It also contributes to the formation of lysosomes in animal cells."
+      },
+      {
+        "card": 18,
+        "note": "Lysosomes contain digestive enzymes that break down worn-out organelles, large molecules and engulfed particles. Their enzymes work best in an acidic interior."
+      },
+      {
+        "card": 19,
+        "note": "Plant cells typically have a cellulose cell wall, chloroplasts in photosynthetic tissues and a large permanent vacuole containing cell sap. Animal cells lack a cellulose wall and chloroplasts."
+      },
+      {
+        "card": 20,
+        "note": "Levels of organisation in multicellular organisms progress from cell to tissue, organ, organ system and organism. A tissue is a group of similar cells performing a function; organs contain different tissues working together."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Evolution and Diversity of Organisms",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Biological classification groups organisms according to shared characteristics and evolutionary relationships. It helps identify organisms, organise biological knowledge and show patterns of diversity."
+      },
+      {
+        "card": 2,
+        "note": "Prokaryotes lack a membrane-bound nucleus and membrane-bound organelles. Their DNA lies in a nucleoid region, and many possess a cell wall, ribosomes and a cell surface membrane."
+      },
+      {
+        "card": 3,
+        "note": "Bacteria are unicellular prokaryotes with varied shapes, including cocci (spherical), bacilli (rod-shaped) and spirilla (spiral). Some are useful decomposers or nitrogen fixers, while others cause disease."
+      },
+      {
+        "card": 4,
+        "note": "Bacterial reproduction commonly occurs by binary fission, in which DNA is copied and one cell divides into two genetically similar daughter cells under favourable conditions."
+      },
+      {
+        "card": 5,
+        "note": "Some bacteria form resistant endospores when conditions become unfavourable. Endospores help survival; they are not a method of reproduction because one cell does not produce many offspring by this process."
+      },
+      {
+        "card": 6,
+        "note": "Blue-green algae are more accurately called cyanobacteria. They are photosynthetic prokaryotes containing chlorophyll a and may release oxygen; some species fix atmospheric nitrogen."
+      },
+      {
+        "card": 7,
+        "note": "Protists are mostly unicellular eukaryotes. They possess a true nucleus and membrane-bound organelles and include protozoans and simple photosynthetic forms."
+      },
+      {
+        "card": 8,
+        "note": "Amoeba moves and captures food using temporary cytoplasmic extensions called pseudopodia. Food is enclosed in food vacuoles, where enzymes digest it."
+      },
+      {
+        "card": 9,
+        "note": "Paramecium is a ciliated unicellular organism. Cilia move it through water and sweep food particles into the oral groove; contractile vacuoles help regulate water balance."
+      },
+      {
+        "card": 10,
+        "note": "Euglena has a flagellum for movement, chloroplasts for photosynthesis and an eyespot that helps it respond to light. It can also obtain nutrients heterotrophically when light is unavailable."
+      },
+      {
+        "card": 11,
+        "note": "Fungi are eukaryotic organisms that lack chlorophyll and obtain nutrients by absorption. Their cell walls generally contain chitin, and many grow as networks of thread-like hyphae called mycelium."
+      },
+      {
+        "card": 12,
+        "note": "Rhizopus is a bread mould with hyphae that include stolons, rhizoids and sporangiophores. Sporangia produce spores that can germinate when conditions are suitable."
+      },
+      {
+        "card": 13,
+        "note": "Mushrooms are reproductive structures of certain fungi. Their gills bear structures that produce spores; the main body of the fungus is usually a hidden network of hyphae in the substrate."
+      },
+      {
+        "card": 14,
+        "note": "Fungi reproduce asexually by spores, budding or fragmentation, and sexually through processes involving compatible hyphae and genetic recombination. The method varies among fungal groups."
+      },
+      {
+        "card": 15,
+        "note": "Plants are multicellular eukaryotes with cellulose cell walls. Most contain chlorophyll and make organic food by photosynthesis, storing surplus carbohydrate commonly as starch."
+      },
+      {
+        "card": 16,
+        "note": "Thallophytes such as Spirogyra have a simple thallus body not differentiated into true roots, stems and leaves. Spirogyra is a filamentous freshwater alga with spiral chloroplasts."
+      },
+      {
+        "card": 17,
+        "note": "Spirogyra reproduces vegetatively by fragmentation and sexually by conjugation. During conjugation, cell contents pass between adjacent filaments and fuse to form a zygospore."
+      },
+      {
+        "card": 18,
+        "note": "Bryophytes, including mosses and liverworts, are small non-vascular plants. They lack true roots and depend on water for sperm to reach the egg during fertilisation."
+      },
+      {
+        "card": 19,
+        "note": "In bryophytes the gametophyte is the dominant, conspicuous generation, while the sporophyte remains attached to and nutritionally dependent on it for much of its development."
+      },
+      {
+        "card": 20,
+        "note": "Pteridophytes such as ferns possess vascular tissues and true roots, stems and leaves but reproduce by spores rather than seeds. Their sporophyte is the dominant generation."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Structural, Functional and Behavioural Adaptations",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An adaptation is an inherited structural, physiological or behavioural feature that improves an organism's ability to survive and reproduce in a particular environment. Adaptations arise through evolution over generations."
+      },
+      {
+        "card": 2,
+        "note": "Structural adaptations are physical features of an organism, such as body shape, limbs, mouthparts, leaf form, roots, feathers, scales or protective coverings."
+      },
+      {
+        "card": 3,
+        "note": "Functional or physiological adaptations are internal processes that improve survival, such as concentrated urine in desert mammals, venom production, temperature regulation or water conservation."
+      },
+      {
+        "card": 4,
+        "note": "Behavioural adaptations are patterns of activity that improve survival or reproduction. Examples include migration, courtship, basking, burrowing, hibernation and parental care."
+      },
+      {
+        "card": 5,
+        "note": "Camouflage makes an organism less conspicuous by matching colours or patterns in its surroundings. It may help predators approach prey or help prey avoid detection."
+      },
+      {
+        "card": 6,
+        "note": "Countershading is a colour pattern in which the upper surface is darker and the underside is lighter. In aquatic animals such as many fish, it reduces visibility from above and below."
+      },
+      {
+        "card": 7,
+        "note": "Warning colouration uses conspicuous colours or patterns to advertise that an organism is poisonous, distasteful or otherwise dangerous. Predators may learn to avoid such organisms."
+      },
+      {
+        "card": 8,
+        "note": "Mimicry occurs when one organism resembles another organism or an environmental feature. In Batesian mimicry, a harmless species resembles a harmful or unpalatable one."
+      },
+      {
+        "card": 9,
+        "note": "Bird beaks vary with feeding habits. Strong hooked beaks tear flesh, short stout beaks crack seeds, and long slender beaks may probe flowers or mud for food."
+      },
+      {
+        "card": 10,
+        "note": "Bird feet and legs are adapted to their way of life. Webbed feet aid swimming, long legs aid wading, and strong grasping claws help perching or catching prey."
+      },
+      {
+        "card": 11,
+        "note": "Insect mouthparts show feeding adaptations. Mosquitoes have piercing and sucking mouthparts, butterflies have a long coiled proboscis for sipping nectar, and houseflies have sponging mouthparts."
+      },
+      {
+        "card": 12,
+        "note": "Protection and defence adaptations include shells, spines, scales, tough skin, camouflage, chemical secretions and defensive behaviours. These reduce the risk of injury or predation."
+      },
+      {
+        "card": 13,
+        "note": "Stick insects resemble twigs, while some praying mantises resemble leaves or flowers. Such resemblance makes detection by predators or prey less likely."
+      },
+      {
+        "card": 14,
+        "note": "Toads have dry, glandular skin and may produce defensive secretions. Their body shape and coloration can also help conceal them in suitable habitats."
+      },
+      {
+        "card": 15,
+        "note": "Display features may help animals secure mates. Male Agama lizards may show conspicuous coloration, while birds may display bright feathers or perform courtship dances."
+      },
+      {
+        "card": 16,
+        "note": "Feathers provide birds with insulation and are important in flight and display. Contour feathers streamline the body, while down feathers trap insulating air close to the skin."
+      },
+      {
+        "card": 17,
+        "note": "Mammalian hair or fur traps air and reduces heat loss. Seasonal changes in coat thickness or colour can improve insulation or camouflage in changing environments."
+      },
+      {
+        "card": 18,
+        "note": "Water conservation adaptations are important in dry habitats. Many desert plants have reduced leaves or spines, thick cuticles and extensive roots that reduce water loss or improve water uptake."
+      },
+      {
+        "card": 19,
+        "note": "Some desert mammals conserve water by producing highly concentrated urine and dry faeces. Nocturnal activity and sheltering in burrows reduce exposure to daytime heat."
+      },
+      {
+        "card": 20,
+        "note": "Basking allows reptiles such as lizards to absorb environmental heat and raise body temperature. Hibernation during cold periods and aestivation during hot or dry periods reduce activity when conditions are unfavourable."
+      }
+    ]
+  }
+]
