@@ -1,0 +1,562 @@
+[
+  {
+    "subject": "Physics",
+    "topic": "Measurements and Units",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Physics uses seven SI base quantities: length (m), mass (kg), time (s), electric current (A), thermodynamic temperature (K), amount of substance (mol) and luminous intensity (cd). Derived quantities are formed from these, for example velocity (m s⁻¹), force (N = kg m s⁻²) and pressure (Pa = N m⁻²)."
+      },
+      {
+        "card": 2,
+        "note": "Dimensions express a quantity in terms of base dimensions such as [M], [L] and [T]. For example, force has dimension [MLT⁻²]. Dimensional homogeneity requires every term in a valid physical equation to have the same dimensions; it can test equations but cannot determine numerical constants."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Scalars and Vectors; Measurement, Position, Distance and Displacement",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A scalar has magnitude only (mass, time, temperature and speed); a vector has magnitude and direction (displacement, velocity, acceleration and force). Vectors are added by head-to-tail or parallelogram methods. Perpendicular components are Aₓ = A cos θ and Aᵧ = A sin θ."
+      },
+      {
+        "card": 2,
+        "note": "Distance is the total path length and is scalar; displacement is the directed change in position and is vector. Average speed = total distance ÷ time, while average velocity = displacement ÷ time. Relative velocity is the vector difference between the velocities of two objects."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Motion",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Speed is the rate of change of distance; velocity is the rate of change of displacement; acceleration is the rate of change of velocity. For constant acceleration: v = u + at, s = ut + ½at² and v² = u² + 2as. On a displacement–time graph, gradient gives velocity; on a velocity–time graph, gradient gives acceleration and area gives displacement."
+      },
+      {
+        "card": 2,
+        "note": "Newton’s laws describe motion: inertia resists changes in motion; resultant force causes acceleration (F = ma); and interacting bodies exert equal and opposite forces on each other. Momentum p = mv, impulse = FΔt = change in momentum, and total momentum is conserved in an isolated system. Projectile motion combines horizontal uniform motion with vertical acceleration due to gravity."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Gravitational Field",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Newton’s law of gravitation states that two masses attract with force F = Gm₁m₂/r², along the line joining their centres. Gravitational field strength g is force per unit mass; near Earth, weight W = mg. Mass is the amount of matter and remains constant, while weight is a gravitational force and can vary with location."
+      },
+      {
+        "card": 2,
+        "note": "Gravitational potential is work done per unit mass in bringing a small test mass from infinity to a point; for a point mass V = −GM/r. Escape speed from a spherical body is vₑ = √(2GM/R). A satellite in orbit is in continuous free fall; apparent weightlessness occurs because the satellite and its occupants accelerate together."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Equilibrium of Forces",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A body is in translational equilibrium when the vector sum of forces is zero (ΣFₓ = 0 and ΣFᵧ = 0). For three concurrent coplanar forces in equilibrium, the triangle law applies; Lami’s theorem gives F₁/sin α = F₂/sin β = F₃/sin γ when each angle is between the other two forces."
+      },
+      {
+        "card": 2,
+        "note": "The moment of a force about a point is force × perpendicular distance from the pivot. Rotational equilibrium requires clockwise moments to equal anticlockwise moments. A couple consists of equal, opposite parallel forces separated by a distance and produces turning without a resultant force. Stability depends on how the centre of gravity moves when a body is slightly displaced."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Friction",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Friction opposes relative motion or the tendency of motion between surfaces in contact. Static friction adjusts up to a limiting value; kinetic (sliding) friction acts when surfaces slide. The coefficient of limiting friction μ = limiting friction ÷ normal reaction and is dimensionless."
+      },
+      {
+        "card": 2,
+        "note": "Friction provides grip for walking, braking and writing, but causes wear and energy loss as heat. It can be reduced with lubrication, smooth surfaces, ball bearings or streamlining. Viscosity measures a fluid’s resistance to flow; Stokes’ law for a small sphere moving slowly through a viscous fluid is F = 6πηrv."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Work, Energy and Power",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Work is done when a force causes displacement: W = Fs cos θ, measured in joules (J). Energy is the capacity to do work. Kinetic energy is Eₖ = ½mv² and gravitational potential energy near Earth is Eₚ = mgh. Power is the rate of doing work, P = W/t, measured in watts (W)."
+      },
+      {
+        "card": 2,
+        "note": "The conservation of energy principle states that energy is not created or destroyed but transformed. Renewable sources include sunlight, wind and flowing water; non-renewable sources include coal, petroleum and natural gas. Electrical energy use is commonly measured in kilowatt-hours (kWh). A photovoltaic cell converts light into electrical energy."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Simple Machines",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A machine makes work easier by changing the size or direction of a force. Examples include levers, pulleys, inclined planes, wheels and axles, screws and wedges. Mechanical advantage (MA) = load ÷ effort; velocity ratio (VR) = distance moved by effort ÷ distance moved by load."
+      },
+      {
+        "card": 2,
+        "note": "Efficiency = (useful work output ÷ work input) × 100% = (MA/VR) × 100%. Real machines have efficiency below 100% because of friction and other energy losses. An ideal machine has MA = VR and efficiency of 100%."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Elasticity",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Elasticity is the ability of a material to regain its original shape after a deforming force is removed, provided its elastic limit is not exceeded. Hooke’s law states that extension is proportional to applied force within the limit of proportionality: F = kx, where k is the spring constant."
+      },
+      {
+        "card": 2,
+        "note": "Stress = force ÷ cross-sectional area; strain = extension ÷ original length. Young’s modulus Y = stress/strain and is measured in pascals. A force–extension graph is initially straight for a Hookean material; the elastic limit, yield region and breaking point describe later behaviour."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Pressure",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Pressure is normal force per unit area: P = F/A. Its SI unit is the pascal (Pa), equal to N m⁻². Atmospheric pressure is measured with a barometer; a manometer compares gas pressure with a reference pressure. Atmospheric pressure generally decreases with altitude."
+      },
+      {
+        "card": 2,
+        "note": "In a stationary liquid, pressure due to depth is p = ρgh, where ρ is liquid density, g is gravitational field strength and h is depth. Pascal’s principle states that pressure applied to an enclosed fluid is transmitted undiminished throughout it; hydraulic brakes and lifts use this principle."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Liquids at Rest",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Density is mass per unit volume, ρ = m/V, measured in kg m⁻³. Relative density is the ratio of a substance’s density to the density of water (for solids and liquids under stated conditions); it has no unit. Density can be determined from measured mass and volume."
+      },
+      {
+        "card": 2,
+        "note": "An immersed body experiences an upward buoyant force called upthrust. Archimedes’ principle states that upthrust equals the weight of fluid displaced. A floating body displaces fluid whose weight equals the body’s weight. Hydrometers use this principle to compare liquid densities."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Temperature and Its Measurement",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Temperature indicates how hot or cold a body is and determines the direction of thermal energy transfer. A thermometric property changes predictably with temperature, such as liquid volume, gas pressure or electrical resistance. A thermometer is calibrated using fixed reference points."
+      },
+      {
+        "card": 2,
+        "note": "The Celsius and Kelvin scales are related by T(K) = θ(°C) + 273.15. Temperature intervals have the same numerical size in kelvins and degrees Celsius. Different thermometers use different thermometric properties and ranges; the choice depends on the temperature and required sensitivity."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Quantity of Heat",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Heat is energy transferred because of a temperature difference. Heat capacity C = Q/ΔT, while specific heat capacity c = Q/(mΔT); hence Q = mcΔT. Specific heat capacity is measured in J kg⁻¹ K⁻¹ and describes the energy needed to raise 1 kg of a substance by 1 K."
+      },
+      {
+        "card": 2,
+        "note": "Specific heat capacity can be determined by the method of mixtures or electrically using Q = VIt, allowing for heat losses. In the method of mixtures, heat lost by the hotter body equals heat gained by the cooler body and container when the system is insulated. Newton’s law of cooling states that cooling rate is approximately proportional to the temperature difference from the surroundings for small differences."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Change of State",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Melting is the change from solid to liquid; freezing is the reverse. Evaporation occurs at a liquid’s surface at temperatures below boiling, while boiling occurs throughout the liquid at its boiling point. During a pure substance’s change of state, temperature remains constant while latent heat is absorbed or released."
+      },
+      {
+        "card": 2,
+        "note": "Specific latent heat L is energy required per unit mass to change state without temperature change: Q = mL. Specific latent heat of fusion applies to solid–liquid change; that of vaporisation applies to liquid–gas change. Pressure and dissolved impurities can alter melting and boiling points."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Thermal Expansion",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Most materials expand when heated. For a solid, linear expansion ΔL = αL₀ΔT, area expansion ΔA ≈ βA₀ΔT and volume expansion ΔV = γV₀ΔT. For isotropic solids and small temperature changes, β ≈ 2α and γ ≈ 3α."
+      },
+      {
+        "card": 2,
+        "note": "Expansion is allowed for in bridges, railway tracks and pipelines using gaps or joints; bimetallic strips exploit unequal expansion of two metals. Water shows anomalous expansion between 0 °C and 4 °C: it contracts when heated in this range and has maximum density at 4 °C."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Gas Laws",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Boyle’s law: for a fixed mass of gas at constant temperature, pressure is inversely proportional to volume (P₁V₁ = P₂V₂). Charles’ law: at constant pressure, volume is proportional to absolute temperature (V₁/T₁ = V₂/T₂). The pressure law: at constant volume, pressure is proportional to absolute temperature (P₁/T₁ = P₂/T₂)."
+      },
+      {
+        "card": 2,
+        "note": "The combined gas law is PV/T = constant for a fixed amount of gas; the ideal gas equation is PV = nRT. Temperature must be in kelvins. Real gases deviate from ideal behaviour especially at high pressure and low temperature; the van der Waals equation corrects for molecular volume and intermolecular attraction."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Vapours",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A saturated vapour is in dynamic equilibrium with its liquid at a given temperature; an unsaturated vapour can accept more vapour before saturation. Saturated vapour pressure increases with temperature. A liquid boils when its saturated vapour pressure equals the external pressure."
+      },
+      {
+        "card": 2,
+        "note": "Humidity describes water vapour in air. Relative humidity = (actual vapour pressure ÷ saturated vapour pressure at the same temperature) × 100%. Dew point is the temperature at which air becomes saturated on cooling. Wet-and-dry-bulb hygrometers estimate relative humidity from the temperature difference between the two thermometers."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Structure of Matter and Kinetic Theory",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Matter is made of atoms and molecules. Diffusion is the net spreading of particles from higher to lower concentration; Brownian motion is the irregular movement of small particles caused by collisions with surrounding molecules. Cohesion is attraction between like molecules; adhesion is attraction between unlike substances."
+      },
+      {
+        "card": 2,
+        "note": "The kinetic theory models gas particles as being in continuous random motion, with negligible molecular volume and negligible intermolecular forces except during collisions. Gas pressure results from particle collisions with container walls. Increasing absolute temperature increases average molecular kinetic energy and explains gas expansion and pressure changes."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Heat Transfer",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Conduction transfers thermal energy through a material without bulk movement of the material; convection transfers energy by bulk fluid motion; radiation transfers energy by electromagnetic waves and needs no medium. Metals conduct heat well because mobile electrons transfer energy efficiently."
+      },
+      {
+        "card": 2,
+        "note": "Thermal conductivity measures a material’s ability to conduct heat. Dull black surfaces are good absorbers and emitters; shiny light surfaces are poor absorbers and emitters. A vacuum flask reduces conduction and convection with a vacuum gap, reduces radiation with reflective surfaces, and limits transfer through its stopper and supports."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Waves",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A wave transfers energy from place to place without net transfer of matter. Frequency f is cycles per second (Hz), wavelength λ is the distance between successive points in phase, and wave speed v = fλ. Transverse waves vibrate perpendicular to propagation; longitudinal waves vibrate parallel to it."
+      },
+      {
+        "card": 2,
+        "note": "Reflection is the return of a wave at a boundary; refraction is change of direction due to a change in speed; diffraction is spreading around obstacles or through gaps; polarisation is restriction of transverse vibrations to one plane. Superposition produces interference; beats arise from nearby frequencies, with beat frequency |f₁ − f₂|."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Propagation of Sound Waves",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Sound is a mechanical wave and requires a material medium; it cannot travel through a vacuum. In general, sound travels fastest in solids, slower in liquids and slowest in gases because of differences in elasticity and particle spacing. Its speed in air increases with temperature."
+      },
+      {
+        "card": 2,
+        "note": "An echo is reflected sound heard separately from the original; reverberation is persistence of sound due to many reflections. Echoes are useful in SONAR and distance measurement, while excessive reverberation reduces speech clarity. For an echo, distance to the reflector = (speed of sound × time delay)/2."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Characteristics of Sound Waves",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Pitch depends mainly on frequency; loudness depends mainly on intensity and the sensitivity of the ear; quality (timbre) distinguishes sounds with the same pitch and loudness because of their waveform and harmonics. Noise is generally irregular and non-periodic, while a musical note has a more regular periodic pattern."
+      },
+      {
+        "card": 2,
+        "note": "For a stretched string, fundamental frequency f₁ = (1/2L)√(T/μ), where L is vibrating length, T is tension and μ is mass per unit length. An open pipe supports harmonics fₙ = nv/(2L); a pipe closed at one end supports odd harmonics fₙ = (2n−1)v/(4L). Resonance occurs when a system is driven near its natural frequency."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Light Energy",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Light is an electromagnetic wave that can travel through a vacuum at approximately 3.0 × 10⁸ m s⁻¹. Luminous objects emit light; non-luminous objects are seen because they reflect or scatter light. Natural sources include the Sun and stars; artificial sources include lamps."
+      },
+      {
+        "card": 2,
+        "note": "Light travels in straight lines in a uniform medium. An opaque object produces a shadow when it blocks light; alignment of the Sun, Earth and Moon produces eclipses. A pinhole camera forms a real, inverted image; for similar triangles, image height/object height = image distance/object distance."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Reflection of Light at Plane and Curved Surfaces",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The laws of reflection state that the incident ray, reflected ray and normal lie in one plane, and angle of incidence equals angle of reflection. A plane mirror forms a virtual, upright image of the same size, laterally inverted and as far behind the mirror as the object is in front."
+      },
+      {
+        "card": 2,
+        "note": "A concave mirror can form real or virtual images depending on object position; a convex mirror forms a virtual, upright, diminished image. For spherical mirrors, 1/f = 1/u + 1/v under the chosen sign convention, and linear magnification m = image height/object height = v/u in magnitude. Periscopes and kaleidoscopes use reflection."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Refraction of Light Through Plane and Curved Surfaces",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Refraction is the change in direction of light when it crosses a boundary where its speed changes. Snell’s law is n₁ sin i = n₂ sin r; refractive index n = c/v. When light enters a more optically dense medium, it slows and bends towards the normal."
+      },
+      {
+        "card": 2,
+        "note": "Total internal reflection occurs when light travels from higher to lower refractive index and the angle of incidence exceeds the critical angle, where sin C = n₂/n₁. It is used in optical fibres. Thin-lens relation is 1/f = 1/u + 1/v (with a consistent sign convention); lens power P = 1/f in dioptres when f is in metres."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Optical Instruments",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A camera uses a converging lens to form a real, inverted image on film or a sensor; the eye uses a variable-curvature lens to focus light on the retina. A simple microscope magnifies a nearby object, while a telescope increases the angular size of distant objects."
+      },
+      {
+        "card": 2,
+        "note": "Short-sightedness (myopia) is corrected with a diverging lens; long-sightedness (hypermetropia) is corrected with a converging lens. Presbyopia is age-related loss of accommodation and is commonly corrected with suitable converging or bifocal lenses. Lens power P = 1/f (f in metres), measured in dioptres (D)."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Dispersion of Light and Colours",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Dispersion is the separation of white light into component colours because refractive index depends on wavelength. In a prism, violet light is deviated more than red. A pure spectrum contains distinct wavelengths; monochromatic light consists of one wavelength or a very narrow wavelength range."
+      },
+      {
+        "card": 2,
+        "note": "Additive mixing of red, green and blue light produces white when combined suitably; subtractive mixing uses pigments or filters that absorb selected colours. An object appears the colour of the light it reflects or transmits. The electromagnetic spectrum includes radio, microwave, infrared, visible, ultraviolet, X-rays and gamma rays, in order of increasing frequency."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Electrostatics",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Electric charge occurs in positive and negative forms; like charges repel and unlike charges attract. A body can be charged by friction, contact or induction. Charge is measured in coulombs (C) and is conserved. An electroscope detects charge and can help compare its sign when suitably charged."
+      },
+      {
+        "card": 2,
+        "note": "Coulomb’s law gives F = k|q₁q₂|/r² for point charges in a vacuum. Electric field strength E = F/q and potential difference is work done per unit charge. Field lines point away from positive charges and towards negative charges. Charge concentrates at sharp points on conductors, which is the principle behind lightning conductors."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Capacitors",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A capacitor stores separated electric charge and energy in an electric field. Capacitance C = Q/V, measured in farads (F). For a parallel-plate capacitor, C = εA/d: capacitance increases with plate area and dielectric permittivity, and decreases as plate separation increases."
+      },
+      {
+        "card": 2,
+        "note": "In parallel, capacitances add: Cₜ = C₁ + C₂ + …; in series, 1/Cₜ = 1/C₁ + 1/C₂ + …. Energy stored is E = ½CV² = ½QV = Q²/(2C). Capacitors are used for smoothing, timing, filtering and temporary energy storage."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Electric Cells",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A cell converts chemical energy into electrical energy. Its electromotive force (emf) is energy supplied per unit charge. A simple voltaic cell can suffer polarisation from hydrogen bubbles and local action from impurities; suitable depolarisers and amalgamated zinc reduce these defects."
+      },
+      {
+        "card": 2,
+        "note": "Cells in series add emfs (for identical cells) and internal resistances; parallel cells of equal emf increase current capacity and reduce effective internal resistance. Lead-acid accumulators are rechargeable and deliver high current; lithium-ion cells have high energy density. Correct polarity, charging and storage practices help maintain batteries."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Current Electricity",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Electric current I = Q/t and is measured in amperes. Potential difference is energy transferred per unit charge; emf is energy supplied per unit charge by a source. Ohm’s law states V = IR for a conductor at constant physical conditions. Resistance R = ρL/A, where ρ is resistivity."
+      },
+      {
+        "card": 2,
+        "note": "Resistors in series add (Rₜ = R₁ + R₂ + …); in parallel, 1/Rₜ = 1/R₁ + 1/R₂ + …. Kirchhoff’s current law expresses charge conservation at a junction; voltage law expresses energy conservation around a closed loop. A metre bridge applies the Wheatstone bridge principle to determine unknown resistance."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Electrical Energy and Power",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Electrical power P = VI = I²R = V²/R; electrical energy E = Pt = VIt. The commercial unit is the kilowatt-hour: 1 kWh = 3.6 × 10⁶ J. A fuse is connected in the live wire and melts when current exceeds its safe rating."
+      },
+      {
+        "card": 2,
+        "note": "Electricity is transmitted at high voltage to reduce current and hence power loss I²R in transmission lines; transformers step voltage up and down. Domestic appliances are connected in parallel so each receives the supply voltage and can operate independently. Earthing and correct fuse ratings improve electrical safety."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Magnets and Magnetic Fields",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Magnets have north and south poles; like poles repel and unlike poles attract. Soft iron is easily magnetised and demagnetised, making it useful for electromagnets; steel retains magnetism and is suitable for permanent magnets. Magnetic field lines form closed curves and are densest where the field is strongest."
+      },
+      {
+        "card": 2,
+        "note": "A current-carrying wire produces a magnetic field; a solenoid produces a field similar to a bar magnet. The Earth behaves approximately like a giant magnet. Magnetic declination is the angle between geographic and magnetic meridians; dip is the angle the Earth’s magnetic field makes with the horizontal."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Force on a Current-Carrying Conductor in a Magnetic Field",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A current-carrying conductor in a magnetic field experiences a force. For a straight wire, F = BIL sin θ; for a moving charge, F = qvB sin θ. Fleming’s left-hand rule gives the direction of force, field and conventional current. Parallel currents in the same direction attract; opposite directions repel."
+      },
+      {
+        "card": 2,
+        "note": "A D.C. motor converts electrical energy to mechanical energy using the force on a current-carrying coil; a split-ring commutator reverses current every half-turn. A galvanometer detects small currents; a low-resistance shunt converts it to an ammeter, while a high-resistance multiplier converts it to a voltmeter."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Electromagnetic Induction",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Electromagnetic induction occurs when magnetic flux linkage changes and an emf is induced. Faraday’s law states that induced emf is proportional to the rate of change of flux linkage. Lenz’s law gives the direction: the induced effect opposes the change producing it, consistent with conservation of energy."
+      },
+      {
+        "card": 2,
+        "note": "An A.C. generator uses electromagnetic induction to produce alternating emf; a transformer changes A.C. voltage by mutual induction, with Vₛ/Vₚ = Nₛ/Nₚ for an ideal transformer. Inductance is measured in henries; energy in an inductor is E = ½LI². Laminated cores reduce eddy-current losses."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Simple A.C. Circuits",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Alternating current changes magnitude and direction periodically. For a sinusoidal supply, Vᵣₘₛ = V₀/√2 and Iᵣₘₛ = I₀/√2. In a pure resistor, current and voltage are in phase; in a pure inductor current lags voltage; in a pure capacitor current leads voltage."
+      },
+      {
+        "card": 2,
+        "note": "Inductive reactance Xᴸ = 2πfL and capacitive reactance Xᶜ = 1/(2πfC). In a series RLC circuit, impedance Z = √[R² + (Xᴸ − Xᶜ)²]. Resonance occurs when Xᴸ = Xᶜ, at f₀ = 1/(2π√LC); power factor = cos φ."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Conduction of Electricity Through Liquids and Gases",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An electrolyte conducts electricity through mobile ions and undergoes chemical change; a non-electrolyte does not conduct by ionic movement in solution. Electrolysis is the chemical decomposition of an electrolyte by an electric current. Faraday’s laws relate deposited mass to charge passed: m ∝ Q = It."
+      },
+      {
+        "card": 2,
+        "note": "Faraday’s first law can be written m = ZIt, where Z is the electrochemical equivalent. Applications include electroplating, extraction and purification of metals. Gases normally conduct poorly but can conduct when ionised; gas discharge is used in fluorescent lamps and other discharge devices."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Elementary Modern Physics",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Rutherford’s nuclear model places a small, dense, positively charged nucleus at the centre of the atom; Bohr proposed quantised electron orbits with discrete energy levels. Transitions between levels involve photons with energy ΔE = hf. Atomic spectra therefore contain characteristic lines."
+      },
+      {
+        "card": 2,
+        "note": "Photoelectric emission occurs when light of sufficient frequency ejects electrons from a surface; Einstein’s equation is hf = φ + Kₘₐₓ. Radioactive decay is spontaneous and random: N = N₀e⁻λt and half-life T½ = 0.693/λ. Mass defect Δm corresponds to binding energy E = Δmc². Alpha, beta and gamma radiations differ in charge, mass and penetrating power."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Introductory Electronics",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Conductors have overlapping or partially filled energy bands, insulators have a large band gap, and semiconductors have a relatively small band gap. An intrinsic semiconductor is pure; doping creates an extrinsic semiconductor with increased conductivity."
+      },
+      {
+        "card": 2,
+        "note": "An n-type semiconductor has electrons as majority carriers; a p-type semiconductor has holes as majority carriers. A p–n junction diode conducts readily in forward bias and blocks most current in reverse bias, so it can rectify A.C. A transistor can act as an amplifier or electronic switch."
+      }
+    ]
+  },
+  {
+    "subject": "Physics",
+    "topic": "Introduction to Fibre Optics and Lasers",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An optical fibre guides light through a core surrounded by lower-refractive-index cladding. Light is confined by repeated total internal reflection when it enters within the acceptance angle. Fibres carry data in telecommunications and are used in medical endoscopes and sensing."
+      },
+      {
+        "card": 2,
+        "note": "Laser means light amplification by stimulated emission of radiation. Laser light is highly directional, coherent and nearly monochromatic. Laser types include solid-state, gas, liquid-dye and semiconductor lasers. Applications include optical communication, precision measurement, medicine, research and manufacturing; direct or reflected laser beams can damage eyes."
+      }
+    ]
+  }
+]
