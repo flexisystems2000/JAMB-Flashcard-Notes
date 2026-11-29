@@ -25,7 +25,8 @@
     },
     {
       "name": "Christian Religious Studies",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/christian-religious-studies.json"
     },
     {
       "name": "Commerce",
@@ -107,7 +108,8 @@
   "completed_subjects": [
     "Physics",
     "Biology",
-    "Chemistry"
+    "Chemistry",
+    "Christian Religious Studies"
   ],
-  "notes": "Physics, Biology and Chemistry study-note files are populated. Chemistry contains 18 syllabus topics with 20 numbered study notes per topic."
+  "notes": "Christian Religious Studies added: 52 syllabus topics and 1,040 numbered study-note cards."
 }
