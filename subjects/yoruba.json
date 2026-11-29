@@ -1,0 +1,948 @@
+[
+  {
+    "subject": "Yoruba",
+    "topic": "Ìgbọ́ràn àti Ìtumọ̀ Ọ̀rọ̀ (Comprehension)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Ìgbọ́ràn dá lórí kíka ọ̀rọ̀ pẹ̀lú òye, kì í ṣe kíkà lẹ́tà nìkan."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìgbọ́ràn dá lórí kíka ọ̀rọ̀ pẹ̀lú òye, kì í ṣe kíkà lẹ́tà nìkan. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Olùkà gbọ́dọ̀ mọ èrò pàtàkì inú àpilẹ̀kọ kí ó tó dáhùn ìbéèrè."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: olùkà gbọ́dọ̀ mọ èrò pàtàkì inú àpilẹ̀kọ kí ó tó dáhùn ìbéèrè. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Àkọlé sábà máa ń tọ́ka sí kókó ọ̀rọ̀ tí àpilẹ̀kọ ń sọ."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àkọlé sábà máa ń tọ́ka sí kókó ọ̀rọ̀ tí àpilẹ̀kọ ń sọ. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Ọ̀rọ̀ àyíká lè ràn olùkà lọ́wọ́ láti mọ ìtumọ̀ ọ̀rọ̀ tuntun."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀rọ̀ àyíká lè ràn olùkà lọ́wọ́ láti mọ ìtumọ̀ ọ̀rọ̀ tuntun. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Ìbéèrè taara ń béèrè ìsọfúnni tí a sọ ní kedere nínú àpilẹ̀kọ."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìbéèrè taara ń béèrè ìsọfúnni tí a sọ ní kedere nínú àpilẹ̀kọ. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Ìbéèrè ìfòyemọ̀ ń béèrè kí olùkà yọ ìtumọ̀ jáde láti inú ohun tí a kọ."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìbéèrè ìfòyemọ̀ ń béèrè kí olùkà yọ ìtumọ̀ jáde láti inú ohun tí a kọ. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Ìdáhùn rere yẹ kí ó bá ẹ̀rí inú àpilẹ̀kọ mu."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìdáhùn rere yẹ kí ó bá ẹ̀rí inú àpilẹ̀kọ mu. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Àkótán ni fífi àwọn èrò pàtàkì hàn ní ọ̀rọ̀ díẹ̀ láì yí ìtumọ̀ padà."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àkótán ni fífi àwọn èrò pàtàkì hàn ní ọ̀rọ̀ díẹ̀ láì yí ìtumọ̀ padà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Ìsopọ̀ àwọn ìpínrọ̀ ń jẹ́ kí àpilẹ̀kọ ní ìtẹ̀síwájú tó ṣe kedere."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìsopọ̀ àwọn ìpínrọ̀ ń jẹ́ kí àpilẹ̀kọ ní ìtẹ̀síwájú tó ṣe kedere. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Àṣà àti àyíká Yorùbá lè ṣe pàtàkì fún òye àwọn àpẹẹrẹ inú àpilẹ̀kọ."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àṣà àti àyíká Yorùbá lè ṣe pàtàkì fún òye àwọn àpẹẹrẹ inú àpilẹ̀kọ. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Ìkọ̀wé àti Àròkọ (Composition)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Àròkọ yẹ kí ó ní ìbẹ̀rẹ̀, àárín àti ìparí tó ṣe kedere."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àròkọ yẹ kí ó ní ìbẹ̀rẹ̀, àárín àti ìparí tó ṣe kedere. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Ìbẹ̀rẹ̀ àròkọ ń ṣàfihàn kókó tí ẹni ń kọ lé lórí."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìbẹ̀rẹ̀ àròkọ ń ṣàfihàn kókó tí ẹni ń kọ lé lórí. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Ìpínrọ̀ kọ̀ọ̀kan yẹ kí ó dojú kọ èrò pàtàkì kan."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìpínrọ̀ kọ̀ọ̀kan yẹ kí ó dojú kọ èrò pàtàkì kan. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Àwọn gbólóhùn ìsopọ̀ ń so ìpínrọ̀ pọ̀ kí ọ̀rọ̀ má bà a túká."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn gbólóhùn ìsopọ̀ ń so ìpínrọ̀ pọ̀ kí ọ̀rọ̀ má bà a túká. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Àròkọ ìtàn máa ń ṣètò ìṣẹ̀lẹ̀ ní ìtẹ̀lé tó bógbọ́n mu."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àròkọ ìtàn máa ń ṣètò ìṣẹ̀lẹ̀ ní ìtẹ̀lé tó bógbọ́n mu. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Àròkọ àpèjúwe ń lo ọ̀rọ̀ tó mú kí olùkà lè fojú inú rí ohun tí a ń ṣàpèjúwe."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àròkọ àpèjúwe ń lo ọ̀rọ̀ tó mú kí olùkà lè fojú inú rí ohun tí a ń ṣàpèjúwe. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Àròkọ àríyànjiyàn nílò èrò tó dá lórí ẹ̀rí àti àlàyé."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àròkọ àríyànjiyàn nílò èrò tó dá lórí ẹ̀rí àti àlàyé. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Lẹ́tà ọ̀rẹ́ lè ní ìbẹ̀rẹ̀ àti ìparí tó sún mọ́ ara ẹni."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: lẹ́tà ọ̀rẹ́ lè ní ìbẹ̀rẹ̀ àti ìparí tó sún mọ́ ara ẹni. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Lẹ́tà iṣẹ́ tàbí ti ìjọba nílò ọ̀nà ìkọ̀wé tó bójú mu àti ọ̀wọ̀."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: lẹ́tà iṣẹ́ tàbí ti ìjọba nílò ọ̀nà ìkọ̀wé tó bójú mu àti ọ̀wọ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Àtúnyẹ̀wò yẹ kí ó ṣàyẹ̀wò àmì ohùn, akọtọ̀, gírámà àti ìṣètò."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àtúnyẹ̀wò yẹ kí ó ṣàyẹ̀wò àmì ohùn, akọtọ̀, gírámà àti ìṣètò. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Èdè àti Gírámà Yorùbá",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Yorùbá jẹ́ èdè onítónì tí ìró ohùn lè yí ìtumọ̀ ọ̀rọ̀ padà."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: yorùbá jẹ́ èdè onítónì tí ìró ohùn lè yí ìtumọ̀ ọ̀rọ̀ padà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Àwọn fáwẹ́lì Yorùbá pín sí fáwẹ́lì ẹnu àti fáwẹ́lì imú."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn fáwẹ́lì Yorùbá pín sí fáwẹ́lì ẹnu àti fáwẹ́lì imú. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Àwọn kọ́ńsónáǹtì ń ṣiṣẹ́ pọ̀ mọ́ fáwẹ́lì láti dá sílébù àti ọ̀rọ̀."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn kọ́ńsónáǹtì ń ṣiṣẹ́ pọ̀ mọ́ fáwẹ́lì láti dá sílébù àti ọ̀rọ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Ọ̀rọ̀-orúkọ ń sọ ènìyàn, ẹranko, ohun tàbí èrò kan ní orúkọ."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀rọ̀-orúkọ ń sọ ènìyàn, ẹranko, ohun tàbí èrò kan ní orúkọ. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Ọ̀rọ̀-ìṣe ń fi ìṣe tàbí ipò hàn nínú gbólóhùn."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀rọ̀-ìṣe ń fi ìṣe tàbí ipò hàn nínú gbólóhùn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Ọ̀rọ̀-àpèjúwe ń ṣàlàyé ànímọ́ tàbí ìrísí ohun tí a ń sọ̀rọ̀ rẹ̀."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀rọ̀-àpèjúwe ń ṣàlàyé ànímọ́ tàbí ìrísí ohun tí a ń sọ̀rọ̀ rẹ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Ọ̀rọ̀-arọ́pò-orúkọ ń dúró dípò orúkọ nínú gbólóhùn."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀rọ̀-arọ́pò-orúkọ ń dúró dípò orúkọ nínú gbólóhùn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Ọ̀rọ̀-àtọ́ka ń tọ́ka sí ènìyàn tàbí ohun pàtó."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀rọ̀-àtọ́ka ń tọ́ka sí ènìyàn tàbí ohun pàtó. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Ìṣètò ọ̀rọ̀ nínú gbólóhùn ń ní ipa lórí ìtumọ̀ àti ìbáṣepọ̀ àwọn ọ̀rọ̀."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìṣètò ọ̀rọ̀ nínú gbólóhùn ń ní ipa lórí ìtumọ̀ àti ìbáṣepọ̀ àwọn ọ̀rọ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Àmì ohùn àti àmì abẹ́lẹ̀ ṣe pàtàkì fún kíkọ Yorùbá déédéé."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àmì ohùn àti àmì abẹ́lẹ̀ ṣe pàtàkì fún kíkọ Yorùbá déédéé. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Àmì Ohùn àti Ìró Èdè",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Yorùbá ní àmì ohùn mẹ́ta pàtàkì: òkè, àárín àti ìsàlẹ̀."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: yorùbá ní àmì ohùn mẹ́ta pàtàkì: òkè, àárín àti ìsàlẹ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Àmì ohùn òkè sábà máa ń jẹ́ àmì gíga lórí fáwẹ́lì."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àmì ohùn òkè sábà máa ń jẹ́ àmì gíga lórí fáwẹ́lì. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Àmì ohùn ìsàlẹ̀ sábà máa ń jẹ́ àmì ìsàlẹ̀ lórí fáwẹ́lì."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àmì ohùn ìsàlẹ̀ sábà máa ń jẹ́ àmì ìsàlẹ̀ lórí fáwẹ́lì. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Àmì ohùn àárín sábà máa ń jẹ́ àìsí àmì lórí fáwẹ́lì."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àmì ohùn àárín sábà máa ń jẹ́ àìsí àmì lórí fáwẹ́lì. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Ìyàtọ̀ àmì ohùn lè dá ìtumọ̀ ọ̀rọ̀ méjì tó jọ ara wọn yà."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìyàtọ̀ àmì ohùn lè dá ìtumọ̀ ọ̀rọ̀ méjì tó jọ ara wọn yà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Fáwẹ́lì ẹnu ni a máa ń pè láì jẹ́ kí afẹ́fẹ́ gba imú jáde."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: fáwẹ́lì ẹnu ni a máa ń pè láì jẹ́ kí afẹ́fẹ́ gba imú jáde. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Fáwẹ́lì imú ní ìró tí afẹ́fẹ́ ń gba imú jáde."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: fáwẹ́lì imú ní ìró tí afẹ́fẹ́ ń gba imú jáde. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Ìró kọ́ńsónáǹtì máa ń ní ìdènà tàbí ìdínà apá kan sí ìṣàn afẹ́fẹ́."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìró kọ́ńsónáǹtì máa ń ní ìdènà tàbí ìdínà apá kan sí ìṣàn afẹ́fẹ́. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Ìṣọ̀kan fáwẹ́lì lè ní ipa lórí bí àwọn fáwẹ́lì ṣe bá ara wọn mu nínú ọ̀rọ̀."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìṣọ̀kan fáwẹ́lì lè ní ipa lórí bí àwọn fáwẹ́lì ṣe bá ara wọn mu nínú ọ̀rọ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Ìkọ̀wé àmì ohùn tó péye ń dín àìgbọ́ra-ẹni-yé kù."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìkọ̀wé àmì ohùn tó péye ń dín àìgbọ́ra-ẹni-yé kù. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Ìtàn, Ìpilẹ̀ṣẹ̀ àti Ìtàn Àwọn Yorùbá",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Àwọn ìtàn ìpilẹ̀ṣẹ̀ Yorùbá jẹ́ apá pàtàkì nínú ìrántí àti ìdánimọ̀ àwùjọ."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn ìtàn ìpilẹ̀ṣẹ̀ Yorùbá jẹ́ apá pàtàkì nínú ìrántí àti ìdánimọ̀ àwùjọ. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Ilé-Ifẹ̀ ní ipò pàtàkì nínú ọ̀pọ̀ àṣà ìtàn Yorùbá."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ilé-Ifẹ̀ ní ipò pàtàkì nínú ọ̀pọ̀ àṣà ìtàn Yorùbá. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Ọ̀rúnmìlà ní ìbáṣepọ̀ pẹ̀lú Ifá àti ọgbọ́n ìmọ̀ àtijọ́."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀rúnmìlà ní ìbáṣepọ̀ pẹ̀lú Ifá àti ọgbọ́n ìmọ̀ àtijọ́. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Odùduwà jẹ́ ẹni pàtàkì nínú ọ̀pọ̀ ìtàn ìpilẹ̀ṣẹ̀ àwọn ọba àti ìdílé Yorùbá."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: odùduwà jẹ́ ẹni pàtàkì nínú ọ̀pọ̀ ìtàn ìpilẹ̀ṣẹ̀ àwọn ọba àti ìdílé Yorùbá. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Ọ̀yọ́ jẹ́ ọ̀kan lára àwọn ìjọba alágbára nínú ìtàn Yorùbá."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀yọ́ jẹ́ ọ̀kan lára àwọn ìjọba alágbára nínú ìtàn Yorùbá. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Aláàfin ni oyè ọba tó ga jù lọ ní ìjọba Ọ̀yọ́ àtijọ́."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: aláàfin ni oyè ọba tó ga jù lọ ní ìjọba Ọ̀yọ́ àtijọ́. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Basọ̀run àti àwọn olórí mìíràn ní ipa nínú ètò ìṣèlú Ọ̀yọ́."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: basọ̀run àti àwọn olórí mìíràn ní ipa nínú ètò ìṣèlú Ọ̀yọ́. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Ìṣòwò àti ọ̀nà ìrìnàjò ran ìbáṣepọ̀ láàárín ìlú Yorùbá lọ́wọ́."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìṣòwò àti ọ̀nà ìrìnàjò ran ìbáṣepọ̀ láàárín ìlú Yorùbá lọ́wọ́. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Ìjọba ìbílẹ̀ ní ọ̀nà ìṣàkóso, ìdájọ́ àti ìpín iṣẹ́ tirẹ̀."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìjọba ìbílẹ̀ ní ọ̀nà ìṣàkóso, ìdájọ́ àti ìpín iṣẹ́ tirẹ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Ìtàn ẹnu ń pa ìrántí ìṣẹ̀lẹ̀, ìran àti ìṣe àwùjọ mọ́."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìtàn ẹnu ń pa ìrántí ìṣẹ̀lẹ̀, ìran àti ìṣe àwùjọ mọ́. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Àṣà àti Ìṣe Àwùjọ Yorùbá",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Ẹbí jẹ́ ìpìlẹ̀ pàtàkì fún ìṣètò àwùjọ Yorùbá."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ẹbí jẹ́ ìpìlẹ̀ pàtàkì fún ìṣètò àwùjọ Yorùbá. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Àwọn àgbà ní ọlá nítorí ìrírí àti ipa wọn nínú ìtọ́sọ́nà ìdílé."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn àgbà ní ọlá nítorí ìrírí àti ipa wọn nínú ìtọ́sọ́nà ìdílé. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Ìkíni jẹ́ ọ̀nà pàtàkì láti fi ọ̀wọ̀ àti ìbáṣepọ̀ hàn."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìkíni jẹ́ ọ̀nà pàtàkì láti fi ọ̀wọ̀ àti ìbáṣepọ̀ hàn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Ìgbéyàwó so ìdílé méjì pọ̀, ó sì ní àwọn ìlànà àṣà tó yàtọ̀ sí agbègbè."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìgbéyàwó so ìdílé méjì pọ̀, ó sì ní àwọn ìlànà àṣà tó yàtọ̀ sí agbègbè. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Ìsọmọlórúkọ jẹ́ ayẹyẹ tó fi ọmọ tuntun sínú àwùjọ àti ìdílé."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìsọmọlórúkọ jẹ́ ayẹyẹ tó fi ọmọ tuntun sínú àwùjọ àti ìdílé. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Ìsìnkú lè ní ìṣe tó yàtọ̀ gẹ́gẹ́ bí ọjọ́-orí àti àṣà ìdílé."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìsìnkú lè ní ìṣe tó yàtọ̀ gẹ́gẹ́ bí ọjọ́-orí àti àṣà ìdílé. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Ìjọ́sìn àti ìgbàgbọ́ ti ní onírúurú ọ̀nà nínú ìtàn Yorùbá."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìjọ́sìn àti ìgbàgbọ́ ti ní onírúurú ọ̀nà nínú ìtàn Yorùbá. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Àjọyọ̀ ọdún ń rántí ìṣẹ̀lẹ̀, ìgbà ìkórè tàbí ìbáṣepọ̀ pẹ̀lú òrìṣà."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àjọyọ̀ ọdún ń rántí ìṣẹ̀lẹ̀, ìgbà ìkórè tàbí ìbáṣepọ̀ pẹ̀lú òrìṣà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Ìlànà ìwà rere ń tẹnumọ́ òtítọ́, ìwà pẹ̀lẹ́ àti ìbòwọ̀ fún ẹlòmíràn."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìlànà ìwà rere ń tẹnumọ́ òtítọ́, ìwà pẹ̀lẹ́ àti ìbòwọ̀ fún ẹlòmíràn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Oríkì ń gbé ìtàn ìdílé, ìwúrí àti ìdánimọ̀ ènìyàn ga."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: oríkì ń gbé ìtàn ìdílé, ìwúrí àti ìdánimọ̀ ènìyàn ga. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Òwe, Àlọ́ àti Ọ̀rọ̀ Àṣà",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Òwe jẹ́ ọ̀rọ̀ ọgbọ́n kúkúrú tí ó ń sọ òtítọ́ tàbí ìmọ̀ràn ní ọ̀nà àpẹẹrẹ."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: òwe jẹ́ ọ̀rọ̀ ọgbọ́n kúkúrú tí ó ń sọ òtítọ́ tàbí ìmọ̀ràn ní ọ̀nà àpẹẹrẹ. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Òwe sábà máa ń nílò ìmọ̀ àṣà kí a lè lóye ìtumọ̀ rẹ̀ dáadáa."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: òwe sábà máa ń nílò ìmọ̀ àṣà kí a lè lóye ìtumọ̀ rẹ̀ dáadáa. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Àlọ́ jẹ́ ìtàn àṣà tí a sábà máa ń sọ fún ìdárayá àti ẹ̀kọ́."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àlọ́ jẹ́ ìtàn àṣà tí a sábà máa ń sọ fún ìdárayá àti ẹ̀kọ́. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Àlọ́ lè lo ẹranko tó ń sọ̀rọ̀ láti fi ìwà ènìyàn hàn."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àlọ́ lè lo ẹranko tó ń sọ̀rọ̀ láti fi ìwà ènìyàn hàn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Ìparí àlọ́ sábà máa ń ní ẹ̀kọ́ tàbí ìkìlọ̀ fún olùgbọ́."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìparí àlọ́ sábà máa ń ní ẹ̀kọ́ tàbí ìkìlọ̀ fún olùgbọ́. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Àlọ́ àpagbẹ̀ jẹ́ ọ̀nà ìtàn tí ó ń lo ìbéèrè àti ìdáhùn tàbí eré ọgbọ́n."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àlọ́ àpagbẹ̀ jẹ́ ọ̀nà ìtàn tí ó ń lo ìbéèrè àti ìdáhùn tàbí eré ọgbọ́n. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Àlọ́ àròsọ lè ṣàlàyé ohun àjèjì nípasẹ̀ ìrònú àti àṣà."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àlọ́ àròsọ lè ṣàlàyé ohun àjèjì nípasẹ̀ ìrònú àti àṣà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Àlọ́ ń ran ọmọ lọ́wọ́ láti kọ́ èdè, ìgbọ́ràn àti ìwà."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àlọ́ ń ran ọmọ lọ́wọ́ láti kọ́ èdè, ìgbọ́ràn àti ìwà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Ọ̀rọ̀ àṣà ní ìtumọ̀ tó so mọ́ ìṣe àti ìgbàgbọ́ àwọn ènìyàn."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀rọ̀ àṣà ní ìtumọ̀ tó so mọ́ ìṣe àti ìgbàgbọ́ àwọn ènìyàn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Ìtumọ̀ òwe yẹ kí ó bá ipò tí a lò ó mu, kì í ṣe ìtumọ̀ ọ̀rọ̀ kọ̀ọ̀kan nìkan."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìtumọ̀ òwe yẹ kí ó bá ipò tí a lò ó mu, kì í ṣe ìtumọ̀ ọ̀rọ̀ kọ̀ọ̀kan nìkan. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Lítíréṣọ̀ Ẹnu àti Ewì Yorùbá",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Lítíréṣọ̀ ẹnu ń kọjá láti ìran kan sí òmíràn nípasẹ̀ sísọ àti iṣẹ́ àṣà."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: lítíréṣọ̀ ẹnu ń kọjá láti ìran kan sí òmíràn nípasẹ̀ sísọ àti iṣẹ́ àṣà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Ewì jẹ́ ọ̀nà ìkọ̀wé tàbí ọ̀rọ̀ ẹnu tó ń lo èdè àwòrán àti ìró fún ipa."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ewì jẹ́ ọ̀nà ìkọ̀wé tàbí ọ̀rọ̀ ẹnu tó ń lo èdè àwòrán àti ìró fún ipa. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Oríkì ń ṣàpèjúwe ìran, ìwà, ìṣẹ̀lẹ̀ tàbí àṣeyọrí ẹni."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: oríkì ń ṣàpèjúwe ìran, ìwà, ìṣẹ̀lẹ̀ tàbí àṣeyọrí ẹni. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Ìjálá jẹ́ irú ewì ọdẹ tó ń lo ọ̀rọ̀ àpèjúwe àti ìmọ̀ igbó."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìjálá jẹ́ irú ewì ọdẹ tó ń lo ọ̀rọ̀ àpèjúwe àti ìmọ̀ igbó. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Ìrèmọ̀jẹ́ jẹ́ ọ̀kan lára àwọn ọ̀nà ewì àti orin ìṣe àṣà Yorùbá."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìrèmọ̀jẹ́ jẹ́ ọ̀kan lára àwọn ọ̀nà ewì àti orin ìṣe àṣà Yorùbá. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Ìyárá àti ìlù lè tẹ̀lé ìlùmọ̀ọ́ká àti ìṣètò orin níbi iṣẹ́ àṣà."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìyárá àti ìlù lè tẹ̀lé ìlùmọ̀ọ́ká àti ìṣètò orin níbi iṣẹ́ àṣà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Àtúnwí ọ̀rọ̀ lè fi èrò pàtàkì múlẹ̀ nínú ewì."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àtúnwí ọ̀rọ̀ lè fi èrò pàtàkì múlẹ̀ nínú ewì. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Àfiwé ń fi ohun kan wé òmíràn láti mú àwòrán èrò hàn."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àfiwé ń fi ohun kan wé òmíràn láti mú àwòrán èrò hàn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Àpẹẹrẹ ohùn àti ìró lè dá ìmọ̀lára àti ìṣàn ewì sílẹ̀."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àpẹẹrẹ ohùn àti ìró lè dá ìmọ̀lára àti ìṣàn ewì sílẹ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Ìtúpalẹ̀ ewì yẹ kí ó wo kókó, èdè àwòrán, ìró àti ète akéwì."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìtúpalẹ̀ ewì yẹ kí ó wo kókó, èdè àwòrán, ìró àti ète akéwì. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Ìtàn Àròsọ, Eré Onítàn àti Lítíréṣọ̀ Kíkọ",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Ìtàn àròsọ jẹ́ iṣẹ́ lítíréṣọ̀ tí ó ń ṣètò àwọn ìṣẹ̀lẹ̀ àti àwọn ohun kikọ."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìtàn àròsọ jẹ́ iṣẹ́ lítíréṣọ̀ tí ó ń ṣètò àwọn ìṣẹ̀lẹ̀ àti àwọn ohun kikọ. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Olùkọ̀wé lè lo olùsọ̀tàn ẹni-kìíní tàbí ẹni-kẹta."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: olùkọ̀wé lè lo olùsọ̀tàn ẹni-kìíní tàbí ẹni-kẹta. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Àwọn ohun kikọ ni ènìyàn tàbí ẹ̀dá tí ó ń kópa nínú ìtàn."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn ohun kikọ ni ènìyàn tàbí ẹ̀dá tí ó ń kópa nínú ìtàn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Ìṣètò ìṣẹ̀lẹ̀ ni ọ̀nà tí ìtàn gbà bẹ̀rẹ̀, gòkè dé góńgó, tí ó sì parí."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìṣètò ìṣẹ̀lẹ̀ ni ọ̀nà tí ìtàn gbà bẹ̀rẹ̀, gòkè dé góńgó, tí ó sì parí. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Àyíká ìtàn ń tọ́ka sí àkókò àti ibi tí ìṣẹ̀lẹ̀ ti wáyé."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àyíká ìtàn ń tọ́ka sí àkókò àti ibi tí ìṣẹ̀lẹ̀ ti wáyé. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Eré onítàn ni iṣẹ́ tí a kọ fún ṣíṣe lórí pèpéle tàbí fún ìkàwé."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: eré onítàn ni iṣẹ́ tí a kọ fún ṣíṣe lórí pèpéle tàbí fún ìkàwé. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Ìjíròrò àwọn ohun kikọ ń ṣí ìwà àti ìdí wọn payá."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìjíròrò àwọn ohun kikọ ń ṣí ìwà àti ìdí wọn payá. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Ìṣe lórí pèpéle, ìmọ́lẹ̀ àti aṣọ lè mú eré yé olùwòran."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìṣe lórí pèpéle, ìmọ́lẹ̀ àti aṣọ lè mú eré yé olùwòran. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Àríyànjiyàn tàbí ìjà inú ìtàn ń dá ìṣòro pàtàkì sílẹ̀."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àríyànjiyàn tàbí ìjà inú ìtàn ń dá ìṣòro pàtàkì sílẹ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Àkòrí ni èrò ńlá tí iṣẹ́ lítíréṣọ̀ ń gbé kalẹ̀."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àkòrí ni èrò ńlá tí iṣẹ́ lítíréṣọ̀ ń gbé kalẹ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Ìtumọ̀ Ọ̀rọ̀ àti Ìtúmọ̀ Láàárín Èdè",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Ìtumọ̀ láti èdè kan sí èkejì yẹ kí ó pa ìtumọ̀ mọ́ dípò títẹ̀lé ọ̀rọ̀ kọ̀ọ̀kan ní afọ́jú."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìtumọ̀ láti èdè kan sí èkejì yẹ kí ó pa ìtumọ̀ mọ́ dípò títẹ̀lé ọ̀rọ̀ kọ̀ọ̀kan ní afọ́jú. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Olùtumọ̀ gbọ́dọ̀ lóye àyíká àti ète ọ̀rọ̀ orísun."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: olùtumọ̀ gbọ́dọ̀ lóye àyíká àti ète ọ̀rọ̀ orísun. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Ọ̀rọ̀ kan lè ní ìtumọ̀ púpọ̀ gẹ́gẹ́ bí àyíká tí a lò ó."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ọ̀rọ̀ kan lè ní ìtumọ̀ púpọ̀ gẹ́gẹ́ bí àyíká tí a lò ó. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Àwọn òwe nílò ìtumọ̀ àṣà tó bá èdè tí a ń lọ sí mu."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn òwe nílò ìtumọ̀ àṣà tó bá èdè tí a ń lọ sí mu. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Àwọn orúkọ pàtó sábà máa ń nílò ìṣọ́ra kí ìtumọ̀ má bà a yí ẹni tàbí ibi padà."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn orúkọ pàtó sábà máa ń nílò ìṣọ́ra kí ìtumọ̀ má bà a yí ẹni tàbí ibi padà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Ìtumọ̀ ìwé ìjọba nílò ìpéye àti ọ̀nà ìkọ̀wé tó bójú mu."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìtumọ̀ ìwé ìjọba nílò ìpéye àti ọ̀nà ìkọ̀wé tó bójú mu. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Ìtumọ̀ ìjíròrò lè nílò èdè adayeba tó bá ipo sọ̀rọ̀ mu."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìtumọ̀ ìjíròrò lè nílò èdè adayeba tó bá ipo sọ̀rọ̀ mu. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Àwọn ọ̀rọ̀ ìmọ̀-ẹ̀rọ yẹ kí a túmọ̀ ní ìbámu pẹ̀lú ìlò wọn."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn ọ̀rọ̀ ìmọ̀-ẹ̀rọ yẹ kí a túmọ̀ ní ìbámu pẹ̀lú ìlò wọn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Àtúnyẹ̀wò lè ṣàwárí àṣìṣe ìtumọ̀, àkọtọ̀ àti gírámà."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àtúnyẹ̀wò lè ṣàwárí àṣìṣe ìtumọ̀, àkọtọ̀ àti gírámà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Olùtumọ̀ kò gbọdọ̀ fi èrò tirẹ̀ kún ọ̀rọ̀ orísun láìsí ìdí."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: olùtumọ̀ kò gbọdọ̀ fi èrò tirẹ̀ kún ọ̀rọ̀ orísun láìsí ìdí. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Yoruba",
+    "topic": "Ìwé, Àkọtọ̀ àti Ìlànà Kíkọ Yorùbá",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Àkọtọ̀ déédéé ń mú kí ìwé Yorùbá rọrùn láti kà àti láti lóye."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àkọtọ̀ déédéé ń mú kí ìwé Yorùbá rọrùn láti kà àti láti lóye. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Àwọn àmì ohùn ń tọ́ka sí ìpele ohùn tó yẹ fún fáwẹ́lì."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àwọn àmì ohùn ń tọ́ka sí ìpele ohùn tó yẹ fún fáwẹ́lì. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Àmì abẹ́lẹ̀ ń yí ìró lẹ́tà kan padà, ó sì lè yí ìtumọ̀ ọ̀rọ̀ padà."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àmì abẹ́lẹ̀ ń yí ìró lẹ́tà kan padà, ó sì lè yí ìtumọ̀ ọ̀rọ̀ padà. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Ìpín ọ̀rọ̀ yẹ kí ó tẹ̀lé ìlànà kíkọ èdè Yorùbá."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìpín ọ̀rọ̀ yẹ kí ó tẹ̀lé ìlànà kíkọ èdè Yorùbá. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Àmì ìdákẹ́jẹ̀ bíi àmì òpin àti koma ń ṣètò ìṣàn gbólóhùn."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àmì ìdákẹ́jẹ̀ bíi àmì òpin àti koma ń ṣètò ìṣàn gbólóhùn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Orúkọ ènìyàn àti ibi yẹ kí a kọ ní ọ̀nà tó péye."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: orúkọ ènìyàn àti ibi yẹ kí a kọ ní ọ̀nà tó péye. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Àṣìṣe àmì ohùn lè dá ìtumọ̀ tuntun tí a kò fẹ́ sílẹ̀."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: àṣìṣe àmì ohùn lè dá ìtumọ̀ tuntun tí a kò fẹ́ sílẹ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Ìwé ìtàn àti ìwé ìmọ̀ lè ní ọ̀nà ìkọ̀wé tó yàtọ̀ síra ṣùgbọ́n méjèèjì nílò ìpéye."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìwé ìtàn àti ìwé ìmọ̀ lè ní ọ̀nà ìkọ̀wé tó yàtọ̀ síra ṣùgbọ́n méjèèjì nílò ìpéye. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Ìtúnkọ̀wé jẹ́ kí onkọ̀wé lè ṣàtúnṣe èrò àti èdè rẹ̀."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìtúnkọ̀wé jẹ́ kí onkọ̀wé lè ṣàtúnṣe èrò àti èdè rẹ̀. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Ìlànà akọtọ̀ tó wọ́pọ̀ ń mú kí àwọn olùkà láti agbègbè ọ̀tọ̀ọ̀tọ̀ lóye ara wọn."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ìlànà akọtọ̀ tó wọ́pọ̀ ń mú kí àwọn olùkà láti agbègbè ọ̀tọ̀ọ̀tọ̀ lóye ara wọn. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  }
+]
