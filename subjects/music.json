@@ -1,0 +1,1120 @@
+[
+  {
+    "subject": "Music",
+    "topic": "Elements of music",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Music is organised sound expressed through elements such as rhythm, melody, harmony and tone colour."
+      },
+      {
+        "card": 2,
+        "note": "Pitch describes how high or low a sound is."
+      },
+      {
+        "card": 3,
+        "note": "Duration is the length of time a sound or silence lasts."
+      },
+      {
+        "card": 4,
+        "note": "Intensity refers to the loudness or softness of a sound."
+      },
+      {
+        "card": 5,
+        "note": "Tone colour or timbre distinguishes one sound source from another."
+      },
+      {
+        "card": 6,
+        "note": "Texture describes how musical parts are combined."
+      },
+      {
+        "card": 7,
+        "note": "Monophonic texture has a single melodic line without independent accompaniment."
+      },
+      {
+        "card": 8,
+        "note": "Homophonic texture has a main melody supported by chords or accompaniment."
+      },
+      {
+        "card": 9,
+        "note": "Polyphonic texture combines two or more independent melodic lines."
+      },
+      {
+        "card": 10,
+        "note": "Melody is an organised sequence of pitches perceived as a musical line."
+      },
+      {
+        "card": 11,
+        "note": "Harmony concerns the combination of different pitches sounding together."
+      },
+      {
+        "card": 12,
+        "note": "Rhythm organises sounds and silences in time."
+      },
+      {
+        "card": 13,
+        "note": "Tempo is the speed of the musical pulse."
+      },
+      {
+        "card": 14,
+        "note": "Dynamics describe changes in loudness."
+      },
+      {
+        "card": 15,
+        "note": "Articulation describes how notes are performed, such as smoothly or detached."
+      },
+      {
+        "card": 16,
+        "note": "Form is the overall organisation of sections in a musical composition."
+      },
+      {
+        "card": 17,
+        "note": "Expression marks guide interpretation and performance."
+      },
+      {
+        "card": 18,
+        "note": "Musical elements interact to create mood, style and structure."
+      },
+      {
+        "card": 19,
+        "note": "Listening carefully helps identify changes in musical elements."
+      },
+      {
+        "card": 20,
+        "note": "Analysis should describe both the musical feature and its effect."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Staff notation and clefs",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The musical staff consists of five horizontal lines and four spaces."
+      },
+      {
+        "card": 2,
+        "note": "Notes are placed on lines or spaces to indicate pitch."
+      },
+      {
+        "card": 3,
+        "note": "The treble clef is commonly used for higher-pitched instruments and voices."
+      },
+      {
+        "card": 4,
+        "note": "The bass clef is commonly used for lower-pitched instruments and voices."
+      },
+      {
+        "card": 5,
+        "note": "The alto clef is used by some instruments, including viola."
+      },
+      {
+        "card": 6,
+        "note": "The tenor clef is used in certain ranges for instruments such as cello and bassoon."
+      },
+      {
+        "card": 7,
+        "note": "A clef establishes the pitch names assigned to staff lines and spaces."
+      },
+      {
+        "card": 8,
+        "note": "Ledger lines extend the staff for notes above or below its normal range."
+      },
+      {
+        "card": 9,
+        "note": "The treble-clef lines from bottom to top are E, G, B, D and F."
+      },
+      {
+        "card": 10,
+        "note": "The treble-clef spaces from bottom to top are F, A, C and E."
+      },
+      {
+        "card": 11,
+        "note": "The bass-clef lines from bottom to top are G, B, D, F and A."
+      },
+      {
+        "card": 12,
+        "note": "The bass-clef spaces from bottom to top are A, C, E and G."
+      },
+      {
+        "card": 13,
+        "note": "A notehead's vertical position determines its staff pitch."
+      },
+      {
+        "card": 14,
+        "note": "Accidentals alter the pitch of a note from its natural form."
+      },
+      {
+        "card": 15,
+        "note": "A sharp raises a note by a semitone in standard equal temperament."
+      },
+      {
+        "card": 16,
+        "note": "A flat lowers a note by a semitone."
+      },
+      {
+        "card": 17,
+        "note": "A natural sign cancels a previous sharp or flat under the applicable notation rules."
+      },
+      {
+        "card": 18,
+        "note": "Key signatures place sharps or flats at the beginning of a staff."
+      },
+      {
+        "card": 19,
+        "note": "Notes are read from left to right in standard Western notation."
+      },
+      {
+        "card": 20,
+        "note": "Accurate note reading requires identifying the clef before naming staff positions."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Note values, rests and time signatures",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A semibreve is a whole-note value in common notation."
+      },
+      {
+        "card": 2,
+        "note": "A minim is half the duration of a semibreve."
+      },
+      {
+        "card": 3,
+        "note": "A crotchet is half the duration of a minim."
+      },
+      {
+        "card": 4,
+        "note": "A quaver is half the duration of a crotchet."
+      },
+      {
+        "card": 5,
+        "note": "A semiquaver is half the duration of a quaver."
+      },
+      {
+        "card": 6,
+        "note": "Rests indicate periods of silence with corresponding note values."
+      },
+      {
+        "card": 7,
+        "note": "A dot after a note increases its duration by half of its original value."
+      },
+      {
+        "card": 8,
+        "note": "A tie joins two notes of the same pitch to form one sustained duration."
+      },
+      {
+        "card": 9,
+        "note": "A time signature appears at the beginning of a piece after the clef and key signature."
+      },
+      {
+        "card": 10,
+        "note": "The upper number of a time signature indicates how many beats or counting units are in a bar."
+      },
+      {
+        "card": 11,
+        "note": "The lower number indicates the note value used as the unit in the time signature."
+      },
+      {
+        "card": 12,
+        "note": "Simple time divides each beat into two equal parts."
+      },
+      {
+        "card": 13,
+        "note": "Compound time commonly groups beats into threes."
+      },
+      {
+        "card": 14,
+        "note": "Two-four time commonly has two crotchet beats in a bar."
+      },
+      {
+        "card": 15,
+        "note": "Three-four time commonly has three crotchet beats in a bar."
+      },
+      {
+        "card": 16,
+        "note": "Four-four time commonly has four crotchet beats in a bar."
+      },
+      {
+        "card": 17,
+        "note": "Bar lines divide music into measures or bars."
+      },
+      {
+        "card": 18,
+        "note": "An upbeat is a note or group of notes occurring before the first strong beat of a phrase."
+      },
+      {
+        "card": 19,
+        "note": "Syncopation places emphasis on normally weak beats or parts of beats."
+      },
+      {
+        "card": 20,
+        "note": "Correct counting links note values, rests, ties and the time signature."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Scales, keys and key signatures",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A scale is an ordered series of notes arranged by pitch."
+      },
+      {
+        "card": 2,
+        "note": "A major scale follows a pattern of tones and semitones."
+      },
+      {
+        "card": 3,
+        "note": "A natural minor scale follows a different pattern of tones and semitones from a major scale."
+      },
+      {
+        "card": 4,
+        "note": "The tonic is the first and central note of a scale or key."
+      },
+      {
+        "card": 5,
+        "note": "The dominant is the fifth degree of a diatonic scale."
+      },
+      {
+        "card": 6,
+        "note": "The subdominant is the fourth degree of a diatonic scale."
+      },
+      {
+        "card": 7,
+        "note": "The leading note lies a semitone below the tonic in a major key."
+      },
+      {
+        "card": 8,
+        "note": "A key signature indicates the sharps or flats that apply throughout a piece unless altered."
+      },
+      {
+        "card": 9,
+        "note": "The circle of fifths organises major and minor keys by relationships of perfect fifths."
+      },
+      {
+        "card": 10,
+        "note": "Relative major and minor keys share the same key signature."
+      },
+      {
+        "card": 11,
+        "note": "Parallel major and minor keys have the same tonic but different key signatures."
+      },
+      {
+        "card": 12,
+        "note": "A chromatic scale uses successive semitone steps."
+      },
+      {
+        "card": 13,
+        "note": "A pentatonic scale contains five different notes within an octave."
+      },
+      {
+        "card": 14,
+        "note": "A diatonic scale has seven note names before the octave repeats."
+      },
+      {
+        "card": 15,
+        "note": "An octave spans eight letter-name positions and doubles or halves frequency."
+      },
+      {
+        "card": 16,
+        "note": "Accidentals may temporarily alter notes beyond the key signature."
+      },
+      {
+        "card": 17,
+        "note": "Scale degrees are numbered from the tonic."
+      },
+      {
+        "card": 18,
+        "note": "Key relationships help explain modulation and harmonic movement."
+      },
+      {
+        "card": 19,
+        "note": "Scales provide material for melodies and harmonies."
+      },
+      {
+        "card": 20,
+        "note": "Practice in different keys improves fluency in reading and performance."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Intervals and chords",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An interval is the distance in pitch between two notes."
+      },
+      {
+        "card": 2,
+        "note": "Intervals may be melodic when notes sound successively or harmonic when they sound together."
+      },
+      {
+        "card": 3,
+        "note": "An interval number is counted using letter names including the first and last notes."
+      },
+      {
+        "card": 4,
+        "note": "A unison is an interval between notes of the same letter name and pitch level."
+      },
+      {
+        "card": 5,
+        "note": "An octave spans eight diatonic note positions."
+      },
+      {
+        "card": 6,
+        "note": "Perfect intervals include unison, fourth, fifth and octave in their basic forms."
+      },
+      {
+        "card": 7,
+        "note": "Major and minor intervals differ by a semitone in their standard forms."
+      },
+      {
+        "card": 8,
+        "note": "An augmented interval is one semitone larger than the corresponding perfect or major interval."
+      },
+      {
+        "card": 9,
+        "note": "A diminished interval is one semitone smaller than the corresponding perfect or minor interval."
+      },
+      {
+        "card": 10,
+        "note": "A triad is a chord built from three notes commonly arranged in thirds."
+      },
+      {
+        "card": 11,
+        "note": "A major triad contains a major third and a perfect fifth above its root."
+      },
+      {
+        "card": 12,
+        "note": "A minor triad contains a minor third and a perfect fifth above its root."
+      },
+      {
+        "card": 13,
+        "note": "A diminished triad contains a minor third and a diminished fifth."
+      },
+      {
+        "card": 14,
+        "note": "An augmented triad contains a major third and an augmented fifth."
+      },
+      {
+        "card": 15,
+        "note": "A chord inversion changes which chord tone is in the bass."
+      },
+      {
+        "card": 16,
+        "note": "A seventh chord adds a seventh above the root to a triadic structure."
+      },
+      {
+        "card": 17,
+        "note": "Root position places the root of a chord in the bass."
+      },
+      {
+        "card": 18,
+        "note": "Chord progressions organise harmonic movement within a piece."
+      },
+      {
+        "card": 19,
+        "note": "Consonance is generally perceived as stable, while dissonance creates tension requiring context."
+      },
+      {
+        "card": 20,
+        "note": "Intervals and chords are identified by counting letter names and assessing semitone quality."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Melody, rhythm and harmony",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A melody is a succession of pitches forming a recognisable musical idea."
+      },
+      {
+        "card": 2,
+        "note": "A melodic phrase is a musical unit comparable to a phrase in speech."
+      },
+      {
+        "card": 3,
+        "note": "A motif is a short musical idea that can be developed or repeated."
+      },
+      {
+        "card": 4,
+        "note": "Sequence repeats a melodic pattern at a different pitch level."
+      },
+      {
+        "card": 5,
+        "note": "Conjunct motion moves mainly by steps between neighbouring notes."
+      },
+      {
+        "card": 6,
+        "note": "Disjunct motion includes larger leaps between notes."
+      },
+      {
+        "card": 7,
+        "note": "Cadence is a harmonic or melodic ending that creates a sense of pause or completion."
+      },
+      {
+        "card": 8,
+        "note": "A perfect authentic cadence commonly moves from dominant harmony to tonic harmony."
+      },
+      {
+        "card": 9,
+        "note": "An imperfect cadence commonly ends on the dominant harmony."
+      },
+      {
+        "card": 10,
+        "note": "A plagal cadence commonly moves from subdominant to tonic."
+      },
+      {
+        "card": 11,
+        "note": "A deceptive cadence avoids the expected tonic resolution after dominant harmony."
+      },
+      {
+        "card": 12,
+        "note": "Rhythmic pattern is a recurring arrangement of note durations and accents."
+      },
+      {
+        "card": 13,
+        "note": "Pulse is the regular underlying beat of music."
+      },
+      {
+        "card": 14,
+        "note": "Metre organises beats into recurring groups."
+      },
+      {
+        "card": 15,
+        "note": "Syncopation shifts emphasis away from expected strong beats."
+      },
+      {
+        "card": 16,
+        "note": "Harmony supports or interacts with the melody through simultaneous pitches."
+      },
+      {
+        "card": 17,
+        "note": "Countermelody is a secondary melody heard alongside the main melody."
+      },
+      {
+        "card": 18,
+        "note": "Drone is a sustained or repeated pitch supporting a melody."
+      },
+      {
+        "card": 19,
+        "note": "Imitation occurs when one musical part repeats an idea introduced by another."
+      },
+      {
+        "card": 20,
+        "note": "Melodic, rhythmic and harmonic features work together to shape musical identity."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Musical forms and structures",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Binary form has two main sections, commonly labelled A and B."
+      },
+      {
+        "card": 2,
+        "note": "Ternary form has three main sections, often arranged A-B-A."
+      },
+      {
+        "card": 3,
+        "note": "Rondo form returns repeatedly to a principal theme separated by contrasting episodes."
+      },
+      {
+        "card": 4,
+        "note": "Theme and variations presents a theme followed by altered versions."
+      },
+      {
+        "card": 5,
+        "note": "Strophic form repeats the same music for successive verses of text."
+      },
+      {
+        "card": 6,
+        "note": "Through-composed form uses new music for successive sections rather than repeating a fixed stanza pattern."
+      },
+      {
+        "card": 7,
+        "note": "Sonata form commonly includes exposition, development and recapitulation."
+      },
+      {
+        "card": 8,
+        "note": "An introduction prepares the listener for the main musical material."
+      },
+      {
+        "card": 9,
+        "note": "A coda provides a concluding section after the main structure."
+      },
+      {
+        "card": 10,
+        "note": "An interlude is a passage between larger sections."
+      },
+      {
+        "card": 11,
+        "note": "Repetition reinforces musical material and helps establish familiarity."
+      },
+      {
+        "card": 12,
+        "note": "Contrast introduces different musical material or character."
+      },
+      {
+        "card": 13,
+        "note": "Development transforms a theme through changes in rhythm, pitch or harmony."
+      },
+      {
+        "card": 14,
+        "note": "Call and response alternates between a leader and a responding group."
+      },
+      {
+        "card": 15,
+        "note": "Verse and chorus structures are common in popular song."
+      },
+      {
+        "card": 16,
+        "note": "A bridge provides contrasting material connecting recurring sections."
+      },
+      {
+        "card": 17,
+        "note": "Form can be identified by listening for repetition, contrast and return."
+      },
+      {
+        "card": 18,
+        "note": "Musical sections may be labelled with letters to show their relationship."
+      },
+      {
+        "card": 19,
+        "note": "Structure influences expectation and the listener's sense of musical direction."
+      },
+      {
+        "card": 20,
+        "note": "Formal analysis should identify sections and explain how they relate."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Musical instruments and families",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Musical instruments produce sound through vibration."
+      },
+      {
+        "card": 2,
+        "note": "String instruments produce sound through vibrating strings."
+      },
+      {
+        "card": 3,
+        "note": "Plucked strings include instruments such as guitar and harp."
+      },
+      {
+        "card": 4,
+        "note": "Bowed strings include violin, viola, cello and double bass."
+      },
+      {
+        "card": 5,
+        "note": "Woodwind instruments produce sound through an air column, often using a reed or edge tone."
+      },
+      {
+        "card": 6,
+        "note": "Brass instruments commonly produce sound through lip vibration in a mouthpiece."
+      },
+      {
+        "card": 7,
+        "note": "Percussion instruments produce sound when struck, shaken or scraped."
+      },
+      {
+        "card": 8,
+        "note": "Keyboard instruments use keys to control sound production."
+      },
+      {
+        "card": 9,
+        "note": "Idiophones produce sound through vibration of the instrument body itself."
+      },
+      {
+        "card": 10,
+        "note": "Membranophones produce sound through a stretched vibrating membrane."
+      },
+      {
+        "card": 11,
+        "note": "Chordophones produce sound through vibrating strings."
+      },
+      {
+        "card": 12,
+        "note": "Aerophones produce sound through vibrating air."
+      },
+      {
+        "card": 13,
+        "note": "Electronic instruments generate or process sound electronically."
+      },
+      {
+        "card": 14,
+        "note": "Instrument range refers to the pitches an instrument can produce."
+      },
+      {
+        "card": 15,
+        "note": "Instrument timbre helps listeners distinguish instruments playing the same pitch."
+      },
+      {
+        "card": 16,
+        "note": "Transposing instruments sound at a different pitch from the written note."
+      },
+      {
+        "card": 17,
+        "note": "An orchestra combines string, woodwind, brass and percussion sections."
+      },
+      {
+        "card": 18,
+        "note": "Ensemble balance requires parts to be heard clearly without one section overwhelming others."
+      },
+      {
+        "card": 19,
+        "note": "Instrument choice depends on musical style, range, timbre and performance setting."
+      },
+      {
+        "card": 20,
+        "note": "Knowing instrument families helps identify sounds in listening examinations."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "African music and Nigerian traditional music",
+    "cards": [
+      {
+        "card": 1,
+        "note": "African musical traditions are diverse and vary among communities and regions."
+      },
+      {
+        "card": 2,
+        "note": "Music in many African communities is closely connected with social and ceremonial life."
+      },
+      {
+        "card": 3,
+        "note": "Call and response is a common organisational feature in several African musical traditions."
+      },
+      {
+        "card": 4,
+        "note": "Drumming can communicate rhythm, social messages and ceremonial patterns."
+      },
+      {
+        "card": 5,
+        "note": "Talking drums can imitate aspects of speech through changes in pitch and tension."
+      },
+      {
+        "card": 6,
+        "note": "Many traditional ensembles combine percussion, voice and melodic instruments."
+      },
+      {
+        "card": 7,
+        "note": "Music may accompany festivals, work, rites of passage and community gatherings."
+      },
+      {
+        "card": 8,
+        "note": "Traditional music is often transmitted through participation and oral learning."
+      },
+      {
+        "card": 9,
+        "note": "Yoruba musical traditions include talking drums and ensembles associated with ceremonies."
+      },
+      {
+        "card": 10,
+        "note": "Igbo musical traditions include instruments such as udu and various drums."
+      },
+      {
+        "card": 11,
+        "note": "Hausa musical practices include praise singing and instruments such as the kakaki in ceremonial contexts."
+      },
+      {
+        "card": 12,
+        "note": "The shekere is a percussion instrument made from a gourd with a net of beads or shells."
+      },
+      {
+        "card": 13,
+        "note": "The udu is a vessel-shaped percussion instrument associated with Igbo communities."
+      },
+      {
+        "card": 14,
+        "note": "The dùndún family includes Yoruba pressure drums capable of pitch variation."
+      },
+      {
+        "card": 15,
+        "note": "Traditional music may combine singing, dancing, instrumental performance and audience participation."
+      },
+      {
+        "card": 16,
+        "note": "Songs can preserve history, praise leaders or communicate community values."
+      },
+      {
+        "card": 17,
+        "note": "Musical roles may be divided among lead singers, chorus and instrumentalists."
+      },
+      {
+        "card": 18,
+        "note": "Modern Nigerian music often combines local musical resources with global styles."
+      },
+      {
+        "card": 19,
+        "note": "Respectful study recognises differences among ethnic groups rather than treating African music as uniform."
+      },
+      {
+        "card": 20,
+        "note": "Context is important when identifying the function and meaning of traditional music."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Western music history and periods",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Medieval Western music includes chant and the development of early polyphonic practices."
+      },
+      {
+        "card": 2,
+        "note": "Gregorian chant is associated with the liturgical music of the medieval Western Church."
+      },
+      {
+        "card": 3,
+        "note": "Renaissance music is noted for vocal polyphony and balanced imitation."
+      },
+      {
+        "card": 4,
+        "note": "Baroque music commonly features basso continuo, ornamentation and strong tonal organisation."
+      },
+      {
+        "card": 5,
+        "note": "Composers associated with the Baroque period include Johann Sebastian Bach and George Frideric Handel."
+      },
+      {
+        "card": 6,
+        "note": "Classical-period music often emphasises balance, clarity and formal structure."
+      },
+      {
+        "card": 7,
+        "note": "Joseph Haydn and Wolfgang Amadeus Mozart are major Classical-period composers."
+      },
+      {
+        "card": 8,
+        "note": "Beethoven is associated with the transition from Classical to Romantic musical styles."
+      },
+      {
+        "card": 9,
+        "note": "Romantic music often explores expressive intensity, expanded orchestration and individual imagination."
+      },
+      {
+        "card": 10,
+        "note": "Composers associated with Romantic music include Chopin, Schumann and Tchaikovsky."
+      },
+      {
+        "card": 11,
+        "note": "Impressionist music is associated with colouristic harmony and atmosphere."
+      },
+      {
+        "card": 12,
+        "note": "Claude Debussy is commonly linked with musical Impressionism."
+      },
+      {
+        "card": 13,
+        "note": "Twentieth-century music includes a wide range of styles and experimental approaches."
+      },
+      {
+        "card": 14,
+        "note": "Serialism organises musical elements through ordered series, especially pitch classes."
+      },
+      {
+        "card": 15,
+        "note": "Jazz developed through African American musical traditions and has influenced music worldwide."
+      },
+      {
+        "card": 16,
+        "note": "Blues commonly uses expressive vocal style and characteristic harmonic patterns."
+      },
+      {
+        "card": 17,
+        "note": "Opera combines singing, drama, staging and instrumental accompaniment."
+      },
+      {
+        "card": 18,
+        "note": "Oratorio is a large musical work for voices and orchestra, usually performed without staged action."
+      },
+      {
+        "card": 19,
+        "note": "Historical periods are broad categories and composers may cross stylistic boundaries."
+      },
+      {
+        "card": 20,
+        "note": "Listening to representative works helps connect musical features with historical periods."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Music performance and ensemble practice",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Performance is the presentation of music through voice or instruments."
+      },
+      {
+        "card": 2,
+        "note": "Rehearsal develops accuracy, coordination, confidence and interpretation."
+      },
+      {
+        "card": 3,
+        "note": "Ensemble playing requires listening carefully to other performers."
+      },
+      {
+        "card": 4,
+        "note": "A conductor coordinates tempo, entries, dynamics and interpretation in many ensembles."
+      },
+      {
+        "card": 5,
+        "note": "Breathing technique supports controlled singing and wind-instrument performance."
+      },
+      {
+        "card": 6,
+        "note": "Posture affects comfort, technique and sound production."
+      },
+      {
+        "card": 7,
+        "note": "Warm-up activities prepare the voice or instrument for performance."
+      },
+      {
+        "card": 8,
+        "note": "Intonation is the accuracy of pitch in relation to the musical context."
+      },
+      {
+        "card": 9,
+        "note": "Tempo consistency helps performers maintain a shared pulse."
+      },
+      {
+        "card": 10,
+        "note": "Dynamic control contributes to expressive performance."
+      },
+      {
+        "card": 11,
+        "note": "Articulation should match the style and written performance indications."
+      },
+      {
+        "card": 12,
+        "note": "Balance ensures that melodic and accompanying parts remain appropriately audible."
+      },
+      {
+        "card": 13,
+        "note": "Stage presence includes communication, preparation and awareness of the audience."
+      },
+      {
+        "card": 14,
+        "note": "Score study helps performers understand structure, key, rhythm and expressive markings."
+      },
+      {
+        "card": 15,
+        "note": "Memory performance requires secure knowledge of musical structure and cues."
+      },
+      {
+        "card": 16,
+        "note": "Practice should isolate difficult passages before reintegrating them into the whole work."
+      },
+      {
+        "card": 17,
+        "note": "Performance anxiety can be managed through preparation and suitable relaxation strategies."
+      },
+      {
+        "card": 18,
+        "note": "Audience etiquette includes attentive listening and respectful response."
+      },
+      {
+        "card": 19,
+        "note": "Ensemble discipline includes punctuality, preparation and following direction."
+      },
+      {
+        "card": 20,
+        "note": "Evaluation after performance helps identify strengths and areas for improvement."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Music technology, recording and production",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Music technology includes tools used to create, record, edit and distribute sound."
+      },
+      {
+        "card": 2,
+        "note": "A microphone converts sound waves into an electrical signal."
+      },
+      {
+        "card": 3,
+        "note": "A loudspeaker converts an electrical signal into sound waves."
+      },
+      {
+        "card": 4,
+        "note": "An audio interface connects microphones or instruments to a computer or recording system."
+      },
+      {
+        "card": 5,
+        "note": "A mixer combines and balances multiple audio signals."
+      },
+      {
+        "card": 6,
+        "note": "Equalisation adjusts the level of selected frequency ranges."
+      },
+      {
+        "card": 7,
+        "note": "Reverberation creates or simulates the reflections of sound in an acoustic space."
+      },
+      {
+        "card": 8,
+        "note": "Delay repeats a sound after a set time."
+      },
+      {
+        "card": 9,
+        "note": "Compression controls the dynamic range of an audio signal."
+      },
+      {
+        "card": 10,
+        "note": "Digital audio represents sound as sampled numerical information."
+      },
+      {
+        "card": 11,
+        "note": "Sample rate indicates how many audio samples are taken per second."
+      },
+      {
+        "card": 12,
+        "note": "Bit depth affects the resolution of each digital audio sample."
+      },
+      {
+        "card": 13,
+        "note": "MIDI communicates musical performance data rather than recording ordinary audio waveforms."
+      },
+      {
+        "card": 14,
+        "note": "A sequencer arranges musical events over time."
+      },
+      {
+        "card": 15,
+        "note": "Digital audio workstations support recording, editing and mixing."
+      },
+      {
+        "card": 16,
+        "note": "Multitrack recording stores different sound sources on separate tracks."
+      },
+      {
+        "card": 17,
+        "note": "Microphone placement affects tone, clarity and room sound."
+      },
+      {
+        "card": 18,
+        "note": "Clipping occurs when a signal exceeds the system's available level and becomes distorted."
+      },
+      {
+        "card": 19,
+        "note": "Copyright and permission should be considered when using recorded music."
+      },
+      {
+        "card": 20,
+        "note": "Good production balances clarity, musical intention and appropriate technical quality."
+      }
+    ]
+  },
+  {
+    "subject": "Music",
+    "topic": "Music education, notation and aural skills",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Aural skills involve listening to and identifying musical features."
+      },
+      {
+        "card": 2,
+        "note": "Pitch recognition helps distinguish high and low notes and identify melodic movement."
+      },
+      {
+        "card": 3,
+        "note": "Rhythmic dictation involves writing down heard patterns of note durations."
+      },
+      {
+        "card": 4,
+        "note": "Melodic dictation involves notating a heard sequence of pitches."
+      },
+      {
+        "card": 5,
+        "note": "Intervals can be identified by comparing the distance between two notes."
+      },
+      {
+        "card": 6,
+        "note": "Chord recognition involves identifying the quality or structure of simultaneous notes."
+      },
+      {
+        "card": 7,
+        "note": "Sight-reading is performing unfamiliar notation with limited preparation."
+      },
+      {
+        "card": 8,
+        "note": "Solfege syllables can support the learning of scale degrees and pitch relationships."
+      },
+      {
+        "card": 9,
+        "note": "Conducting patterns communicate the beat structure of music."
+      },
+      {
+        "card": 10,
+        "note": "Listening exercises may ask candidates to identify instruments, texture, form or dynamics."
+      },
+      {
+        "card": 11,
+        "note": "Notation provides a shared system for communicating musical ideas."
+      },
+      {
+        "card": 12,
+        "note": "Music literacy includes reading, writing, listening and interpreting musical symbols."
+      },
+      {
+        "card": 13,
+        "note": "Regular practice improves recognition of patterns and musical structures."
+      },
+      {
+        "card": 14,
+        "note": "An effective answer uses correct musical vocabulary."
+      },
+      {
+        "card": 15,
+        "note": "Listening evidence should support claims about a piece's style or structure."
+      },
+      {
+        "card": 16,
+        "note": "Music education develops creativity, discipline and collaborative skills."
+      },
+      {
+        "card": 17,
+        "note": "Music can preserve cultural identity and communicate shared experience."
+      },
+      {
+        "card": 18,
+        "note": "Musical participation can include singing, instrumental performance, composition and listening."
+      },
+      {
+        "card": 19,
+        "note": "Assessment may test both theoretical knowledge and practical listening."
+      },
+      {
+        "card": 20,
+        "note": "Connecting notation with actual sound strengthens musical understanding."
+      }
+    ]
+  }
+]
