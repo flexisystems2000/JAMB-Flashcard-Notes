@@ -88,19 +88,23 @@
     },
     {
       "name": "Islamic Religious Studies",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/islamic-religious-studies.json"
     },
     {
       "name": "Literature in English",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/literature-in-english.json"
     },
     {
       "name": "Mathematics",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/mathematics.json"
     },
     {
       "name": "Music",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/music.json"
     },
     {
       "name": "Physical and Health Education",
@@ -137,7 +141,11 @@
     "French",
     "Hausa",
     "Igbo",
-    "Home Economics"
+    "Home Economics",
+    "Islamic Religious Studies",
+    "Literature in English",
+    "Mathematics",
+    "Music"
   ],
-  "notes": "French, Hausa, Igbo and Home Economics added in the second batch. Each uploaded file has 20 sequential notes per listed topic."
+  "notes": "Third batch uploaded: Islamic Religious Studies, Literature in English, Mathematics and Music. Each topic contains 20 sequential revision notes."
 }
