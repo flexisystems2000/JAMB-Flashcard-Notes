@@ -1,0 +1,1980 @@
+[
+  {
+    "subject": "Economics",
+    "topic": "Economics as a Science",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Economics studies how individuals and societies allocate scarce resources among competing wants. It examines production, distribution, exchange and consumption."
+      },
+      {
+        "card": 2,
+        "note": "Human wants are numerous and recurring, while resources available to satisfy them are limited. This imbalance is the basic reason economic choices are necessary."
+      },
+      {
+        "card": 3,
+        "note": "Scarcity is relative to wants, not necessarily absolute absence. Even a wealthy household must choose how to allocate its limited time, income and resources."
+      },
+      {
+        "card": 4,
+        "note": "Choice means selecting one option from available alternatives. Every choice involves giving up at least one alternative when resources are scarce."
+      },
+      {
+        "card": 5,
+        "note": "A scale of preference is a ranking of wants from the most urgent to the least urgent. It helps a decision-maker allocate limited resources rationally."
+      },
+      {
+        "card": 6,
+        "note": "Opportunity cost is the value of the next best alternative forgone when a choice is made. It is not the sum of every rejected alternative."
+      },
+      {
+        "card": 7,
+        "note": "Rational economic behaviour involves choosing the option expected to provide the greatest benefit relative to its cost, given available information and constraints."
+      },
+      {
+        "card": 8,
+        "note": "Production is the creation or addition of utility to goods and services. Distribution concerns how output or income is shared, while consumption is the use of goods and services to satisfy wants."
+      },
+      {
+        "card": 9,
+        "note": "The basic economic questions are what to produce, how to produce and for whom to produce. Every society must make decisions about these questions."
+      },
+      {
+        "card": 10,
+        "note": "What to produce concerns the types and quantities of goods and services. A society may choose between consumer goods, capital goods and public services."
+      },
+      {
+        "card": 11,
+        "note": "How to produce concerns the techniques and combinations of resources used. Labour-intensive methods use relatively more labour, while capital-intensive methods use relatively more machinery."
+      },
+      {
+        "card": 12,
+        "note": "For whom to produce concerns how output is allocated among people. Allocation may depend on income, market prices, public provision or administrative decisions."
+      },
+      {
+        "card": 13,
+        "note": "Productive efficiency occurs when resources are used without avoidable waste. Allocative efficiency occurs when the mix of output best reflects society's preferences and costs."
+      },
+      {
+        "card": 14,
+        "note": "The production possibility frontier (PPF) shows the maximum combinations of two goods an economy can produce with given resources and technology when resources are fully and efficiently used."
+      },
+      {
+        "card": 15,
+        "note": "A point on the PPF represents productive efficiency; a point inside it indicates underused or inefficient resources; a point outside it is currently unattainable with existing resources and technology."
+      },
+      {
+        "card": 16,
+        "note": "Moving along a PPF illustrates opportunity cost: producing more of one good requires sacrificing some of the other when resources are fully employed."
+      },
+      {
+        "card": 17,
+        "note": "A bowed-out PPF reflects increasing opportunity cost because resources are not equally suited to producing all goods. A straight-line PPF represents constant opportunity cost."
+      },
+      {
+        "card": 18,
+        "note": "An outward shift of the PPF can result from improved technology, investment in capital, better education, discovery of resources or growth in the labour force."
+      },
+      {
+        "card": 19,
+        "note": "An inward shift of the PPF may result from war, natural disasters, destruction of capital, loss of resources or a sustained decline in productive capacity."
+      },
+      {
+        "card": 20,
+        "note": "Microeconomics studies individual consumers, firms and particular markets; macroeconomics studies aggregate variables such as national income, inflation, unemployment and economic growth."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Economic Systems",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An economic system is the set of institutions and arrangements through which a society organizes production, distribution and consumption."
+      },
+      {
+        "card": 2,
+        "note": "A free-enterprise or market economy relies mainly on private ownership and market prices to guide resource allocation. Consumers and producers make many economic decisions."
+      },
+      {
+        "card": 3,
+        "note": "Consumer sovereignty means that consumer spending patterns influence what firms produce in a market economy. Its influence is limited by income distribution and market power."
+      },
+      {
+        "card": 4,
+        "note": "Competition in a market economy can encourage lower costs, innovation and improved quality. It may be weakened by monopoly, collusion or barriers to entry."
+      },
+      {
+        "card": 5,
+        "note": "A centrally planned economy relies substantially on government ownership or direction of resources and production. A central authority sets priorities and production targets."
+      },
+      {
+        "card": 6,
+        "note": "Central planning can direct resources toward national priorities and provide essential goods, but inaccurate information and weak incentives may cause shortages or waste."
+      },
+      {
+        "card": 7,
+        "note": "A mixed economy combines private enterprise with government participation and regulation. Most modern economies use a mixture of market decisions and public intervention."
+      },
+      {
+        "card": 8,
+        "note": "Government intervention may address market failure, provide public goods, protect consumers, redistribute income and stabilize the economy."
+      },
+      {
+        "card": 9,
+        "note": "Private ownership gives individuals or firms control over productive assets, subject to law. Public ownership places specified assets or enterprises under government control."
+      },
+      {
+        "card": 10,
+        "note": "Price signals communicate scarcity and demand. Rising prices may encourage producers to increase supply and consumers to economize, while falling prices can have the opposite effect."
+      },
+      {
+        "card": 11,
+        "note": "Resource allocation under a market system is guided largely by demand, supply and prices; under central planning it is guided more directly by public plans and administrative decisions."
+      },
+      {
+        "card": 12,
+        "note": "Income distribution in a market system depends partly on ownership of resources and market earnings. Governments may alter distribution through taxes, transfers and public services."
+      },
+      {
+        "card": 13,
+        "note": "One advantage of a market system is flexibility: prices and production can respond to changing preferences. A disadvantage is that essential services may be underprovided to people unable to pay."
+      },
+      {
+        "card": 14,
+        "note": "One advantage of central planning is the ability to coordinate large projects and prioritize basic needs. A disadvantage is that bureaucratic decisions may respond slowly to local demand."
+      },
+      {
+        "card": 15,
+        "note": "A mixed economy attempts to combine private initiative with public protection. Its effectiveness depends on competent institutions, transparent regulation and sound public finance."
+      },
+      {
+        "card": 16,
+        "note": "Deregulation reduces or removes selected government controls in an industry. It may encourage competition but requires safeguards against abuse and unsafe practices."
+      },
+      {
+        "card": 17,
+        "note": "Banking-sector consolidation combines or restructures financial institutions to strengthen capital, scale or resilience. It can improve capacity but may also reduce the number of independent banks."
+      },
+      {
+        "card": 18,
+        "note": "Cash-policy reform changes the rules or arrangements governing currency and payments. Its effects depend on access to banking, public communication, payment infrastructure and implementation."
+      },
+      {
+        "card": 19,
+        "note": "Privatization transfers ownership or control of a public enterprise to private investors; commercialization makes an enterprise operate on more business-like terms, whether or not ownership changes."
+      },
+      {
+        "card": 20,
+        "note": "An economic system should be assessed by efficiency, equity, freedom, stability, innovation, employment and its ability to meet society's basic needs."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Methods and Tools of Economic Analysis",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Economic analysis uses evidence and logical reasoning to explain economic behaviour, test relationships and assess policy choices."
+      },
+      {
+        "card": 2,
+        "note": "Deductive reasoning begins with general principles and applies them to particular cases. For example, a theory of demand can be used to predict how a price change affects quantity demanded."
+      },
+      {
+        "card": 3,
+        "note": "Inductive reasoning begins with observations or specific cases and develops a general conclusion. Economists may study many households before proposing a general consumption pattern."
+      },
+      {
+        "card": 4,
+        "note": "Positive economics describes or explains what is, using claims that can in principle be tested against evidence. Normative economics expresses what ought to be and involves value judgements."
+      },
+      {
+        "card": 5,
+        "note": "A hypothesis is a testable proposed explanation of a relationship. Economic data can support, weaken or require revision of the hypothesis."
+      },
+      {
+        "card": 6,
+        "note": "A table presents data in rows and columns. It makes exact values easy to inspect but may not reveal a pattern as quickly as a graph."
+      },
+      {
+        "card": 7,
+        "note": "A bar chart compares quantities across separate categories. The bars are separated because the categories are distinct."
+      },
+      {
+        "card": 8,
+        "note": "A line graph is useful for showing changes over time or relationships between continuous variables. The axes and units must be labelled clearly."
+      },
+      {
+        "card": 9,
+        "note": "A pie chart shows how a total is divided into components. It is most useful when categories form a meaningful whole and there are not too many slices."
+      },
+      {
+        "card": 10,
+        "note": "A histogram displays the frequency distribution of continuous data using adjoining bars. Unlike a bar chart, its bars normally touch because the intervals are continuous."
+      },
+      {
+        "card": 11,
+        "note": "The arithmetic mean is total observations divided by the number of observations: mean = Σx ÷ n. It uses every value but can be strongly affected by extreme values."
+      },
+      {
+        "card": 12,
+        "note": "The median is the middle value after data are arranged in order. For an even number of observations, it is the average of the two central values."
+      },
+      {
+        "card": 13,
+        "note": "The mode is the value or category occurring most often. A data set may have one mode, more than one mode or no mode."
+      },
+      {
+        "card": 14,
+        "note": "The range is the largest value minus the smallest value. It is simple to calculate but depends only on the two extreme observations."
+      },
+      {
+        "card": 15,
+        "note": "Variance measures the average squared deviation from the mean, using the appropriate population or sample formula. Squaring prevents positive and negative deviations from cancelling."
+      },
+      {
+        "card": 16,
+        "note": "Standard deviation is the square root of variance and is expressed in the same units as the original data. A larger standard deviation indicates greater spread around the mean."
+      },
+      {
+        "card": 17,
+        "note": "Dispersion describes how spread out observations are. Two data sets can have the same mean but very different levels of variation."
+      },
+      {
+        "card": 18,
+        "note": "An index number measures relative change in a variable or group of variables compared with a chosen base period, often expressed with the base set to 100."
+      },
+      {
+        "card": 19,
+        "note": "Graphs can simplify complex information, reveal trends and support comparison, but misleading scales, omitted labels or inappropriate chart types can distort interpretation."
+      },
+      {
+        "card": 20,
+        "note": "Good economic analysis identifies assumptions, defines variables, checks data quality and distinguishes correlation from causation. Two variables moving together does not by itself prove that one causes the other."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "The Theory of Demand",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Demand is the quantity of a good or service consumers are willing and able to buy at various prices during a stated period, other things being equal."
+      },
+      {
+        "card": 2,
+        "note": "Effective demand requires both willingness and ability to pay. A desire without purchasing power is not effective market demand."
+      },
+      {
+        "card": 3,
+        "note": "The law of demand states that, other things being equal, quantity demanded usually rises when price falls and falls when price rises."
+      },
+      {
+        "card": 4,
+        "note": "A demand schedule is a table showing quantities demanded at different prices. Plotting the schedule produces a demand curve, usually sloping downward from left to right."
+      },
+      {
+        "card": 5,
+        "note": "A change in the good's own price causes movement along the same demand curve. A change in another determinant shifts the entire demand curve."
+      },
+      {
+        "card": 6,
+        "note": "An increase in demand shifts the demand curve to the right; a decrease in demand shifts it to the left. These shifts are different from an increase or decrease in quantity demanded."
+      },
+      {
+        "card": 7,
+        "note": "Consumer income affects demand: demand for a normal good generally rises as income rises, while demand for an inferior good may fall as income rises."
+      },
+      {
+        "card": 8,
+        "note": "Prices of substitutes affect demand. If the price of tea rises, some consumers may demand more coffee, assuming the products are substitutes."
+      },
+      {
+        "card": 9,
+        "note": "Prices of complementary goods affect demand. A rise in the price of printers may reduce demand for compatible ink cartridges."
+      },
+      {
+        "card": 10,
+        "note": "Changes in tastes, fashion, advertising and preferences can increase or reduce demand even when the good's price is unchanged."
+      },
+      {
+        "card": 11,
+        "note": "Population size and composition affect market demand. A growing number of school-age children may increase demand for educational services and school supplies."
+      },
+      {
+        "card": 12,
+        "note": "Expectations about future prices or income can affect current demand. Consumers expecting a future price increase may bring purchases forward."
+      },
+      {
+        "card": 13,
+        "note": "Joint demand occurs when goods are demanded together, such as cars and fuel. Composite demand occurs when a resource has several uses, such as electricity."
+      },
+      {
+        "card": 14,
+        "note": "Derived demand is demand for a factor of production because it is needed to produce another good or service. Demand for construction workers depends partly on demand for building projects."
+      },
+      {
+        "card": 15,
+        "note": "Competitive demand describes alternative uses or competing goods where a rise in demand for one may reduce demand for another, depending on the relationship."
+      },
+      {
+        "card": 16,
+        "note": "Price elasticity of demand measures responsiveness of quantity demanded to a change in price: PED = percentage change in quantity demanded ÷ percentage change in price."
+      },
+      {
+        "card": 17,
+        "note": "Elastic demand has an absolute PED greater than 1; inelastic demand has an absolute PED less than 1; unitary elastic demand has an absolute PED equal to 1."
+      },
+      {
+        "card": 18,
+        "note": "Perfectly inelastic demand has PED equal to zero, while perfectly elastic demand is represented by an infinitely responsive quantity at a given price in the theoretical model."
+      },
+      {
+        "card": 19,
+        "note": "Demand tends to be more elastic when close substitutes exist, the good takes a large share of income, consumers have time to adjust or the purchase is less essential."
+      },
+      {
+        "card": 20,
+        "note": "Elasticity helps firms and governments predict how price changes affect sales and total revenue. With elastic demand, a price cut may raise total revenue; with inelastic demand, a price rise may raise it."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "The Theory of Consumer Behaviour",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Utility is the satisfaction or benefit a consumer derives from consuming a good or service. It is subjective and differs among individuals."
+      },
+      {
+        "card": 2,
+        "note": "Total utility is the overall satisfaction from consuming a given quantity. Marginal utility is the additional satisfaction from consuming one more unit."
+      },
+      {
+        "card": 3,
+        "note": "Average utility is total utility divided by the number of units consumed. It should not be confused with marginal utility, which measures the change from an extra unit."
+      },
+      {
+        "card": 4,
+        "note": "The law of diminishing marginal utility states that, other things equal, additional units of a good tend to provide progressively smaller extra satisfaction after some point."
+      },
+      {
+        "card": 5,
+        "note": "The law helps explain why consumers are usually willing to buy more of a good only at a lower price, contributing to the downward-sloping demand curve."
+      },
+      {
+        "card": 6,
+        "note": "Cardinal utility analysis assumes utility can be measured in units, sometimes called utils. It is a simplifying model rather than a literal measurement of human happiness."
+      },
+      {
+        "card": 7,
+        "note": "Ordinal utility analysis ranks combinations according to preference without assigning exact numerical amounts of satisfaction."
+      },
+      {
+        "card": 8,
+        "note": "An indifference curve shows combinations of two goods that provide the consumer with the same level of satisfaction. Every point on one curve is equally preferred within the model."
+      },
+      {
+        "card": 9,
+        "note": "Indifference curves normally slope downward because, to keep satisfaction unchanged, more of one good must be accompanied by less of the other."
+      },
+      {
+        "card": 10,
+        "note": "Indifference curves are generally convex to the origin because the marginal rate of substitution usually diminishes as a consumer substitutes one good for another."
+      },
+      {
+        "card": 11,
+        "note": "Higher indifference curves represent higher satisfaction when more is preferred to less. Indifference curves cannot normally intersect because that would create inconsistent preference rankings."
+      },
+      {
+        "card": 12,
+        "note": "The budget line shows combinations of two goods a consumer can afford with given income and prices. Its equation can be written PxX + PyY = M."
+      },
+      {
+        "card": 13,
+        "note": "The slope of the budget line is −Px/Py, showing the relative price of the two goods. A change in one good's price changes the slope."
+      },
+      {
+        "card": 14,
+        "note": "An increase in income shifts the budget line outward in a parallel manner if prices remain constant. A fall in income shifts it inward."
+      },
+      {
+        "card": 15,
+        "note": "A change in the price of one good pivots the budget line around the intercept for the other good, changing the affordable combinations."
+      },
+      {
+        "card": 16,
+        "note": "Consumer equilibrium in indifference-curve analysis occurs at the highest attainable indifference curve, usually where it is tangent to the budget line."
+      },
+      {
+        "card": 17,
+        "note": "At an interior consumer equilibrium, the marginal rate of substitution equals the ratio of prices: MRSxy = Px/Py, subject to the model's assumptions."
+      },
+      {
+        "card": 18,
+        "note": "Marginal utility analysis describes equilibrium where the marginal utility per unit of money spent is equal across goods: MUx/Px = MUy/Py."
+      },
+      {
+        "card": 19,
+        "note": "The income effect is the change in consumption caused by a change in real purchasing power. The substitution effect is the change caused by a good becoming relatively cheaper or dearer."
+      },
+      {
+        "card": 20,
+        "note": "Consumer surplus is the difference between what consumers are willing to pay and what they actually pay. On a standard demand diagram it is the area below demand and above market price."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "The Theory of Supply",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Supply is the quantity of a good or service producers are willing and able to offer for sale at different prices during a stated period."
+      },
+      {
+        "card": 2,
+        "note": "The law of supply states that, other things being equal, quantity supplied generally rises when price rises and falls when price falls."
+      },
+      {
+        "card": 3,
+        "note": "A supply schedule lists quantities offered at different prices. A supply curve usually slopes upward from left to right."
+      },
+      {
+        "card": 4,
+        "note": "A change in the good's own price causes movement along the supply curve. A change in production conditions or another determinant shifts the entire curve."
+      },
+      {
+        "card": 5,
+        "note": "An increase in supply shifts the curve to the right; a decrease in supply shifts it to the left. Do not confuse a shift with a change in quantity supplied."
+      },
+      {
+        "card": 6,
+        "note": "Production costs affect supply. Higher wages, raw-material prices or energy costs may reduce supply, while lower input costs may increase it."
+      },
+      {
+        "card": 7,
+        "note": "Improved technology can increase supply by raising productivity or reducing unit costs. Poor technology and equipment breakdowns can constrain supply."
+      },
+      {
+        "card": 8,
+        "note": "Taxes on production may raise costs and reduce supply, while subsidies can lower effective costs and encourage producers to offer more output."
+      },
+      {
+        "card": 9,
+        "note": "Weather, pests and disease can strongly affect agricultural supply. Favourable rainfall may increase crop output, while drought can reduce it."
+      },
+      {
+        "card": 10,
+        "note": "The number of sellers affects market supply. Entry of new firms tends to increase supply; exit of firms tends to reduce it."
+      },
+      {
+        "card": 11,
+        "note": "Expectations about future prices can affect current supply. A producer expecting a higher future price may delay selling a storable product."
+      },
+      {
+        "card": 12,
+        "note": "Joint supply occurs when two or more products are produced together from the same process, such as beef and hides. Changes in production of one may affect the other."
+      },
+      {
+        "card": 13,
+        "note": "Competitive supply occurs when resources can be used to produce alternative goods, such as land used for rice or maize. More resources devoted to one may reduce the other."
+      },
+      {
+        "card": 14,
+        "note": "Composite supply occurs when the same product is supplied from several sources or producers, with the sources combining to form total market supply."
+      },
+      {
+        "card": 15,
+        "note": "Elasticity of supply measures responsiveness of quantity supplied to a change in price: PES = percentage change in quantity supplied ÷ percentage change in price."
+      },
+      {
+        "card": 16,
+        "note": "Elastic supply has PES greater than 1; inelastic supply has PES below 1; unitary elastic supply has PES equal to 1."
+      },
+      {
+        "card": 17,
+        "note": "Perfectly inelastic supply is represented by a vertical supply curve, while perfectly elastic supply is represented by a horizontal curve in the simplified model."
+      },
+      {
+        "card": 18,
+        "note": "Supply is generally more elastic when firms have spare capacity, inputs are readily available, production can be adjusted quickly and goods can be stored."
+      },
+      {
+        "card": 19,
+        "note": "Time affects elasticity: supply is often less elastic in the immediate market period and more elastic in the long run as firms can adjust capacity and resources."
+      },
+      {
+        "card": 20,
+        "note": "Elasticity of supply helps producers and policymakers assess how quickly output may respond to price incentives, taxes, subsidies and market shortages."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "The Theory of Price Determination",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A market is any arrangement through which buyers and sellers interact to exchange goods, services or factors of production. It need not be a physical location."
+      },
+      {
+        "card": 2,
+        "note": "Price is the amount of money paid for a unit of a good or service. It communicates information about scarcity, demand and production costs."
+      },
+      {
+        "card": 3,
+        "note": "The price mechanism allocates resources through the interaction of demand and supply. Prices provide incentives to consumers and producers to adjust their decisions."
+      },
+      {
+        "card": 4,
+        "note": "Equilibrium price is the price at which quantity demanded equals quantity supplied. The corresponding quantity is the equilibrium quantity."
+      },
+      {
+        "card": 5,
+        "note": "If market price is above equilibrium, quantity supplied exceeds quantity demanded and a surplus tends to put downward pressure on price."
+      },
+      {
+        "card": 6,
+        "note": "If market price is below equilibrium, quantity demanded exceeds quantity supplied and a shortage tends to put upward pressure on price."
+      },
+      {
+        "card": 7,
+        "note": "An increase in demand, with supply unchanged, normally raises equilibrium price and quantity. A decrease in demand normally lowers both."
+      },
+      {
+        "card": 8,
+        "note": "An increase in supply, with demand unchanged, normally lowers equilibrium price and raises equilibrium quantity. A decrease in supply normally raises price and lowers quantity."
+      },
+      {
+        "card": 9,
+        "note": "When demand and supply both change, the effect on equilibrium depends on the relative size and direction of the shifts. One outcome may be clear while the other is uncertain."
+      },
+      {
+        "card": 10,
+        "note": "Price ceilings are legal maximum prices. A ceiling below equilibrium may create shortages, queues, rationing and unofficial markets."
+      },
+      {
+        "card": 11,
+        "note": "Price floors are legal minimum prices. A floor above equilibrium may create surpluses, unsold stocks or pressure for government purchases."
+      },
+      {
+        "card": 12,
+        "note": "Minimum wage is an example of a price floor in a labour market. Its effects depend on the level set, labour demand, enforcement and wider market conditions."
+      },
+      {
+        "card": 13,
+        "note": "An indirect tax on a product generally raises the cost of supplying it and shifts the supply curve upward or leftward, depending on the diagram convention."
+      },
+      {
+        "card": 14,
+        "note": "A subsidy to producers lowers effective production costs and can shift supply outward, tending to reduce market price and increase quantity."
+      },
+      {
+        "card": 15,
+        "note": "Tax incidence describes who ultimately bears the economic burden of a tax. It depends on relative demand and supply elasticities, not only on who legally pays it."
+      },
+      {
+        "card": 16,
+        "note": "More inelastic demand tends to allow a larger share of a tax burden to be passed to consumers; more inelastic supply tends to leave more burden with producers."
+      },
+      {
+        "card": 17,
+        "note": "Factor prices are determined in factor markets through demand for and supply of labour, land, capital and entrepreneurship."
+      },
+      {
+        "card": 18,
+        "note": "Demand for factors is derived from demand for the goods and services they help produce. A rise in demand for a product can raise demand for the resources used to make it."
+      },
+      {
+        "card": 19,
+        "note": "Government may intervene in markets to address inequality, externalities, public goods or instability, but intervention can also create shortages, surpluses or unintended incentives."
+      },
+      {
+        "card": 20,
+        "note": "Price diagrams should identify axes, curves, equilibrium, shifts and the direction of changes. Always distinguish a movement along a curve from a shift of the curve."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "The Theory of Production",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Production is the process of transforming inputs into goods and services or creating utility. Inputs include land, labour, capital and entrepreneurship."
+      },
+      {
+        "card": 2,
+        "note": "A production function expresses the maximum output obtainable from given quantities of inputs and a particular state of technology."
+      },
+      {
+        "card": 3,
+        "note": "Short run is a period in which at least one factor of production is fixed. Long run is a period in which all factors can be varied."
+      },
+      {
+        "card": 4,
+        "note": "Fixed factors cannot be changed quickly in the short run, such as the size of a factory. Variable factors, such as labour and raw materials, can be adjusted."
+      },
+      {
+        "card": 5,
+        "note": "Total product is the total output produced by a given quantity of inputs. Average product equals total product divided by the quantity of the variable input."
+      },
+      {
+        "card": 6,
+        "note": "Marginal product is the additional output produced by using one extra unit of a variable input, keeping other inputs constant."
+      },
+      {
+        "card": 7,
+        "note": "The law of variable proportions states that as more units of a variable factor are added to fixed factors, marginal product may first rise, then fall and eventually become negative."
+      },
+      {
+        "card": 8,
+        "note": "In stage one of production, total product rises at an increasing rate and average product rises. Fixed resources are being used more efficiently."
+      },
+      {
+        "card": 9,
+        "note": "In stage two, marginal product is positive but diminishing and total product continues to rise at a decreasing rate. This is generally the rational stage of production."
+      },
+      {
+        "card": 10,
+        "note": "In stage three, marginal product becomes negative and total product falls. Adding more of the variable factor reduces total output."
+      },
+      {
+        "card": 11,
+        "note": "Returns to scale describe output changes when all inputs are increased in the same proportion in the long run."
+      },
+      {
+        "card": 12,
+        "note": "Increasing returns to scale occur when output rises by a greater proportion than inputs. Specialization and indivisibilities may contribute."
+      },
+      {
+        "card": 13,
+        "note": "Constant returns to scale occur when output rises in the same proportion as all inputs. Decreasing returns to scale occur when output rises by a smaller proportion."
+      },
+      {
+        "card": 14,
+        "note": "Division of labour divides production into specialized tasks. It can increase worker skill, save time and support machinery, but excessive repetition can reduce motivation."
+      },
+      {
+        "card": 15,
+        "note": "Specialization occurs when workers, firms or regions concentrate on particular tasks or products. It can increase efficiency but creates dependence on exchange."
+      },
+      {
+        "card": 16,
+        "note": "Technical efficiency means producing a given output with the least feasible quantity of inputs, or obtaining maximum output from given inputs."
+      },
+      {
+        "card": 17,
+        "note": "Productivity can improve through education, training, better equipment, improved management, reliable infrastructure and appropriate technology."
+      },
+      {
+        "card": 18,
+        "note": "Labour-intensive production uses relatively more labour than capital; capital-intensive production uses relatively more machinery and equipment."
+      },
+      {
+        "card": 19,
+        "note": "Production may create external costs such as pollution or congestion. Social costs can therefore exceed the private costs borne by the producer."
+      },
+      {
+        "card": 20,
+        "note": "Choice of production technique depends on relative factor prices, availability of skills, scale of output, technology, finance and the need for quality and reliability."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Theory of Costs and Revenue",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Fixed cost does not vary with output in the short run, such as rent on a factory under a fixed lease. It remains even when output is zero."
+      },
+      {
+        "card": 2,
+        "note": "Variable cost changes with output, such as raw materials and some energy costs. It generally rises as production expands."
+      },
+      {
+        "card": 3,
+        "note": "Total cost is the sum of fixed and variable costs: TC = TFC + TVC. This identity is fundamental to cost calculations."
+      },
+      {
+        "card": 4,
+        "note": "Average fixed cost is total fixed cost divided by output: AFC = TFC/Q. It falls as output rises because the same fixed cost is spread over more units."
+      },
+      {
+        "card": 5,
+        "note": "Average variable cost is total variable cost divided by output: AVC = TVC/Q. Average total cost is ATC = TC/Q = AFC + AVC."
+      },
+      {
+        "card": 6,
+        "note": "Marginal cost is the additional cost of producing one more unit: MC = change in total cost ÷ change in output."
+      },
+      {
+        "card": 7,
+        "note": "The marginal cost curve commonly cuts the average variable and average total cost curves at their minimum points in the standard short-run model."
+      },
+      {
+        "card": 8,
+        "note": "In the short run, diminishing marginal returns can cause marginal cost eventually to rise as additional variable inputs are used with fixed factors."
+      },
+      {
+        "card": 9,
+        "note": "Long-run average cost shows the lowest average cost at which each output level can be produced when all factors are variable."
+      },
+      {
+        "card": 10,
+        "note": "Economies of scale are reductions in long-run average cost as output expands. They may arise from specialization, bulk purchasing, technical advantages and managerial efficiencies."
+      },
+      {
+        "card": 11,
+        "note": "Diseconomies of scale occur when long-run average cost rises as a firm becomes too large. Coordination problems, bureaucracy and communication difficulties may contribute."
+      },
+      {
+        "card": 12,
+        "note": "Explicit costs are direct monetary payments recorded by a business, such as wages and rent. Implicit costs are the opportunity costs of resources owned and used by the business."
+      },
+      {
+        "card": 13,
+        "note": "Accounting profit is revenue minus explicit costs. Economic profit subtracts both explicit and implicit costs, including the opportunity cost of owner-supplied resources."
+      },
+      {
+        "card": 14,
+        "note": "Total revenue is price multiplied by quantity sold: TR = P × Q. It measures sales receipts before costs are deducted."
+      },
+      {
+        "card": 15,
+        "note": "Average revenue is total revenue divided by quantity sold. For a single-price seller, average revenue equals the market price."
+      },
+      {
+        "card": 16,
+        "note": "Marginal revenue is the additional revenue from selling one more unit: MR = change in total revenue ÷ change in quantity."
+      },
+      {
+        "card": 17,
+        "note": "Under perfect competition, an individual firm is a price taker and its marginal revenue equals the market price. Under imperfect competition, marginal revenue may be below price."
+      },
+      {
+        "card": 18,
+        "note": "Profit is maximized at the output where marginal revenue equals marginal cost, provided marginal cost is rising through marginal revenue at the relevant point."
+      },
+      {
+        "card": 19,
+        "note": "Break-even output occurs when total revenue equals total cost, so the firm makes neither economic profit nor loss under the stated cost definition."
+      },
+      {
+        "card": 20,
+        "note": "The short-run supply curve of a competitive firm is generally the rising part of its marginal cost curve above the minimum average variable cost, under standard assumptions."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Market Structures",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Market structure describes the organization of a market, including the number and size of firms, product type, entry barriers and degree of control over price."
+      },
+      {
+        "card": 2,
+        "note": "Perfect competition has many buyers and sellers, homogeneous products, free entry and exit, good information and firms that accept the market price."
+      },
+      {
+        "card": 3,
+        "note": "A perfectly competitive firm faces a horizontal demand curve at the market price in the standard model. It can sell its output at that price but cannot raise it independently."
+      },
+      {
+        "card": 4,
+        "note": "Short-run equilibrium under perfect competition occurs where marginal cost equals marginal revenue, with the firm possibly earning abnormal profit, normal profit or making a loss."
+      },
+      {
+        "card": 5,
+        "note": "In long-run perfect competition, entry and exit tend to remove abnormal profit and losses, leading to normal profit under the model's assumptions."
+      },
+      {
+        "card": 6,
+        "note": "Monopoly exists when a single seller supplies a product with no close substitute and significant barriers prevent entry by competitors."
+      },
+      {
+        "card": 7,
+        "note": "A monopolist has market power and faces the market demand curve. It may restrict output and charge a higher price than under competition, though demand still constrains it."
+      },
+      {
+        "card": 8,
+        "note": "Sources of monopoly power include legal protection, patents, control of essential resources, economies of scale, network effects and government-granted franchises."
+      },
+      {
+        "card": 9,
+        "note": "Price discrimination occurs when a seller charges different prices to different customers or markets for reasons not fully explained by cost differences, subject to legal conditions."
+      },
+      {
+        "card": 10,
+        "note": "Monopolistic competition features many firms selling differentiated products, with relatively easy entry and exit. Branding, quality and location help firms compete."
+      },
+      {
+        "card": 11,
+        "note": "Product differentiation may involve design, packaging, customer service, advertising, quality or brand image. It gives each firm some limited control over price."
+      },
+      {
+        "card": 12,
+        "note": "Oligopoly is a market dominated by a small number of large firms. Each firm's decisions may affect and be affected by the decisions of rivals."
+      },
+      {
+        "card": 13,
+        "note": "Interdependence is a key feature of oligopoly: firms consider likely competitor reactions when changing prices, output, advertising or product strategy."
+      },
+      {
+        "card": 14,
+        "note": "Collusion occurs when competing firms coordinate actions such as prices or output. It may reduce competition and harm consumers and is restricted by competition laws."
+      },
+      {
+        "card": 15,
+        "note": "Price leadership occurs when one firm sets a price that other firms follow. It may arise in concentrated markets but does not necessarily involve a formal agreement."
+      },
+      {
+        "card": 16,
+        "note": "Non-price competition includes advertising, product design, service, warranties and loyalty schemes. It is especially important where firms hesitate to start price wars."
+      },
+      {
+        "card": 17,
+        "note": "A natural monopoly may arise where one supplier can serve the whole market at lower average cost than several competing suppliers, often due to large network infrastructure."
+      },
+      {
+        "card": 18,
+        "note": "Market structures can be compared by number of firms, product homogeneity, entry barriers, price control, information, advertising and long-run profit."
+      },
+      {
+        "card": 19,
+        "note": "Perfect competition tends to promote allocative efficiency in the standard model, while monopoly may create welfare loss through restricted output and prices above marginal cost."
+      },
+      {
+        "card": 20,
+        "note": "Real markets may combine features of several structures. Classification should be based on the dominant characteristics rather than assuming every industry fits a perfect textbook example."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "National Income",
+    "cards": [
+      {
+        "card": 1,
+        "note": "National income measures the value of income earned from producing goods and services in an economy over a specified period, usually one year."
+      },
+      {
+        "card": 2,
+        "note": "Gross Domestic Product (GDP) is the market value of final goods and services produced within a country's borders during a period, regardless of who owns the factors."
+      },
+      {
+        "card": 3,
+        "note": "Gross National Income (GNI) measures income earned by a country's residents, including net primary income from abroad. It differs from GDP by accounting for income flows across borders."
+      },
+      {
+        "card": 4,
+        "note": "Net National Income is obtained by subtracting depreciation or consumption of fixed capital from the corresponding gross national income measure."
+      },
+      {
+        "card": 5,
+        "note": "The output approach calculates national product by adding the value added at each stage of production, avoiding double counting intermediate goods."
+      },
+      {
+        "card": 6,
+        "note": "The income approach adds factor incomes such as wages, rent, interest and profits, with appropriate adjustments for taxes, subsidies and other accounting conventions."
+      },
+      {
+        "card": 7,
+        "note": "The expenditure approach adds spending on final goods and services: GDP = C + I + G + (X − M), where C is consumption, I investment, G government purchases, X exports and M imports."
+      },
+      {
+        "card": 8,
+        "note": "Intermediate goods are used up in producing other goods, while final goods are purchased for final use. Counting both intermediate and final values would double count production."
+      },
+      {
+        "card": 9,
+        "note": "Value added is the value of a firm's output minus the value of intermediate inputs it purchases. Summing value added avoids counting the same input repeatedly."
+      },
+      {
+        "card": 10,
+        "note": "Nominal GDP values output at current prices. Real GDP adjusts for price changes to show changes in the volume of production."
+      },
+      {
+        "card": 11,
+        "note": "The GDP deflator is a broad price index calculated as nominal GDP divided by real GDP, multiplied by 100 when the measures use compatible base conventions."
+      },
+      {
+        "card": 12,
+        "note": "Per capita income is national income divided by population. It gives an average but does not reveal how income is distributed among individuals."
+      },
+      {
+        "card": 13,
+        "note": "National income data help governments assess economic performance, compare periods, plan budgets and design development policies."
+      },
+      {
+        "card": 14,
+        "note": "Limitations include incomplete records, informal activity, subsistence production, valuation difficulties, unpaid household work and environmental costs."
+      },
+      {
+        "card": 15,
+        "note": "Transfer payments such as pensions or certain welfare benefits are not payments for current production and are treated differently from purchases of newly produced goods and services."
+      },
+      {
+        "card": 16,
+        "note": "Depreciation represents the loss of value of fixed capital through use, age or obsolescence. Net measures subtract depreciation from gross measures."
+      },
+      {
+        "card": 17,
+        "note": "Inflation can make nominal GDP rise even when real output does not increase. Real GDP is therefore more suitable for measuring changes in production volume."
+      },
+      {
+        "card": 18,
+        "note": "An increase in population may cause total GDP to rise while GDP per capita falls if output grows more slowly than population."
+      },
+      {
+        "card": 19,
+        "note": "Business cycles describe fluctuations in economic activity, commonly including expansion, peak, contraction and trough phases. National income indicators help identify these movements."
+      },
+      {
+        "card": 20,
+        "note": "National income is not a complete measure of welfare: it does not fully capture inequality, leisure, unpaid work, health, environmental quality or the distribution of public services."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Money and Inflation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Money is anything generally accepted as a means of payment for goods and services and settlement of debts. It removes the need for direct barter."
+      },
+      {
+        "card": 2,
+        "note": "Functions of money include medium of exchange, unit of account, store of value and standard of deferred payment. Transfer of value is also commonly identified."
+      },
+      {
+        "card": 3,
+        "note": "Good money should be generally acceptable, durable, portable, divisible, uniform, recognizable and relatively stable in value."
+      },
+      {
+        "card": 4,
+        "note": "Commodity money has intrinsic value as a commodity; fiat money is accepted mainly because of legal status, institutional support and public confidence."
+      },
+      {
+        "card": 5,
+        "note": "Demand for money is the desire to hold wealth in liquid monetary form rather than in other assets. It is affected by income, prices, interest rates and uncertainty."
+      },
+      {
+        "card": 6,
+        "note": "The transactions motive is the demand for money to make routine payments. It generally rises with income and the volume of transactions."
+      },
+      {
+        "card": 7,
+        "note": "The precautionary motive is the demand for money to meet unexpected expenses. Greater uncertainty may increase precautionary cash holdings."
+      },
+      {
+        "card": 8,
+        "note": "The speculative motive concerns holding money rather than interest-bearing assets when people expect asset prices or interest rates to change."
+      },
+      {
+        "card": 9,
+        "note": "Money supply refers to the stock of money available in an economy, measured using monetary aggregates defined by the central bank."
+      },
+      {
+        "card": 10,
+        "note": "Commercial banks create deposit money when they make loans and credit customers' accounts, subject to reserves, capital requirements, regulation and public demand for credit."
+      },
+      {
+        "card": 11,
+        "note": "The quantity theory of money is often expressed as MV = PT or MV = PY, where M is money supply, V velocity, P the price level and T or Y real transactions/output."
+      },
+      {
+        "card": 12,
+        "note": "Inflation is a sustained increase in the general price level, meaning the purchasing power of money falls over time."
+      },
+      {
+        "card": 13,
+        "note": "Demand-pull inflation occurs when aggregate demand grows faster than the economy's ability to produce goods and services at prevailing prices."
+      },
+      {
+        "card": 14,
+        "note": "Cost-push inflation occurs when production costs rise, such as wages, fuel, imported inputs or transport, and firms pass some of the increase into prices."
+      },
+      {
+        "card": 15,
+        "note": "Imported inflation occurs when the prices of imported goods or imported production inputs rise, possibly amplified by currency depreciation."
+      },
+      {
+        "card": 16,
+        "note": "Moderate predictable inflation differs from hyperinflation, which is extremely rapid and destabilizing. Disinflation means the inflation rate is falling, not necessarily that prices are falling."
+      },
+      {
+        "card": 17,
+        "note": "The Consumer Price Index (CPI) tracks changes in the cost of a representative basket of consumer goods and services compared with a base period."
+      },
+      {
+        "card": 18,
+        "note": "CPI = (cost of basket in current period ÷ cost of basket in base period) × 100. The inflation rate is the percentage change in CPI between periods."
+      },
+      {
+        "card": 19,
+        "note": "Inflation can reduce real incomes, erode savings, create uncertainty, redistribute wealth between borrowers and lenders and make business planning difficult."
+      },
+      {
+        "card": 20,
+        "note": "Deflation is a sustained fall in the general price level. It can discourage spending and investment when buyers delay purchases and real debt burdens rise; policy responses may include monetary and fiscal measures."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Financial Institutions",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Financial institutions mobilize savings and channel funds to borrowers and investors. They support payments, investment, risk management and economic development."
+      },
+      {
+        "card": 2,
+        "note": "The Central Bank of Nigeria is the apex monetary authority. Its responsibilities include monetary policy, currency issuance, banking-system oversight and support for financial stability."
+      },
+      {
+        "card": 3,
+        "note": "Deposit money banks accept deposits, provide payment services, extend loans and offer other financial services to households and businesses."
+      },
+      {
+        "card": 4,
+        "note": "Merchant banks traditionally provide wholesale financial services such as corporate finance, investment advice, underwriting and specialized funding to larger clients."
+      },
+      {
+        "card": 5,
+        "note": "Mortgage banks provide housing finance and related services. Mortgage lending is secured against property under agreed legal terms."
+      },
+      {
+        "card": 6,
+        "note": "Microfinance banks provide financial services to individuals and small businesses that may have limited access to conventional banking."
+      },
+      {
+        "card": 7,
+        "note": "Insurance companies pool specified risks in return for premiums and compensate policyholders for covered losses or provide agreed benefits."
+      },
+      {
+        "card": 8,
+        "note": "Building societies and housing finance institutions mobilize savings and provide loans for housing, subject to the legal and institutional arrangements of the country."
+      },
+      {
+        "card": 9,
+        "note": "The money market deals mainly in short-term financial instruments, commonly with maturities of up to one year. It helps institutions manage liquidity."
+      },
+      {
+        "card": 10,
+        "note": "The capital market deals in longer-term securities such as shares and bonds. It helps businesses and governments raise funds for investment."
+      },
+      {
+        "card": 11,
+        "note": "The Securities and Exchange Commission (SEC) regulates Nigeria's capital market and oversees relevant market operators and activities under its legal mandate."
+      },
+      {
+        "card": 12,
+        "note": "The Nigerian Exchange provides an organized platform for trading listed securities. It is distinct from the regulator that supervises the capital market."
+      },
+      {
+        "card": 13,
+        "note": "Deposit creation occurs when banks extend loans and create corresponding deposits. The extent is constrained by capital, liquidity, reserve rules, risk and demand for credit."
+      },
+      {
+        "card": 14,
+        "note": "The simple money multiplier model is 1 divided by the required reserve ratio, but real-world money creation is more complex because banks hold excess reserves and face other constraints."
+      },
+      {
+        "card": 15,
+        "note": "Monetary policy is the use of central-bank measures to influence money, credit, interest rates and economic activity in pursuit of objectives such as price stability."
+      },
+      {
+        "card": 16,
+        "note": "Policy instruments may include the policy interest rate, open-market operations, reserve requirements, liquidity facilities and other regulatory measures."
+      },
+      {
+        "card": 17,
+        "note": "Open-market operations involve buying or selling securities to influence banking-system liquidity. Purchases tend to add liquidity; sales tend to withdraw it."
+      },
+      {
+        "card": 18,
+        "note": "An increase in reserve requirements can reduce the funds available for banks to support credit creation, while a reduction can increase potential lending capacity, all else equal."
+      },
+      {
+        "card": 19,
+        "note": "Financial institutions may face bad loans, cyber risks, weak governance, low financial literacy, inadequate infrastructure, regulatory costs and loss of public confidence."
+      },
+      {
+        "card": 20,
+        "note": "Financial inclusion means ensuring individuals and businesses can access and use appropriate, affordable financial products responsibly. It supports saving, payments, credit and resilience."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Public Finance",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Public finance studies government revenue, expenditure, borrowing and debt management. It examines how public resources are raised and used."
+      },
+      {
+        "card": 2,
+        "note": "Public finance helps provide public goods, redistribute income, stabilize the economy and allocate resources to services and infrastructure."
+      },
+      {
+        "card": 3,
+        "note": "Public goods are generally non-rival and non-excludable: one person's use does not substantially reduce another's, and excluding non-payers is difficult. National defence is a common example."
+      },
+      {
+        "card": 4,
+        "note": "Merit goods such as education and healthcare may be under-consumed if left entirely to private purchasing decisions, so governments may subsidize or provide them."
+      },
+      {
+        "card": 5,
+        "note": "Government revenue includes taxes, fees, fines, royalties, rents, profits from public enterprises, grants and borrowing."
+      },
+      {
+        "card": 6,
+        "note": "Direct taxes are imposed directly on income, profits or wealth, with the taxpayer generally responsible for payment. Personal income tax and company income tax are examples."
+      },
+      {
+        "card": 7,
+        "note": "Indirect taxes are imposed on goods and services and may be passed partly or wholly to consumers through prices. Value Added Tax and excise duties are examples."
+      },
+      {
+        "card": 8,
+        "note": "Progressive taxation takes a higher percentage of income as income rises. Proportional taxation takes the same percentage, while regressive taxation takes a larger percentage from lower incomes."
+      },
+      {
+        "card": 9,
+        "note": "Canons or principles of taxation include equity, certainty, convenience and economy. A good tax system should be fair, understandable, practical and economical to administer."
+      },
+      {
+        "card": 10,
+        "note": "Tax incidence is the final economic burden of a tax. It may differ from the person or business legally required to remit the tax."
+      },
+      {
+        "card": 11,
+        "note": "Public expenditure is government spending on administration, defence, education, healthcare, infrastructure, social protection and other public purposes."
+      },
+      {
+        "card": 12,
+        "note": "Recurrent expenditure covers regular operating costs such as salaries and routine administration. Capital expenditure creates or improves long-term assets such as roads, schools and hospitals."
+      },
+      {
+        "card": 13,
+        "note": "A government budget is a statement of expected revenue and planned expenditure for a specified period, commonly a financial year."
+      },
+      {
+        "card": 14,
+        "note": "A balanced budget has planned revenue equal to planned expenditure. A budget deficit occurs when expenditure exceeds revenue; a surplus occurs when revenue exceeds expenditure."
+      },
+      {
+        "card": 15,
+        "note": "Expansionary fiscal policy may raise public spending or reduce taxes to stimulate demand. Contractionary fiscal policy may reduce spending or raise taxes to moderate demand and inflation."
+      },
+      {
+        "card": 16,
+        "note": "Public debt is government borrowing outstanding. Domestic debt is owed within the country, while external debt is owed to foreign creditors or institutions."
+      },
+      {
+        "card": 17,
+        "note": "Borrowing can finance infrastructure and smooth temporary revenue shortfalls, but excessive debt may raise interest costs and create repayment risks."
+      },
+      {
+        "card": 18,
+        "note": "Revenue allocation concerns how public revenue is shared among levels of government. Criteria may include equality, population, derivation, need, land area and revenue effort."
+      },
+      {
+        "card": 19,
+        "note": "Resource control debates concern ownership, management and distribution of revenue from natural resources. They involve questions of federalism, equity and development."
+      },
+      {
+        "card": 20,
+        "note": "Public expenditure can promote growth when it improves productive capacity and human development, but waste, corruption and poorly selected projects reduce its benefits."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Economic Growth and Development",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Economic growth is a sustained increase in the real output of goods and services, commonly measured by the growth rate of real GDP."
+      },
+      {
+        "card": 2,
+        "note": "Economic development is broader than growth: it includes improvements in living standards, health, education, employment, equality, institutions and human capabilities."
+      },
+      {
+        "card": 3,
+        "note": "Real GDP growth measures changes in total output after adjusting for price changes. GDP per capita relates output to population but does not show how income is distributed."
+      },
+      {
+        "card": 4,
+        "note": "Development indicators include life expectancy, literacy, school enrolment, infant mortality, access to clean water, poverty levels and employment quality."
+      },
+      {
+        "card": 5,
+        "note": "The Human Development Index combines indicators of health, education and income to provide a broader view of human development than GDP alone."
+      },
+      {
+        "card": 6,
+        "note": "Capital formation is the creation or acquisition of productive assets such as machinery, factories, roads and equipment. It can raise future productive capacity."
+      },
+      {
+        "card": 7,
+        "note": "Human capital refers to the knowledge, skills, health and abilities embodied in people. Education and training can improve productivity and adaptability."
+      },
+      {
+        "card": 8,
+        "note": "Technological progress raises the efficiency with which inputs are transformed into output. Innovation can create new products, processes and industries."
+      },
+      {
+        "card": 9,
+        "note": "Entrepreneurship identifies opportunities, organizes resources and accepts business risks. It can encourage investment, employment and innovation."
+      },
+      {
+        "card": 10,
+        "note": "Saving provides funds that may be channelled into investment through financial institutions. Low savings can limit domestic capital formation where foreign finance is also scarce."
+      },
+      {
+        "card": 11,
+        "note": "Infrastructure such as roads, electricity, water, ports and telecommunications reduces business costs and supports production and trade."
+      },
+      {
+        "card": 12,
+        "note": "Structural transformation occurs when an economy's output and employment shift among sectors, often from primary activities toward manufacturing and modern services."
+      },
+      {
+        "card": 13,
+        "note": "Unemployment, poverty, inequality and low productivity can prevent growth from translating into broad-based development."
+      },
+      {
+        "card": 14,
+        "note": "Population growth can expand the labour force and market size, but if jobs, schools, housing and infrastructure do not keep pace it can strain resources."
+      },
+      {
+        "card": 15,
+        "note": "Inflation and macroeconomic instability discourage long-term planning and may reduce investment when prices and costs become difficult to predict."
+      },
+      {
+        "card": 16,
+        "note": "Dependence on a narrow range of exports exposes an economy to external price shocks. Diversification can reduce vulnerability and create new sources of income."
+      },
+      {
+        "card": 17,
+        "note": "Import substitution aims to develop domestic production of goods previously imported. It may nurture local industry but can become costly without efficiency and competition."
+      },
+      {
+        "card": 18,
+        "note": "Export promotion encourages firms to sell competitively in foreign markets. It can earn foreign exchange, expand production and expose firms to international standards."
+      },
+      {
+        "card": 19,
+        "note": "Balanced development seeks progress across regions and sectors, while sustainable development meets present needs without undermining future generations' ability to meet theirs."
+      },
+      {
+        "card": 20,
+        "note": "Development strategies require sound institutions, accountable governance, investment in people, stable policies, productive infrastructure and evaluation of outcomes."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Agriculture in Nigeria",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Agriculture includes crop production, livestock, fishing and forestry. It supplies food, raw materials, employment and income."
+      },
+      {
+        "card": 2,
+        "note": "Subsistence farming is mainly directed toward feeding the farmer's household, often using relatively small plots and limited purchased inputs."
+      },
+      {
+        "card": 3,
+        "note": "Commercial farming is mainly production for sale. It may use larger land areas, machinery, improved inputs, hired labour and organized marketing."
+      },
+      {
+        "card": 4,
+        "note": "Small-scale farming often depends on family labour and limited capital. Large-scale farming can benefit from machinery and economies of scale but requires substantial finance and management."
+      },
+      {
+        "card": 5,
+        "note": "Land tenure refers to the rules and arrangements governing access to and ownership or use of land. Insecurity or fragmented holdings can discourage long-term investment."
+      },
+      {
+        "card": 6,
+        "note": "Climate, rainfall, soil fertility, pests, disease, seeds, water supply and access to technology influence agricultural productivity."
+      },
+      {
+        "card": 7,
+        "note": "Farm inputs include seeds, fertilizers, pesticides, machinery, irrigation, veterinary services and labour. Timely access to quality inputs can raise output."
+      },
+      {
+        "card": 8,
+        "note": "Extension services provide farmers with information, training and technical advice on improved production, animal health, post-harvest handling and farm management."
+      },
+      {
+        "card": 9,
+        "note": "Mechanization uses equipment such as tractors, planters, harvesters and processing machines. It can improve timeliness and productivity where scale, maintenance and skills permit."
+      },
+      {
+        "card": 10,
+        "note": "Irrigation supplies water to crops when rainfall is inadequate or unreliable. It can support dry-season farming but requires investment and careful water management."
+      },
+      {
+        "card": 11,
+        "note": "Agricultural credit finances inputs, equipment and seasonal operations. Lenders may regard farming as risky because of weather, price volatility and uncertain harvests."
+      },
+      {
+        "card": 12,
+        "note": "Cooperative societies can help farmers pool resources, obtain inputs, share equipment, access credit and bargain for better prices."
+      },
+      {
+        "card": 13,
+        "note": "Storage reduces post-harvest losses and allows produce to be sold when needed rather than immediately after harvest. Suitable storage depends on the commodity."
+      },
+      {
+        "card": 14,
+        "note": "Transportation connects farms with markets and processing centres. Poor rural roads raise costs, delay delivery and increase spoilage of perishable produce."
+      },
+      {
+        "card": 15,
+        "note": "Agricultural marketing includes grading, packaging, storage, transport, processing and sales. Reliable market information helps farmers decide what and when to produce."
+      },
+      {
+        "card": 16,
+        "note": "Food security means reliable access to sufficient, safe and nutritious food. It involves availability, access, utilization and stability over time."
+      },
+      {
+        "card": 17,
+        "note": "Problems facing Nigerian agriculture include inadequate finance, land constraints, poor infrastructure, insecurity, climate risks, low mechanization and post-harvest losses."
+      },
+      {
+        "card": 18,
+        "note": "Government support may include research, extension, irrigation, rural roads, credit programmes, input support, storage facilities and clear land policies."
+      },
+      {
+        "card": 19,
+        "note": "Agro-processing adds value to farm produce through activities such as milling, canning, packaging and food manufacturing. It can reduce waste and create non-farm jobs."
+      },
+      {
+        "card": 20,
+        "note": "Agriculture contributes to GDP, employment, food supply, export earnings and industrial raw materials. Sustainable practices help protect soil, water and long-term productivity."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Industry and Industrialisation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Industry includes activities that extract, process or transform raw materials and construct goods and infrastructure. Manufacturing is a major part of the industrial sector."
+      },
+      {
+        "card": 2,
+        "note": "Industrialisation is the process by which industry, especially manufacturing, becomes more developed and contributes a larger role to output, employment and exports."
+      },
+      {
+        "card": 3,
+        "note": "Manufacturing converts raw materials and components into finished or semi-finished goods through labour, machinery, energy and technology."
+      },
+      {
+        "card": 4,
+        "note": "Small-scale industries generally operate with relatively modest capital, labour and output. They can create local jobs and use locally available resources."
+      },
+      {
+        "card": 5,
+        "note": "Large-scale industries operate at higher levels of capital investment and output. They may benefit from economies of scale but need reliable infrastructure and markets."
+      },
+      {
+        "card": 6,
+        "note": "Capital-intensive industries use a high proportion of machinery and equipment, while labour-intensive industries rely relatively more on human labour."
+      },
+      {
+        "card": 7,
+        "note": "Industrial location is influenced by access to raw materials, energy, labour, transport, markets, water, land, finance and government policy."
+      },
+      {
+        "card": 8,
+        "note": "Forward linkages occur when an industry supplies inputs to other industries or users. Backward linkages occur when it purchases inputs from domestic suppliers."
+      },
+      {
+        "card": 9,
+        "note": "Industrial development can create employment, increase value added, support technology transfer, diversify exports and reduce dependence on imported finished goods."
+      },
+      {
+        "card": 10,
+        "note": "Import substitution industrialisation encourages domestic production of goods previously imported. Protection may help new firms initially but can reduce efficiency if maintained without performance standards."
+      },
+      {
+        "card": 11,
+        "note": "Export-oriented industrialisation focuses on producing goods for foreign markets. It requires competitive costs, quality standards, logistics and access to trade networks."
+      },
+      {
+        "card": 12,
+        "note": "Problems of industrialisation in Nigeria include unreliable electricity, high transport costs, limited finance, imported input dependence, skills gaps and policy uncertainty."
+      },
+      {
+        "card": 13,
+        "note": "Poor infrastructure raises production costs because firms may need generators, private water supply, additional transport or expensive logistics."
+      },
+      {
+        "card": 14,
+        "note": "Technology transfer occurs when knowledge, equipment and production methods move between countries or organizations. Training and local research help firms absorb technology."
+      },
+      {
+        "card": 15,
+        "note": "Industrial estates or parks group firms in designated areas with shared infrastructure and services. They can reduce some location costs and support supplier networks."
+      },
+      {
+        "card": 16,
+        "note": "Small and medium enterprises contribute to employment, innovation and local production, but may face limited credit, market access, technology and management capacity."
+      },
+      {
+        "card": 17,
+        "note": "Environmental effects of industry include air and water pollution, solid waste, noise and resource depletion. Environmental management reduces harm and protects public health."
+      },
+      {
+        "card": 18,
+        "note": "Industrial policy includes government measures affecting investment, skills, infrastructure, trade, competition, research and support for selected sectors."
+      },
+      {
+        "card": 19,
+        "note": "Privatization and commercialization can change the ownership or operating incentives of public industrial enterprises. Outcomes depend on competition, regulation and accountability."
+      },
+      {
+        "card": 20,
+        "note": "Sustainable industrialisation aims to increase productive capacity while using energy and materials efficiently, reducing pollution and protecting workers and communities."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Natural Resources and the Nigerian Economy",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Natural resources are materials and environmental assets occurring in nature that people can use for production and consumption. They include land, water, forests, minerals and energy resources."
+      },
+      {
+        "card": 2,
+        "note": "Renewable resources can replenish naturally within a relevant period if managed sustainably, such as forests, fisheries and some water resources."
+      },
+      {
+        "card": 3,
+        "note": "Non-renewable resources exist in finite deposits or replenish too slowly for human time scales, such as crude oil, natural gas and many solid minerals."
+      },
+      {
+        "card": 4,
+        "note": "Crude oil is a major Nigerian export and source of government revenue and foreign exchange. Dependence on it exposes public finances to changes in world oil prices and production."
+      },
+      {
+        "card": 5,
+        "note": "Natural gas can be used for electricity generation, industrial heating, fertilizer production and export. Gas infrastructure and investment influence how much value the economy captures."
+      },
+      {
+        "card": 6,
+        "note": "Solid minerals include limestone, tin, columbite, iron ore, gold, coal and other deposits. Their development requires exploration, infrastructure, investment and responsible regulation."
+      },
+      {
+        "card": 7,
+        "note": "Forests provide timber, fuelwood, biodiversity, watershed protection and other ecosystem services. Deforestation can cause erosion, habitat loss and reduced environmental resilience."
+      },
+      {
+        "card": 8,
+        "note": "Water resources support households, agriculture, fisheries, industry, transport and power generation. Pollution and poor management reduce their economic and social value."
+      },
+      {
+        "card": 9,
+        "note": "Resource curse describes the possibility that resource abundance may coexist with weak institutions, corruption, conflict, volatility or poor diversification."
+      },
+      {
+        "card": 10,
+        "note": "Revenue volatility occurs when government income depends heavily on commodities with unstable international prices. Stabilization and prudent saving can reduce fiscal disruption."
+      },
+      {
+        "card": 11,
+        "note": "Resource diversification means developing multiple productive sectors and revenue sources so that an economy is less exposed to one commodity or industry."
+      },
+      {
+        "card": 12,
+        "note": "Local content policies aim to increase domestic participation in resource-sector employment, procurement, services and technology, subject to capability and efficiency."
+      },
+      {
+        "card": 13,
+        "note": "Resource extraction can generate employment, taxes, royalties and export earnings, but benefits depend on transparent contracts, fair revenue management and local linkages."
+      },
+      {
+        "card": 14,
+        "note": "Oil spills and gas flaring can damage ecosystems, health, fisheries and farming. Prevention, monitoring, remediation and enforcement are important for affected communities."
+      },
+      {
+        "card": 15,
+        "note": "Mining can create jobs and supply industrial inputs, but poorly regulated operations may cause land degradation, unsafe conditions and water contamination."
+      },
+      {
+        "card": 16,
+        "note": "Conservation protects resources and ecosystems for future use. Sustainable management balances current economic benefits with environmental and intergenerational responsibilities."
+      },
+      {
+        "card": 17,
+        "note": "Royalties are payments to government or resource owners based on extraction or production under applicable agreements. They are distinct from ordinary taxes and fees."
+      },
+      {
+        "card": 18,
+        "note": "Resource rents are returns above the normal cost of bringing a resource into production, often arising from scarcity or unusually favourable conditions."
+      },
+      {
+        "card": 19,
+        "note": "Transparent licensing, revenue reporting, environmental standards and community engagement can improve accountability in natural-resource management."
+      },
+      {
+        "card": 20,
+        "note": "Nigeria's long-term development benefits when natural-resource earnings support education, infrastructure, technology, productive investment and diversification rather than only recurrent spending."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Business Organisations",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A business organization is an entity or arrangement formed to produce or exchange goods and services. Its legal form determines ownership, control, liability and continuity."
+      },
+      {
+        "card": 2,
+        "note": "A sole proprietorship is owned by one person, who usually supplies capital, makes decisions and receives the profit while bearing business risks."
+      },
+      {
+        "card": 3,
+        "note": "Advantages of sole proprietorship include easy formation, direct control, privacy and close customer relations. Limitations include limited capital and usually unlimited personal liability."
+      },
+      {
+        "card": 4,
+        "note": "A partnership is a business owned by two or more persons who agree to contribute resources and share profits, responsibilities and risks."
+      },
+      {
+        "card": 5,
+        "note": "A partnership deed may state capital contributions, profit-sharing ratios, duties, decision procedures, admission of partners and methods of resolving disputes."
+      },
+      {
+        "card": 6,
+        "note": "Advantages of partnership include pooled capital, combined skills and shared workload. Disadvantages may include disagreement, shared profits and liability exposure."
+      },
+      {
+        "card": 7,
+        "note": "A limited liability company is a separate legal entity from its owners. Shareholders' liability is generally limited to the amount unpaid on their shares."
+      },
+      {
+        "card": 8,
+        "note": "A private company limits the way its shares may be offered or transferred under company law and does not invite the public to subscribe in the same manner as a public company."
+      },
+      {
+        "card": 9,
+        "note": "A public company may offer shares or securities to the public subject to statutory and regulatory requirements. It can raise substantial capital but has greater disclosure obligations."
+      },
+      {
+        "card": 10,
+        "note": "Shareholders are owners of a company, while directors are responsible for its governance and strategic oversight. Management may be carried out by appointed executives."
+      },
+      {
+        "card": 11,
+        "note": "Cooperative societies are formed by people with common economic or social needs. They emphasize member participation, mutual help and democratic control."
+      },
+      {
+        "card": 12,
+        "note": "Consumer cooperatives purchase goods for members, while producer or marketing cooperatives may help members process, store or sell their output."
+      },
+      {
+        "card": 13,
+        "note": "Public corporations are established or owned by government to provide services or manage enterprises considered important to the public interest."
+      },
+      {
+        "card": 14,
+        "note": "Government may establish public enterprises to provide essential services, develop strategic sectors, support national development or address gaps in private provision."
+      },
+      {
+        "card": 15,
+        "note": "Business registration gives formal legal recognition and helps determine the enterprise's legal obligations. In Nigeria, the Corporate Affairs Commission handles registration under applicable law."
+      },
+      {
+        "card": 16,
+        "note": "Unlimited liability means an owner's personal assets may be exposed to business debts, subject to law. Limited liability generally separates shareholders' personal assets from company obligations."
+      },
+      {
+        "card": 17,
+        "note": "Perpetual succession means a company continues to exist despite changes in shareholders or directors, until it is legally dissolved."
+      },
+      {
+        "card": 18,
+        "note": "Factors in choosing a business form include capital needs, size, risk, control, liability, continuity, taxation, legal requirements and the number of owners."
+      },
+      {
+        "card": 19,
+        "note": "Franchising allows a franchisee to operate using another business's brand and business model under agreed conditions, often in return for fees and compliance with standards."
+      },
+      {
+        "card": 20,
+        "note": "Multinational corporations operate in more than one country. They can bring capital, technology and jobs, but raise issues involving taxation, local competition and profit transfers."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Population",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Population is the total number of people living in a defined area at a particular time. Population studies examine size, distribution, composition and change."
+      },
+      {
+        "card": 2,
+        "note": "Population size changes through births, deaths, immigration and emigration. Natural increase is births minus deaths, while total change also includes migration."
+      },
+      {
+        "card": 3,
+        "note": "Birth rate is the number of live births per 1,000 people in a year. Death rate is the number of deaths per 1,000 people in a year."
+      },
+      {
+        "card": 4,
+        "note": "Fertility rate measures childbearing, often using the total fertility rate, which estimates the average number of children a woman would have under current age-specific rates."
+      },
+      {
+        "card": 5,
+        "note": "Infant mortality rate measures deaths of children under one year of age per 1,000 live births in a year. It is an important indicator of health and living conditions."
+      },
+      {
+        "card": 6,
+        "note": "Life expectancy estimates the average number of years a person is expected to live under prevailing mortality patterns."
+      },
+      {
+        "card": 7,
+        "note": "Population density is population divided by land area, commonly expressed as persons per square kilometre. It does not show how evenly people are distributed within the area."
+      },
+      {
+        "card": 8,
+        "note": "Age structure divides the population into age groups, often children, working-age people and older people. It affects dependency, education, health and labour needs."
+      },
+      {
+        "card": 9,
+        "note": "The dependency ratio compares dependants, commonly children and older people, with the working-age population. A high ratio can increase pressure on earners and public services."
+      },
+      {
+        "card": 10,
+        "note": "Rural-urban migration is movement from rural areas to towns and cities. Employment, education, healthcare and perceived opportunities are common reasons."
+      },
+      {
+        "card": 11,
+        "note": "Push factors encourage people to leave an area, such as insecurity, unemployment or poor services. Pull factors attract people to another area, such as jobs and education."
+      },
+      {
+        "card": 12,
+        "note": "Overpopulation is a situation in which population pressure exceeds the capacity of available resources and institutions to support desired living standards."
+      },
+      {
+        "card": 13,
+        "note": "Underpopulation occurs when a population is too small relative to available resources or the labour needed to exploit them effectively, given technology and institutions."
+      },
+      {
+        "card": 14,
+        "note": "Optimum population is the population size that produces the highest per capita output or welfare under stated assumptions about resources and technology."
+      },
+      {
+        "card": 15,
+        "note": "Rapid population growth can expand the labour force and consumer market, but may strain housing, schools, healthcare, employment, transport and infrastructure."
+      },
+      {
+        "card": 16,
+        "note": "Population census is the systematic enumeration of people in a country or area at a specified time. It provides data for planning and resource allocation."
+      },
+      {
+        "card": 17,
+        "note": "A good census aims for universal coverage, individual enumeration, defined reference time, accurate records and confidentiality. Under-counting and duplication reduce reliability."
+      },
+      {
+        "card": 18,
+        "note": "Population pyramids display age and sex composition. A broad base often indicates high birth rates, while a more rectangular shape may indicate lower fertility and longer life expectancy."
+      },
+      {
+        "card": 19,
+        "note": "Human capital investment in education, health and skills can turn a growing population into a productive workforce. Without such investment, unemployment and dependency may rise."
+      },
+      {
+        "card": 20,
+        "note": "Population policy may address fertility, health, migration, education, gender equality and employment. Effective policy relies on reliable data and respect for rights."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "International Trade",
+    "cards": [
+      {
+        "card": 1,
+        "note": "International trade is the exchange of goods and services across national borders. It allows countries to obtain products they cannot produce efficiently or do not produce at all."
+      },
+      {
+        "card": 2,
+        "note": "Exports are goods and services sold to other countries. Imports are goods and services purchased from abroad."
+      },
+      {
+        "card": 3,
+        "note": "Visible trade refers to physical goods crossing borders, while invisible trade refers to services and other non-physical transactions such as transport, tourism and financial services."
+      },
+      {
+        "card": 4,
+        "note": "Absolute advantage exists when a country can produce a good using fewer resources than another country. Comparative advantage depends on lower opportunity cost."
+      },
+      {
+        "card": 5,
+        "note": "Specialization according to comparative advantage can allow countries to gain from trade even when one country is more productive in every good, under the model's assumptions."
+      },
+      {
+        "card": 6,
+        "note": "Terms of trade measure the relationship between export prices and import prices, often using an index. An improvement means export prices rise relative to import prices."
+      },
+      {
+        "card": 7,
+        "note": "A tariff is a tax on imported or exported goods, commonly used on imports to raise revenue or protect domestic producers. It can also raise prices for consumers."
+      },
+      {
+        "card": 8,
+        "note": "An import quota limits the quantity or value of a good that may be imported during a period. It can protect domestic firms but restrict supply and raise prices."
+      },
+      {
+        "card": 9,
+        "note": "An embargo is a government prohibition or restriction on trade with a particular country or in specified goods. It may be used for political, security or policy reasons."
+      },
+      {
+        "card": 10,
+        "note": "Exchange rate is the price of one currency in terms of another. Currency depreciation makes foreign currency more expensive in domestic currency under a common quotation convention."
+      },
+      {
+        "card": 11,
+        "note": "Currency appreciation makes imports cheaper in domestic currency but can make exports more expensive to foreign buyers, other things equal."
+      },
+      {
+        "card": 12,
+        "note": "Balance of trade records the difference between the value of visible exports and visible imports. A surplus occurs when visible exports exceed visible imports."
+      },
+      {
+        "card": 13,
+        "note": "Balance of payments is a systematic record of transactions between residents of a country and the rest of the world over a period."
+      },
+      {
+        "card": 14,
+        "note": "The current account includes trade in goods and services, primary income and secondary income transfers. The capital and financial accounts record other cross-border flows under accounting conventions."
+      },
+      {
+        "card": 15,
+        "note": "A balance-of-payments deficit may create pressure on foreign reserves or the exchange rate, depending on financing, capital flows and policy arrangements."
+      },
+      {
+        "card": 16,
+        "note": "Protectionism uses measures such as tariffs, quotas and local-content rules to shield domestic producers from foreign competition."
+      },
+      {
+        "card": 17,
+        "note": "Arguments for protection include infant-industry development, employment, strategic security and correction of unfair trade practices. Protection may also raise costs and encourage inefficiency."
+      },
+      {
+        "card": 18,
+        "note": "Free trade can widen consumer choice, encourage competition and allow specialization, but adjustment costs may affect workers and industries exposed to import competition."
+      },
+      {
+        "card": 19,
+        "note": "Dumping generally refers to exporting a product at an unfairly low price under relevant trade rules. Anti-dumping measures require evidence and must follow applicable procedures."
+      },
+      {
+        "card": 20,
+        "note": "Foreign trade can earn foreign exchange, expand markets and support growth, but excessive dependence on a few exports exposes a country to global price and demand shocks."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "International Economic Organisations",
+    "cards": [
+      {
+        "card": 1,
+        "note": "International economic organizations are institutions established by countries to promote cooperation in trade, finance, development and economic stability."
+      },
+      {
+        "card": 2,
+        "note": "The International Monetary Fund (IMF) promotes international monetary cooperation, exchange stability and balance-of-payments support, subject to its policies and lending conditions."
+      },
+      {
+        "card": 3,
+        "note": "The World Bank Group provides development finance, knowledge and technical support for projects and policies aimed at reducing poverty and promoting shared prosperity."
+      },
+      {
+        "card": 4,
+        "note": "The International Bank for Reconstruction and Development (IBRD) primarily lends to middle-income and creditworthy lower-income countries, while IDA provides concessional support to poorer countries."
+      },
+      {
+        "card": 5,
+        "note": "The World Trade Organization (WTO) provides a framework for trade rules, negotiations and dispute settlement among member economies."
+      },
+      {
+        "card": 6,
+        "note": "The WTO promotes predictable trade rules and reduction of trade barriers, while allowing specified exceptions and special treatment under its agreements."
+      },
+      {
+        "card": 7,
+        "note": "The United Nations Conference on Trade and Development (UNCTAD) focuses on trade, investment, finance and development issues, especially the concerns of developing countries."
+      },
+      {
+        "card": 8,
+        "note": "The Economic Community of West African States (ECOWAS) promotes regional economic integration, cooperation and movement among West African member states."
+      },
+      {
+        "card": 9,
+        "note": "The African Union (AU) promotes cooperation and integration across Africa, including economic development, peace and continental initiatives."
+      },
+      {
+        "card": 10,
+        "note": "The African Development Bank (AfDB) finances development projects and supports economic and social progress across African countries."
+      },
+      {
+        "card": 11,
+        "note": "The Organization of the Petroleum Exporting Countries (OPEC) coordinates petroleum policies among member countries and seeks to support stability in oil markets."
+      },
+      {
+        "card": 12,
+        "note": "The Organization for Economic Co-operation and Development (OECD) provides policy research, standards and cooperation among member countries and partners on economic and social issues."
+      },
+      {
+        "card": 13,
+        "note": "Regional integration can take forms such as preferential trade areas, free trade areas, customs unions, common markets and economic unions."
+      },
+      {
+        "card": 14,
+        "note": "A free trade area removes many trade barriers among members, while each member retains its own trade policy toward non-members."
+      },
+      {
+        "card": 15,
+        "note": "A customs union combines internal free trade with a common external tariff or common trade policy toward non-member countries."
+      },
+      {
+        "card": 16,
+        "note": "A common market adds freer movement of factors such as labour and capital to the arrangements of a customs union."
+      },
+      {
+        "card": 17,
+        "note": "An economic union involves deeper coordination of economic policies and may include shared institutions or monetary arrangements."
+      },
+      {
+        "card": 18,
+        "note": "Benefits of regional integration include larger markets, economies of scale, stronger bargaining power, investment and easier movement of goods and people."
+      },
+      {
+        "card": 19,
+        "note": "Challenges include unequal distribution of benefits, infrastructure gaps, overlapping memberships, policy differences, revenue losses and non-tariff barriers."
+      },
+      {
+        "card": 20,
+        "note": "International organizations can provide finance, technical advice and rules, but their effectiveness depends on member commitment, governance, fair representation and local implementation."
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "topic": "Factors of Production and Their Theories",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The four traditional factors of production are land, labour, capital and entrepreneurship. They combine to produce goods and services."
+      },
+      {
+        "card": 2,
+        "note": "Land includes all natural resources used in production, such as soil, minerals, forests, water and climate. Its traditional reward is rent."
+      },
+      {
+        "card": 3,
+        "note": "Labour is human physical and mental effort used in production. Its traditional reward is wages or salaries."
+      },
+      {
+        "card": 4,
+        "note": "Capital consists of man-made productive assets such as tools, machinery, factories and equipment. Its traditional reward is interest."
+      },
+      {
+        "card": 5,
+        "note": "Entrepreneurship organizes the other factors, makes key decisions, innovates and bears business risk. Its traditional reward is profit."
+      },
+      {
+        "card": 6,
+        "note": "The productivity theory of wages links labour remuneration to the value of labour's marginal product under competitive assumptions."
+      },
+      {
+        "card": 7,
+        "note": "The subsistence theory of wages suggests that wages tend toward the level needed to maintain workers and their families in the long run; it is a historical theory with limitations."
+      },
+      {
+        "card": 8,
+        "note": "The wage fund theory historically argued that wages depended on a fund of capital set aside for paying labour. Modern analysis does not treat this as a complete explanation of wages."
+      },
+      {
+        "card": 9,
+        "note": "The marginal productivity theory of factor pricing states that, under competitive conditions, a factor tends to be paid according to the value of its marginal product."
+      },
+      {
+        "card": 10,
+        "note": "Rent in the classical sense is the payment for the use of land. Economic rent more broadly is a payment above the minimum needed to keep a factor in its current use."
+      },
+      {
+        "card": 11,
+        "note": "Ricardo's theory of differential rent explains rent as arising from differences in land fertility or location when demand requires cultivation of less productive land."
+      },
+      {
+        "card": 12,
+        "note": "Modern rent theory recognizes that scarcity, location, skills and other advantages can generate economic rent beyond payments needed to secure a resource's service."
+      },
+      {
+        "card": 13,
+        "note": "Interest is the payment for the use of borrowed funds or capital. Its level is influenced by saving, investment demand, risk, inflation expectations and monetary conditions."
+      },
+      {
+        "card": 14,
+        "note": "The classical theory of interest emphasizes the interaction of saving and investment, while liquidity-preference analysis emphasizes demand for and supply of money."
+      },
+      {
+        "card": 15,
+        "note": "Profit is the reward to entrepreneurship and may compensate for innovation, risk-bearing, uncertainty and successful coordination of resources."
+      },
+      {
+        "card": 16,
+        "note": "Normal profit is the minimum return needed to keep entrepreneurial resources in their current use and is treated as part of economic cost."
+      },
+      {
+        "card": 17,
+        "note": "Abnormal or supernormal profit is profit above normal profit. It may arise from innovation, market power, temporary scarcity or exceptional efficiency."
+      },
+      {
+        "card": 18,
+        "note": "Occupational mobility of labour is the ability of workers to move between jobs or industries. It depends on education, retraining, location and transferable skills."
+      },
+      {
+        "card": 19,
+        "note": "Geographical mobility of labour is the ability of workers to move between places for employment. Housing, transport, family ties and migration rules can limit it."
+      },
+      {
+        "card": 20,
+        "note": "Factor rewards depend on productivity, scarcity, demand, bargaining power, institutions and market structure. The simple competitive model is a starting point, not a complete description of every real labour or capital market."
+      }
+    ]
+  }
+]
