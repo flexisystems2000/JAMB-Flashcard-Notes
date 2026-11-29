@@ -1,0 +1,1636 @@
+[
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Nature, Purpose and Users of Accounting Information",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Accounting is the process of identifying, measuring, recording, classifying, summarising and communicating financial information."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: accounting is the process of identifying, measuring, recording, classifying, summarising and communicating financial information. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Bookkeeping is mainly concerned with the systematic recording of financial transactions."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: bookkeeping is mainly concerned with the systematic recording of financial transactions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Accounting uses bookkeeping records to prepare reports and support decisions."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: accounting uses bookkeeping records to prepare reports and support decisions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Owners use accounting information to assess profitability, financial position and stewardship."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: owners use accounting information to assess profitability, financial position and stewardship. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Managers use reports for planning, control, budgeting and operational decisions."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: managers use reports for planning, control, budgeting and operational decisions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Investors consider profitability, risk and financial stability when evaluating an entity."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: investors consider profitability, risk and financial stability when evaluating an entity. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Creditors assess the ability of a business to repay amounts owed."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: creditors assess the ability of a business to repay amounts owed. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Government agencies use accounting information for taxation and regulation."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: government agencies use accounting information for taxation and regulation. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Employees may use financial reports to understand organisational stability and prospects."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: employees may use financial reports to understand organisational stability and prospects. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Reliable accounting information should be relevant, faithfully represented, comparable and understandable."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: reliable accounting information should be relevant, faithfully represented, comparable and understandable. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Accounting Concepts, Principles and Conventions",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The business entity concept treats the business as separate from its owner for accounting purposes."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the business entity concept treats the business as separate from its owner for accounting purposes. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "The going concern assumption presumes that the entity will continue operating for the foreseeable future."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the going concern assumption presumes that the entity will continue operating for the foreseeable future. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "The monetary measurement concept records items that can be measured reliably in monetary terms."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the monetary measurement concept records items that can be measured reliably in monetary terms. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "The historical cost principle records many assets initially at the amount paid to acquire them."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the historical cost principle records many assets initially at the amount paid to acquire them. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "The dual aspect concept states that every transaction has two-sided accounting effects."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the dual aspect concept states that every transaction has two-sided accounting effects. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "The consistency principle supports applying accounting methods from period to period."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the consistency principle supports applying accounting methods from period to period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "The prudence principle requires caution when making estimates under uncertainty."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the prudence principle requires caution when making estimates under uncertainty. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "The matching principle recognises expenses in the period of the related revenue where appropriate."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the matching principle recognises expenses in the period of the related revenue where appropriate. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "The accrual basis records income and expenses when earned or incurred, not merely when cash moves."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the accrual basis records income and expenses when earned or incurred, not merely when cash moves. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Materiality allows attention to focus on information capable of influencing users' decisions."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: materiality allows attention to focus on information capable of influencing users' decisions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Accounting Equation and Double Entry",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The basic accounting equation is Assets = Capital + Liabilities."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the basic accounting equation is Assets = Capital + Liabilities. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Assets are resources controlled by a business as a result of past events."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: assets are resources controlled by a business as a result of past events. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Liabilities are present obligations expected to require the transfer of economic resources."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: liabilities are present obligations expected to require the transfer of economic resources. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Capital represents the owner's residual interest in the assets after liabilities are deducted."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: capital represents the owner's residual interest in the assets after liabilities are deducted. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Every transaction has a debit aspect and a credit aspect of equal monetary value."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: every transaction has a debit aspect and a credit aspect of equal monetary value. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "An increase in an asset is normally recorded on the debit side of its account."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an increase in an asset is normally recorded on the debit side of its account. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "An increase in a liability is normally recorded on the credit side of its account."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an increase in a liability is normally recorded on the credit side of its account. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "An increase in owner's capital is normally recorded on the credit side."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an increase in owner's capital is normally recorded on the credit side. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Expenses are generally debited because they reduce profit and owner's equity."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: expenses are generally debited because they reduce profit and owner's equity. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Revenue is generally credited because it increases profit and owner's equity."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: revenue is generally credited because it increases profit and owner's equity. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Source Documents and Books of Original Entry",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Source documents provide evidence that a business transaction occurred."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: source documents provide evidence that a business transaction occurred. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "An invoice records goods or services supplied on credit and the amount payable."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an invoice records goods or services supplied on credit and the amount payable. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "A receipt acknowledges that money has been received."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a receipt acknowledges that money has been received. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "A credit note records a reduction in the amount owed by a customer."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a credit note records a reduction in the amount owed by a customer. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "A debit note may notify a supplier of a claim or adjustment, depending on the system used."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a debit note may notify a supplier of a claim or adjustment, depending on the system used. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "A cheque counterfoil or payment advice can provide evidence of a payment instruction."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a cheque counterfoil or payment advice can provide evidence of a payment instruction. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "A petty cash voucher supports a small cash payment from the petty cash fund."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a petty cash voucher supports a small cash payment from the petty cash fund. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "The sales journal records credit sales of goods dealt in by the business."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the sales journal records credit sales of goods dealt in by the business. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "The purchases journal records credit purchases of goods for resale."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the purchases journal records credit purchases of goods for resale. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "The cash book records cash and bank receipts and payments and may serve as a ledger account."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the cash book records cash and bank receipts and payments and may serve as a ledger account. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Ledgers and Trial Balance",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The ledger is the principal book containing individual accounts."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the ledger is the principal book containing individual accounts. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Personal accounts record transactions with persons and organisations."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: personal accounts record transactions with persons and organisations. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Real accounts record assets such as land, buildings, machinery and stock."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: real accounts record assets such as land, buildings, machinery and stock. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Nominal accounts record incomes, expenses, gains and losses."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: nominal accounts record incomes, expenses, gains and losses. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Posting transfers transaction details from books of original entry to ledger accounts."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: posting transfers transaction details from books of original entry to ledger accounts. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "A T-account has a debit side on the left and a credit side on the right."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a T-account has a debit side on the left and a credit side on the right. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Balancing an account determines the difference between its debit and credit totals."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: balancing an account determines the difference between its debit and credit totals. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "A trial balance lists ledger balances at a particular date."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a trial balance lists ledger balances at a particular date. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Agreement of a trial balance provides limited evidence of arithmetical accuracy."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: agreement of a trial balance provides limited evidence of arithmetical accuracy. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Some errors, including errors of omission and principle, may not be revealed by a trial balance."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: some errors, including errors of omission and principle, may not be revealed by a trial balance. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Cash Book and Bank Reconciliation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A cash book records cash and bank transactions and may combine journal and ledger functions."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a cash book records cash and bank transactions and may combine journal and ledger functions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "A single-column cash book records cash transactions."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a single-column cash book records cash transactions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "A two-column cash book commonly records cash and bank transactions."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a two-column cash book commonly records cash and bank transactions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "A three-column cash book includes discount columns in addition to cash and bank columns."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a three-column cash book includes discount columns in addition to cash and bank columns. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Contra entries occur when cash is paid into the bank or withdrawn from the bank for office use."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: contra entries occur when cash is paid into the bank or withdrawn from the bank for office use. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "A bank statement is a record supplied by the bank showing movements on an account."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a bank statement is a record supplied by the bank showing movements on an account. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Outstanding cheques are payments recorded by the business but not yet presented to the bank."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: outstanding cheques are payments recorded by the business but not yet presented to the bank. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Uncredited lodgements are receipts recorded by the business but not yet credited by the bank."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: uncredited lodgements are receipts recorded by the business but not yet credited by the bank. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Bank charges may appear on the bank statement before the business records them."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: bank charges may appear on the bank statement before the business records them. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "A bank reconciliation statement explains differences between the cash book and bank statement balances."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a bank reconciliation statement explains differences between the cash book and bank statement balances. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Petty Cash and Imprest System",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Petty cash is used for small, frequent payments that are inconvenient to settle by cheque or transfer."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: petty cash is used for small, frequent payments that are inconvenient to settle by cheque or transfer. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Common petty cash expenses include postage, minor transport and small office supplies."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: common petty cash expenses include postage, minor transport and small office supplies. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "The imprest system fixes a target amount for the petty cash float."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the imprest system fixes a target amount for the petty cash float. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "The petty cashier records each payment in a petty cash book."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the petty cashier records each payment in a petty cash book. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Vouchers provide evidence for petty cash payments."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: vouchers provide evidence for petty cash payments. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "At replenishment, the cashier receives an amount equal to the authorised expenditure."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: at replenishment, the cashier receives an amount equal to the authorised expenditure. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Analysis columns group petty cash payments by expense category."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: analysis columns group petty cash payments by expense category. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Separating petty cash duties can improve internal control."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: separating petty cash duties can improve internal control. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Regular checking helps identify missing vouchers and recording errors."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: regular checking helps identify missing vouchers and recording errors. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Petty cash should be used only for authorised small expenses."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: petty cash should be used only for authorised small expenses. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Final Accounts of a Sole Trader",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A trading account determines gross profit or gross loss from trading activities."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a trading account determines gross profit or gross loss from trading activities. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Net sales are sales less returns inwards and relevant sales allowances."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: net sales are sales less returns inwards and relevant sales allowances. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Cost of goods sold is opening inventory plus net purchases and direct costs less closing inventory."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: cost of goods sold is opening inventory plus net purchases and direct costs less closing inventory. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Gross profit is net sales less cost of goods sold."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: gross profit is net sales less cost of goods sold. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "A profit and loss account determines net profit or net loss after operating expenses and other income."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a profit and loss account determines net profit or net loss after operating expenses and other income. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Net profit is gross profit plus other income less expenses."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: net profit is gross profit plus other income less expenses. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "A statement of financial position reports assets, liabilities and capital at a particular date."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a statement of financial position reports assets, liabilities and capital at a particular date. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Closing inventory is normally included as a current asset and deducted in calculating cost of sales."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: closing inventory is normally included as a current asset and deducted in calculating cost of sales. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Drawings are amounts or goods taken by the owner for personal use."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: drawings are amounts or goods taken by the owner for personal use. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Final accounts help users assess performance and financial position."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: final accounts help users assess performance and financial position. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Adjustments: Accruals, Prepayments and Depreciation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An accrued expense is an expense incurred in the period but not yet paid."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an accrued expense is an expense incurred in the period but not yet paid. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "A prepaid expense is a payment made for a benefit relating to a future period."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a prepaid expense is a payment made for a benefit relating to a future period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Accrued income has been earned but not yet received."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: accrued income has been earned but not yet received. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Income received in advance relates to a future accounting period."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: income received in advance relates to a future accounting period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Adjustments apply the accrual basis and improve the matching of income and expenses."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: adjustments apply the accrual basis and improve the matching of income and expenses. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Depreciation allocates the depreciable amount of a tangible non-current asset over its useful life."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: depreciation allocates the depreciable amount of a tangible non-current asset over its useful life. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "The straight-line method charges an equal amount of depreciation each full year."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the straight-line method charges an equal amount of depreciation each full year. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "The reducing-balance method applies a fixed rate to the asset's carrying amount."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the reducing-balance method applies a fixed rate to the asset's carrying amount. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Residual value is the estimated disposal value at the end of an asset's useful life."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: residual value is the estimated disposal value at the end of an asset's useful life. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Depreciation is an expense but does not itself represent a cash payment in the period."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: depreciation is an expense but does not itself represent a cash payment in the period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Control Accounts and Errors",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A control account summarises transactions recorded in a group of personal ledger accounts."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a control account summarises transactions recorded in a group of personal ledger accounts. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "The sales ledger control account summarises amounts due from credit customers."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the sales ledger control account summarises amounts due from credit customers. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "The purchases ledger control account summarises amounts owed to credit suppliers."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the purchases ledger control account summarises amounts owed to credit suppliers. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Control accounts help test the arithmetical accuracy of subsidiary ledgers."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: control accounts help test the arithmetical accuracy of subsidiary ledgers. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "An error of omission occurs when a transaction is wholly or partly left out."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an error of omission occurs when a transaction is wholly or partly left out. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "An error of commission occurs when an entry is made in the wrong account of the correct class."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an error of commission occurs when an entry is made in the wrong account of the correct class. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "An error of principle occurs when a transaction is recorded contrary to an accounting principle."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an error of principle occurs when a transaction is recorded contrary to an accounting principle. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "A compensating error occurs when two or more errors offset one another."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a compensating error occurs when two or more errors offset one another. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "A suspense account temporarily holds an unexplained difference while errors are investigated."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a suspense account temporarily holds an unexplained difference while errors are investigated. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "A journal proper may be used to record correcting entries and other non-routine transactions."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a journal proper may be used to record correcting entries and other non-routine transactions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Incomplete Records and Single Entry",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Incomplete records arise when a business has not maintained a full double-entry system."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: incomplete records arise when a business has not maintained a full double-entry system. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Opening capital may be calculated by deducting opening liabilities from opening assets."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: opening capital may be calculated by deducting opening liabilities from opening assets. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Closing capital is calculated by deducting closing liabilities from closing assets."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: closing capital is calculated by deducting closing liabilities from closing assets. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Profit under the statement of affairs approach is adjusted for additional capital and drawings."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: profit under the statement of affairs approach is adjusted for additional capital and drawings. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "An increase in capital is not automatically profit if the owner introduced additional funds."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an increase in capital is not automatically profit if the owner introduced additional funds. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Drawings must be added back when calculating profit from changes in capital."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: drawings must be added back when calculating profit from changes in capital. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "A cash summary can help reconstruct receipts and payments."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a cash summary can help reconstruct receipts and payments. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Credit sales may be estimated using opening receivables, cash received and closing receivables."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: credit sales may be estimated using opening receivables, cash received and closing receivables. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Credit purchases may be reconstructed from payables and cash paid to suppliers."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: credit purchases may be reconstructed from payables and cash paid to suppliers. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Incomplete-record calculations depend on accurate supporting information and careful assumptions."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: incomplete-record calculations depend on accurate supporting information and careful assumptions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Partnership Accounts",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A partnership is a business owned by two or more persons who agree to carry on business together."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a partnership is a business owned by two or more persons who agree to carry on business together. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "The partnership agreement may specify capital contributions, profit sharing and partners' duties."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the partnership agreement may specify capital contributions, profit sharing and partners' duties. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "A partnership appropriation account shows how net profit is distributed among partners."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a partnership appropriation account shows how net profit is distributed among partners. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Interest on capital is an appropriation when the partnership agreement provides for it."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: interest on capital is an appropriation when the partnership agreement provides for it. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Partners' salaries are usually treated as appropriations of profit rather than ordinary business expenses."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: partners' salaries are usually treated as appropriations of profit rather than ordinary business expenses. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Interest on drawings may be charged where the agreement permits."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: interest on drawings may be charged where the agreement permits. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "A fixed capital account records capital contributions separately from current account movements."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a fixed capital account records capital contributions separately from current account movements. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "A fluctuating capital account records capital and other partner-related movements together."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a fluctuating capital account records capital and other partner-related movements together. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Goodwill may arise from reputation, location, customer loyalty or other advantages."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: goodwill may arise from reputation, location, customer loyalty or other advantages. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "On dissolution, partnership assets are realised and liabilities settled before final distribution."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: on dissolution, partnership assets are realised and liabilities settled before final distribution. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Manufacturing Accounts",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A manufacturing account calculates the cost of goods produced during an accounting period."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a manufacturing account calculates the cost of goods produced during an accounting period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Direct materials are materials that can be traced to the products manufactured."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: direct materials are materials that can be traced to the products manufactured. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Direct labour is the cost of workers directly involved in production."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: direct labour is the cost of workers directly involved in production. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Direct expenses are production costs directly attributable to a specific product or job."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: direct expenses are production costs directly attributable to a specific product or job. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Prime cost is the total of direct materials, direct labour and direct expenses."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: prime cost is the total of direct materials, direct labour and direct expenses. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Factory overheads are indirect production costs such as factory rent and indirect wages."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: factory overheads are indirect production costs such as factory rent and indirect wages. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Work in progress represents partly completed goods at a reporting date."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: work in progress represents partly completed goods at a reporting date. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Cost of production includes prime cost, factory overheads and adjustments for work in progress."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: cost of production includes prime cost, factory overheads and adjustments for work in progress. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Administrative expenses are generally not part of factory production cost."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: administrative expenses are generally not part of factory production cost. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Manufacturing accounts help management monitor production costs and efficiency."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: manufacturing accounts help management monitor production costs and efficiency. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Departmental and Branch Accounts",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Departmental accounts provide separate financial information for divisions within one business."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: departmental accounts provide separate financial information for divisions within one business. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Departmental results help management compare the performance of different activities."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: departmental results help management compare the performance of different activities. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Direct expenses should be charged to the department that incurred them."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: direct expenses should be charged to the department that incurred them. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Common expenses are apportioned using a reasonable and consistent basis."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: common expenses are apportioned using a reasonable and consistent basis. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Sales and cost of sales may be analysed separately for each department."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: sales and cost of sales may be analysed separately for each department. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "A branch is an operating unit located separately from the head office."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a branch is an operating unit located separately from the head office. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Dependent branches may rely on head office for goods, records or major decisions."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: dependent branches may rely on head office for goods, records or major decisions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "An independent branch may maintain a more complete set of accounting records."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an independent branch may maintain a more complete set of accounting records. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Goods sent to a branch may be recorded at cost or at an invoice price."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: goods sent to a branch may be recorded at cost or at an invoice price. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Branch accounts help monitor stock, cash, expenses and branch profitability."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: branch accounts help monitor stock, cash, expenses and branch profitability. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Company Accounts and Share Capital",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A company is a legal entity distinct from its shareholders."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a company is a legal entity distinct from its shareholders. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Share capital represents funds raised by issuing shares to investors."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: share capital represents funds raised by issuing shares to investors. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Ordinary shareholders generally have voting rights and receive dividends when declared."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ordinary shareholders generally have voting rights and receive dividends when declared. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Preference shares usually carry specified dividend rights ahead of ordinary shares."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: preference shares usually carry specified dividend rights ahead of ordinary shares. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Share premium arises when shares are issued above their nominal value."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: share premium arises when shares are issued above their nominal value. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Retained earnings are accumulated profits not distributed as dividends."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: retained earnings are accumulated profits not distributed as dividends. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "A dividend is a distribution of profit to shareholders when properly authorised."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a dividend is a distribution of profit to shareholders when properly authorised. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "A debenture is a form of long-term borrowing that may carry a fixed interest obligation."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a debenture is a form of long-term borrowing that may carry a fixed interest obligation. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "A company's financial statements report performance, financial position and cash flows."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a company's financial statements report performance, financial position and cash flows. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Company accounts are subject to statutory reporting and applicable accounting standards."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: company accounts are subject to statutory reporting and applicable accounting standards. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Non-profit Organisations and Receipts and Payments",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Non-profit organisations exist primarily to provide services rather than distribute profits to owners."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: non-profit organisations exist primarily to provide services rather than distribute profits to owners. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Examples include clubs, societies, charities and associations."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: examples include clubs, societies, charities and associations. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "A receipts and payments account summarises cash and bank receipts and payments during a period."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a receipts and payments account summarises cash and bank receipts and payments during a period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "It includes capital and revenue cash transactions."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: it includes capital and revenue cash transactions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "A subscription is a common source of income for clubs and membership organisations."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a subscription is a common source of income for clubs and membership organisations. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Subscriptions received in advance relate to a future accounting period."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: subscriptions received in advance relate to a future accounting period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Subscriptions owing are amounts due from members but not yet received."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: subscriptions owing are amounts due from members but not yet received. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "An income and expenditure account determines the surplus or deficit for the period on an accrual basis."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an income and expenditure account determines the surplus or deficit for the period on an accrual basis. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Accumulated fund is broadly the excess of assets over liabilities for a non-profit organisation."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: accumulated fund is broadly the excess of assets over liabilities for a non-profit organisation. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Special funds may be maintained for purposes such as building projects or equipment."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: special funds may be maintained for purposes such as building projects or equipment. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Public Sector Accounting",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Public sector accounting records and reports the financial activities of government entities."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: public sector accounting records and reports the financial activities of government entities. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Public funds are raised through taxation, fees, grants, borrowing and other public revenue."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: public funds are raised through taxation, fees, grants, borrowing and other public revenue. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "A budget estimates expected revenue and authorised expenditure for a period."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a budget estimates expected revenue and authorised expenditure for a period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Legislative approval provides authority for specified public expenditure."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: legislative approval provides authority for specified public expenditure. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Recurrent expenditure relates to regular operating costs such as salaries and utilities."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: recurrent expenditure relates to regular operating costs such as salaries and utilities. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Capital expenditure creates or improves long-term public assets."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: capital expenditure creates or improves long-term public assets. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "An appropriation account compares authorised amounts with actual expenditure."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an appropriation account compares authorised amounts with actual expenditure. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Public accountability requires transparent reporting and proper use of public resources."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: public accountability requires transparent reporting and proper use of public resources. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Auditors examine public accounts and assess compliance with relevant rules."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: auditors examine public accounts and assess compliance with relevant rules. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Government accounting supports control, planning and accountability to citizens."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: government accounting supports control, planning and accountability to citizens. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Cost Accounting and Basic Cost Classification",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Cost accounting measures and analyses the costs of producing goods or providing services."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: cost accounting measures and analyses the costs of producing goods or providing services. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Direct costs can be traced economically to a particular cost unit or job."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: direct costs can be traced economically to a particular cost unit or job. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Indirect costs cannot be conveniently traced to one cost unit and are treated as overheads."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: indirect costs cannot be conveniently traced to one cost unit and are treated as overheads. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Fixed costs remain constant in total within a relevant activity range over a period."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: fixed costs remain constant in total within a relevant activity range over a period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Variable costs change in total in relation to the level of activity."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: variable costs change in total in relation to the level of activity. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Semi-variable costs contain both fixed and variable elements."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: semi-variable costs contain both fixed and variable elements. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "A cost unit is a unit of product or service for which cost is measured."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a cost unit is a unit of product or service for which cost is measured. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "A cost centre is a location, person or item of equipment for which costs are collected."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a cost centre is a location, person or item of equipment for which costs are collected. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Marginal cost is the additional cost of producing one more unit."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: marginal cost is the additional cost of producing one more unit. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Cost information supports pricing, budgeting, efficiency review and management decisions."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: cost information supports pricing, budgeting, efficiency review and management decisions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Principles of Accounts",
+    "topic": "Single Entry, Not-for-Profit and Financial Interpretation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Financial interpretation examines relationships and trends in accounting information."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: financial interpretation examines relationships and trends in accounting information. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Working capital is current assets less current liabilities."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: working capital is current assets less current liabilities. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "The current ratio compares current assets with current liabilities."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the current ratio compares current assets with current liabilities. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "The quick ratio excludes inventory and certain less-liquid current assets from the numerator."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the quick ratio excludes inventory and certain less-liquid current assets from the numerator. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Gross profit margin expresses gross profit as a percentage of net sales."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: gross profit margin expresses gross profit as a percentage of net sales. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Net profit margin expresses net profit as a percentage of net sales."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: net profit margin expresses net profit as a percentage of net sales. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Inventory turnover indicates how frequently inventory is sold or used during a period."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: inventory turnover indicates how frequently inventory is sold or used during a period. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Return on capital employed relates operating profit to the capital employed in the business."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: return on capital employed relates operating profit to the capital employed in the business. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Comparisons are more meaningful when accounting policies and periods are consistent."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: comparisons are more meaningful when accounting policies and periods are consistent. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Ratios should be interpreted alongside business conditions and the underlying figures."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ratios should be interpreted alongside business conditions and the underlying figures. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  }
+]
