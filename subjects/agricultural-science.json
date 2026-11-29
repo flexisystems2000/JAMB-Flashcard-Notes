@@ -2664,5 +2664,521 @@
         "note": "Apiculture provides income, pollination services and products such as honey, beeswax, propolis and pollen."
       }
     ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Factors of Agricultural Production",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Factors of agricultural production are the resources combined to produce farm goods and services."
+      },
+      {
+        "card": 2,
+        "note": "Land includes the soil, water, climate, vegetation and natural resources used in agricultural production."
+      },
+      {
+        "card": 3,
+        "note": "Land is fixed in total supply in a particular location, although its productivity can be improved through management."
+      },
+      {
+        "card": 4,
+        "note": "Land ownership systems in West Africa include communal, family, individual, leasehold and state-related arrangements."
+      },
+      {
+        "card": 5,
+        "note": "Communal land is held by a community and access is governed by customary rules and recognised authorities."
+      },
+      {
+        "card": 6,
+        "note": "Family land is controlled by a family group and may be allocated to members according to family arrangements."
+      },
+      {
+        "card": 7,
+        "note": "Individual ownership gives a person recognised rights to use or transfer land subject to applicable law."
+      },
+      {
+        "card": 8,
+        "note": "Leasehold allows a tenant to use land for an agreed period under specified conditions and payment arrangements."
+      },
+      {
+        "card": 9,
+        "note": "Land tenure can influence farm investment because uncertain access may discourage long-term improvements."
+      },
+      {
+        "card": 10,
+        "note": "Labour is human physical and mental effort used in agricultural production and management."
+      },
+      {
+        "card": 11,
+        "note": "Family labour is supplied by members of the farm household, while hired labour is paid for its services."
+      },
+      {
+        "card": 12,
+        "note": "Permanent labour is employed on a continuing basis, whereas casual or seasonal labour is hired for limited periods."
+      },
+      {
+        "card": 13,
+        "note": "Skilled labour requires specialised knowledge or training, while unskilled labour involves tasks requiring less formal training."
+      },
+      {
+        "card": 14,
+        "note": "Capital includes man-made resources used in production, such as buildings, tools, machinery, irrigation systems and working funds."
+      },
+      {
+        "card": 15,
+        "note": "Fixed capital is used repeatedly over several production cycles, while working capital is used up or converted during a cycle."
+      },
+      {
+        "card": 16,
+        "note": "Sources of farm capital include personal savings, retained earnings, cooperatives, banks and government-supported credit schemes."
+      },
+      {
+        "card": 17,
+        "note": "Management coordinates land, labour and capital and makes decisions about production, finance and marketing."
+      },
+      {
+        "card": 18,
+        "note": "A farm manager plans operations, organises resources, supervises workers, keeps records and evaluates performance."
+      },
+      {
+        "card": 19,
+        "note": "Land, labour, capital and management are interdependent; shortage or poor coordination of one can limit output."
+      },
+      {
+        "card": 20,
+        "note": "Productivity improves when farm resources are combined efficiently and used at the right time."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Basic Economic Principles",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Demand is the quantity of a product consumers are willing and able to buy at different prices over a period."
+      },
+      {
+        "card": 2,
+        "note": "The law of demand states that quantity demanded generally falls when price rises, other things remaining equal."
+      },
+      {
+        "card": 3,
+        "note": "A demand schedule lists quantities consumers would buy at different prices, while a demand curve graphs the relationship."
+      },
+      {
+        "card": 4,
+        "note": "Supply is the quantity producers are willing and able to offer for sale at different prices over a period."
+      },
+      {
+        "card": 5,
+        "note": "The law of supply states that quantity supplied generally rises when price rises, other things remaining equal."
+      },
+      {
+        "card": 6,
+        "note": "A supply schedule lists quantities offered at different prices, while a supply curve graphs the relationship."
+      },
+      {
+        "card": 7,
+        "note": "Market equilibrium occurs where quantity demanded equals quantity supplied at the equilibrium price."
+      },
+      {
+        "card": 8,
+        "note": "A shortage occurs when quantity demanded exceeds quantity supplied at the current price."
+      },
+      {
+        "card": 9,
+        "note": "A surplus occurs when quantity supplied exceeds quantity demanded at the current price."
+      },
+      {
+        "card": 10,
+        "note": "Demand can shift because of income, tastes, population, prices of related goods and expectations."
+      },
+      {
+        "card": 11,
+        "note": "A change in the product's own price causes movement along a demand curve rather than a shift of the curve."
+      },
+      {
+        "card": 12,
+        "note": "Supply can shift because of input prices, technology, weather, taxes, subsidies and the number of producers."
+      },
+      {
+        "card": 13,
+        "note": "Production is the process of combining inputs to create goods or services or to add utility to them."
+      },
+      {
+        "card": 14,
+        "note": "A production function describes the relationship between quantities of inputs used and the output produced."
+      },
+      {
+        "card": 15,
+        "note": "Input-input relationships show alternative combinations of inputs that can produce a given level of output."
+      },
+      {
+        "card": 16,
+        "note": "Input-output relationships show how changing an input affects the quantity of output produced."
+      },
+      {
+        "card": 17,
+        "note": "The law of diminishing returns applies when more units of a variable input are added to fixed inputs, eventually causing marginal product to fall."
+      },
+      {
+        "card": 18,
+        "note": "Total product is total output; average product is output per unit of input; marginal product is the extra output from one additional unit of input."
+      },
+      {
+        "card": 19,
+        "note": "Scale of preference ranks wants in order of importance and helps farmers allocate limited income and resources."
+      },
+      {
+        "card": 20,
+        "note": "Price elasticity of demand measures the responsiveness of quantity demanded to a percentage change in price; elasticity of supply measures the responsiveness of quantity supplied."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Labour Management",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Labour management involves organising, supervising and motivating workers to achieve farm objectives efficiently."
+      },
+      {
+        "card": 2,
+        "note": "Good labour planning matches the number and skills of workers to seasonal tasks and production schedules."
+      },
+      {
+        "card": 3,
+        "note": "Permanent workers are employed on a continuing basis and may perform regular duties throughout the year."
+      },
+      {
+        "card": 4,
+        "note": "Casual workers are hired for short periods or specific tasks when extra labour is required."
+      },
+      {
+        "card": 5,
+        "note": "Seasonal workers are employed during periods of peak demand such as planting, weeding or harvesting."
+      },
+      {
+        "card": 6,
+        "note": "Family labour is contributed by members of the farm household and may be paid or unpaid depending on the arrangement."
+      },
+      {
+        "card": 7,
+        "note": "Skilled farm labour includes workers trained to operate machinery, manage records or perform specialised tasks."
+      },
+      {
+        "card": 8,
+        "note": "Division of labour assigns different tasks to workers according to their skills and can improve efficiency."
+      },
+      {
+        "card": 9,
+        "note": "Specialisation allows workers to develop expertise in repeated tasks but may reduce flexibility if work changes."
+      },
+      {
+        "card": 10,
+        "note": "Supervision ensures that workers understand tasks, follow safe procedures and meet expected standards."
+      },
+      {
+        "card": 11,
+        "note": "Clear instructions reduce errors, duplication of work and delays during farm operations."
+      },
+      {
+        "card": 12,
+        "note": "Training improves workers' skills, productivity and ability to use new methods or equipment."
+      },
+      {
+        "card": 13,
+        "note": "Fair wages and timely payment can improve worker motivation and reduce labour turnover."
+      },
+      {
+        "card": 14,
+        "note": "Good working conditions include safe tools, clean water, sanitation, rest periods and suitable protective equipment."
+      },
+      {
+        "card": 15,
+        "note": "Labour productivity can be measured as output produced per worker or per unit of labour time."
+      },
+      {
+        "card": 16,
+        "note": "Absenteeism, poor health, low motivation and labour disputes can reduce farm efficiency."
+      },
+      {
+        "card": 17,
+        "note": "Farm managers should keep records of attendance, wages, tasks completed and labour costs."
+      },
+      {
+        "card": 18,
+        "note": "National labour laws regulate matters such as wages, working hours, safety, contracts and employment conditions."
+      },
+      {
+        "card": 19,
+        "note": "Child labour and unsafe working conditions undermine welfare and are prohibited or restricted under applicable laws."
+      },
+      {
+        "card": 20,
+        "note": "Effective labour management combines planning, communication, fair treatment, supervision and compliance with labour regulations."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Farm Management",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Farm management is the process of planning, organising, directing and controlling farm resources to achieve production and financial goals."
+      },
+      {
+        "card": 2,
+        "note": "A good farm manager needs technical knowledge, decision-making ability, honesty, leadership and problem-solving skills."
+      },
+      {
+        "card": 3,
+        "note": "Planning sets farm objectives and determines the activities, resources and timing needed to achieve them."
+      },
+      {
+        "card": 4,
+        "note": "Organising assigns duties and arranges land, labour, capital, materials and equipment for farm operations."
+      },
+      {
+        "card": 5,
+        "note": "Directing involves guiding and supervising workers as they carry out planned activities."
+      },
+      {
+        "card": 6,
+        "note": "Controlling compares actual performance with plans and takes corrective action when necessary."
+      },
+      {
+        "card": 7,
+        "note": "Farm records provide information for planning, monitoring costs, evaluating output and making future decisions."
+      },
+      {
+        "card": 8,
+        "note": "An inventory record lists farm assets, equipment, livestock and supplies at a particular time."
+      },
+      {
+        "card": 9,
+        "note": "A production record tracks quantities produced, harvested, sold or used on the farm."
+      },
+      {
+        "card": 10,
+        "note": "A livestock record may include identification, birth, breeding, vaccination, treatment, milk yield and weight information."
+      },
+      {
+        "card": 11,
+        "note": "A cash book records money received and paid out, helping the farmer monitor cash flow."
+      },
+      {
+        "card": 12,
+        "note": "A profit and loss account summarises income and expenses over an accounting period to show the financial result."
+      },
+      {
+        "card": 13,
+        "note": "Gross revenue is the total value of sales and other farm income before deducting costs."
+      },
+      {
+        "card": 14,
+        "note": "Gross margin is enterprise revenue minus variable costs; it helps compare the contribution of farm enterprises."
+      },
+      {
+        "card": 15,
+        "note": "Net farm income is calculated after deducting relevant farm expenses from farm revenue, according to the accounting basis used."
+      },
+      {
+        "card": 16,
+        "note": "Depreciation allocates the cost of a long-term asset over its useful life as its value is consumed."
+      },
+      {
+        "card": 17,
+        "note": "Straight-line depreciation per year is commonly calculated as (purchase cost minus salvage value) divided by useful life."
+      },
+      {
+        "card": 18,
+        "note": "Salvage value is the estimated amount recoverable from an asset at the end of its useful life."
+      },
+      {
+        "card": 19,
+        "note": "Appreciation is an increase in asset value over time, which may occur with land or certain livestock under suitable conditions."
+      },
+      {
+        "card": 20,
+        "note": "Agricultural insurance transfers specified financial risks to an insurer in return for a premium, subject to policy terms and exclusions."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Marketing of Agricultural Produce",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Agricultural marketing includes all activities involved in moving farm products from producers to consumers."
+      },
+      {
+        "card": 2,
+        "note": "Marketing creates place, time and form utility by making products available where, when and in the form buyers require."
+      },
+      {
+        "card": 3,
+        "note": "Marketing reduces the gap between scattered producers and consumers through collection, grading, transport and distribution."
+      },
+      {
+        "card": 4,
+        "note": "Marketing channels are the routes through which produce passes from farmers to final users."
+      },
+      {
+        "card": 5,
+        "note": "A direct marketing channel involves the farmer selling straight to consumers without an intermediary."
+      },
+      {
+        "card": 6,
+        "note": "An indirect channel may involve assemblers, wholesalers, processors and retailers before produce reaches consumers."
+      },
+      {
+        "card": 7,
+        "note": "Assemblers collect produce from several farmers and combine quantities for onward sale."
+      },
+      {
+        "card": 8,
+        "note": "Wholesalers buy produce in bulk and sell smaller quantities to retailers or institutional buyers."
+      },
+      {
+        "card": 9,
+        "note": "Retailers sell products in quantities suitable for final consumers."
+      },
+      {
+        "card": 10,
+        "note": "Cooperative marketing allows farmers to combine produce and negotiate collectively with buyers."
+      },
+      {
+        "card": 11,
+        "note": "Grading classifies produce according to qualities such as size, maturity, colour, moisture content and defects."
+      },
+      {
+        "card": 12,
+        "note": "Standardisation establishes consistent quality requirements so buyers can compare products reliably."
+      },
+      {
+        "card": 13,
+        "note": "Packaging protects produce, supports handling and communicates product information to buyers."
+      },
+      {
+        "card": 14,
+        "note": "Perishable products such as fresh vegetables, fish and milk require prompt handling and suitable storage."
+      },
+      {
+        "card": 15,
+        "note": "Seasonality causes many crops to be abundant at harvest and scarcer later, influencing prices and storage needs."
+      },
+      {
+        "card": 16,
+        "note": "Poor roads, inadequate storage, limited market information and high transport costs can reduce farmers' returns."
+      },
+      {
+        "card": 17,
+        "note": "Market information about prices, demand, quality standards and buyers helps farmers make better selling decisions."
+      },
+      {
+        "card": 18,
+        "note": "Value addition through processing, sorting, packaging and branding can increase the market value of produce."
+      },
+      {
+        "card": 19,
+        "note": "Price fluctuations may result from weather, supply changes, consumer demand, imports and transport disruptions."
+      },
+      {
+        "card": 20,
+        "note": "Efficient marketing reduces post-harvest losses and improves the share of the final consumer price received by farmers."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Agricultural Extension",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Agricultural extension is a process of educating and advising farmers so they can improve production, livelihoods and resource management."
+      },
+      {
+        "card": 2,
+        "note": "Extension links farmers with research institutions, universities, government agencies, input suppliers and markets."
+      },
+      {
+        "card": 3,
+        "note": "Extension officers communicate improved practices and also collect farmers' feedback and local production problems."
+      },
+      {
+        "card": 4,
+        "note": "Demonstration plots show the performance of a recommended practice under local conditions."
+      },
+      {
+        "card": 5,
+        "note": "Method demonstrations teach farmers how to perform a practical task, while result demonstrations compare outcomes of different practices."
+      },
+      {
+        "card": 6,
+        "note": "Field days allow farmers to observe technologies, discuss results and exchange experiences."
+      },
+      {
+        "card": 7,
+        "note": "Farm visits provide individual advice based on the farmer's field, livestock and management conditions."
+      },
+      {
+        "card": 8,
+        "note": "Group meetings allow farmers to discuss common challenges and learn from one another."
+      },
+      {
+        "card": 9,
+        "note": "Mass media such as radio, television and printed materials can reach large numbers of farmers."
+      },
+      {
+        "card": 10,
+        "note": "Mobile phones and digital platforms can distribute weather alerts, market prices and technical advice."
+      },
+      {
+        "card": 11,
+        "note": "Visual aids such as charts, models and photographs can make unfamiliar ideas easier to understand."
+      },
+      {
+        "card": 12,
+        "note": "Farmer field schools use participatory learning and observation to build practical decision-making skills."
+      },
+      {
+        "card": 13,
+        "note": "Universities and research institutes generate knowledge and technologies that can be shared through extension systems."
+      },
+      {
+        "card": 14,
+        "note": "Cooperative societies can organise training, collective input purchase, savings and marketing for members."
+      },
+      {
+        "card": 15,
+        "note": "Women and young farmers may face barriers to extension access, so programme design should include their needs and schedules."
+      },
+      {
+        "card": 16,
+        "note": "Low extension-worker-to-farmer ratios can limit the frequency and quality of advisory visits."
+      },
+      {
+        "card": 17,
+        "note": "Poor transport, inadequate funding and limited teaching materials reduce extension effectiveness."
+      },
+      {
+        "card": 18,
+        "note": "Language differences and low literacy can make written technical messages difficult to understand."
+      },
+      {
+        "card": 19,
+        "note": "Farmer participation and local demonstrations help ensure recommendations are practical and culturally appropriate."
+      },
+      {
+        "card": 20,
+        "note": "Effective extension uses feedback, follow-up visits and evaluation to determine whether advice is adopted and improves results."
+      }
+    ]
   }
 ]
