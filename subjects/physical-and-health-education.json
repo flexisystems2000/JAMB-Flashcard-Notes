@@ -1,0 +1,948 @@
+[
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Meaning, Scope and Objectives of Physical Education",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Physical education is the planned learning process through movement, games, sport and exercise."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: physical education is the planned learning process through movement, games, sport and exercise. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "It develops physical, mental, social and emotional capacities rather than physical strength alone."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: it develops physical, mental, social and emotional capacities rather than physical strength alone. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Physical education differs from recreation because it has stated educational objectives and organised instruction."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: physical education differs from recreation because it has stated educational objectives and organised instruction. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Physical fitness is the ability to perform daily tasks effectively without undue fatigue."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: physical fitness is the ability to perform daily tasks effectively without undue fatigue. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Health-related fitness includes cardiorespiratory endurance, muscular strength, muscular endurance, flexibility and body composition."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: health-related fitness includes cardiorespiratory endurance, muscular strength, muscular endurance, flexibility and body composition. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Skill-related fitness includes agility, balance, coordination, power, reaction time and speed."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: skill-related fitness includes agility, balance, coordination, power, reaction time and speed. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Physical education promotes body awareness, posture, movement control and safe participation."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: physical education promotes body awareness, posture, movement control and safe participation. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Regular activity supports healthy bones, muscles, circulation and psychological well-being."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: regular activity supports healthy bones, muscles, circulation and psychological well-being. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Physical education teaches cooperation, respect for rules, leadership and responsible competition."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: physical education teaches cooperation, respect for rules, leadership and responsible competition. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "An effective programme considers age, ability, facilities, safety and individual differences."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: an effective programme considers age, ability, facilities, safety and individual differences. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "History and Development of Physical Education and Sport",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Ancient Greek education valued physical training alongside intellectual and moral development."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: ancient Greek education valued physical training alongside intellectual and moral development. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "The ancient Olympic Games were religious and athletic festivals held at Olympia."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the ancient Olympic Games were religious and athletic festivals held at Olympia. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Modern organised sport developed through clubs, schools, written rules and national associations."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: modern organised sport developed through clubs, schools, written rules and national associations. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "The modern Olympic movement was revived in 1896 through the work of Pierre de Coubertin."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the modern Olympic movement was revived in 1896 through the work of Pierre de Coubertin. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "School physical education expanded as educators recognised the relationship between movement and learning."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: school physical education expanded as educators recognised the relationship between movement and learning. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "In Nigeria, traditional wrestling, racing, dancing and hunting skills formed part of indigenous physical culture."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: in Nigeria, traditional wrestling, racing, dancing and hunting skills formed part of indigenous physical culture. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Colonial-era schools and military institutions helped introduce several modern organised sports in Nigeria."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: colonial-era schools and military institutions helped introduce several modern organised sports in Nigeria. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "National sports bodies coordinate rules, competitions and development in particular sports."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: national sports bodies coordinate rules, competitions and development in particular sports. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "International federations govern many sports and standardise competition regulations."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: international federations govern many sports and standardise competition regulations. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Sport development depends on coaching, facilities, funding, talent identification and community participation."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: sport development depends on coaching, facilities, funding, talent identification and community participation. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Physical Fitness and Components of Fitness",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Cardiorespiratory endurance describes how efficiently the heart and lungs support sustained activity."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: cardiorespiratory endurance describes how efficiently the heart and lungs support sustained activity. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Muscular strength is the greatest force a muscle or muscle group can exert in one effort."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: muscular strength is the greatest force a muscle or muscle group can exert in one effort. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Muscular endurance is the ability of muscles to repeat contractions or sustain a contraction."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: muscular endurance is the ability of muscles to repeat contractions or sustain a contraction. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Flexibility is the available range of movement at a joint."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: flexibility is the available range of movement at a joint. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Body composition describes the relative proportions of fat mass and fat-free mass."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: body composition describes the relative proportions of fat mass and fat-free mass. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Speed is the ability to move the body or a body part quickly."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: speed is the ability to move the body or a body part quickly. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Agility is the ability to change direction rapidly while maintaining control."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: agility is the ability to change direction rapidly while maintaining control. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Balance is the ability to maintain stability while stationary or moving."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: balance is the ability to maintain stability while stationary or moving. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Coordination is the effective integration of sensory information and muscular action."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: coordination is the effective integration of sensory information and muscular action. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Power combines strength and speed to produce force quickly."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: power combines strength and speed to produce force quickly. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Training Principles and Methods",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The principle of overload requires a training demand greater than the usual level to stimulate adaptation."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the principle of overload requires a training demand greater than the usual level to stimulate adaptation. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Progression means increasing training demands gradually as fitness improves."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: progression means increasing training demands gradually as fitness improves. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Specificity means training adaptations reflect the muscles, movements and energy systems exercised."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: specificity means training adaptations reflect the muscles, movements and energy systems exercised. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Reversibility means training gains decline when activity is substantially reduced or stopped."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: reversibility means training gains decline when activity is substantially reduced or stopped. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Individuality recognises that people respond differently to the same training programme."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: individuality recognises that people respond differently to the same training programme. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Continuity requires regular training over time for lasting improvement."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: continuity requires regular training over time for lasting improvement. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Interval training alternates periods of work with planned recovery periods."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: interval training alternates periods of work with planned recovery periods. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Continuous training involves sustained activity without planned rest intervals."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: continuous training involves sustained activity without planned rest intervals. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Circuit training uses a sequence of exercise stations targeting different fitness components."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: circuit training uses a sequence of exercise stations targeting different fitness components. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Fartlek training varies pace and intensity during continuous movement."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: fartlek training varies pace and intensity during continuous movement. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Body Systems and Exercise",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The skeleton provides support, protects organs and offers attachment points for muscles."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the skeleton provides support, protects organs and offers attachment points for muscles. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Joints are locations where bones meet; their structure determines possible movement."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: joints are locations where bones meet; their structure determines possible movement. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Skeletal muscles produce voluntary movement by contracting and pulling on bones."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: skeletal muscles produce voluntary movement by contracting and pulling on bones. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "The cardiovascular system transports oxygen and nutrients and helps remove metabolic waste."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the cardiovascular system transports oxygen and nutrients and helps remove metabolic waste. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "The respiratory system exchanges oxygen and carbon dioxide between air and blood."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: the respiratory system exchanges oxygen and carbon dioxide between air and blood. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "During exercise, heart rate and breathing rate generally rise to meet increased demand."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: during exercise, heart rate and breathing rate generally rise to meet increased demand. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Regular aerobic activity can improve the efficiency of oxygen delivery and use."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: regular aerobic activity can improve the efficiency of oxygen delivery and use. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Warm muscles generally move more effectively than cold muscles, making preparation important."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: warm muscles generally move more effectively than cold muscles, making preparation important. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Hydration supports temperature regulation and normal physiological function during activity."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: hydration supports temperature regulation and normal physiological function during activity. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Recovery allows the body to restore energy and adapt to training demands."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: recovery allows the body to restore energy and adapt to training demands. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Sports Skills, Techniques and Tactics",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A skill is a learned ability to perform a movement accurately and efficiently."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a skill is a learned ability to perform a movement accurately and efficiently. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Basic skills are foundational movements on which more complex sport techniques are built."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: basic skills are foundational movements on which more complex sport techniques are built. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Technique describes the correct method of performing a particular sporting action."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: technique describes the correct method of performing a particular sporting action. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Tactics are planned decisions used to gain an advantage during competition."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: tactics are planned decisions used to gain an advantage during competition. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Passing moves an object to a teammate and supports team possession."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: passing moves an object to a teammate and supports team possession. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Receiving or trapping controls an incoming ball or implement for the next action."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: receiving or trapping controls an incoming ball or implement for the next action. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Dribbling involves moving while maintaining control of a ball."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: dribbling involves moving while maintaining control of a ball. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Shooting or striking directs an object towards a target using a learned movement pattern."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: shooting or striking directs an object towards a target using a learned movement pattern. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Defensive skills aim to prevent opponents from advancing or scoring within the rules."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: defensive skills aim to prevent opponents from advancing or scoring within the rules. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Practice with feedback helps refine timing, accuracy, consistency and decision-making."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: practice with feedback helps refine timing, accuracy, consistency and decision-making. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Rules, Officiating and Organisation of Sports",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Rules define permitted actions, scoring methods, equipment and the conduct of a sport."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: rules define permitted actions, scoring methods, equipment and the conduct of a sport. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Officials apply rules impartially and help ensure that competition is safe and fair."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: officials apply rules impartially and help ensure that competition is safe and fair. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Referees or umpires make decisions during play according to the rules of their sport."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: referees or umpires make decisions during play according to the rules of their sport. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Timekeepers record playing time and signal the end of periods where required."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: timekeepers record playing time and signal the end of periods where required. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Scorers maintain an accurate record of points, goals or other scoring events."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: scorers maintain an accurate record of points, goals or other scoring events. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Competition formats include league, knockout and round-robin systems."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: competition formats include league, knockout and round-robin systems. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "A league awards points or rankings across a series of fixtures."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a league awards points or rankings across a series of fixtures. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "A knockout competition eliminates a participant after a specified defeat."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a knockout competition eliminates a participant after a specified defeat. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Round-robin formats allow each participant or team to meet the others in the group."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: round-robin formats allow each participant or team to meet the others in the group. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Good sportsmanship includes honesty, respect for officials and acceptance of lawful decisions."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: good sportsmanship includes honesty, respect for officials and acceptance of lawful decisions. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Sports Injuries, Prevention and First Aid",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A sprain is an injury involving ligaments around a joint."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a sprain is an injury involving ligaments around a joint. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "A strain affects a muscle or tendon."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a strain affects a muscle or tendon. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "A fracture is a break or crack in a bone and requires appropriate medical assessment."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a fracture is a break or crack in a bone and requires appropriate medical assessment. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Overuse injuries may develop when repeated loading exceeds the body's ability to recover."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: overuse injuries may develop when repeated loading exceeds the body's ability to recover. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "A warm-up prepares the body gradually for more demanding movement."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a warm-up prepares the body gradually for more demanding movement. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "A cool-down allows activity level to reduce progressively after exercise."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a cool-down allows activity level to reduce progressively after exercise. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Correct technique and suitable equipment reduce avoidable injury risks."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: correct technique and suitable equipment reduce avoidable injury risks. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Playing surfaces should be checked for hazards before activity begins."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: playing surfaces should be checked for hazards before activity begins. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Suspected serious injuries should not be manipulated or treated as ordinary soreness."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: suspected serious injuries should not be manipulated or treated as ordinary soreness. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "First aid is immediate assistance given before professional medical care is available."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: first aid is immediate assistance given before professional medical care is available. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Health Education, Hygiene and Disease Prevention",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Personal hygiene involves habits that maintain cleanliness and reduce the spread of infection."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: personal hygiene involves habits that maintain cleanliness and reduce the spread of infection. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Handwashing with soap at appropriate times reduces transmission of many infectious agents."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: handwashing with soap at appropriate times reduces transmission of many infectious agents. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Safe water and proper sanitation help prevent waterborne diseases."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: safe water and proper sanitation help prevent waterborne diseases. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Balanced nutrition supplies energy and nutrients needed for growth, repair and normal body function."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: balanced nutrition supplies energy and nutrients needed for growth, repair and normal body function. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Immunisation prepares the immune system to recognise specified infectious diseases."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: immunisation prepares the immune system to recognise specified infectious diseases. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Communicable diseases can spread from an infected source through defined transmission routes."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: communicable diseases can spread from an infected source through defined transmission routes. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Non-communicable diseases are not ordinarily transmitted from one person to another."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: non-communicable diseases are not ordinarily transmitted from one person to another. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Environmental sanitation includes safe waste disposal, drainage and control of breeding sites for vectors."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: environmental sanitation includes safe waste disposal, drainage and control of breeding sites for vectors. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Health education helps people make informed decisions about personal and community health."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: health education helps people make informed decisions about personal and community health. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Early reporting of concerning symptoms can support timely assessment and reduce disease spread."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: early reporting of concerning symptoms can support timely assessment and reduce disease spread. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Nutrition, Diet and Healthy Living",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Carbohydrates are a major source of energy for the body."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: carbohydrates are a major source of energy for the body. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Proteins supply amino acids needed for growth and tissue repair."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: proteins supply amino acids needed for growth and tissue repair. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Fats provide concentrated energy and support absorption of fat-soluble vitamins."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: fats provide concentrated energy and support absorption of fat-soluble vitamins. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Vitamins are organic micronutrients needed for normal metabolic processes."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: vitamins are organic micronutrients needed for normal metabolic processes. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Minerals support functions such as bone formation, fluid balance and oxygen transport."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: minerals support functions such as bone formation, fluid balance and oxygen transport. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Water supports digestion, circulation, temperature regulation and waste removal."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: water supports digestion, circulation, temperature regulation and waste removal. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "A balanced diet contains appropriate amounts of different nutrient groups."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: a balanced diet contains appropriate amounts of different nutrient groups. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Food hygiene includes clean preparation surfaces, safe storage and adequate cooking."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: food hygiene includes clean preparation surfaces, safe storage and adequate cooking. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Energy needs vary with age, growth, body size and activity level."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: energy needs vary with age, growth, body size and activity level. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Regular physical activity and adequate rest are parts of a healthy lifestyle."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: regular physical activity and adequate rest are parts of a healthy lifestyle. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  },
+  {
+    "subject": "Physical and Health Education",
+    "topic": "Recreation, Dance and Outdoor Education",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Recreation is voluntary activity undertaken for enjoyment, relaxation or personal development."
+      },
+      {
+        "card": 2,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: recreation is voluntary activity undertaken for enjoyment, relaxation or personal development. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 3,
+        "note": "Active recreation involves bodily movement, while passive recreation may involve quieter leisure pursuits."
+      },
+      {
+        "card": 4,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: active recreation involves bodily movement, while passive recreation may involve quieter leisure pursuits. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 5,
+        "note": "Traditional Nigerian dances often communicate history, social identity and community values."
+      },
+      {
+        "card": 6,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: traditional Nigerian dances often communicate history, social identity and community values. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 7,
+        "note": "Rhythm is the organised pattern of beats and accents in movement or music."
+      },
+      {
+        "card": 8,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: rhythm is the organised pattern of beats and accents in movement or music. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 9,
+        "note": "Creative dance uses body movement to express ideas, feelings or themes."
+      },
+      {
+        "card": 10,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: creative dance uses body movement to express ideas, feelings or themes. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 11,
+        "note": "Outdoor education develops practical skills through learning in natural or open environments."
+      },
+      {
+        "card": 12,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: outdoor education develops practical skills through learning in natural or open environments. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 13,
+        "note": "Camping requires planning for shelter, food, sanitation, weather and environmental care."
+      },
+      {
+        "card": 14,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: camping requires planning for shelter, food, sanitation, weather and environmental care. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 15,
+        "note": "Navigation uses maps, landmarks and direction to determine position and route."
+      },
+      {
+        "card": 16,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: navigation uses maps, landmarks and direction to determine position and route. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 17,
+        "note": "Recreational activities can develop cooperation, confidence and appreciation of the environment."
+      },
+      {
+        "card": 18,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: recreational activities can develop cooperation, confidence and appreciation of the environment. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      },
+      {
+        "card": 19,
+        "note": "Participants should follow safety guidance and respect local environmental rules."
+      },
+      {
+        "card": 20,
+        "note": "Ní ìkẹ́kọ̀ọ́ àti ìdáhùn ìbéèrè JAMB, rántí pé: participants should follow safety guidance and respect local environmental rules. Lo ìmọ̀ yìí láti ṣàlàyé àpẹẹrẹ tó bá kókó ọ̀rọ̀ mu, kí o sì yà á sọ́tọ̀ kúrò ní àwọn èrò tó jọra."
+      }
+    ]
+  }
+]
