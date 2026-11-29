@@ -5,7 +5,8 @@
   "subjects": [
     {
       "name": "Agricultural Science",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/agricultural-science.json"
     },
     {
       "name": "Arabic",
@@ -119,7 +120,8 @@
     "Economics",
     "Government",
     "Geography",
-    "History"
+    "History",
+    "Agricultural Science"
   ],
-  "notes": "History added: 42 JAMB syllabus topic headings with 20 numbered note cards per topic."
+  "notes": "Agricultural Science added: 45 official JAMB syllabus topics with 20 numbered note cards per topic."
 }
