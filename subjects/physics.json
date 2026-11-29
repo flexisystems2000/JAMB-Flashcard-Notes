@@ -2824,6 +2824,86 @@
       {
         "card": 5,
         "note": "Conductors allow charges to move freely; in electrostatic equilibrium excess charge resides on the outer surface and the electric field inside the conducting material is zero. An insulator retains charges locally because its charges are not free to move throughout the material."
+      },
+      {
+        "card": 6,
+        "note": "Electric charge is a property of matter responsible for electric interactions. There are two kinds of charge, positive and negative; like charges repel and unlike charges attract."
+      },
+      {
+        "card": 7,
+        "note": "The SI unit of charge is the coulomb (C). The charge on a proton is +e and on an electron is −e, where e ≈ 1.60 × 10⁻¹⁹ C."
+      },
+      {
+        "card": 8,
+        "note": "Charge is quantised: the net charge on an isolated body is an integer multiple of the elementary charge, Q = ne."
+      },
+      {
+        "card": 9,
+        "note": "Conservation of charge states that the total electric charge of an isolated system remains constant. Charge can be transferred between bodies but is not created or destroyed in ordinary processes."
+      },
+      {
+        "card": 10,
+        "note": "Charging by friction occurs when electrons transfer between materials during rubbing. One body becomes negatively charged and the other positively charged."
+      },
+      {
+        "card": 11,
+        "note": "Charging by conduction occurs when a charged body touches another body and charge is transferred through contact."
+      },
+      {
+        "card": 12,
+        "note": "Charging by induction occurs without direct contact. A nearby charged body redistributes charges in a conductor, and earthing can leave the conductor with a net charge after the inducing body is removed in the correct sequence."
+      },
+      {
+        "card": 13,
+        "note": "An electroscope detects the presence and type of electric charge. Divergence of its leaves occurs because the leaves acquire like charges and repel."
+      },
+      {
+        "card": 14,
+        "note": "Coulomb's law states that the force between two point charges is proportional to the product of their charges and inversely proportional to the square of their separation."
+      },
+      {
+        "card": 15,
+        "note": "In vacuum, Coulomb's law is F = (1/4πε₀)|q₁q₂|/r². The force acts along the line joining the charges and is attractive for unlike charges."
+      },
+      {
+        "card": 16,
+        "note": "The permittivity of free space is ε₀. A medium's relative permittivity affects the electric force between charges compared with the force in vacuum."
+      },
+      {
+        "card": 17,
+        "note": "Electric field strength is force per unit positive test charge: E = F/q. Its SI unit is N C⁻¹, equivalent to V m⁻¹."
+      },
+      {
+        "card": 18,
+        "note": "Electric field lines point away from positive charges and towards negative charges. They never cross, and their density indicates relative field strength."
+      },
+      {
+        "card": 19,
+        "note": "The field around an isolated point charge is radial. Its magnitude is E = (1/4πε₀)|Q|/r²."
+      },
+      {
+        "card": 20,
+        "note": "A uniform electric field has constant magnitude and direction, represented by parallel, equally spaced field lines. It can be approximated between large oppositely charged parallel plates away from their edges."
+      },
+      {
+        "card": 21,
+        "note": "Electric potential at a point is work done per unit positive charge in bringing a test charge from infinity to that point, without changing its kinetic energy."
+      },
+      {
+        "card": 22,
+        "note": "Potential due to a point charge is V = (1/4πε₀)Q/r, with sign determined by the source charge. Potential is a scalar quantity."
+      },
+      {
+        "card": 23,
+        "note": "Potential difference is work done per unit charge in moving a charge between two points: V = W/Q. One volt equals one joule per coulomb."
+      },
+      {
+        "card": 24,
+        "note": "An equipotential surface has the same electric potential at every point. No work is done moving a charge along an equipotential surface, and field lines meet it at right angles."
+      },
+      {
+        "card": 25,
+        "note": "Electric potential energy of two point charges is U = (1/4πε₀)qQ/r when zero energy is defined at infinite separation. Its sign depends on the product of the charges."
       }
     ]
   },
@@ -2850,6 +2930,86 @@
       {
         "card": 5,
         "note": "Capacitors block steady-state direct current after charging but allow changing signals to pass according to frequency and circuit arrangement. They are used in coupling, decoupling, timing circuits and tuning radio-frequency circuits."
+      },
+      {
+        "card": 6,
+        "note": "A capacitor is a device that stores electric charge and electrical energy in an electric field between conductors separated by an insulating material."
+      },
+      {
+        "card": 7,
+        "note": "Capacitance is charge stored per unit potential difference: C = Q/V. Its SI unit is the farad (F), equal to one coulomb per volt."
+      },
+      {
+        "card": 8,
+        "note": "For a parallel-plate capacitor in vacuum, C = ε₀A/d, where A is plate area and d is separation. Increasing area increases capacitance; increasing separation decreases it."
+      },
+      {
+        "card": 9,
+        "note": "Inserting a dielectric between capacitor plates increases capacitance by reducing the effective electric field for a given free charge. The dielectric constant is the relative permittivity."
+      },
+      {
+        "card": 10,
+        "note": "The energy stored in a capacitor is E = ½CV² = ½QV = Q²/(2C). The energy is stored in the electric field."
+      },
+      {
+        "card": 11,
+        "note": "Capacitors connected in parallel have the same potential difference. Their equivalent capacitance is the sum: Cₑq = C₁ + C₂ + …"
+      },
+      {
+        "card": 12,
+        "note": "Capacitors connected in series carry equal magnitude charge in the ideal case. Their equivalent capacitance satisfies 1/Cₑq = 1/C₁ + 1/C₂ + …"
+      },
+      {
+        "card": 13,
+        "note": "For two capacitors in series, the equivalent capacitance is C₁C₂/(C₁ + C₂), which is smaller than either individual capacitance."
+      },
+      {
+        "card": 14,
+        "note": "When a capacitor charges through a resistor, current is initially greatest and decreases as the capacitor voltage rises towards the supply voltage."
+      },
+      {
+        "card": 15,
+        "note": "The time constant of an RC circuit is τ = RC. After one time constant during charging, capacitor voltage reaches about 63% of its final value."
+      },
+      {
+        "card": 16,
+        "note": "During discharge through a resistor, capacitor charge and voltage decrease exponentially. After one time constant, about 37% of the initial charge remains."
+      },
+      {
+        "card": 17,
+        "note": "The charging equation for an initially uncharged capacitor is Vc = Vs(1 − e⁻ᵗ/ᴿᶜ), for an ideal DC source and resistor."
+      },
+      {
+        "card": 18,
+        "note": "The discharging equation is Q = Q₀e⁻ᵗ/ᴿᶜ, and capacitor voltage follows the same exponential fraction when capacitance is constant."
+      },
+      {
+        "card": 19,
+        "note": "A dielectric is an electrical insulator that becomes polarised in an electric field. It increases capacitance and can increase the maximum operating voltage if suitably rated."
+      },
+      {
+        "card": 20,
+        "note": "Capacitors are used for energy storage, smoothing rectified supplies, timing circuits, signal coupling and frequency selection."
+      },
+      {
+        "card": 21,
+        "note": "A capacitor blocks steady DC after it has fully charged in a simple series RC circuit, but it can allow changing signals to pass depending on frequency."
+      },
+      {
+        "card": 22,
+        "note": "Capacitive reactance is Xc = 1/(2πfC). It decreases as frequency or capacitance increases and is measured in ohms."
+      },
+      {
+        "card": 23,
+        "note": "In an AC circuit containing an ideal capacitor, current leads voltage by 90°. The capacitor repeatedly stores and returns energy rather than dissipating it ideally."
+      },
+      {
+        "card": 24,
+        "note": "The voltage rating of a capacitor is the maximum specified operating voltage. Exceeding it can cause dielectric breakdown and damage."
+      },
+      {
+        "card": 25,
+        "note": "Real capacitors have leakage, equivalent series resistance and voltage limits. Practical circuit design must consider these non-ideal properties."
       }
     ]
   },
@@ -2876,6 +3036,86 @@
       {
         "card": 5,
         "note": "A battery is a combination of cells. Primary cells are not designed for recharging; secondary cells can be recharged by driving current in the reverse direction. Battery capacity is commonly expressed in ampere-hours (Ah), while energy depends also on voltage."
+      },
+      {
+        "card": 6,
+        "note": "An electric cell converts chemical energy into electrical energy through electrochemical reactions. A battery is one cell or a combination of cells."
+      },
+      {
+        "card": 7,
+        "note": "Electromotive force (e.m.f.) is the energy supplied by a source per unit charge passing through it. Its unit is the volt."
+      },
+      {
+        "card": 8,
+        "note": "Terminal potential difference is the voltage across a cell's terminals while it supplies or receives current. It may differ from e.m.f. because of internal resistance."
+      },
+      {
+        "card": 9,
+        "note": "Internal resistance is the resistance within a cell that causes a voltage drop when current flows. For a discharging cell, V = E − Ir."
+      },
+      {
+        "card": 10,
+        "note": "For a cell delivering current I through external resistance R, I = E/(R + r), where E is e.m.f. and r is internal resistance."
+      },
+      {
+        "card": 11,
+        "note": "When no current flows, terminal voltage equals the e.m.f. in the ideal measurement condition because there is no internal voltage drop."
+      },
+      {
+        "card": 12,
+        "note": "Cells connected in series with the same polarity have a combined e.m.f. equal to the sum of their e.m.f.s; internal resistances also add."
+      },
+      {
+        "card": 13,
+        "note": "Identical cells connected in parallel have the same combined e.m.f. as one cell but a lower effective internal resistance."
+      },
+      {
+        "card": 14,
+        "note": "Cells should not be connected in parallel with unequal e.m.f.s unless the arrangement is designed to prevent unwanted circulating currents."
+      },
+      {
+        "card": 15,
+        "note": "A primary cell is designed for one-way chemical reaction and is not normally rechargeable. A secondary cell can be recharged by driving the reaction in reverse."
+      },
+      {
+        "card": 16,
+        "note": "Dry cells use an electrolyte paste or other immobilised electrolyte to reduce leakage and make the cell portable."
+      },
+      {
+        "card": 17,
+        "note": "Lead-acid accumulators are rechargeable cells commonly used in vehicle starting systems. Their output voltage depends on the number of cells connected in series."
+      },
+      {
+        "card": 18,
+        "note": "During charging a secondary cell, an external source drives current in the direction that restores the active chemical materials."
+      },
+      {
+        "card": 19,
+        "note": "Capacity of a battery is commonly expressed in ampere-hours (Ah), representing the charge it can supply under specified conditions."
+      },
+      {
+        "card": 20,
+        "note": "One ampere-hour equals 3600 coulombs. A battery's actual usable capacity depends on discharge rate, temperature, age and operating conditions."
+      },
+      {
+        "card": 21,
+        "note": "Energy supplied by a cell is related to e.m.f. and charge: W = EQ. Electrical energy delivered to an external circuit depends on terminal voltage and current."
+      },
+      {
+        "card": 22,
+        "note": "Polarisation in some cells occurs when reaction products or gas bubbles accumulate at electrodes, reducing performance. Cell design and depolarising materials help limit it."
+      },
+      {
+        "card": 23,
+        "note": "Cells are combined in series when a higher voltage is required, and in parallel when greater current capability or capacity is required at the same voltage."
+      },
+      {
+        "card": 24,
+        "note": "Short-circuiting a cell creates a very low-resistance path and can produce excessive current and heating. Cells should be protected against short circuits."
+      },
+      {
+        "card": 25,
+        "note": "Safe handling includes avoiding puncture, overheating and incorrect charging, and disposing of damaged or exhausted cells according to local battery guidance."
       }
     ]
   },
@@ -2902,6 +3142,86 @@
       {
         "card": 5,
         "note": "An ammeter is connected in series and has very low resistance; a voltmeter is connected in parallel and has very high resistance. A potentiometer can compare emf accurately because at balance it draws no current from the source being measured."
+      },
+      {
+        "card": 6,
+        "note": "Electric current is the rate of flow of electric charge: I = Q/t for steady current. Its SI unit is the ampere (A)."
+      },
+      {
+        "card": 7,
+        "note": "Conventional current is defined as the direction positive charge would move, from higher potential to lower potential through an external circuit. Electron drift in metals is opposite."
+      },
+      {
+        "card": 8,
+        "note": "A complete circuit provides a closed conducting path through which current can flow. An open switch interrupts the path and stops steady current."
+      },
+      {
+        "card": 9,
+        "note": "Potential difference between two points is the energy transferred per unit charge moving between them. It is measured in volts."
+      },
+      {
+        "card": 10,
+        "note": "Ohm's law states that current through a conductor is directly proportional to potential difference across it, provided temperature and other physical conditions remain constant."
+      },
+      {
+        "card": 11,
+        "note": "Resistance is the ratio of potential difference to current: R = V/I. Its SI unit is the ohm (Ω)."
+      },
+      {
+        "card": 12,
+        "note": "For a uniform wire, R = ρL/A, where ρ is resistivity, L is length and A is cross-sectional area. Longer wires have greater resistance and thicker wires have lower resistance."
+      },
+      {
+        "card": 13,
+        "note": "Resistivity is a material property describing opposition to current flow. Its SI unit is Ω m and it depends on material and temperature."
+      },
+      {
+        "card": 14,
+        "note": "In metallic conductors, resistance usually increases with temperature because increased lattice vibrations hinder electron drift."
+      },
+      {
+        "card": 15,
+        "note": "A series circuit has one path for current. The same current flows through every series component, and the supply voltage is shared between them."
+      },
+      {
+        "card": 16,
+        "note": "Equivalent resistance in series is Rₑq = R₁ + R₂ + …, so adding a resistor in series increases total resistance."
+      },
+      {
+        "card": 17,
+        "note": "A parallel circuit has branches connected across the same two nodes. Each branch has the same potential difference, while total current is the sum of branch currents."
+      },
+      {
+        "card": 18,
+        "note": "Equivalent resistance of parallel resistors satisfies 1/Rₑq = 1/R₁ + 1/R₂ + … and is less than the smallest individual resistance."
+      },
+      {
+        "card": 19,
+        "note": "Kirchhoff's current law states that total current entering a junction equals total current leaving it, expressing conservation of charge."
+      },
+      {
+        "card": 20,
+        "note": "Kirchhoff's voltage law states that the algebraic sum of potential differences around a closed loop is zero, expressing conservation of energy."
+      },
+      {
+        "card": 21,
+        "note": "An ammeter measures current and is connected in series. It should have very low resistance so that it does not significantly change circuit current."
+      },
+      {
+        "card": 22,
+        "note": "A voltmeter measures potential difference and is connected in parallel across a component. It should have very high resistance to draw little current."
+      },
+      {
+        "card": 23,
+        "note": "A galvanometer detects small currents. With suitable shunt or series resistance it can be adapted into an ammeter or voltmeter."
+      },
+      {
+        "card": 24,
+        "note": "A Wheatstone bridge compares resistances. At balance, the galvanometer current is zero and the ratio of two resistances in one branch equals the ratio in the other."
+      },
+      {
+        "card": 25,
+        "note": "A potential divider uses series resistors to obtain a fraction of the supply voltage. For two resistors, output across R₂ is Vout = Vin R₂/(R₁ + R₂)."
       }
     ]
   },
@@ -2928,6 +3248,86 @@
       {
         "card": 5,
         "note": "Domestic wiring uses live, neutral and earth conductors. The live wire is at supply potential, neutral provides the return path, and earth connects exposed metal casing safely to ground. A circuit breaker or fuse interrupts excessive current."
+      },
+      {
+        "card": 6,
+        "note": "Electrical power is the rate at which electrical energy is transferred or converted: P = VI. Its SI unit is the watt."
+      },
+      {
+        "card": 7,
+        "note": "Using Ohm's law, electrical power in a resistor can be written P = I²R or P = V²/R."
+      },
+      {
+        "card": 8,
+        "note": "Electrical energy transferred in time t at constant power is E = Pt. In a DC circuit, E = VIt when voltage and current are constant."
+      },
+      {
+        "card": 9,
+        "note": "The commercial unit of electrical energy is the kilowatt-hour (kWh). One kWh equals 3.6 × 10⁶ joules."
+      },
+      {
+        "card": 10,
+        "note": "An electricity meter records energy consumption, commonly in kWh. The energy cost is found by multiplying the number of units used by the tariff per unit."
+      },
+      {
+        "card": 11,
+        "note": "An appliance's power rating indicates its energy transfer rate at its rated operating conditions. A 2 kW heater uses 2 kWh if it operates for one hour at that power."
+      },
+      {
+        "card": 12,
+        "note": "Joule heating is the production of thermal energy when current passes through resistance. The heat generated is H = I²Rt for constant resistance."
+      },
+      {
+        "card": 13,
+        "note": "A fuse is a protective device containing a conductor designed to melt if current exceeds a safe value for sufficient time, breaking the circuit."
+      },
+      {
+        "card": 14,
+        "note": "A circuit breaker automatically opens a circuit when it detects an abnormal current. It can usually be reset after the fault has been corrected."
+      },
+      {
+        "card": 15,
+        "note": "An earth wire provides a low-resistance path for fault current and helps protective devices disconnect a faulty appliance. It is a safety conductor, not a normal current return path."
+      },
+      {
+        "card": 16,
+        "note": "Live and neutral conductors have different roles in mains wiring. Wiring must follow local electrical codes and should be handled by qualified personnel."
+      },
+      {
+        "card": 17,
+        "note": "Transmission at high voltage reduces current for a given power because P = VI. Lower current reduces resistive line losses, which are proportional to I²R."
+      },
+      {
+        "card": 18,
+        "note": "A transformer changes alternating voltage using electromagnetic induction. A step-up transformer increases voltage and a step-down transformer decreases it."
+      },
+      {
+        "card": 19,
+        "note": "Domestic appliances convert electrical energy into other forms: heaters to thermal energy, lamps to light, motors to mechanical energy and speakers to sound."
+      },
+      {
+        "card": 20,
+        "note": "Efficiency of an electrical device is useful output power divided by input power, multiplied by 100%. Losses may occur as heat, sound or other unwanted transfers."
+      },
+      {
+        "card": 21,
+        "note": "LED lamps are generally more energy efficient than incandescent lamps because a greater fraction of input energy is converted to visible light."
+      },
+      {
+        "card": 22,
+        "note": "Power in an AC circuit depends on voltage, current and power factor. For a sinusoidal load, real power P = Vrms Irms cos φ."
+      },
+      {
+        "card": 23,
+        "note": "RMS voltage is the equivalent DC voltage that would produce the same heating effect in a resistor. For a sinusoidal supply, Vrms = Vpeak/√2."
+      },
+      {
+        "card": 24,
+        "note": "Electrical safety requires correctly rated cables, insulation, fuses or breakers, and avoidance of overloaded sockets and damaged equipment."
+      },
+      {
+        "card": 25,
+        "note": "Energy calculations should use consistent units: convert kilowatts to watts, minutes to seconds when using joules, and hours to hours when calculating kWh."
       }
     ]
   },
@@ -2954,6 +3354,86 @@
       {
         "card": 5,
         "note": "An electromagnet’s strength increases with current and number of turns and is enhanced by a suitable soft-iron core. Reversing current reverses its poles. Electromagnets are used in relays, electric bells, lifting devices and motors."
+      },
+      {
+        "card": 6,
+        "note": "A magnet produces a magnetic field and attracts ferromagnetic materials such as iron, nickel and cobalt. Every magnet has north and south poles."
+      },
+      {
+        "card": 7,
+        "note": "Like magnetic poles repel and unlike poles attract. Magnetic forces are strongest near the poles of a typical bar magnet."
+      },
+      {
+        "card": 8,
+        "note": "A magnetic field is the region where a magnetic material, pole or moving charge experiences a magnetic force."
+      },
+      {
+        "card": 9,
+        "note": "Magnetic field lines outside a bar magnet emerge from the north pole and enter the south pole. They form continuous closed loops when the field inside the magnet is included."
+      },
+      {
+        "card": 10,
+        "note": "Magnetic field lines never cross because the magnetic field at a point has one definite direction."
+      },
+      {
+        "card": 11,
+        "note": "The closer the magnetic field lines, the stronger the field represented. Parallel equally spaced lines indicate a uniform magnetic field."
+      },
+      {
+        "card": 12,
+        "note": "A compass needle aligns approximately with the local magnetic field direction. It can be used to map field lines around a magnet or current-carrying conductor."
+      },
+      {
+        "card": 13,
+        "note": "Magnetic materials may be classified as ferromagnetic, paramagnetic or diamagnetic according to their response to an applied magnetic field."
+      },
+      {
+        "card": 14,
+        "note": "Soft iron is easily magnetised and demagnetised, making it suitable for temporary magnets and transformer cores."
+      },
+      {
+        "card": 15,
+        "note": "Steel generally retains magnetism more strongly than soft iron, making it useful for permanent magnets."
+      },
+      {
+        "card": 16,
+        "note": "Induced magnetism occurs when a magnetic material becomes magnetised in an external magnetic field. The end nearest a magnet is induced with the opposite pole."
+      },
+      {
+        "card": 17,
+        "note": "A magnetic domain is a region in a ferromagnetic material where many atomic magnetic moments are aligned. Magnetisation involves increased alignment of domains."
+      },
+      {
+        "card": 18,
+        "note": "Heating or hammering a permanent magnet can disturb domain alignment and weaken its magnetism."
+      },
+      {
+        "card": 19,
+        "note": "Magnetic shielding can be achieved by using a high-permeability material to provide an easier path for magnetic flux around a protected region."
+      },
+      {
+        "card": 20,
+        "note": "The Earth's magnetic field makes a freely suspended magnet align approximately north–south. Magnetic north and geographic north are not exactly the same."
+      },
+      {
+        "card": 21,
+        "note": "Magnetic declination is the angle between geographic north and magnetic north at a location. It varies with place and time."
+      },
+      {
+        "card": 22,
+        "note": "Magnetic inclination or dip is the angle the Earth's magnetic field makes with the horizontal plane. It varies with latitude."
+      },
+      {
+        "card": 23,
+        "note": "A solenoid is a coil of wire that produces a magnetic field when current flows. Its field resembles that of a bar magnet and can be strengthened with an iron core."
+      },
+      {
+        "card": 24,
+        "note": "The magnetic field inside a long solenoid is approximately uniform. Its strength increases with current and number of turns per unit length."
+      },
+      {
+        "card": 25,
+        "note": "Electromagnets are used in relays, lifting devices, electric bells and motors because their magnetism can be controlled by current."
       }
     ]
   },
@@ -2980,6 +3460,86 @@
       {
         "card": 5,
         "note": "A moving-coil galvanometer uses the torque on a current-carrying coil in a magnetic field. Deflection is proportional to current for a suitable radial field. An ammeter uses a low-resistance shunt in parallel; a voltmeter uses a high resistance in series."
+      },
+      {
+        "card": 6,
+        "note": "A current-carrying conductor produces its own magnetic field. When placed in an external magnetic field, the fields interact and a force may act on the conductor."
+      },
+      {
+        "card": 7,
+        "note": "The motor effect is the force experienced by a current-carrying conductor in a magnetic field. It is the operating principle of electric motors and loudspeakers."
+      },
+      {
+        "card": 8,
+        "note": "For a straight conductor of length L carrying current I in a uniform magnetic field B, force magnitude is F = BIL sin θ, where θ is the angle between current and field."
+      },
+      {
+        "card": 9,
+        "note": "The force is maximum when the conductor is perpendicular to the magnetic field and zero when it is parallel to the field."
+      },
+      {
+        "card": 10,
+        "note": "The SI unit of magnetic flux density B is the tesla (T). One tesla is equivalent to one newton per ampere metre."
+      },
+      {
+        "card": 11,
+        "note": "Fleming's left-hand rule gives the directions of force, magnetic field and conventional current: thumb for force, first finger for field and second finger for current."
+      },
+      {
+        "card": 12,
+        "note": "The direction of force reverses if the current is reversed or the magnetic field direction is reversed. Reversing both leaves the force direction unchanged."
+      },
+      {
+        "card": 13,
+        "note": "The force on a moving charge in a magnetic field is F = qvB sin θ. The force is perpendicular to both velocity and magnetic field."
+      },
+      {
+        "card": 14,
+        "note": "A charged particle moving perpendicular to a uniform magnetic field follows a circular path because the magnetic force supplies the centripetal force."
+      },
+      {
+        "card": 15,
+        "note": "For a charged particle moving parallel to a magnetic field, the magnetic force is zero. At an angle, the path is helical due to perpendicular and parallel velocity components."
+      },
+      {
+        "card": 16,
+        "note": "The force on a current-carrying wire can be increased by increasing current, magnetic flux density or the length of conductor within the field."
+      },
+      {
+        "card": 17,
+        "note": "A current balance can be used to investigate the force on a conductor. Measure force change as current, field strength or conductor length is varied."
+      },
+      {
+        "card": 18,
+        "note": "An electric motor converts electrical energy into mechanical energy using the force on current-carrying conductors in a magnetic field."
+      },
+      {
+        "card": 19,
+        "note": "A simple DC motor uses a split-ring commutator to reverse coil current every half-turn, maintaining torque in the same rotational direction."
+      },
+      {
+        "card": 20,
+        "note": "The torque on a current-carrying coil in a magnetic field depends on current, field strength, coil area and number of turns."
+      },
+      {
+        "card": 21,
+        "note": "For a rectangular coil, maximum torque occurs when the plane of the coil is parallel to the magnetic field, under the standard motor arrangement."
+      },
+      {
+        "card": 22,
+        "note": "A loudspeaker uses a current-carrying voice coil in a magnetic field. Alternating current causes the coil and attached cone to vibrate and produce sound."
+      },
+      {
+        "card": 23,
+        "note": "The magnetic force does no work on an isolated moving point charge because the force is perpendicular to its instantaneous velocity; it changes direction rather than speed."
+      },
+      {
+        "card": 24,
+        "note": "Motor efficiency is reduced by resistance heating, friction, magnetic losses and sound. Efficient design reduces these losses."
+      },
+      {
+        "card": 25,
+        "note": "Applications of the motor effect include fans, pumps, electric vehicles, meters and audio transducers."
       }
     ]
   },
@@ -3006,6 +3566,86 @@
       {
         "card": 5,
         "note": "An eddy current is a circulating current induced in a bulk conductor by changing magnetic flux. It can cause heating and energy loss; laminating transformer cores or using high-resistivity core materials reduces it. Eddy currents are also used in induction heating and magnetic braking."
+      },
+      {
+        "card": 6,
+        "note": "Electromagnetic induction is the production of an e.m.f. when magnetic flux linkage through a circuit changes."
+      },
+      {
+        "card": 7,
+        "note": "Magnetic flux through a plane area is Φ = BA cos θ for a uniform field, where θ is the angle between the field and the area normal. Its SI unit is the weber (Wb)."
+      },
+      {
+        "card": 8,
+        "note": "Magnetic flux linkage is the product of flux and number of turns, NΦ, for a coil of N turns."
+      },
+      {
+        "card": 9,
+        "note": "Faraday's law states that induced e.m.f. magnitude is proportional to the rate of change of magnetic flux linkage: E = |d(NΦ)/dt|."
+      },
+      {
+        "card": 10,
+        "note": "Lenz's law states that the induced current flows in a direction that opposes the change in magnetic flux that produces it. This is consistent with conservation of energy."
+      },
+      {
+        "card": 11,
+        "note": "An e.m.f. can be induced by moving a magnet relative to a coil, moving a coil in a magnetic field, or changing the magnetic field through a stationary coil."
+      },
+      {
+        "card": 12,
+        "note": "The induced e.m.f. increases when flux changes more rapidly, the number of turns is increased, or the magnetic field is stronger, all else being equal."
+      },
+      {
+        "card": 13,
+        "note": "Reversing the direction of relative motion or the magnetic field change reverses the induced current direction."
+      },
+      {
+        "card": 14,
+        "note": "A straight conductor moving perpendicular to a magnetic field can have motional e.m.f. E = BLv, where B is flux density, L is conductor length and v is speed."
+      },
+      {
+        "card": 15,
+        "note": "An AC generator rotates a coil in a magnetic field, producing an alternating e.m.f. because the magnetic flux linkage changes continuously."
+      },
+      {
+        "card": 16,
+        "note": "A simple AC generator uses slip rings to connect the rotating coil to the external circuit without reversing the connections every half-turn."
+      },
+      {
+        "card": 17,
+        "note": "A DC generator uses a split-ring commutator to make the external current unidirectional, although the generated e.m.f. in the coil alternates."
+      },
+      {
+        "card": 18,
+        "note": "A transformer works by mutual induction: alternating current in the primary coil produces changing magnetic flux that induces e.m.f. in the secondary coil."
+      },
+      {
+        "card": 19,
+        "note": "For an ideal transformer, Vs/Vp = Ns/Np and Ip/Is = Ns/Np, where N is number of turns and subscripts identify secondary and primary."
+      },
+      {
+        "card": 20,
+        "note": "A step-up transformer has more secondary turns than primary turns and increases voltage. A step-down transformer has fewer secondary turns and reduces voltage."
+      },
+      {
+        "card": 21,
+        "note": "An ideal transformer conserves power: VpIp = VsIs. Real transformers have losses due to winding resistance, eddy currents, hysteresis and magnetic flux leakage."
+      },
+      {
+        "card": 22,
+        "note": "Eddy currents are circulating currents induced in bulk conductors by changing magnetic flux. They cause heating and can be reduced by laminating a transformer core."
+      },
+      {
+        "card": 23,
+        "note": "Hysteresis loss occurs because magnetisation lags behind the applied magnetic field during repeated cycling. Soft magnetic core materials reduce this loss."
+      },
+      {
+        "card": 24,
+        "note": "Induction cookers and wireless charging systems use changing magnetic fields to induce currents or energy transfer in nearby conductors or coils."
+      },
+      {
+        "card": 25,
+        "note": "Electromagnetic braking uses induced currents whose magnetic effects oppose motion, producing a retarding force without direct mechanical contact."
       }
     ]
   },
@@ -3032,6 +3672,86 @@
       {
         "card": 5,
         "note": "An inductor opposes changes in current and stores energy in its magnetic field; a capacitor opposes changes in voltage and stores energy in its electric field. Ideal inductors and capacitors consume no average power over a complete cycle."
+      },
+      {
+        "card": 6,
+        "note": "Alternating current periodically reverses direction. In a sinusoidal AC supply, voltage and current vary with time according to sine or cosine functions."
+      },
+      {
+        "card": 7,
+        "note": "The period T is the time for one complete AC cycle, and frequency f is the number of cycles per second. They are related by f = 1/T."
+      },
+      {
+        "card": 8,
+        "note": "Peak value is the maximum instantaneous voltage or current. Peak-to-peak value is twice the peak magnitude for a symmetrical sinusoidal waveform."
+      },
+      {
+        "card": 9,
+        "note": "For a sinusoidal waveform, root-mean-square value is peak value divided by √2. RMS values are used for power calculations in resistive circuits."
+      },
+      {
+        "card": 10,
+        "note": "In a pure resistor, AC current and voltage are in phase. The current is I = V/R at each instant for an ideal resistor."
+      },
+      {
+        "card": 11,
+        "note": "In a pure inductor, current lags voltage by 90°. Energy is stored temporarily in the magnetic field and returned to the source in an ideal inductor."
+      },
+      {
+        "card": 12,
+        "note": "Inductive reactance is XL = 2πfL. It increases with frequency and inductance and is measured in ohms."
+      },
+      {
+        "card": 13,
+        "note": "In a pure capacitor, current leads voltage by 90°. Energy is stored in the electric field and returned to the source in an ideal capacitor."
+      },
+      {
+        "card": 14,
+        "note": "Capacitive reactance is XC = 1/(2πfC). It decreases as frequency or capacitance increases."
+      },
+      {
+        "card": 15,
+        "note": "In a series RLC circuit, impedance is Z = √[R² + (XL − XC)²] for ideal components, and current magnitude is I = Vrms/Z."
+      },
+      {
+        "card": 16,
+        "note": "Impedance is the total opposition to alternating current, combining resistance and reactance. Its SI unit is the ohm."
+      },
+      {
+        "card": 17,
+        "note": "Phase angle in a series RLC circuit satisfies tan φ = (XL − XC)/R. The sign indicates whether the circuit is net inductive or capacitive."
+      },
+      {
+        "card": 18,
+        "note": "Resonance in a series RLC circuit occurs when XL = XC. The impedance is then minimum and equal to R, and current is maximum for a fixed supply voltage."
+      },
+      {
+        "card": 19,
+        "note": "The resonant frequency of an ideal LC circuit is f₀ = 1/(2π√LC). It depends on inductance and capacitance."
+      },
+      {
+        "card": 20,
+        "note": "At frequencies below series resonance, a series RLC circuit is generally capacitive; above resonance it is generally inductive."
+      },
+      {
+        "card": 21,
+        "note": "Real power in a sinusoidal AC circuit is P = VrmsIrms cos φ. The factor cos φ is the power factor."
+      },
+      {
+        "card": 22,
+        "note": "Apparent power is VrmsIrms and is measured in volt-amperes. Reactive power is associated with energy exchanged between source and reactive components."
+      },
+      {
+        "card": 23,
+        "note": "Power factor correction often uses capacitors to offset inductive reactive effects in industrial installations, reducing current for a given real power."
+      },
+      {
+        "card": 24,
+        "note": "An oscilloscope displays voltage variation with time. It can be used to measure waveform amplitude, period, frequency and phase difference."
+      },
+      {
+        "card": 25,
+        "note": "AC is used in mains distribution because transformer action allows voltage to be changed efficiently for transmission and local supply."
       }
     ]
   },
@@ -3058,6 +3778,86 @@
       {
         "card": 5,
         "note": "Gas discharge requires ionisation to create electrons and positive ions. A sufficiently strong electric field accelerates charged particles, which can ionise further gas molecules by collision and sustain a discharge."
+      },
+      {
+        "card": 6,
+        "note": "Electrolytes conduct electricity through the movement of ions when molten or dissolved in water. Metals conduct mainly through mobile electrons."
+      },
+      {
+        "card": 7,
+        "note": "An electrolyte is a substance that produces mobile ions when molten or dissolved in a suitable solvent. Strong electrolytes ionise or dissociate extensively."
+      },
+      {
+        "card": 8,
+        "note": "Electrolysis is the chemical change produced when electric current passes through an electrolyte. It involves movement and discharge of ions at electrodes."
+      },
+      {
+        "card": 9,
+        "note": "The cathode is the electrode at which reduction occurs, while the anode is the electrode at which oxidation occurs. Their signs depend on whether the cell is electrolytic or galvanic."
+      },
+      {
+        "card": 10,
+        "note": "Positive ions (cations) move towards the cathode, while negative ions (anions) move towards the anode during electrolysis."
+      },
+      {
+        "card": 11,
+        "note": "Faraday's first law of electrolysis states that the mass of a substance deposited or liberated is proportional to the total charge passed through the electrolyte."
+      },
+      {
+        "card": 12,
+        "note": "The charge passed is Q = It. For a specified ion, deposited mass can be related to charge using its chemical equivalent."
+      },
+      {
+        "card": 13,
+        "note": "Faraday's second law states that for the same quantity of electricity, masses of different substances deposited are proportional to their chemical equivalent masses."
+      },
+      {
+        "card": 14,
+        "note": "Electroplating uses electrolysis to deposit a thin layer of one metal on another object. It can improve appearance, corrosion resistance or surface properties."
+      },
+      {
+        "card": 15,
+        "note": "In copper electroplating, the object to be plated is commonly the cathode and a copper electrode may be used as the anode in a suitable copper salt solution."
+      },
+      {
+        "card": 16,
+        "note": "Electrorefining purifies a metal by dissolving impure metal at the anode and depositing purer metal at the cathode."
+      },
+      {
+        "card": 17,
+        "note": "An electrolyte's conductivity depends on ion concentration, ion mobility, temperature and the nature of the solvent."
+      },
+      {
+        "card": 18,
+        "note": "Gas conduction requires ionisation to produce electrons and positive ions. These charged particles move under an electric field and carry current."
+      },
+      {
+        "card": 19,
+        "note": "Ionisation of a gas can occur through high temperature, radiation or strong electric fields. The resulting charged particles enable electrical conduction."
+      },
+      {
+        "card": 20,
+        "note": "At sufficiently high electric field, a gas may undergo electrical breakdown and become conducting, producing a spark or discharge."
+      },
+      {
+        "card": 21,
+        "note": "Discharge tubes demonstrate conduction through low-pressure gases. Their behaviour depends on gas type, pressure, electrode arrangement and applied voltage."
+      },
+      {
+        "card": 22,
+        "note": "Thermionic emission is the release of electrons from a heated metal surface. It was used in vacuum tubes and is relevant to electron-beam devices."
+      },
+      {
+        "card": 23,
+        "note": "Photoelectric emission occurs when light of sufficient frequency ejects electrons from a material. It is distinct from ordinary ionic conduction in an electrolyte."
+      },
+      {
+        "card": 24,
+        "note": "Electrolysis is used in metal extraction, purification, electroplating and manufacture of important chemicals."
+      },
+      {
+        "card": 25,
+        "note": "Electrolytic processes require suitable safety controls because they may produce corrosive substances, reactive gases and hazardous electrical conditions."
       }
     ]
   },
@@ -3088,6 +3888,86 @@
       {
         "card": 6,
         "note": "Fission is the splitting of a heavy nucleus into lighter nuclei with energy release; fusion combines light nuclei and can release large energy. Nuclear reactions involve mass-energy conversion and require careful control because of radiation and high-energy products."
+      },
+      {
+        "card": 7,
+        "note": "Modern physics includes atomic, nuclear, quantum and relativistic ideas developed to explain observations not fully described by classical physics."
+      },
+      {
+        "card": 8,
+        "note": "An atom contains a compact nucleus and surrounding electrons. The nucleus contains protons and neutrons and accounts for nearly all the atom's mass."
+      },
+      {
+        "card": 9,
+        "note": "The atomic number Z is the number of protons, while the mass number A is the total number of protons and neutrons."
+      },
+      {
+        "card": 10,
+        "note": "Isotopes have the same atomic number but different mass numbers because they contain different numbers of neutrons."
+      },
+      {
+        "card": 11,
+        "note": "Radioactivity is the spontaneous emission of ionising radiation from unstable atomic nuclei. It is a nuclear process and is largely unaffected by ordinary chemical conditions."
+      },
+      {
+        "card": 12,
+        "note": "Alpha radiation consists of helium nuclei with two protons and two neutrons. It has strong ionising power but low penetrating power compared with beta and gamma radiation."
+      },
+      {
+        "card": 13,
+        "note": "Beta-minus radiation consists of fast electrons emitted when a neutron changes into a proton in a nucleus. It has moderate ionising and penetrating abilities."
+      },
+      {
+        "card": 14,
+        "note": "Gamma radiation is high-energy electromagnetic radiation emitted by nuclei. It has no electric charge or rest mass and is highly penetrating."
+      },
+      {
+        "card": 15,
+        "note": "An alpha particle is deflected by electric and magnetic fields towards the negative plate, while beta-minus radiation is deflected towards the positive plate; gamma radiation is undeflected."
+      },
+      {
+        "card": 16,
+        "note": "Radioactive decay is random for individual nuclei, but the behaviour of a large sample is described statistically by an exponential decay law."
+      },
+      {
+        "card": 17,
+        "note": "Half-life is the time required for half the undecayed radioactive nuclei in a sample to decay. It is independent of the initial number of nuclei for a given isotope."
+      },
+      {
+        "card": 18,
+        "note": "After n half-lives, the remaining undecayed number is N = N₀(1/2)ⁿ. Activity decreases by the same fraction under constant conditions."
+      },
+      {
+        "card": 19,
+        "note": "Activity is the rate of nuclear disintegrations and is measured in becquerels (Bq), where 1 Bq equals one decay per second."
+      },
+      {
+        "card": 20,
+        "note": "Background radiation comes from natural and human-made sources. Measurements should account for background count rate when determining a sample's activity."
+      },
+      {
+        "card": 21,
+        "note": "Ionising radiation can damage living tissue. Exposure is controlled through time, distance and shielding, with suitable monitoring and safety procedures."
+      },
+      {
+        "card": 22,
+        "note": "Nuclear fission is the splitting of a heavy nucleus into lighter nuclei, usually releasing neutrons and energy. A chain reaction may occur if emitted neutrons cause further fissions."
+      },
+      {
+        "card": 23,
+        "note": "Nuclear fusion is the joining of light nuclei to form a heavier nucleus, releasing energy when the products have greater binding energy per nucleon."
+      },
+      {
+        "card": 24,
+        "note": "Mass–energy equivalence is expressed by E = mc². A small mass difference can correspond to a large energy release because c² is very large."
+      },
+      {
+        "card": 25,
+        "note": "The photoelectric effect occurs when light ejects electrons from a material if its frequency exceeds a threshold. Increasing intensity above threshold increases emission rate, not maximum electron energy."
+      },
+      {
+        "card": 26,
+        "note": "Photon energy is E = hf = hc/λ. Planck's constant h links photon energy to frequency and is central to quantum physics."
       }
     ]
   },
@@ -3114,6 +3994,86 @@
       {
         "card": 5,
         "note": "A transistor has emitter, base and collector terminals. A small base current can control a larger collector current in a bipolar junction transistor. In switching, the transistor is driven between cut-off and saturation; in amplification it operates in its active region."
+      },
+      {
+        "card": 6,
+        "note": "Electronics is the study and application of circuits that control the flow of electrons or other charge carriers, often using semiconductor devices."
+      },
+      {
+        "card": 7,
+        "note": "A semiconductor has electrical conductivity between that of a good conductor and an insulator. Its conductivity can be controlled by doping, temperature, light and electric fields."
+      },
+      {
+        "card": 8,
+        "note": "Silicon and germanium are common elemental semiconductors. Their atoms form covalent bonds in a crystal lattice."
+      },
+      {
+        "card": 9,
+        "note": "An intrinsic semiconductor is a pure semiconductor in which charge carriers are generated thermally. The number of electrons and holes is equal."
+      },
+      {
+        "card": 10,
+        "note": "Doping introduces controlled impurities into a semiconductor to increase its conductivity and create n-type or p-type material."
+      },
+      {
+        "card": 11,
+        "note": "An n-type semiconductor has donor impurities that provide extra electrons as majority carriers. Holes are minority carriers."
+      },
+      {
+        "card": 12,
+        "note": "A p-type semiconductor has acceptor impurities that create holes as majority carriers. Electrons are minority carriers."
+      },
+      {
+        "card": 13,
+        "note": "A p–n junction is formed by joining p-type and n-type semiconductor regions. Charge diffusion creates a depletion region and built-in potential barrier."
+      },
+      {
+        "card": 14,
+        "note": "A diode conducts readily when forward biased and offers high resistance when reverse biased, provided the reverse voltage remains below breakdown."
+      },
+      {
+        "card": 15,
+        "note": "Forward bias connects the p-side to the positive terminal and the n-side to the negative terminal, reducing the junction barrier and allowing substantial current."
+      },
+      {
+        "card": 16,
+        "note": "Reverse bias connects the p-side to the negative terminal and the n-side to the positive terminal, widening the depletion region and greatly reducing current."
+      },
+      {
+        "card": 17,
+        "note": "A rectifier converts alternating current into unidirectional current. A single diode can perform half-wave rectification, while a bridge arrangement can perform full-wave rectification."
+      },
+      {
+        "card": 18,
+        "note": "A smoothing capacitor connected across a rectifier output reduces voltage ripple by charging near waveform peaks and discharging between peaks."
+      },
+      {
+        "card": 19,
+        "note": "A transistor can act as an amplifier or electronic switch. Common types include bipolar junction transistors and field-effect transistors."
+      },
+      {
+        "card": 20,
+        "note": "A bipolar junction transistor has emitter, base and collector regions. A small base current can control a larger collector current in a suitable common-emitter circuit."
+      },
+      {
+        "card": 21,
+        "note": "Transistor current gain in a common-emitter arrangement is β = Ic/Ib, where Ic is collector current and Ib is base current under stated operating conditions."
+      },
+      {
+        "card": 22,
+        "note": "An amplifier increases the amplitude of a signal using energy from a power supply. Voltage gain is output voltage amplitude divided by input voltage amplitude."
+      },
+      {
+        "card": 23,
+        "note": "An oscillator produces a repeating electrical signal using amplification and positive feedback. Its frequency depends on the circuit components and design."
+      },
+      {
+        "card": 24,
+        "note": "A logic gate performs a Boolean operation on one or more binary inputs. Basic gates include AND, OR and NOT; combinations form more complex digital circuits."
+      },
+      {
+        "card": 25,
+        "note": "Digital circuits represent information using discrete logic levels, commonly interpreted as binary 0 and 1. Noise margins and switching thresholds determine reliable operation."
       }
     ]
   },
@@ -3140,6 +4100,86 @@
       {
         "card": 5,
         "note": "Stimulated emission occurs when an incoming photon triggers an excited atom or molecule to emit a second photon with matching frequency, phase, direction and polarisation. Population inversion and an optical resonator are essential features of a laser oscillator."
+      },
+      {
+        "card": 6,
+        "note": "An optical fibre is a thin transparent strand that guides light along its length, usually by repeated total internal reflection at the core–cladding boundary."
+      },
+      {
+        "card": 7,
+        "note": "The core of an optical fibre has a higher refractive index than the surrounding cladding. This index difference enables light to remain guided within the core."
+      },
+      {
+        "card": 8,
+        "note": "Total internal reflection occurs when light in the higher-index core reaches the core–cladding boundary above the critical angle."
+      },
+      {
+        "card": 9,
+        "note": "The numerical aperture of a fibre describes its light-gathering ability. For a fibre in air, NA = √(n₁² − n₂²) for an ideal step-index fibre, where n₁ is core index and n₂ is cladding index."
+      },
+      {
+        "card": 10,
+        "note": "Acceptance angle is the maximum external angle, measured relative to the fibre axis, at which light can enter and still be guided."
+      },
+      {
+        "card": 11,
+        "note": "An optical fibre can carry information as pulses of light. A transmitter converts an electrical signal into optical pulses and a receiver converts them back."
+      },
+      {
+        "card": 12,
+        "note": "Optical fibres offer high bandwidth, low signal loss over suitable distances, small size and immunity to electromagnetic interference."
+      },
+      {
+        "card": 13,
+        "note": "Fibre-optic communication is used in telecommunications, internet backbone networks, medical endoscopes and sensing systems."
+      },
+      {
+        "card": 14,
+        "note": "Attenuation is the reduction of optical signal power as light travels through a fibre. It is commonly expressed in decibels per unit length."
+      },
+      {
+        "card": 15,
+        "note": "Dispersion in optical fibres causes pulses to spread in time. Excessive pulse spreading can cause neighbouring digital pulses to overlap and limit data rate."
+      },
+      {
+        "card": 16,
+        "note": "Modal dispersion occurs when different guided modes travel along different path lengths in a multimode fibre, arriving at different times."
+      },
+      {
+        "card": 17,
+        "note": "Single-mode fibres support one principal guided spatial mode and are used for high-bandwidth, long-distance communication."
+      },
+      {
+        "card": 18,
+        "note": "Multimode fibres have a larger core and support many modes. They are useful for shorter links and can be easier to couple light into."
+      },
+      {
+        "card": 19,
+        "note": "A laser produces light by stimulated emission. The term laser refers to light amplification by stimulated emission of radiation."
+      },
+      {
+        "card": 20,
+        "note": "Stimulated emission occurs when an incoming photon causes an excited atom or system to emit another photon with matching frequency, phase, direction and polarisation."
+      },
+      {
+        "card": 21,
+        "note": "Laser light is highly directional, coherent and often nearly monochromatic compared with ordinary light sources."
+      },
+      {
+        "card": 22,
+        "note": "A laser requires an active medium, a pumping mechanism to create population inversion, and an optical resonator that provides feedback."
+      },
+      {
+        "card": 23,
+        "note": "Population inversion occurs when more particles occupy an excited state than a lower energy state involved in the laser transition. It is necessary for net optical amplification."
+      },
+      {
+        "card": 24,
+        "note": "The resonator commonly uses two mirrors around the active medium; one mirror is partially transmitting to allow the output beam to emerge."
+      },
+      {
+        "card": 25,
+        "note": "Lasers are used in fibre communication, barcode scanners, precision measurement, manufacturing, medical procedures and scientific research, with safety controls appropriate to their power and wavelength."
       }
     ]
   }
