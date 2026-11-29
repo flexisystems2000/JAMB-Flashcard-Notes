@@ -1,0 +1,432 @@
+[
+  {
+    "subject": "Arabic",
+    "topic": "Comprehension",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic comprehension tests the ability to understand a passage written in standard Arabic and respond accurately to questions."
+      },
+      {
+        "card": 2,
+        "note": "Read the title and opening lines to identify the subject and likely direction of the passage."
+      },
+      {
+        "card": 3,
+        "note": "Identify the central idea before focusing on supporting details."
+      },
+      {
+        "card": 4,
+        "note": "Distinguish information stated directly from conclusions that must be inferred."
+      },
+      {
+        "card": 5,
+        "note": "Use surrounding words and sentence structure to infer unfamiliar vocabulary."
+      },
+      {
+        "card": 6,
+        "note": "Recognise the referent of pronouns by checking grammatical agreement and nearby nouns."
+      },
+      {
+        "card": 7,
+        "note": "Pay attention to verb tense and aspect because they establish when an event occurs."
+      },
+      {
+        "card": 8,
+        "note": "Identify the writer's purpose, such as narration, explanation, description or argument."
+      },
+      {
+        "card": 9,
+        "note": "Notice connectors that express cause, result, contrast, condition and sequence."
+      },
+      {
+        "card": 10,
+        "note": "Separate the writer's opinion from facts or statements attributed to other people."
+      },
+      {
+        "card": 11,
+        "note": "Arabic nominal sentences commonly begin with a noun or noun phrase and provide information about it."
+      },
+      {
+        "card": 12,
+        "note": "Arabic verbal sentences commonly begin with a verb and then identify the subject and other complements."
+      },
+      {
+        "card": 13,
+        "note": "Agreement in gender and number may affect adjectives, verbs and pronouns."
+      },
+      {
+        "card": 14,
+        "note": "Definite and indefinite forms can change how a noun is interpreted in a passage."
+      },
+      {
+        "card": 15,
+        "note": "Understand the function of question words such as who, what, when, where, why and how."
+      },
+      {
+        "card": 16,
+        "note": "An answer should be based on the passage rather than on outside knowledge alone."
+      },
+      {
+        "card": 17,
+        "note": "Where a question asks for a reason, identify the relevant cause rather than merely repeating the event."
+      },
+      {
+        "card": 18,
+        "note": "Where a question asks for a summary, combine essential points and omit repeated examples."
+      },
+      {
+        "card": 19,
+        "note": "Read the complete sentence around a quoted word before selecting its contextual meaning."
+      },
+      {
+        "card": 20,
+        "note": "Review each answer against the passage to avoid contradictions or unsupported assumptions."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Translation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Translation transfers meaning from a source language into a target language while preserving the original message."
+      },
+      {
+        "card": 2,
+        "note": "Translate ideas rather than replacing each source word mechanically with a dictionary equivalent."
+      },
+      {
+        "card": 3,
+        "note": "Identify the subject, verb and object before translating a complex sentence."
+      },
+      {
+        "card": 4,
+        "note": "Arabic and English differ in word order, so sentence structure may need to change during translation."
+      },
+      {
+        "card": 5,
+        "note": "Arabic grammatical gender can affect adjectives, pronouns and verb forms."
+      },
+      {
+        "card": 6,
+        "note": "Arabic nouns may be singular, dual or plural; the correct number should be retained in translation."
+      },
+      {
+        "card": 7,
+        "note": "Definite articles and other markers of definiteness may need natural equivalents in English."
+      },
+      {
+        "card": 8,
+        "note": "Possessive relationships in Arabic may be expressed through an iḍāfah construction."
+      },
+      {
+        "card": 9,
+        "note": "Prepositions often have several possible translations depending on the verb and context."
+      },
+      {
+        "card": 10,
+        "note": "Idiomatic expressions should be translated by meaning rather than by literal word substitution."
+      },
+      {
+        "card": 11,
+        "note": "Keep the tense and time reference of the source sentence unless the target language requires a natural adjustment."
+      },
+      {
+        "card": 12,
+        "note": "Preserve negation accurately; changing or omitting a negative particle reverses the meaning."
+      },
+      {
+        "card": 13,
+        "note": "Questions should remain questions in the target language and retain their intended focus."
+      },
+      {
+        "card": 14,
+        "note": "Imperatives express commands or requests and should be translated with the appropriate force."
+      },
+      {
+        "card": 15,
+        "note": "Maintain the difference between active and passive constructions when it affects meaning."
+      },
+      {
+        "card": 16,
+        "note": "Proper names are normally transliterated consistently rather than translated by their literal components."
+      },
+      {
+        "card": 17,
+        "note": "Numbers, dates, measurements and names must be transferred accurately."
+      },
+      {
+        "card": 18,
+        "note": "Check agreement and sentence completeness after translating into Arabic."
+      },
+      {
+        "card": 19,
+        "note": "Check that an English translation reads naturally without adding information absent from the source."
+      },
+      {
+        "card": 20,
+        "note": "A reliable translation preserves meaning, tone and essential detail while using correct target-language grammar."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Grammar",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic grammar studies the structure and forms of words and how they function in sentences."
+      },
+      {
+        "card": 2,
+        "note": "Ism is the Arabic grammatical category of nouns and noun-like expressions."
+      },
+      {
+        "card": 3,
+        "note": "Fi‘l is the verb category and expresses an action or state in relation to time."
+      },
+      {
+        "card": 4,
+        "note": "Harf is a particle whose function depends on its grammatical relationship with other words."
+      },
+      {
+        "card": 5,
+        "note": "A noun may be definite or indefinite, and this distinction affects its interpretation."
+      },
+      {
+        "card": 6,
+        "note": "Arabic nouns are marked for grammatical gender, commonly masculine or feminine."
+      },
+      {
+        "card": 7,
+        "note": "Arabic number distinguishes singular, dual and plural forms."
+      },
+      {
+        "card": 8,
+        "note": "Sound masculine plural and sound feminine plural follow regular formation patterns."
+      },
+      {
+        "card": 9,
+        "note": "Broken plurals change the internal pattern of the singular noun and often require memorisation."
+      },
+      {
+        "card": 10,
+        "note": "Adjectives generally agree with the nouns they describe in relevant grammatical features."
+      },
+      {
+        "card": 11,
+        "note": "Iḍāfah is a genitive construction that links two nouns, often expressing possession or association."
+      },
+      {
+        "card": 12,
+        "note": "Marfū‘, manṣūb and majrūr are important grammatical case states in standard Arabic."
+      },
+      {
+        "card": 13,
+        "note": "Nominal sentences are commonly analysed through mubtada’ and khabar."
+      },
+      {
+        "card": 14,
+        "note": "Verbal sentences are commonly analysed through the verb, subject and objects or complements."
+      },
+      {
+        "card": 15,
+        "note": "Past-tense verbs commonly describe completed events, while imperfect forms cover present or future contexts."
+      },
+      {
+        "card": 16,
+        "note": "Imperative forms express commands or requests directed to an addressee."
+      },
+      {
+        "card": 17,
+        "note": "Negation uses particles whose selection depends on the sentence and the time reference."
+      },
+      {
+        "card": 18,
+        "note": "Interrogative particles and nouns form questions and determine the information requested."
+      },
+      {
+        "card": 19,
+        "note": "Relative pronouns connect a noun with a clause that describes or identifies it."
+      },
+      {
+        "card": 20,
+        "note": "Correct parsing requires examining word endings, sentence position and the governing grammatical element."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Composition",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic composition requires a clear topic, organised ideas and accurate standard-language expression."
+      },
+      {
+        "card": 2,
+        "note": "Plan the opening, development and conclusion before writing a longer composition."
+      },
+      {
+        "card": 3,
+        "note": "A paragraph should normally develop one controlling idea with relevant supporting details."
+      },
+      {
+        "card": 4,
+        "note": "Use topic sentences to make the direction of each paragraph clear."
+      },
+      {
+        "card": 5,
+        "note": "Connectors such as ثمّ، لأنّ، لكنّ and لذلك help show sequence, cause, contrast and result."
+      },
+      {
+        "card": 6,
+        "note": "Maintain consistent tense unless the meaning requires a change in time."
+      },
+      {
+        "card": 7,
+        "note": "Check masculine and feminine agreement in nouns, adjectives and verbs."
+      },
+      {
+        "card": 8,
+        "note": "Use singular, dual and plural forms according to the intended number."
+      },
+      {
+        "card": 9,
+        "note": "Choose vocabulary that suits the subject, audience and level of formality."
+      },
+      {
+        "card": 10,
+        "note": "Avoid translating English idioms word for word when Arabic has a different natural expression."
+      },
+      {
+        "card": 11,
+        "note": "Use punctuation to separate ideas and make the structure easier to follow."
+      },
+      {
+        "card": 12,
+        "note": "Formal letters normally identify the recipient, greeting, purpose, main message and closing."
+      },
+      {
+        "card": 13,
+        "note": "An informal letter may use a warmer style but should still have a clear structure."
+      },
+      {
+        "card": 14,
+        "note": "A narrative composition presents events in a logical order and identifies the participants and setting."
+      },
+      {
+        "card": 15,
+        "note": "A descriptive composition uses precise vocabulary to communicate observable qualities and impressions."
+      },
+      {
+        "card": 16,
+        "note": "An argumentative composition states a position and supports it with relevant reasons and examples."
+      },
+      {
+        "card": 17,
+        "note": "An explanatory composition defines the subject and presents information in a logical sequence."
+      },
+      {
+        "card": 18,
+        "note": "Do not repeat the same point merely to increase the length of a composition."
+      },
+      {
+        "card": 19,
+        "note": "Review spelling, hamzah forms, agreement, case endings where required and sentence completeness."
+      },
+      {
+        "card": 20,
+        "note": "A strong composition is relevant, coherent, grammatically sound and appropriate to the assigned task."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Arabic Literature",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic literature includes poetry and prose produced across different historical periods and regions."
+      },
+      {
+        "card": 2,
+        "note": "Literary study considers the writer, period, genre, audience, language and historical setting of a text."
+      },
+      {
+        "card": 3,
+        "note": "Pre-Islamic poetry is associated with oral composition and themes such as tribal life, praise, bravery and desert experience."
+      },
+      {
+        "card": 4,
+        "note": "The qaṣīdah is a classical Arabic poetic form with a recognisable structure and conventions."
+      },
+      {
+        "card": 5,
+        "note": "Nasīb is a conventional opening section of many classical qaṣīdahs, often recalling love or abandoned places."
+      },
+      {
+        "card": 6,
+        "note": "Fakhr is self-praise or praise of one's tribe, courage or achievements."
+      },
+      {
+        "card": 7,
+        "note": "Madh is praise directed towards a person or group, often celebrating virtues and generosity."
+      },
+      {
+        "card": 8,
+        "note": "Hijā’ is satirical or critical poetry directed against a person, group or behaviour."
+      },
+      {
+        "card": 9,
+        "note": "Rithā’ is elegiac poetry expressing grief or praise for someone who has died."
+      },
+      {
+        "card": 10,
+        "note": "Islamic-era literature reflects religious, ethical and social changes associated with Islam."
+      },
+      {
+        "card": 11,
+        "note": "Qur'anic language influenced Arabic literary expression, vocabulary, rhetoric and prose style."
+      },
+      {
+        "card": 12,
+        "note": "Umayyad-era poetry includes political, tribal and urban themes alongside established poetic forms."
+      },
+      {
+        "card": 13,
+        "note": "Abbasid literature developed in a rich intellectual environment shaped by translation, scholarship and urban culture."
+      },
+      {
+        "card": 14,
+        "note": "Adab prose combines literary expression with education, ethical reflection and knowledge."
+      },
+      {
+        "card": 15,
+        "note": " maqāmah is a stylised prose genre known for rhetorical skill, narrative performance and linguistic display."
+      },
+      {
+        "card": 16,
+        "note": "Modern Arabic literature includes new forms, themes and responses to social and political change."
+      },
+      {
+        "card": 17,
+        "note": "Modern poetry includes both continuations of classical forms and experiments with structure and imagery."
+      },
+      {
+        "card": 18,
+        "note": "A simile compares two things explicitly, often using a comparison particle."
+      },
+      {
+        "card": 19,
+        "note": "A metaphor transfers meaning from one thing to another through an implied comparison."
+      },
+      {
+        "card": 20,
+        "note": "When analysing a poem, connect imagery and sound devices to the poem's overall meaning rather than listing devices alone."
+      }
+    ]
+  }
+]
