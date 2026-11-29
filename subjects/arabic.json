@@ -1,7 +1,7 @@
 [
   {
     "subject": "Arabic",
-    "topic": "Comprehension",
+    "topic": "Reading Comprehension",
     "cards": [
       {
         "card": 1,
@@ -87,7 +87,7 @@
   },
   {
     "subject": "Arabic",
-    "topic": "Translation",
+    "topic": "English-to-Arabic and Arabic-to-English Translation",
     "cards": [
       {
         "card": 1,
@@ -173,87 +173,1893 @@
   },
   {
     "subject": "Arabic",
-    "topic": "Grammar",
+    "topic": "Demonstrative, Relative, Conditional and Interrogative Nouns",
     "cards": [
       {
         "card": 1,
-        "note": "Arabic grammar studies the structure and forms of words and how they function in sentences."
+        "note": "Demonstratives point to a person or thing and distinguish near from distant reference."
       },
       {
         "card": 2,
-        "note": "Ism is the Arabic grammatical category of nouns and noun-like expressions."
+        "note": "هذا is commonly used for a near masculine singular noun, while هذه is used for a near feminine singular noun."
       },
       {
         "card": 3,
-        "note": "Fi‘l is the verb category and expresses an action or state in relation to time."
+        "note": "ذلك and تلك commonly indicate a more distant masculine and feminine singular referent respectively."
       },
       {
         "card": 4,
-        "note": "Harf is a particle whose function depends on its grammatical relationship with other words."
+        "note": "هذان and هاتان are dual demonstrative forms used with masculine and feminine dual nouns."
       },
       {
         "card": 5,
-        "note": "A noun may be definite or indefinite, and this distinction affects its interpretation."
+        "note": "هؤلاء is used for near plural human referents, while أولئك commonly points to distant plural referents."
       },
       {
         "card": 6,
-        "note": "Arabic nouns are marked for grammatical gender, commonly masculine or feminine."
+        "note": "A demonstrative normally agrees with the gender and number pattern required by the noun and construction."
       },
       {
         "card": 7,
-        "note": "Arabic number distinguishes singular, dual and plural forms."
+        "note": "Relative pronouns introduce a clause that identifies or describes an antecedent."
       },
       {
         "card": 8,
-        "note": "Sound masculine plural and sound feminine plural follow regular formation patterns."
+        "note": "الذي is the masculine singular relative pronoun and التي is the feminine singular form."
       },
       {
         "card": 9,
-        "note": "Broken plurals change the internal pattern of the singular noun and often require memorisation."
+        "note": "اللذان and اللتان are dual relative forms, while الذين is used for masculine plural human referents."
       },
       {
         "card": 10,
-        "note": "Adjectives generally agree with the nouns they describe in relevant grammatical features."
+        "note": "اللاتي and اللواتي are feminine plural relative forms found in standard Arabic usage."
       },
       {
         "card": 11,
-        "note": "Iḍāfah is a genitive construction that links two nouns, often expressing possession or association."
+        "note": "A relative clause supplies information about the noun introduced by the relative pronoun."
       },
       {
         "card": 12,
-        "note": "Marfū‘, manṣūb and majrūr are important grammatical case states in standard Arabic."
+        "note": "The relative clause may contain a pronoun that refers back to the antecedent; this is called the return pronoun."
       },
       {
         "card": 13,
-        "note": "Nominal sentences are commonly analysed through mubtada’ and khabar."
+        "note": "Conditional nouns introduce a condition and connect it with a result."
       },
       {
         "card": 14,
-        "note": "Verbal sentences are commonly analysed through the verb, subject and objects or complements."
+        "note": "من commonly introduces a condition referring to a person, while ما can refer to a thing or matter."
       },
       {
         "card": 15,
-        "note": "Past-tense verbs commonly describe completed events, while imperfect forms cover present or future contexts."
+        "note": "متى can introduce a time condition, and أينما can introduce a place condition."
       },
       {
         "card": 16,
-        "note": "Imperative forms express commands or requests directed to an addressee."
+        "note": "إنْ is a conditional particle that makes the following condition dependent on a result."
       },
       {
         "card": 17,
-        "note": "Negation uses particles whose selection depends on the sentence and the time reference."
+        "note": "Interrogative forms are used to request information and establish the focus of a question."
       },
       {
         "card": 18,
-        "note": "Interrogative particles and nouns form questions and determine the information requested."
+        "note": "من asks about a person, ما or ماذا asks about a thing, and أين asks about place."
       },
       {
         "card": 19,
-        "note": "Relative pronouns connect a noun with a clause that describes or identifies it."
+        "note": "متى asks about time, كيف asks about manner or condition, and لماذا asks about reason."
       },
       {
         "card": 20,
-        "note": "Correct parsing requires examining word endings, sentence position and the governing grammatical element."
+        "note": "Choose the interrogative or relative form by identifying whether the sentence asks a question or links descriptive information."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Masculine and Feminine Gender",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic nouns are grammatically masculine or feminine, and grammatical gender does not always indicate biological sex."
+      },
+      {
+        "card": 2,
+        "note": "Many feminine nouns end in tā’ marbūṭah (ة), although the ending is not a universal test."
+      },
+      {
+        "card": 3,
+        "note": "Some feminine nouns have no visible feminine ending and must be learned through usage."
+      },
+      {
+        "card": 4,
+        "note": "Names of females are generally feminine, while names of males are generally masculine."
+      },
+      {
+        "card": 5,
+        "note": "Words for paired body parts may be grammatically feminine even when their form does not show tā’ marbūṭah."
+      },
+      {
+        "card": 6,
+        "note": "Adjectives normally agree with the nouns they describe in gender as well as other agreement features."
+      },
+      {
+        "card": 7,
+        "note": "A feminine singular noun normally takes a feminine singular adjective in a simple descriptive phrase."
+      },
+      {
+        "card": 8,
+        "note": "A masculine singular noun normally takes a masculine singular adjective in a simple descriptive phrase."
+      },
+      {
+        "card": 9,
+        "note": "Verbs may show gender agreement with their subjects, especially when the subject follows the verb."
+      },
+      {
+        "card": 10,
+        "note": "With a feminine singular subject following a verb, the verb commonly carries a feminine marker."
+      },
+      {
+        "card": 11,
+        "note": "Demonstratives must be selected to match the grammatical gender of the noun they point to."
+      },
+      {
+        "card": 12,
+        "note": "Relative pronouns also show gender distinctions, such as الذي and التي."
+      },
+      {
+        "card": 13,
+        "note": "Pronouns have masculine and feminine forms, so the referent must be identified accurately."
+      },
+      {
+        "card": 14,
+        "note": "Some collective and non-human plural nouns take feminine singular agreement in standard Arabic."
+      },
+      {
+        "card": 15,
+        "note": "Agreement with non-human plurals is a frequent feature in Arabic reading and grammar exercises."
+      },
+      {
+        "card": 16,
+        "note": "Do not decide gender from English translation alone; inspect Arabic usage and form."
+      },
+      {
+        "card": 17,
+        "note": "The feminine marker ة changes pronunciation and spelling behaviour when a noun is connected to another word."
+      },
+      {
+        "card": 18,
+        "note": "Sound feminine plurals commonly end in ات, but not every word ending in ات is automatically a sound feminine plural."
+      },
+      {
+        "card": 19,
+        "note": "Gender agreement should be checked across the noun, adjective, demonstrative, pronoun and verb in a sentence."
+      },
+      {
+        "card": 20,
+        "note": "Correct gender selection makes Arabic sentences grammatically coherent and prevents mismatched descriptions."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Characteristics and Signs of Nouns",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An Arabic noun names a person, place, object, quality, concept or entity."
+      },
+      {
+        "card": 2,
+        "note": "A noun can be recognised by grammatical signs that distinguish it from verbs and particles."
+      },
+      {
+        "card": 3,
+        "note": "One sign of a noun is the ability to accept the definite article ال."
+      },
+      {
+        "card": 4,
+        "note": "Tanwīn is a nunation ending that commonly marks an indefinite noun in appropriate contexts."
+      },
+      {
+        "card": 5,
+        "note": "A noun may accept a preposition before it and then appear in the genitive case."
+      },
+      {
+        "card": 6,
+        "note": "A noun may occur as the second element of an iḍāfah construction and become genitive."
+      },
+      {
+        "card": 7,
+        "note": "Vocative particles such as يا may be followed by a noun being addressed."
+      },
+      {
+        "card": 8,
+        "note": "A noun may function as the subject of a nominal sentence."
+      },
+      {
+        "card": 9,
+        "note": "A noun may function as the object of a verb or as the complement of a preposition."
+      },
+      {
+        "card": 10,
+        "note": "Arabic nouns can be definite or indefinite, and definiteness affects reference."
+      },
+      {
+        "card": 11,
+        "note": "Proper names are definite by their naming function even when they do not take ال."
+      },
+      {
+        "card": 12,
+        "note": "Pronouns are definite forms that refer to participants or previously identified entities."
+      },
+      {
+        "card": 13,
+        "note": "Demonstrative nouns identify a referent by distance or context."
+      },
+      {
+        "card": 14,
+        "note": "Relative nouns introduce a clause that specifies an antecedent."
+      },
+      {
+        "card": 15,
+        "note": "Nouns may be singular, dual or plural according to number."
+      },
+      {
+        "card": 16,
+        "note": "Nouns are classified by grammatical gender as masculine or feminine."
+      },
+      {
+        "card": 17,
+        "note": "Some nouns are declinable and show case endings according to their syntactic role."
+      },
+      {
+        "card": 18,
+        "note": "Some nouns are indeclinable and retain a fixed ending in different syntactic positions."
+      },
+      {
+        "card": 19,
+        "note": "A verbal noun (maṣdar) names an action or state without expressing its time in the way a finite verb does."
+      },
+      {
+        "card": 20,
+        "note": "To identify a noun in a sentence, examine its form, possible endings and syntactic function together."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Dual (Al-Muthannā)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The Arabic dual form refers to exactly two people, objects or entities."
+      },
+      {
+        "card": 2,
+        "note": "The dual is formed from a singular noun by adding a suffix whose form depends on grammatical case."
+      },
+      {
+        "card": 3,
+        "note": "In the nominative case, the regular dual commonly ends in انِ."
+      },
+      {
+        "card": 4,
+        "note": "In the accusative and genitive cases, the regular dual commonly ends in ينِ."
+      },
+      {
+        "card": 5,
+        "note": "The dual suffix is attached to the noun stem after the appropriate spelling adjustments."
+      },
+      {
+        "card": 6,
+        "note": "The dual form is distinct from a plural, which refers to three or more in ordinary counting."
+      },
+      {
+        "card": 7,
+        "note": "Both masculine and feminine nouns can form duals."
+      },
+      {
+        "card": 8,
+        "note": "كتاب becomes كتابانِ in the nominative dual and كتابينِ in the oblique cases."
+      },
+      {
+        "card": 9,
+        "note": "طالبة becomes طالبتانِ in the nominative dual and طالبتينِ in the oblique cases."
+      },
+      {
+        "card": 10,
+        "note": "The dual ending may lose its nūn in an iḍāfah construction."
+      },
+      {
+        "card": 11,
+        "note": "After the dual is placed in an iḍāfah, the following noun identifies or possesses the two items."
+      },
+      {
+        "card": 12,
+        "note": "Adjectives describing a dual noun normally reflect its dual number and grammatical gender."
+      },
+      {
+        "card": 13,
+        "note": "Demonstratives have dual forms such as هذان and هاتان."
+      },
+      {
+        "card": 14,
+        "note": "Dual pronouns include forms referring to two people, such as هما for both masculine and feminine contexts."
+      },
+      {
+        "card": 15,
+        "note": "Verbs and pronouns must be interpreted with attention to whether the subject is dual."
+      },
+      {
+        "card": 16,
+        "note": "The dual can refer to two people of the same gender or to two non-human objects."
+      },
+      {
+        "card": 17,
+        "note": "Some nouns have irregular or lexicalised dual forms that should be learned individually."
+      },
+      {
+        "card": 18,
+        "note": "Numbers and counting expressions may use constructions different from the simple grammatical dual."
+      },
+      {
+        "card": 19,
+        "note": "Identify the syntactic role of a dual noun before choosing انِ or ينِ."
+      },
+      {
+        "card": 20,
+        "note": "Dual formation is tested through recognition, sentence completion, agreement and case selection."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Plurals: Sound Masculine, Sound Feminine and Broken",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic plurals refer to more than two people, objects or entities."
+      },
+      {
+        "card": 2,
+        "note": "The sound masculine plural commonly adds ونَ in the nominative and ينَ in the accusative or genitive."
+      },
+      {
+        "card": 3,
+        "note": "The sound masculine plural is commonly used for masculine human nouns and certain adjectives."
+      },
+      {
+        "card": 4,
+        "note": "معلم becomes معلمونَ in the nominative sound masculine plural and معلمينَ in oblique cases."
+      },
+      {
+        "card": 5,
+        "note": "The nūn of a sound masculine plural is commonly dropped in an iḍāfah construction."
+      },
+      {
+        "card": 6,
+        "note": "The sound feminine plural is commonly formed by adding ات to the singular stem."
+      },
+      {
+        "card": 7,
+        "note": "طالبة becomes طالبات, illustrating the regular sound feminine plural pattern."
+      },
+      {
+        "card": 8,
+        "note": "The sound feminine plural commonly takes a kasrah in the genitive and accusative case in standard declension."
+      },
+      {
+        "card": 9,
+        "note": "Not every word ending in ات is a sound feminine plural; the singular form and meaning must be checked."
+      },
+      {
+        "card": 10,
+        "note": "A broken plural changes the internal pattern of the singular rather than simply adding a regular suffix."
+      },
+      {
+        "card": 11,
+        "note": "كتب is a broken plural of كتاب, showing an internal vowel and pattern change."
+      },
+      {
+        "card": 12,
+        "note": "رجال is a broken plural of رجل and must be learned as a lexical pattern."
+      },
+      {
+        "card": 13,
+        "note": "Broken plurals follow several morphological patterns, so memorisation and reading practice are important."
+      },
+      {
+        "card": 14,
+        "note": "Plural agreement depends on whether the noun refers to humans or non-human things and on the sentence construction."
+      },
+      {
+        "card": 15,
+        "note": "Non-human plural nouns commonly take feminine singular adjective agreement in standard Arabic."
+      },
+      {
+        "card": 16,
+        "note": "Human masculine plural nouns commonly take masculine plural agreement in suitable contexts."
+      },
+      {
+        "card": 17,
+        "note": "Human feminine plural nouns may take feminine plural agreement."
+      },
+      {
+        "card": 18,
+        "note": "Some nouns have more than one plural form with different usage or meanings."
+      },
+      {
+        "card": 19,
+        "note": "Plural forms may be declinable, and their case ending depends on their syntactic role."
+      },
+      {
+        "card": 20,
+        "note": "To identify a plural correctly, compare it with its singular, examine its pattern and check agreement in the sentence."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Construct Phrase (Al-Iḍāfah)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An iḍāfah is a grammatical construction that links two nouns in a relationship such as possession, association or specification."
+      },
+      {
+        "card": 2,
+        "note": "The first noun in an iḍāfah is called the muḍāf, or construct noun."
+      },
+      {
+        "card": 3,
+        "note": "The second noun is called the muḍāf ilayh and is normally in the genitive case."
+      },
+      {
+        "card": 4,
+        "note": "The muḍāf does not normally take tanwīn in an iḍāfah construction."
+      },
+      {
+        "card": 5,
+        "note": "The muḍāf does not normally take the definite article ال when it is directly connected to the second noun."
+      },
+      {
+        "card": 6,
+        "note": "The muḍāf ilayh may be definite or indefinite, and its definiteness affects the whole phrase."
+      },
+      {
+        "card": 7,
+        "note": "كتاب الطالب means 'the student's book', with الطالب in the genitive position."
+      },
+      {
+        "card": 8,
+        "note": "باب البيت means 'the door of the house', showing a relationship between two nouns."
+      },
+      {
+        "card": 9,
+        "note": "The two nouns in an iḍāfah are written as separate words but read as one connected grammatical phrase."
+      },
+      {
+        "card": 10,
+        "note": "An adjective describing the first noun normally follows the complete iḍāfah phrase."
+      },
+      {
+        "card": 11,
+        "note": "An adjective describing the second noun follows the second noun and agrees with that noun."
+      },
+      {
+        "card": 12,
+        "note": "The muḍāf may be singular, dual or plural."
+      },
+      {
+        "card": 13,
+        "note": "When a dual or sound masculine plural noun is muḍāf, its nūn is dropped."
+      },
+      {
+        "card": 14,
+        "note": "Possessive pronoun suffixes can express ownership without using a separate muḍāf ilayh noun."
+      },
+      {
+        "card": 15,
+        "note": "Iḍāfah can express material, type, time, place or a more general association, not only ownership."
+      },
+      {
+        "card": 16,
+        "note": "Distinguish iḍāfah from an adjective phrase: the second noun is genitive, while an adjective agrees with the noun it describes."
+      },
+      {
+        "card": 17,
+        "note": "The first noun's case depends on its role in the larger sentence, not simply on being muḍāf."
+      },
+      {
+        "card": 18,
+        "note": "The second noun remains genitive even when the whole iḍāfah phrase functions as a subject or object."
+      },
+      {
+        "card": 19,
+        "note": "Long iḍāfah chains can contain more than two nouns, with each following noun linked to the one before it."
+      },
+      {
+        "card": 20,
+        "note": "To analyse an iḍāfah, identify the first noun, the genitive second noun and the relationship expressed."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Detached and Attached Pronouns",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic pronouns replace nouns or identify participants without repeating their names."
+      },
+      {
+        "card": 2,
+        "note": "Detached pronouns are written as independent words and can appear in positions such as subject or predicate."
+      },
+      {
+        "card": 3,
+        "note": "أنا means 'I' and refers to a first-person singular speaker."
+      },
+      {
+        "card": 4,
+        "note": "نحن means 'we' and refers to a first-person plural group."
+      },
+      {
+        "card": 5,
+        "note": "أنتَ is the masculine singular second-person pronoun, while أنتِ is feminine singular."
+      },
+      {
+        "card": 6,
+        "note": "أنتما is used for two people, and أنتم and أنتنّ are plural second-person forms."
+      },
+      {
+        "card": 7,
+        "note": "هو is the masculine singular third-person pronoun, while هي is feminine singular."
+      },
+      {
+        "card": 8,
+        "note": "هما refers to two third-person entities, with context determining gender."
+      },
+      {
+        "card": 9,
+        "note": "هم and هنّ are third-person plural forms for masculine and feminine groups respectively."
+      },
+      {
+        "card": 10,
+        "note": "Attached pronouns join to verbs, nouns or prepositions and cannot normally stand alone."
+      },
+      {
+        "card": 11,
+        "note": "A possessive suffix attached to a noun indicates the possessor, as in كتابي ('my book')."
+      },
+      {
+        "card": 12,
+        "note": "An object suffix attached to a verb identifies the person or thing receiving the action."
+      },
+      {
+        "card": 13,
+        "note": "Pronoun suffixes attached to prepositions express relationships such as 'to him' or 'with them'."
+      },
+      {
+        "card": 14,
+        "note": "Some attached forms vary according to the word they join and the surrounding sounds."
+      },
+      {
+        "card": 15,
+        "note": "The pronoun ـهُ commonly means 'his' or 'him' depending on its grammatical attachment."
+      },
+      {
+        "card": 16,
+        "note": "The suffix ـها commonly refers to 'her' or 'it' for a feminine referent."
+      },
+      {
+        "card": 17,
+        "note": "The suffix ـهم commonly refers to 'them' or 'their' for a masculine plural group."
+      },
+      {
+        "card": 18,
+        "note": "Pronoun reference must agree with the intended antecedent in person, number and gender."
+      },
+      {
+        "card": 19,
+        "note": "Detached pronouns may be used for emphasis or contrast when the sentence already indicates the subject."
+      },
+      {
+        "card": 20,
+        "note": "Distinguish a possessive suffix on a noun from an object suffix on a verb by examining the word it attaches to."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Adjectives, Conjunctions, Apposition and Emphasis",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic grammatical dependents follow a word they relate to and share relevant grammatical features with it."
+      },
+      {
+        "card": 2,
+        "note": "An adjective (na‘t) describes a noun and normally agrees with it in case, definiteness, gender and number."
+      },
+      {
+        "card": 3,
+        "note": "An adjective generally follows the noun it modifies rather than preceding it."
+      },
+      {
+        "card": 4,
+        "note": "A definite noun commonly takes a definite adjective, while an indefinite noun commonly takes an indefinite adjective."
+      },
+      {
+        "card": 5,
+        "note": "An adjective may describe a physical quality, moral quality, colour, size or other characteristic."
+      },
+      {
+        "card": 6,
+        "note": "Conjunctions link words, phrases or clauses and clarify their relationship."
+      },
+      {
+        "card": 7,
+        "note": "و commonly expresses addition, while فَ can express sequence or consequence depending on context."
+      },
+      {
+        "card": 8,
+        "note": "ثمّ often expresses sequence with an interval or later stage."
+      },
+      {
+        "card": 9,
+        "note": "أو commonly introduces an alternative or choice."
+      },
+      {
+        "card": 10,
+        "note": "لكنّ expresses contrast or correction and affects the grammatical structure of the clause it governs."
+      },
+      {
+        "card": 11,
+        "note": "Apposition (badal) places a second noun after another to identify, clarify or replace it."
+      },
+      {
+        "card": 12,
+        "note": "Badal commonly follows the case of the noun it explains."
+      },
+      {
+        "card": 13,
+        "note": "Emphasis (tawkīd) strengthens or confirms a preceding word or statement."
+      },
+      {
+        "card": 14,
+        "note": "لفظي emphasis repeats a word or expression to reinforce it."
+      },
+      {
+        "card": 15,
+        "note": "معنوي emphasis may use words such as نفس and عين in agreement with the noun being emphasised."
+      },
+      {
+        "card": 16,
+        "note": "An adjective phrase should not be confused with an iḍāfah: an adjective describes, while iḍāfah links two nouns."
+      },
+      {
+        "card": 17,
+        "note": "A conjunction does not normally create the same agreement relationship as an adjective."
+      },
+      {
+        "card": 18,
+        "note": "Apposition can provide a more specific name or explanation for a preceding noun."
+      },
+      {
+        "card": 19,
+        "note": "Identify the grammatical role of a dependent word before deciding its case ending."
+      },
+      {
+        "card": 20,
+        "note": "These dependent structures improve precision by describing, linking, clarifying or reinforcing sentence elements."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Prepositions, Subjunctive Particles and Jussive Particles",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Prepositions are particles that govern a following noun and place it in the genitive case."
+      },
+      {
+        "card": 2,
+        "note": "Common Arabic prepositions include من، إلى، عن، على، في، ب، ل and ك."
+      },
+      {
+        "card": 3,
+        "note": "في commonly expresses location or time and is translated as 'in' or 'at' according to context."
+      },
+      {
+        "card": 4,
+        "note": "إلى commonly indicates direction or a destination and often means 'to' or 'towards'."
+      },
+      {
+        "card": 5,
+        "note": "من may indicate origin, source, separation or partitive meaning."
+      },
+      {
+        "card": 6,
+        "note": "على can express physical position, obligation or other relationships depending on context."
+      },
+      {
+        "card": 7,
+        "note": "ب may express instrument, accompaniment, cause or means."
+      },
+      {
+        "card": 8,
+        "note": "ل may express possession, purpose, benefit or direction."
+      },
+      {
+        "card": 9,
+        "note": "Prepositions can attach directly to pronoun suffixes, as in له and بها."
+      },
+      {
+        "card": 10,
+        "note": "A noun governed by a preposition is majrūr and may show kasrah or another genitive marker."
+      },
+      {
+        "card": 11,
+        "note": "Some particles make the following imperfect verb manṣūb, changing its ending."
+      },
+      {
+        "card": 12,
+        "note": "أنْ commonly introduces a subjunctive imperfect verb and can mean 'that' in suitable constructions."
+      },
+      {
+        "card": 13,
+        "note": "لن negates a future action and governs a subjunctive imperfect verb."
+      },
+      {
+        "card": 14,
+        "note": "كي can express purpose and is commonly followed by a subjunctive verb."
+      },
+      {
+        "card": 15,
+        "note": "لام التعليل expresses purpose and may govern a subjunctive verb in its construction."
+      },
+      {
+        "card": 16,
+        "note": "Jussive particles govern the imperfect verb and produce a majzūm form."
+      },
+      {
+        "card": 17,
+        "note": "لم negates a past-related action by governing the imperfect verb in the jussive."
+      },
+      {
+        "card": 18,
+        "note": "لا الناهية is used to prohibit an action and governs a jussive imperfect verb."
+      },
+      {
+        "card": 19,
+        "note": "لمّا can negate an action that has not yet occurred up to the reference time and governs the jussive."
+      },
+      {
+        "card": 20,
+        "note": "Determine whether a particle is a preposition, subjunctive governor or jussive governor before analysing the word that follows."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Transitive and Intransitive Verbs",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A transitive verb requires or can take an object to complete its meaning."
+      },
+      {
+        "card": 2,
+        "note": "An intransitive verb expresses an action or state that does not directly take an object."
+      },
+      {
+        "card": 3,
+        "note": "قرأ الطالب الكتاب is transitive because الكتاب receives the action of reading."
+      },
+      {
+        "card": 4,
+        "note": "جلس الطالب is intransitive because the verb جلس does not require a direct object."
+      },
+      {
+        "card": 5,
+        "note": "Some verbs are transitive to one object, while others can govern two objects."
+      },
+      {
+        "card": 6,
+        "note": "A verb's transitivity should be checked through its meaning and its use in a complete sentence."
+      },
+      {
+        "card": 7,
+        "note": "An object of a transitive verb is commonly manṣūb in a simple active construction."
+      },
+      {
+        "card": 8,
+        "note": "An intransitive verb may still be followed by an adverbial phrase or prepositional complement."
+      },
+      {
+        "card": 9,
+        "note": "A prepositional complement does not automatically make a verb transitive in the direct-object sense."
+      },
+      {
+        "card": 10,
+        "note": "Some verbs can be used transitively or intransitively with a change in meaning or construction."
+      },
+      {
+        "card": 11,
+        "note": "Passive formation is generally associated with transitive verbs because an object can become the نائب الفاعل."
+      },
+      {
+        "card": 12,
+        "note": "An intransitive verb may be made causative through a morphological pattern or an added construction."
+      },
+      {
+        "card": 13,
+        "note": "Form IV and other derived verb patterns can change a verb's valency and meaning."
+      },
+      {
+        "card": 14,
+        "note": "Do not identify a verb as transitive merely because another noun appears later in the sentence."
+      },
+      {
+        "card": 15,
+        "note": "Ask whether the noun answers 'what?' or 'whom?' directly after the verb to help identify a direct object."
+      },
+      {
+        "card": 16,
+        "note": "An object may be omitted when it is understood from context, even though the verb is transitive."
+      },
+      {
+        "card": 17,
+        "note": "Verbs that govern two objects often express giving, informing, teaching or making someone know something."
+      },
+      {
+        "card": 18,
+        "note": "Transitivity affects sentence analysis, passive voice formation and the case of complements."
+      },
+      {
+        "card": 19,
+        "note": "Lexicons often identify a verb's common patterns and whether it takes one or more objects."
+      },
+      {
+        "card": 20,
+        "note": "Practice by writing a complete sentence and marking the verb, subject, direct object and prepositional phrases."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Past Tense Verb",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The Arabic past-tense verb (fi‘l māḍī) commonly expresses an action viewed as completed."
+      },
+      {
+        "card": 2,
+        "note": "The basic past-tense form is conventionally cited in the third-person masculine singular, such as كتبَ."
+      },
+      {
+        "card": 3,
+        "note": "Past-tense verbs take endings that indicate the person, number and gender of the subject."
+      },
+      {
+        "card": 4,
+        "note": "كتبتُ means 'I wrote', with the suffix تُ identifying a first-person singular subject."
+      },
+      {
+        "card": 5,
+        "note": "كتبنا means 'we wrote', with نا marking the first-person plural subject."
+      },
+      {
+        "card": 6,
+        "note": "كتبا indicates that two masculine subjects performed the action."
+      },
+      {
+        "card": 7,
+        "note": "كتبوا indicates a masculine plural subject in the third person."
+      },
+      {
+        "card": 8,
+        "note": "كتبتْ commonly indicates a feminine singular subject in the third person."
+      },
+      {
+        "card": 9,
+        "note": "كتبنَ indicates a feminine plural subject in the third person."
+      },
+      {
+        "card": 10,
+        "note": "The subject may be attached to the verb as a pronoun suffix or stated separately."
+      },
+      {
+        "card": 11,
+        "note": "When the subject follows a past-tense verb, agreement patterns should be checked carefully."
+      },
+      {
+        "card": 12,
+        "note": "Negation of a past event commonly uses ما before the past-tense verb."
+      },
+      {
+        "card": 13,
+        "note": "لم plus an imperfect verb can also express past-related negation through the jussive construction."
+      },
+      {
+        "card": 14,
+        "note": "Past-tense verbs may appear in conditional, narrative and reported-speech contexts."
+      },
+      {
+        "card": 15,
+        "note": "The form of a weak verb may change because of a weak root letter."
+      },
+      {
+        "card": 16,
+        "note": "Sound verbs retain their root consonants more regularly than weak verbs."
+      },
+      {
+        "card": 17,
+        "note": "Geminate verbs contain a doubled middle or final root consonant and may show special spelling behaviour."
+      },
+      {
+        "card": 18,
+        "note": "Hamzated verbs contain hamzah as one of their root letters and follow relevant orthographic rules."
+      },
+      {
+        "card": 19,
+        "note": "Time expressions such as أمس and في العام الماضي help establish a past-time context."
+      },
+      {
+        "card": 20,
+        "note": "Identify the verb's subject suffix, root pattern and sentence context before translating its tense and meaning."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Imperfect / Present-Future Verb",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The Arabic imperfect verb (fi‘l muḍāri‘) commonly expresses present, habitual or future meaning according to context."
+      },
+      {
+        "card": 2,
+        "note": "Imperfect verbs begin with one of the four common prefix letters أ، ن، ي and ت."
+      },
+      {
+        "card": 3,
+        "note": "أكتبُ commonly means 'I write' or 'I am writing' according to context."
+      },
+      {
+        "card": 4,
+        "note": "نكتبُ commonly means 'we write' or 'we are writing'."
+      },
+      {
+        "card": 5,
+        "note": "يكتبُ is a common third-person masculine singular imperfect form."
+      },
+      {
+        "card": 6,
+        "note": "تكتبُ can refer to a feminine singular subject or a second-person masculine singular subject, depending on context."
+      },
+      {
+        "card": 7,
+        "note": "Imperfect verbs change endings according to mood: indicative, subjunctive or jussive."
+      },
+      {
+        "card": 8,
+        "note": "The indicative form is the normal mood when no governing subjunctive or jussive particle changes it."
+      },
+      {
+        "card": 9,
+        "note": "Subjunctive particles such as أنْ and لن affect the ending of the imperfect verb."
+      },
+      {
+        "card": 10,
+        "note": "Jussive particles such as لم and لا الناهية affect the imperfect verb's mood."
+      },
+      {
+        "card": 11,
+        "note": "Sound verbs commonly show ḍammah in the indicative, fatḥah in the subjunctive and sukūn in the jussive."
+      },
+      {
+        "card": 12,
+        "note": "Final-weak verbs may show deletion or estimated case and mood markers."
+      },
+      {
+        "card": 13,
+        "note": "The five verbs (al-af‘āl al-khamsah) have special mood markers involving retention or deletion of nūn."
+      },
+      {
+        "card": 14,
+        "note": "سوف and سـ can mark future reference when used with the imperfect verb."
+      },
+      {
+        "card": 15,
+        "note": "لا النافية negates a present or habitual action without functioning as the prohibitive لا."
+      },
+      {
+        "card": 16,
+        "note": "لا الناهية prohibits an action and makes the imperfect verb jussive."
+      },
+      {
+        "card": 17,
+        "note": "كان plus an imperfect verb can describe an ongoing or habitual action in a past context."
+      },
+      {
+        "card": 18,
+        "note": "Time adverbs and surrounding clauses help determine whether the imperfect form refers to present or future time."
+      },
+      {
+        "card": 19,
+        "note": "Do not confuse the imperfect verb's tense meaning with its grammatical mood."
+      },
+      {
+        "card": 20,
+        "note": "To parse an imperfect verb, identify its prefix, subject, governing particle and final mood marker."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Imperative Verb",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The imperative (fi‘l amr) expresses a command, instruction, request or direction."
+      },
+      {
+        "card": 2,
+        "note": "An imperative is normally addressed directly to a second-person listener."
+      },
+      {
+        "card": 3,
+        "note": "Arabic imperative forms are derived from the imperfect verb according to its pattern."
+      },
+      {
+        "card": 4,
+        "note": "كتبَ has the second-person imperative اكتبْ, meaning 'write'."
+      },
+      {
+        "card": 5,
+        "note": "قرأَ has the imperative اقرأْ, meaning 'read'."
+      },
+      {
+        "card": 6,
+        "note": "Imperative forms change according to whether the addressee is masculine, feminine, dual or plural."
+      },
+      {
+        "card": 7,
+        "note": "اكتبي is a feminine singular imperative form addressed to one female listener."
+      },
+      {
+        "card": 8,
+        "note": "اكتبا addresses two listeners, while اكتبوا addresses a masculine plural group."
+      },
+      {
+        "card": 9,
+        "note": "اكتبنَ is used for a feminine plural group in the relevant standard pattern."
+      },
+      {
+        "card": 10,
+        "note": "The imperative of a sound verb commonly ends in sukūn in its basic singular form."
+      },
+      {
+        "card": 11,
+        "note": "Some imperative forms begin with hamzat al-waṣl to make pronunciation possible."
+      },
+      {
+        "card": 12,
+        "note": "Weak verbs may show changes or deletion of a weak root letter in the imperative."
+      },
+      {
+        "card": 13,
+        "note": "An imperative can be softened into a polite request through expressions such as من فضلك."
+      },
+      {
+        "card": 14,
+        "note": "لا الناهية followed by a jussive imperfect verb is a common way to express prohibition."
+      },
+      {
+        "card": 15,
+        "note": "Imperatives appear in instructions, classroom directions, recipes and formal guidance."
+      },
+      {
+        "card": 16,
+        "note": "The subject of an imperative is understood as the person being addressed."
+      },
+      {
+        "card": 17,
+        "note": "Object pronouns can attach to an imperative, as in اقرأه ('read it')."
+      },
+      {
+        "card": 18,
+        "note": "Imperative meaning depends on tone and context; it may express advice rather than a strict order."
+      },
+      {
+        "card": 19,
+        "note": "Check the intended addressee before selecting the correct imperative ending."
+      },
+      {
+        "card": 20,
+        "note": "Translate an imperative according to its communicative force, not merely as a future statement."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Abrogating Verbs and Particles (Al-Nawāsikh)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Al-nawāsikh are grammatical elements that enter a nominal sentence and alter the case or role of its components."
+      },
+      {
+        "card": 2,
+        "note": "كان and its sisters enter a nominal sentence and make the original subject ism kāna marfū‘ and the predicate khabar kāna manṣūb."
+      },
+      {
+        "card": 3,
+        "note": "كان commonly places a state or event in a past context."
+      },
+      {
+        "card": 4,
+        "note": "أصبح can indicate becoming or a state associated with the morning, depending on context."
+      },
+      {
+        "card": 5,
+        "note": "أمسى can indicate an evening state or becoming."
+      },
+      {
+        "card": 6,
+        "note": "صار commonly expresses a change of state or transformation."
+      },
+      {
+        "card": 7,
+        "note": "ليس is used to negate a nominal statement."
+      },
+      {
+        "card": 8,
+        "note": "ما زال and related forms can express continuation when their grammatical conditions are met."
+      },
+      {
+        "card": 9,
+        "note": "إنّ and its sisters enter a nominal sentence and make the ism of the particle manṣūb and its khabar marfū‘."
+      },
+      {
+        "card": 10,
+        "note": "إنّ commonly emphasises or confirms a statement."
+      },
+      {
+        "card": 11,
+        "note": "أنّ introduces a clause with a similar case effect and often follows certain verbs or expressions."
+      },
+      {
+        "card": 12,
+        "note": "كأنّ expresses resemblance or comparison."
+      },
+      {
+        "card": 13,
+        "note": "لكنّ expresses contrast or correction."
+      },
+      {
+        "card": 14,
+        "note": "ليت expresses a wish that may be difficult or impossible to fulfil."
+      },
+      {
+        "card": 15,
+        "note": "لعلّ expresses hope or expectation."
+      },
+      {
+        "card": 16,
+        "note": "إنّ وأخواتها and كان وأخواتها must not be confused because their case effects differ."
+      },
+      {
+        "card": 17,
+        "note": "The original mubtada’ becomes the ism of the nāsikh after the particle or verb enters."
+      },
+      {
+        "card": 18,
+        "note": "The original khabar becomes the khabar of the nāsikh and takes the case required by that construction."
+      },
+      {
+        "card": 19,
+        "note": "Some nawāsikh have conditions governing whether their predicate may precede or whether they require a particular context."
+      },
+      {
+        "card": 20,
+        "note": "Analyse the sentence before and after the nāsikh to understand exactly which grammatical change has occurred."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Basic and Derived Triliteral Verb",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A triliteral verb has a root consisting of three consonants."
+      },
+      {
+        "card": 2,
+        "note": "A basic triliteral verb (thulāthī mujarrad) contains the three root letters without an added derivational letter."
+      },
+      {
+        "card": 3,
+        "note": "كتب is a common example of a basic triliteral root meaning 'write'."
+      },
+      {
+        "card": 4,
+        "note": "Basic triliteral verbs occur in several vowel patterns, and the pattern may affect pronunciation and meaning."
+      },
+      {
+        "card": 5,
+        "note": "فَعَلَ، فَعِلَ and فَعُلَ are common patterns used to describe basic past-tense triliteral forms."
+      },
+      {
+        "card": 6,
+        "note": "The imperfect vowel pattern of a basic verb is not always predictable from the past form alone."
+      },
+      {
+        "card": 7,
+        "note": "Derived triliteral verbs (thulāthī mazīd) contain one or more added letters beyond the three-letter root."
+      },
+      {
+        "card": 8,
+        "note": "Form II commonly doubles the middle root consonant and may express intensification or causation."
+      },
+      {
+        "card": 9,
+        "note": "Form III commonly uses the pattern فاعل and may express participation or interaction."
+      },
+      {
+        "card": 10,
+        "note": "Form IV commonly begins with أ and can express causation or making something occur."
+      },
+      {
+        "card": 11,
+        "note": "Form V is commonly the reflexive counterpart associated with Form II."
+      },
+      {
+        "card": 12,
+        "note": "Form VI commonly expresses mutual or reciprocal action and is associated with Form III."
+      },
+      {
+        "card": 13,
+        "note": "Forms VII and VIII have characteristic prefixes or internal changes and often express reflexive or passive-like meanings."
+      },
+      {
+        "card": 14,
+        "note": "Forms IX and X have specialised meanings, including colours or qualities in some patterns and seeking or considering in others."
+      },
+      {
+        "card": 15,
+        "note": "Added letters do not create a new root; they modify the derived form and often its meaning."
+      },
+      {
+        "card": 16,
+        "note": "Masdar, active participle and passive participle forms are connected to the verb's morphological pattern."
+      },
+      {
+        "card": 17,
+        "note": "Some roots are sound, while others contain weak letters, hamzah or doubled consonants."
+      },
+      {
+        "card": 18,
+        "note": "Root identification helps connect related verbs, nouns and derivatives."
+      },
+      {
+        "card": 19,
+        "note": "Derived forms can alter transitivity, so a verb's objects should be checked in context."
+      },
+      {
+        "card": 20,
+        "note": "Study each verb through its root, past form, imperfect form, verbal noun and common derived meanings."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Verbal Noun (Al-Maṣdar)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The maṣdar is a verbal noun that names an action, process or state without specifying its time like a finite verb."
+      },
+      {
+        "card": 2,
+        "note": "قراءة is a verbal noun associated with the action of reading."
+      },
+      {
+        "card": 3,
+        "note": "كتابة is a verbal noun associated with writing."
+      },
+      {
+        "card": 4,
+        "note": "Unlike a finite verb, a maṣdar does not itself identify past, present or future time."
+      },
+      {
+        "card": 5,
+        "note": "The maṣdar can function grammatically as a noun within a sentence."
+      },
+      {
+        "card": 6,
+        "note": "A maṣdar may be definite or indefinite depending on its use."
+      },
+      {
+        "card": 7,
+        "note": "A maṣdar can be modified by an adjective or linked to another noun through iḍāfah."
+      },
+      {
+        "card": 8,
+        "note": "The maṣdar may express an action as an abstract concept rather than as an event performed by a named subject."
+      },
+      {
+        "card": 9,
+        "note": "Some basic triliteral verbs have verbal nouns whose patterns must be learned through usage."
+      },
+      {
+        "card": 10,
+        "note": "Derived verb forms often have more predictable maṣdar patterns than basic triliteral verbs."
+      },
+      {
+        "card": 11,
+        "note": "Form II commonly has the maṣdar pattern تفعيل, as in تعليم."
+      },
+      {
+        "card": 12,
+        "note": "Form III commonly has the maṣdar pattern مفاعلة or another related pattern, depending on the verb."
+      },
+      {
+        "card": 13,
+        "note": "Form IV commonly has the maṣdar pattern إفعال."
+      },
+      {
+        "card": 14,
+        "note": "Form V commonly has the maṣdar pattern تفعّل."
+      },
+      {
+        "card": 15,
+        "note": "Form VI commonly has the maṣdar pattern تفاعل."
+      },
+      {
+        "card": 16,
+        "note": "Maṣdar may be used with a possessive construction to identify the performer or object of an action."
+      },
+      {
+        "card": 17,
+        "note": "The verbal noun can sometimes take an object or complement in a construction resembling the verb from which it is derived."
+      },
+      {
+        "card": 18,
+        "note": "Distinguish a maṣdar from an active participle, which describes the performer, and a passive participle, which describes the recipient."
+      },
+      {
+        "card": 19,
+        "note": "Maṣdar forms are important in formal writing, translation and Arabic literary expression."
+      },
+      {
+        "card": 20,
+        "note": "To identify a maṣdar, consider its meaning, morphological pattern and relationship to a known verb root."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Derived Nouns and Participles",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic derivation produces related words from a root through recognised morphological patterns."
+      },
+      {
+        "card": 2,
+        "note": "An active participle (ism fā‘il) commonly identifies the doer or performer of an action."
+      },
+      {
+        "card": 3,
+        "note": "كاتب is the active participle of كتب and means a writer or one who writes."
+      },
+      {
+        "card": 4,
+        "note": "For many basic triliteral verbs, the active participle follows the pattern فاعل."
+      },
+      {
+        "card": 5,
+        "note": "A passive participle (ism maf‘ūl) commonly identifies the person or thing affected by an action."
+      },
+      {
+        "card": 6,
+        "note": "مكتوب is the passive participle of كتب and means written."
+      },
+      {
+        "card": 7,
+        "note": "For many transitive basic triliteral verbs, the passive participle follows the pattern مفعول."
+      },
+      {
+        "card": 8,
+        "note": "Derived verbs form active and passive participles according to patterns associated with their verb forms."
+      },
+      {
+        "card": 9,
+        "note": "An active participle can function as an adjective or as a noun naming a person by occupation or action."
+      },
+      {
+        "card": 10,
+        "note": "A passive participle can describe the resulting state of an object or person."
+      },
+      {
+        "card": 11,
+        "note": "An adjective of resemblance (ṣifah mushabbahah) expresses a relatively stable quality."
+      },
+      {
+        "card": 12,
+        "note": "Intensive forms (ṣīgh al-mubālaghah) express an intensified or frequent performance of an action."
+      },
+      {
+        "card": 13,
+        "note": "اسم التفضيل expresses comparison or superiority, commonly translated as 'more' or 'most' in context."
+      },
+      {
+        "card": 14,
+        "note": "اسم المكان identifies a place associated with an action."
+      },
+      {
+        "card": 15,
+        "note": "اسم الزمان identifies a time associated with an action."
+      },
+      {
+        "card": 16,
+        "note": "اسم الآلة identifies an instrument used to perform an action."
+      },
+      {
+        "card": 17,
+        "note": "Derived nouns preserve a relationship to the root even when their meaning becomes specialised."
+      },
+      {
+        "card": 18,
+        "note": "Not every derived noun follows one simple pattern; weak roots and lexical usage can create variations."
+      },
+      {
+        "card": 19,
+        "note": "Agreement rules apply when participles and derived adjectives describe nouns."
+      },
+      {
+        "card": 20,
+        "note": "Recognising derived forms helps candidates infer unfamiliar vocabulary and understand compact literary expressions."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Conditional Sentence",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A conditional sentence links a condition with a result that depends on it."
+      },
+      {
+        "card": 2,
+        "note": "The condition clause is commonly called the fi‘l al-sharṭ, and the result is the jawab al-sharṭ."
+      },
+      {
+        "card": 3,
+        "note": "إنْ is a common conditional particle that can make the two imperfect verbs jussive."
+      },
+      {
+        "card": 4,
+        "note": "من can introduce a condition referring to a person."
+      },
+      {
+        "card": 5,
+        "note": "ما can introduce a condition referring to a thing or matter."
+      },
+      {
+        "card": 6,
+        "note": "متى can introduce a time condition, while أين can introduce a place condition."
+      },
+      {
+        "card": 7,
+        "note": "مهما can express a general condition meaning 'whatever' or 'no matter what'."
+      },
+      {
+        "card": 8,
+        "note": "أينما can introduce a place condition meaning 'wherever'."
+      },
+      {
+        "card": 9,
+        "note": "إذا commonly introduces a condition expected or treated as likely, and its verb is not governed in the same way as إنْ."
+      },
+      {
+        "card": 10,
+        "note": "لو commonly introduces an unreal or contrary-to-fact condition in many contexts."
+      },
+      {
+        "card": 11,
+        "note": "لولا can introduce a condition whose absence explains why an event did or did not occur."
+      },
+      {
+        "card": 12,
+        "note": "With a jussive conditional particle, a sound imperfect verb commonly takes sukūn."
+      },
+      {
+        "card": 13,
+        "note": "Five verbs commonly show deletion of nūn in the jussive conditional construction."
+      },
+      {
+        "card": 14,
+        "note": "A final-weak imperfect verb may show deletion of its final weak letter in the jussive."
+      },
+      {
+        "card": 15,
+        "note": "The jawab al-sharṭ may require الفاء when its structure or meaning calls for a linking particle."
+      },
+      {
+        "card": 16,
+        "note": "A conditional result may be a command, question or nominal sentence, not only a simple imperfect verb."
+      },
+      {
+        "card": 17,
+        "note": "Conditional meaning can refer to a real possibility, a general rule or an imagined situation."
+      },
+      {
+        "card": 18,
+        "note": "Word order and particles help distinguish a conditional clause from a simple time clause."
+      },
+      {
+        "card": 19,
+        "note": "Translate the condition and result in a way that preserves the logical relationship between them."
+      },
+      {
+        "card": 20,
+        "note": "Analyse both clauses and identify the governing particle before assigning grammatical endings."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Numbers from One to One Thousand",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Arabic number expressions have rules involving gender, number and the counted noun."
+      },
+      {
+        "card": 2,
+        "note": "واحد and واحدة are used for one and commonly follow the noun they describe."
+      },
+      {
+        "card": 3,
+        "note": "اثنان and اثنتان express two and may appear as ordinary dual forms."
+      },
+      {
+        "card": 4,
+        "note": "Numbers from three to ten commonly take the opposite grammatical gender to the counted noun."
+      },
+      {
+        "card": 5,
+        "note": "The counted noun after numbers three to ten is commonly plural and genitive."
+      },
+      {
+        "card": 6,
+        "note": "Numbers eleven and twelve have special forms and agreement patterns that should be learned separately."
+      },
+      {
+        "card": 7,
+        "note": "Numbers thirteen to nineteen combine units and tens and follow their own gender-agreement rules."
+      },
+      {
+        "card": 8,
+        "note": "The number عشرون is one of the tens and is used with a singular accusative tamyīz in common counting constructions."
+      },
+      {
+        "card": 9,
+        "note": "The tens from twenty to ninety have a stable form across masculine and feminine counted nouns."
+      },
+      {
+        "card": 10,
+        "note": "Numbers twenty-one to ninety-nine combine a unit with a ten and require attention to each component's rules."
+      },
+      {
+        "card": 11,
+        "note": "مئة and ألف are commonly used for one hundred and one thousand."
+      },
+      {
+        "card": 12,
+        "note": "The counted noun after one hundred is commonly singular and genitive in an iḍāfah-like construction."
+      },
+      {
+        "card": 13,
+        "note": "The counted noun after one thousand is commonly singular and genitive in the standard construction."
+      },
+      {
+        "card": 14,
+        "note": "Number expressions may be written in words or numerals, but the grammatical relationship remains important."
+      },
+      {
+        "card": 15,
+        "note": "Ordinal numbers identify order or rank rather than quantity."
+      },
+      {
+        "card": 16,
+        "note": "First and second have forms such as الأول and الثاني, with feminine forms الأولى and الثانية."
+      },
+      {
+        "card": 17,
+        "note": "Agreement in a compound number should be checked component by component."
+      },
+      {
+        "card": 18,
+        "note": "Dates, ages, quantities and measurements may use different surrounding constructions."
+      },
+      {
+        "card": 19,
+        "note": "Do not translate a number phrase word for word without identifying the counted noun and its case."
+      },
+      {
+        "card": 20,
+        "note": "Practise numbers with masculine and feminine nouns, singular and plural counted forms, and complete sentences."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Subject and نائب الفاعل",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The fā‘il is the grammatical subject or doer associated with an active verb."
+      },
+      {
+        "card": 2,
+        "note": "In a basic verbal sentence, the fā‘il commonly follows the verb."
+      },
+      {
+        "card": 3,
+        "note": "The fā‘il is normally marfū‘, with the nominative marker depending on its form."
+      },
+      {
+        "card": 4,
+        "note": "A subject may be an explicit noun or an attached or hidden pronoun."
+      },
+      {
+        "card": 5,
+        "note": "When a verb has a dual or plural subject following it, standard agreement patterns must be observed."
+      },
+      {
+        "card": 6,
+        "note": "The fā‘il answers the question 'who performed the action?' or 'what caused it?' in context."
+      },
+      {
+        "card": 7,
+        "note": "The nā’ib al-fā‘il is the deputy subject that appears when a passive construction is formed."
+      },
+      {
+        "card": 8,
+        "note": "In a passive sentence, the original agent is omitted or left unexpressed."
+      },
+      {
+        "card": 9,
+        "note": "The direct object of a transitive active verb commonly becomes the nā’ib al-fā‘il in the passive."
+      },
+      {
+        "card": 10,
+        "note": "The nā’ib al-fā‘il is marfū‘, like the ordinary fā‘il."
+      },
+      {
+        "card": 11,
+        "note": "كتب الطالب الدرس has الطالب as the fā‘il and الدرس as the object."
+      },
+      {
+        "card": 12,
+        "note": "كُتِبَ الدرسُ has الدرسُ as the nā’ib al-fā‘il in the passive construction."
+      },
+      {
+        "card": 13,
+        "note": "Past-tense passive verbs commonly use a ḍammah on the first radical and kasrah on the penultimate radical in a sound triliteral pattern."
+      },
+      {
+        "card": 14,
+        "note": "Imperfect passive verbs commonly use a ḍammah on the prefix and fatḥah before the final radical in a sound pattern."
+      },
+      {
+        "card": 15,
+        "note": "Some passive forms change according to weak or irregular root structure."
+      },
+      {
+        "card": 16,
+        "note": "Do not identify every noun after a verb as the subject; it may be an object or complement."
+      },
+      {
+        "card": 17,
+        "note": "An explicit subject may be delayed or separated from the verb by other sentence elements."
+      },
+      {
+        "card": 18,
+        "note": "Subject agreement and case marking are separate features and both should be checked."
+      },
+      {
+        "card": 19,
+        "note": "Passive voice shifts attention from the doer to the action or its recipient."
+      },
+      {
+        "card": 20,
+        "note": "To parse a sentence, identify whether the verb is active or passive before deciding whether the noun is fā‘il or nā’ib al-fā‘il."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "The Mubtada’ and Khabar",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A nominal sentence (jumlah ismiyyah) commonly begins with a noun or noun phrase."
+      },
+      {
+        "card": 2,
+        "note": "The mubtada’ is the topic or subject about which the nominal sentence gives information."
+      },
+      {
+        "card": 3,
+        "note": "The khabar is the predicate that completes the information about the mubtada’."
+      },
+      {
+        "card": 4,
+        "note": "In a simple nominal sentence, both mubtada’ and khabar are normally marfū‘."
+      },
+      {
+        "card": 5,
+        "note": "الطالب مجتهد is a simple nominal sentence: الطالب is the mubtada’ and مجتهد is the khabar."
+      },
+      {
+        "card": 6,
+        "note": "The khabar may be a single word, a phrase or a complete clause."
+      },
+      {
+        "card": 7,
+        "note": "A prepositional phrase can function as a khabar in a nominal sentence."
+      },
+      {
+        "card": 8,
+        "note": "An adverbial phrase can also function as a predicate when it completes the meaning."
+      },
+      {
+        "card": 9,
+        "note": "A verbal sentence may serve as the khabar and contain a pronoun referring back to the mubtada’."
+      },
+      {
+        "card": 10,
+        "note": "The mubtada’ is commonly definite, while the khabar is often indefinite in a simple descriptive sentence."
+      },
+      {
+        "card": 11,
+        "note": "Both elements may be definite when the sentence identifies or equates two known things."
+      },
+      {
+        "card": 12,
+        "note": "The khabar may precede the mubtada’ when the construction or meaning permits or requires it."
+      },
+      {
+        "card": 13,
+        "note": "A predicate may be delayed to give emphasis or to follow an established Arabic word order."
+      },
+      {
+        "card": 14,
+        "note": "Demonstrative nouns can function as mubtada’ and may be followed by a definite noun for clarification."
+      },
+      {
+        "card": 15,
+        "note": "Pronouns can function as mubtada’ when the sentence identifies a person or thing."
+      },
+      {
+        "card": 16,
+        "note": "كان and its sisters change the grammatical roles and case of the original mubtada’ and khabar."
+      },
+      {
+        "card": 17,
+        "note": "إنّ and its sisters also alter case, making the original mubtada’ their ism and the khabar marfū‘."
+      },
+      {
+        "card": 18,
+        "note": "Do not confuse a nominal sentence with an iḍāfah phrase; the latter links nouns but does not itself provide a complete statement."
+      },
+      {
+        "card": 19,
+        "note": "Identify the word or phrase being discussed first, then locate the information that completes the statement."
+      },
+      {
+        "card": 20,
+        "note": "Correct analysis of mubtada’ and khabar is essential for understanding Arabic sentence structure and case endings."
+      }
+    ]
+  },
+  {
+    "subject": "Arabic",
+    "topic": "Accusative Nouns (Al-Manṣūbāt)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Manṣūbāt are nouns that appear in the accusative case because of their grammatical function."
+      },
+      {
+        "card": 2,
+        "note": "The direct object (maf‘ūl bih) is commonly manṣūb because it receives the action of a transitive verb."
+      },
+      {
+        "card": 3,
+        "note": "مفعول مطلق is a cognate or absolute object used to reinforce, specify or describe the action of a verb."
+      },
+      {
+        "card": 4,
+        "note": "مفعول لأجله gives the reason or purpose for which an action is performed."
+      },
+      {
+        "card": 5,
+        "note": "مفعول فيه identifies the time or place in which an action occurs."
+      },
+      {
+        "card": 6,
+        "note": "مفعول معه identifies an entity accompanying the action in a particular construction."
+      },
+      {
+        "card": 7,
+        "note": "حال describes the state or condition of a participant at the time of the action."
+      },
+      {
+        "card": 8,
+        "note": "تمييز clarifies an ambiguous quantity, measure or expression."
+      },
+      {
+        "card": 9,
+        "note": "اسم إنّ is manṣūb after إنّ and its sisters."
+      },
+      {
+        "card": 10,
+        "note": "خبر كان is manṣūb after كان and its sisters."
+      },
+      {
+        "card": 11,
+        "note": "خبر ليس is also manṣūb in the standard construction of ليس."
+      },
+      {
+        "card": 12,
+        "note": "منادى may be manṣūb depending on its type and the vocative construction."
+      },
+      {
+        "card": 13,
+        "note": "المستثنى may be manṣūb in common exception constructions, depending on the sentence pattern."
+      },
+      {
+        "card": 14,
+        "note": "خبر ما زال and related verbs follows the accusative predicate pattern of كان and its sisters."
+      },
+      {
+        "card": 15,
+        "note": "The visible fatḥah is a common accusative marker for singular nouns, but it is not the only marker."
+      },
+      {
+        "card": 16,
+        "note": "The dual commonly takes ي as its accusative marker."
+      },
+      {
+        "card": 17,
+        "note": "The sound masculine plural commonly takes ي as its accusative marker."
+      },
+      {
+        "card": 18,
+        "note": "The sound feminine plural commonly takes kasrah as its accusative marker in the relevant declension."
+      },
+      {
+        "card": 19,
+        "note": "Some diptote nouns take fatḥah instead of kasrah in the genitive when they are not definite or in iḍāfah."
+      },
+      {
+        "card": 20,
+        "note": "Determine why a noun is manṣūb by identifying its grammatical role, not merely by looking at its ending."
       }
     ]
   },
@@ -345,7 +2151,7 @@
   },
   {
     "subject": "Arabic",
-    "topic": "Arabic Literature",
+    "topic": "Introduction to Arabic Literature",
     "cards": [
       {
         "card": 1,
