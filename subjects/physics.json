@@ -1976,6 +1976,86 @@
       {
         "card": 5,
         "note": "Wave speed depends on the medium and type of wave. Refraction changes wavelength and speed at a boundary but frequency remains constant because it is set by the source. Diffraction is most pronounced when gap or obstacle size is comparable to wavelength."
+      },
+      {
+        "card": 6,
+        "note": "A wave is a disturbance that transfers energy from one place to another without net transfer of matter over a complete cycle."
+      },
+      {
+        "card": 7,
+        "note": "Mechanical waves require a material medium, while electromagnetic waves can travel through a vacuum."
+      },
+      {
+        "card": 8,
+        "note": "Transverse waves have particle vibrations perpendicular to the direction of wave propagation. Examples include waves on a stretched string and electromagnetic waves."
+      },
+      {
+        "card": 9,
+        "note": "Longitudinal waves have particle vibrations parallel to the direction of propagation. Sound in air is a common example, with compressions and rarefactions."
+      },
+      {
+        "card": 10,
+        "note": "Amplitude is the maximum displacement of a vibrating particle from its equilibrium position. Greater amplitude generally means greater energy carried by the wave."
+      },
+      {
+        "card": 11,
+        "note": "Wavelength is the distance between two successive points in phase, such as adjacent crests or compressions. Its SI unit is the metre."
+      },
+      {
+        "card": 12,
+        "note": "Frequency is the number of complete oscillations per second. It is measured in hertz (Hz), where 1 Hz = 1 s⁻¹."
+      },
+      {
+        "card": 13,
+        "note": "Period is the time for one complete oscillation. Frequency and period are related by f = 1/T."
+      },
+      {
+        "card": 14,
+        "note": "Wave speed is the distance travelled by a wave per unit time. For a periodic wave, v = fλ, where λ is wavelength."
+      },
+      {
+        "card": 15,
+        "note": "Phase describes the stage of an oscillation within a cycle. Points one wavelength apart are in phase, while points half a wavelength apart are in antiphase."
+      },
+      {
+        "card": 16,
+        "note": "Reflection occurs when a wave reaches a boundary and returns into its original medium. The angle of incidence equals the angle of reflection for ideal specular reflection."
+      },
+      {
+        "card": 17,
+        "note": "Refraction is the change in direction and wavelength of a wave when its speed changes on entering another medium at an angle; frequency remains unchanged at the boundary."
+      },
+      {
+        "card": 18,
+        "note": "Diffraction is the spreading of waves around obstacles or through openings. It is most noticeable when the opening or obstacle size is comparable to the wavelength."
+      },
+      {
+        "card": 19,
+        "note": "Interference occurs when waves overlap and their displacements combine according to the principle of superposition."
+      },
+      {
+        "card": 20,
+        "note": "Constructive interference occurs when waves meet in phase and reinforce one another. For coherent waves, path difference is an integer multiple of wavelength."
+      },
+      {
+        "card": 21,
+        "note": "Destructive interference occurs when waves meet in antiphase and reduce the resultant amplitude. Complete cancellation requires equal amplitudes and a phase difference of 180°."
+      },
+      {
+        "card": 22,
+        "note": "Coherent sources have the same frequency and a constant phase difference. They are needed to produce a stable interference pattern."
+      },
+      {
+        "card": 23,
+        "note": "Polarisation is the restriction of transverse wave vibrations to one plane or direction. It demonstrates that light is a transverse wave."
+      },
+      {
+        "card": 24,
+        "note": "Stationary waves form when two waves of equal frequency and similar amplitude travel in opposite directions and superpose, producing fixed nodes and antinodes."
+      },
+      {
+        "card": 25,
+        "note": "Energy is transferred along a progressive wave, while particles of the medium oscillate about equilibrium positions rather than travelling with the wave."
       }
     ]
   },
@@ -2002,6 +2082,86 @@
       {
         "card": 5,
         "note": "SONAR determines underwater distance using the time between sending a sound pulse and receiving its echo. The target distance is half the product of sound speed in water and round-trip time."
+      },
+      {
+        "card": 6,
+        "note": "Sound is a mechanical longitudinal wave produced by vibrating sources and transmitted through a medium by successive compressions and rarefactions."
+      },
+      {
+        "card": 7,
+        "note": "Sound cannot travel through a vacuum because it requires particles to transmit the disturbance."
+      },
+      {
+        "card": 8,
+        "note": "Sound travels at different speeds in solids, liquids and gases. It is generally fastest in solids because their elastic response and particle interactions transmit disturbances rapidly."
+      },
+      {
+        "card": 9,
+        "note": "The speed of sound in air depends on temperature and composition. It increases as air temperature rises under ordinary conditions."
+      },
+      {
+        "card": 10,
+        "note": "A compression is a region of high pressure and density in a longitudinal sound wave; a rarefaction is a region of lower pressure and density."
+      },
+      {
+        "card": 11,
+        "note": "Sound wavelength is the distance between successive compressions or successive rarefactions. Wave speed is v = fλ."
+      },
+      {
+        "card": 12,
+        "note": "An echo is reflected sound heard separately from the original. A sufficiently long time delay is needed for the ear to distinguish the reflected sound."
+      },
+      {
+        "card": 13,
+        "note": "Distance to a reflecting surface using an echo is d = vt/2, because the sound travels to the surface and back during measured time t."
+      },
+      {
+        "card": 14,
+        "note": "Ultrasound has frequency above the approximate upper limit of human hearing, 20 kHz. It is used in medical imaging, flaw detection and distance measurement."
+      },
+      {
+        "card": 15,
+        "note": "Infrasound has frequency below the approximate lower limit of human hearing, 20 Hz. It can be produced by large natural events and some machinery."
+      },
+      {
+        "card": 16,
+        "note": "SONAR uses reflected sound waves, often ultrasound, to detect underwater objects or measure depth. The round-trip travel time is used to calculate distance."
+      },
+      {
+        "card": 17,
+        "note": "Sound intensity is power transmitted per unit area perpendicular to the direction of propagation. Its SI unit is W m⁻²."
+      },
+      {
+        "card": 18,
+        "note": "For a point source radiating uniformly in a free field, intensity decreases approximately as the inverse square of distance: I ∝ 1/r²."
+      },
+      {
+        "card": 19,
+        "note": "Sound absorption occurs when sound energy is converted into other forms, often internal energy, within a material. Porous materials can reduce reflections in rooms."
+      },
+      {
+        "card": 20,
+        "note": "Reverberation is the persistence of sound in an enclosure due to repeated reflections after the source stops. Excessive reverberation reduces speech clarity."
+      },
+      {
+        "card": 21,
+        "note": "An auditorium uses absorptive materials, reflectors and suitable geometry to provide clear sound to listeners while controlling echoes and reverberation."
+      },
+      {
+        "card": 22,
+        "note": "The human ear converts sound pressure variations into nerve signals. The outer ear collects sound, the middle ear transmits vibrations, and the inner ear contains sensory structures."
+      },
+      {
+        "card": 23,
+        "note": "Sound intensity level is measured in decibels using a logarithmic scale. A rise of 10 dB corresponds to ten times the intensity."
+      },
+      {
+        "card": 24,
+        "note": "Resonance in an air column occurs when the driving frequency matches a natural frequency of the air column, producing a large-amplitude vibration."
+      },
+      {
+        "card": 25,
+        "note": "Sound travels through a medium by local particle oscillations and pressure variations; the particles do not move all the way from the source to the listener."
       }
     ]
   },
@@ -2028,6 +2188,86 @@
       {
         "card": 5,
         "note": "An instrument’s tone quality depends on its fundamental and overtones. A pure tone has one frequency; a complex musical sound contains a fundamental plus harmonics or partials whose relative amplitudes shape its timbre."
+      },
+      {
+        "card": 6,
+        "note": "Pitch is the perceptual characteristic associated mainly with sound frequency. A high-frequency sound is generally heard as high-pitched."
+      },
+      {
+        "card": 7,
+        "note": "Loudness is the perception related to sound intensity and also depends on the sensitivity of the ear and frequency. Greater intensity is generally perceived as louder."
+      },
+      {
+        "card": 8,
+        "note": "Quality or timbre enables listeners to distinguish sounds of the same pitch and loudness from different sources. It depends on waveform and the mixture of harmonics."
+      },
+      {
+        "card": 9,
+        "note": "Pure tones contain one frequency, while musical notes usually contain a fundamental frequency together with overtones or harmonics."
+      },
+      {
+        "card": 10,
+        "note": "The fundamental frequency is the lowest natural frequency of vibration of a system. Higher natural frequencies are called overtones; harmonics are integer multiples of the fundamental."
+      },
+      {
+        "card": 11,
+        "note": "Beats are periodic variations in loudness produced when two sound waves of slightly different frequencies interfere. Beat frequency is |f₁ − f₂|."
+      },
+      {
+        "card": 12,
+        "note": "Beats can be used to tune musical instruments by comparing a note with a reference frequency. The beat rate falls as the two frequencies approach one another."
+      },
+      {
+        "card": 13,
+        "note": "The Doppler effect is the apparent change in observed frequency caused by relative motion between a source and an observer."
+      },
+      {
+        "card": 14,
+        "note": "When a sound source approaches a stationary observer, wavefronts are compressed and observed frequency increases. When it recedes, wavefronts are spread and observed frequency decreases."
+      },
+      {
+        "card": 15,
+        "note": "For a moving source and stationary observer in a medium, observed frequency is f' = fv/(v ∓ vₛ), using the minus sign for approach and plus for recession."
+      },
+      {
+        "card": 16,
+        "note": "For a moving observer and stationary source, observed frequency is f' = f(v ± vₒ)/v, using plus when the observer moves towards the source."
+      },
+      {
+        "card": 17,
+        "note": "Resonance occurs when a system is driven at or near one of its natural frequencies, causing a relatively large oscillation amplitude."
+      },
+      {
+        "card": 18,
+        "note": "An open pipe has displacement antinodes at both ends for its ideal fundamental mode. Its fundamental frequency is f = v/(2L)."
+      },
+      {
+        "card": 19,
+        "note": "A pipe closed at one end has a displacement node at the closed end and antinode at the open end. Its fundamental frequency is f = v/(4L)."
+      },
+      {
+        "card": 20,
+        "note": "An ideal pipe open at both ends supports harmonics at integer multiples of the fundamental frequency."
+      },
+      {
+        "card": 21,
+        "note": "An ideal pipe closed at one end supports odd harmonics only: f, 3f, 5f and so on."
+      },
+      {
+        "card": 22,
+        "note": "The sonometer uses a stretched wire to investigate vibrating-string frequencies. Frequency increases with tension and decreases with vibrating length and mass per unit length."
+      },
+      {
+        "card": 23,
+        "note": "For a stretched string, f = (1/2L)√(T/μ), where L is vibrating length, T is tension and μ is mass per unit length."
+      },
+      {
+        "card": 24,
+        "note": "Noise is unwanted or unpleasant sound. Prolonged exposure to high sound levels can damage hearing, so hearing protection and exposure control are important."
+      },
+      {
+        "card": 25,
+        "note": "Musical instruments produce different timbres because their vibrating strings, air columns or membranes generate different combinations of fundamental and harmonic frequencies."
       }
     ]
   },
@@ -2054,6 +2294,86 @@
       {
         "card": 5,
         "note": "Light intensity from a point source spreads over a larger area as distance increases. This inverse-square behaviour is useful in comparing illumination at different distances, provided the source is small and unobstructed."
+      },
+      {
+        "card": 6,
+        "note": "Light is electromagnetic radiation that can travel through a vacuum. In a vacuum its speed is approximately 3.00 × 10⁸ m s⁻¹."
+      },
+      {
+        "card": 7,
+        "note": "Visible light is a small part of the electromagnetic spectrum, between ultraviolet and infrared radiation. Different visible wavelengths are perceived as different colours."
+      },
+      {
+        "card": 8,
+        "note": "Light travels in straight lines through a uniform transparent medium. This principle explains sharp shadows and the operation of a pinhole camera."
+      },
+      {
+        "card": 9,
+        "note": "Rectilinear propagation of light means that light follows straight-line paths in a homogeneous medium. A change of medium can alter its speed and direction."
+      },
+      {
+        "card": 10,
+        "note": "A luminous object produces its own light, while a non-luminous object is seen because it reflects or scatters light from another source."
+      },
+      {
+        "card": 11,
+        "note": "Transparent materials transmit light with little scattering, translucent materials transmit but scatter light, and opaque materials do not transmit visible light appreciably."
+      },
+      {
+        "card": 12,
+        "note": "An umbra is the region of complete shadow where the light source is fully blocked. A penumbra is a region of partial shadow where the source is only partly blocked."
+      },
+      {
+        "card": 13,
+        "note": "A pinhole camera forms an inverted image because light from each point of the object travels in straight lines through the small aperture."
+      },
+      {
+        "card": 14,
+        "note": "Image size in a pinhole camera depends on object distance, image distance and object size. Similar triangles give image height/object height = image distance/object distance."
+      },
+      {
+        "card": 15,
+        "note": "Illumination is luminous flux incident per unit area. For a point source in an ideal free space, illumination varies inversely with the square of distance."
+      },
+      {
+        "card": 16,
+        "note": "The inverse-square law for illumination states that doubling the distance from a point source reduces illumination to one quarter, if orientation and conditions remain unchanged."
+      },
+      {
+        "card": 17,
+        "note": "Light intensity describes power transferred per unit area. It should not be confused with the photometric quantity of illumination, which weights light according to human visual response."
+      },
+      {
+        "card": 18,
+        "note": "Photometry studies visible light as perceived by the human eye. Luminous intensity is measured in candela, and luminous flux in lumen."
+      },
+      {
+        "card": 19,
+        "note": "An optical ray is an idealised line showing the direction of light propagation. Ray diagrams are used to predict image position, size and orientation."
+      },
+      {
+        "card": 20,
+        "note": "Scattering occurs when light is redirected by particles or irregularities in a medium. Shorter visible wavelengths are scattered more strongly by small particles in the atmosphere."
+      },
+      {
+        "card": 21,
+        "note": "White light contains a range of visible wavelengths. A prism can separate these wavelengths because the refractive index depends on wavelength."
+      },
+      {
+        "card": 22,
+        "note": "Light energy can be absorbed, transmitted or reflected when it meets matter. The proportions depend on the material, surface and wavelength."
+      },
+      {
+        "card": 23,
+        "note": "Photons are quanta of electromagnetic radiation. The energy of a photon is E = hf, where h is Planck's constant and f is frequency."
+      },
+      {
+        "card": 24,
+        "note": "Photon energy increases with frequency and decreases with wavelength because c = fλ. Higher-frequency ultraviolet photons carry more energy than visible photons."
+      },
+      {
+        "card": 25,
+        "note": "Light is used in communication, imaging, measurement, medicine and energy conversion. Optical fibres guide light, while photovoltaic devices convert light energy into electrical energy."
       }
     ]
   },
@@ -2080,6 +2400,86 @@
       {
         "card": 5,
         "note": "Convex mirrors always give virtual, upright and diminished images and provide a wide field of view, making them useful as vehicle rear-view mirrors and security mirrors. The focal point of a convex mirror is virtual."
+      },
+      {
+        "card": 6,
+        "note": "Reflection is the return of light into the original medium after it strikes a surface. It occurs at plane mirrors and curved reflecting surfaces."
+      },
+      {
+        "card": 7,
+        "note": "The law of reflection states that the angle of incidence equals the angle of reflection. Both angles are measured from the normal to the reflecting surface."
+      },
+      {
+        "card": 8,
+        "note": "The incident ray, reflected ray and normal at the point of incidence lie in the same plane for ideal specular reflection."
+      },
+      {
+        "card": 9,
+        "note": "Regular reflection occurs on a smooth surface, where parallel incident rays are reflected in an orderly way. Diffuse reflection occurs on rough surfaces because local normals vary."
+      },
+      {
+        "card": 10,
+        "note": "A plane mirror forms a virtual, upright image of the same size as the object. The image is laterally inverted and appears as far behind the mirror as the object is in front."
+      },
+      {
+        "card": 11,
+        "note": "A virtual image is formed where reflected or refracted rays appear to originate; the rays do not actually meet there. A real image can be formed on a screen."
+      },
+      {
+        "card": 12,
+        "note": "Lateral inversion is the apparent interchange of left and right in a plane-mirror image. It does not mean that the mirror physically reverses the vertical direction."
+      },
+      {
+        "card": 13,
+        "note": "The minimum length of a plane mirror needed to see the full image of a person is half the person's height, assuming suitable positioning."
+      },
+      {
+        "card": 14,
+        "note": "A spherical mirror is part of a spherical reflecting surface. A concave mirror reflects from its inner surface, while a convex mirror reflects from its outer surface."
+      },
+      {
+        "card": 15,
+        "note": "The principal axis of a spherical mirror is the straight line through its pole and centre of curvature. The pole is the midpoint of the reflecting surface."
+      },
+      {
+        "card": 16,
+        "note": "The centre of curvature is the centre of the sphere of which the mirror forms a part. The radius of curvature is the distance from the pole to this centre."
+      },
+      {
+        "card": 17,
+        "note": "The principal focus of a concave mirror is where rays parallel to the principal axis converge after reflection. For a convex mirror, reflected rays diverge and appear to come from a virtual focus."
+      },
+      {
+        "card": 18,
+        "note": "For a spherical mirror of small aperture, focal length f is approximately half the radius of curvature R: f = R/2."
+      },
+      {
+        "card": 19,
+        "note": "The mirror formula using the Cartesian sign convention is 1/f = 1/u + 1/v, with signs assigned consistently to object distance, image distance and focal length."
+      },
+      {
+        "card": 20,
+        "note": "Linear magnification is m = image height/object height. With a consistent mirror sign convention, it is also related to image and object distances by m = −v/u."
+      },
+      {
+        "card": 21,
+        "note": "A concave mirror can form real inverted images or virtual upright magnified images, depending on object position relative to the focal point."
+      },
+      {
+        "card": 22,
+        "note": "A convex mirror always forms a virtual, upright and diminished image for a real object. Its wide field of view makes it useful as a vehicle rear-view mirror."
+      },
+      {
+        "card": 23,
+        "note": "Concave mirrors are used in shaving mirrors, dentist mirrors and reflecting telescopes because they can produce magnified images or converge parallel light."
+      },
+      {
+        "card": 24,
+        "note": "Ray diagrams for concave mirrors use principal rays: a ray parallel to the axis reflects through the focus, and a ray through the centre of curvature retraces its path."
+      },
+      {
+        "card": 25,
+        "note": "Ray diagrams should distinguish real rays from their backward extensions. The intersection of actual reflected rays gives a real image; intersection of extensions gives a virtual image."
       }
     ]
   },
@@ -2106,6 +2506,86 @@
       {
         "card": 5,
         "note": "A converging lens is thicker at the centre and brings parallel rays to a real focus; a diverging lens is thinner at the centre and spreads parallel rays as if from a virtual focus. The focal length is positive for a converging lens and negative for a diverging lens under the Cartesian convention."
+      },
+      {
+        "card": 6,
+        "note": "Refraction is the change in direction of light when it crosses a boundary at an angle and its speed changes. Frequency remains constant while wavelength changes."
+      },
+      {
+        "card": 7,
+        "note": "The refractive index n of a medium is the ratio of the speed of light in vacuum to its speed in that medium: n = c/v."
+      },
+      {
+        "card": 8,
+        "note": "Snell's law states n₁ sin i = n₂ sin r, where i and r are measured from the normal in the first and second media."
+      },
+      {
+        "card": 9,
+        "note": "When light enters a medium with higher refractive index obliquely, it bends towards the normal. When it enters a lower-index medium, it bends away from the normal."
+      },
+      {
+        "card": 10,
+        "note": "At normal incidence, a ray changes speed and wavelength but does not change direction because it travels along the normal."
+      },
+      {
+        "card": 11,
+        "note": "Optical density is related to refractive index, but it should not be confused with mass density. A material of greater optical density has a higher refractive index at the relevant wavelength."
+      },
+      {
+        "card": 12,
+        "note": "The critical angle is the angle of incidence in the denser medium for which the refracted ray travels along the boundary, at 90° to the normal."
+      },
+      {
+        "card": 13,
+        "note": "Total internal reflection occurs when light travels from higher to lower refractive index and the angle of incidence exceeds the critical angle."
+      },
+      {
+        "card": 14,
+        "note": "For a medium-to-air boundary, sin C = 1/n. More generally, sin C = n₂/n₁ where n₁ is greater than n₂."
+      },
+      {
+        "card": 15,
+        "note": "Total internal reflection is used in optical fibres, prisms and some reflecting devices. It can guide light efficiently within a transparent core."
+      },
+      {
+        "card": 16,
+        "note": "Apparent depth is the depth at which an object under a refracting surface appears to be located. For near-normal viewing from air, apparent depth ≈ real depth/n."
+      },
+      {
+        "card": 17,
+        "note": "A rectangular glass block produces lateral displacement: the emergent ray is parallel to the incident ray but shifted sideways, assuming parallel opposite faces."
+      },
+      {
+        "card": 18,
+        "note": "A prism refracts light at two non-parallel surfaces. The emergent ray is generally deviated from its original direction."
+      },
+      {
+        "card": 19,
+        "note": "Angle of deviation is the angle between the original direction of the incident ray and the emergent ray from a prism."
+      },
+      {
+        "card": 20,
+        "note": "At minimum deviation through a prism, the path is symmetrical: angle of incidence equals angle of emergence, and the internal refraction angles are equal."
+      },
+      {
+        "card": 21,
+        "note": "The refractive index of a prism at minimum deviation is n = sin[(A + Dₘ)/2]/sin(A/2), where A is prism angle and Dₘ is minimum deviation."
+      },
+      {
+        "card": 22,
+        "note": "A convex lens is thicker at the centre and converges parallel rays to a real principal focus. A concave lens is thinner at the centre and diverges parallel rays."
+      },
+      {
+        "card": 23,
+        "note": "The lens formula is 1/f = 1/u + 1/v when distances are used with a consistent sign convention. Magnification is image height/object height and is related to image and object distances."
+      },
+      {
+        "card": 24,
+        "note": "The power of a lens is P = 1/f when f is measured in metres. Its unit is the dioptre (D); converging lenses have positive power under the usual convention."
+      },
+      {
+        "card": 25,
+        "note": "Lens combinations in contact have total power equal to the algebraic sum of individual powers. This is useful when correcting vision with more than one lens."
       }
     ]
   },
@@ -2132,6 +2612,86 @@
       {
         "card": 5,
         "note": "Resolving power is the ability to distinguish two close objects as separate. It improves with shorter wavelength and larger aperture. Magnification alone does not guarantee that extra detail can be resolved."
+      },
+      {
+        "card": 6,
+        "note": "A simple magnifying glass is a converging lens used with an object inside its focal length. It produces a virtual, upright and magnified image."
+      },
+      {
+        "card": 7,
+        "note": "Angular magnification compares the angle subtended by an image viewed through an instrument with the angle subtended by the object viewed directly."
+      },
+      {
+        "card": 8,
+        "note": "A compound microscope uses an objective lens to form a magnified real intermediate image and an eyepiece to magnify that image for the eye."
+      },
+      {
+        "card": 9,
+        "note": "The objective lens of a microscope has a short focal length and is placed close to the specimen. The eyepiece acts as a magnifier for the intermediate image."
+      },
+      {
+        "card": 10,
+        "note": "An astronomical refracting telescope uses an objective lens of long focal length to form an image of a distant object and an eyepiece to view it."
+      },
+      {
+        "card": 11,
+        "note": "In normal adjustment of an astronomical telescope, the final image is at infinity and the angular magnification magnitude is approximately fₒ/fₑ."
+      },
+      {
+        "card": 12,
+        "note": "A reflecting telescope uses a concave primary mirror to collect and focus light. Mirrors avoid some chromatic aberration associated with lenses."
+      },
+      {
+        "card": 13,
+        "note": "A camera uses a converging lens to form a real inverted image on a sensor or film. Focusing changes the lens-to-sensor distance or optical arrangement."
+      },
+      {
+        "card": 14,
+        "note": "The aperture controls how much light enters an optical instrument. A larger aperture collects more light but can reduce depth of field in a camera."
+      },
+      {
+        "card": 15,
+        "note": "The iris diaphragm in a camera controls aperture size, while shutter time controls how long light reaches the sensor. Exposure depends on both and sensor sensitivity."
+      },
+      {
+        "card": 16,
+        "note": "The human eye forms a real, inverted image on the retina. The brain interprets the signals so that the visual world is perceived upright."
+      },
+      {
+        "card": 17,
+        "note": "Accommodation is the change in curvature and focal length of the eye lens to focus objects at different distances onto the retina."
+      },
+      {
+        "card": 18,
+        "note": "The near point is the closest distance at which the eye can focus clearly without strain. The far point is the farthest point seen clearly when the eye is relaxed."
+      },
+      {
+        "card": 19,
+        "note": "Myopia (short-sightedness) causes distant objects to appear blurred because the image tends to form in front of the retina. It is corrected with a diverging lens."
+      },
+      {
+        "card": 20,
+        "note": "Hypermetropia (long-sightedness) makes nearby objects difficult to focus because the image tends to form behind the retina. It is corrected with a converging lens."
+      },
+      {
+        "card": 21,
+        "note": "Presbyopia is an age-related reduction in accommodation, making near vision difficult. It is commonly corrected with suitable converging lenses."
+      },
+      {
+        "card": 22,
+        "note": "A camera lens system may use several elements to reduce aberrations and produce a sharp image over the sensor."
+      },
+      {
+        "card": 23,
+        "note": "Spherical aberration occurs when rays passing through different zones of a spherical lens or mirror do not converge at the same point."
+      },
+      {
+        "card": 24,
+        "note": "Chromatic aberration occurs because refractive index depends on wavelength, so different colours focus at different positions in a simple lens."
+      },
+      {
+        "card": 25,
+        "note": "Optical instruments improve observation by collecting light and controlling image formation. Resolution depends on wavelength, aperture and optical quality."
       }
     ]
   },
@@ -2158,6 +2718,86 @@
       {
         "card": 5,
         "note": "Electromagnetic waves all travel at the same speed in vacuum, but differ in wavelength and frequency. They are transverse and can travel through a vacuum. Their interactions with matter depend strongly on frequency and photon energy E = hf."
+      },
+      {
+        "card": 6,
+        "note": "Dispersion is the separation of white light into its component colours because a medium's refractive index varies with wavelength."
+      },
+      {
+        "card": 7,
+        "note": "A prism disperses white light into a spectrum. In ordinary glass, violet light is refracted more than red light because its refractive index is higher."
+      },
+      {
+        "card": 8,
+        "note": "The visible spectrum is commonly ordered red, orange, yellow, green, blue, indigo and violet. Red has the longest visible wavelength and violet the shortest."
+      },
+      {
+        "card": 9,
+        "note": "Different colours travel at different speeds in a dispersive medium because refractive index depends on wavelength. In vacuum, all electromagnetic wavelengths travel at c."
+      },
+      {
+        "card": 10,
+        "note": "Monochromatic light has one frequency or a very narrow range of frequencies. It does not produce a broad visible spectrum when passed through a prism."
+      },
+      {
+        "card": 11,
+        "note": "Recombination of the spectrum can produce white light when the separated colours are brought together with suitable optical arrangements."
+      },
+      {
+        "card": 12,
+        "note": "A rainbow forms through refraction, dispersion and internal reflection of sunlight in water droplets, with different colours emerging at different angles."
+      },
+      {
+        "card": 13,
+        "note": "Primary additive colours of light are red, green and blue. Combining them in suitable proportions can produce white light."
+      },
+      {
+        "card": 14,
+        "note": "Secondary additive colours are cyan, magenta and yellow, formed by combining pairs of additive primary colours."
+      },
+      {
+        "card": 15,
+        "note": "Complementary colours of light combine to produce white light under suitable additive colour mixing conditions."
+      },
+      {
+        "card": 16,
+        "note": "Colour of an opaque object depends on the wavelengths it reflects and absorbs. A red object under white light appears red because it reflects red light more strongly."
+      },
+      {
+        "card": 17,
+        "note": "A transparent coloured filter transmits some wavelengths and absorbs others. A red filter transmits red light more readily than most other visible colours."
+      },
+      {
+        "card": 18,
+        "note": "An object viewed under coloured illumination may appear different because only the wavelengths present in the incident light can be reflected."
+      },
+      {
+        "card": 19,
+        "note": "Scattering of shorter wavelengths by small atmospheric particles contributes to the blue appearance of the daytime sky."
+      },
+      {
+        "card": 20,
+        "note": "At sunrise and sunset, sunlight travels through a longer atmospheric path, so much of the shorter-wavelength light is scattered away from the direct beam and the Sun may appear reddish."
+      },
+      {
+        "card": 21,
+        "note": "The refractive index of many transparent materials decreases as wavelength increases across the visible range; this normal dispersion explains the colour order from a prism."
+      },
+      {
+        "card": 22,
+        "note": "A diffraction grating separates light by interference at many equally spaced slits. The condition for principal maxima is d sin θ = mλ."
+      },
+      {
+        "card": 23,
+        "note": "The order m in a grating equation is an integer identifying the principal maximum, d is slit spacing, θ is diffraction angle and λ is wavelength."
+      },
+      {
+        "card": 24,
+        "note": "Spectra can be used to identify light sources and study materials. Emission spectra contain bright lines or bands characteristic of atoms or molecules."
+      },
+      {
+        "card": 25,
+        "note": "Dispersion is important in spectroscopy, optical design and understanding atmospheric optical effects. Achromatic lens combinations are designed to reduce colour focusing errors."
       }
     ]
   },
