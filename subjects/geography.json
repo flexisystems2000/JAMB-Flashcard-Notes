@@ -1,0 +1,2052 @@
+{
+  "subject": "Geography",
+  "source": "JAMB IBASS",
+  "syllabus_url": "https://ibass.jamb.gov.ng/assets/uploads/Geography.pdf",
+  "sections": [
+    {
+      "section": "I. PRACTICAL GEOGRAPHY",
+      "topics": [
+        {
+          "topic": "Maps",
+          "cards": [
+            {
+              "card": 1,
+              "note": "A map is a scaled representation of the whole or part of the Earth's surface on a flat sheet, using symbols and conventional signs."
+            },
+            {
+              "card": 2,
+              "note": "Maps simplify complex landscapes so that location, distance, direction and spatial relationships can be studied clearly."
+            },
+            {
+              "card": 3,
+              "note": "Topographical maps show both natural and human features, including relief, drainage, roads, settlements and boundaries."
+            },
+            {
+              "card": 4,
+              "note": "They are especially useful for route planning, land development, field studies and interpreting the relationship between relief and human activity."
+            },
+            {
+              "card": 5,
+              "note": "Thematic maps concentrate on one subject, such as rainfall, population density, vegetation, geology or agricultural production."
+            },
+            {
+              "card": 6,
+              "note": "Examples include choropleth, dot, flow and isoline maps; the choice depends on the type of data and the message being communicated."
+            },
+            {
+              "card": 7,
+              "note": "A physical map emphasises natural features such as mountains, plains, rivers and lakes, while a political map emphasises boundaries and administrative units."
+            },
+            {
+              "card": 8,
+              "note": "A geological map shows rock types and structures, whereas a cadastral map records land parcels and property boundaries."
+            },
+            {
+              "card": 9,
+              "note": "A representative fraction expresses scale as a ratio, for example 1:50,000, meaning one unit on the map equals 50,000 of the same units on the ground."
+            },
+            {
+              "card": 10,
+              "note": "A statement scale expresses the same relationship in words, while a linear scale shows it as a graduated bar."
+            },
+            {
+              "card": 11,
+              "note": "Large-scale maps represent relatively small areas in considerable detail; small-scale maps represent larger areas with less detail."
+            },
+            {
+              "card": 12,
+              "note": "The denominator is smaller on a large-scale map, so 1:10,000 is larger scale than 1:1,000,000."
+            },
+            {
+              "card": 13,
+              "note": "Conventional signs are agreed symbols used to represent features such as roads, bridges, schools, settlements, wells and places of worship."
+            },
+            {
+              "card": 14,
+              "note": "The map key explains the symbols and colours; users should consult it rather than assume every map uses identical conventions."
+            },
+            {
+              "card": 15,
+              "note": "A map legend explains the meaning of symbols, colours and line styles, while a north arrow or graticule establishes orientation."
+            },
+            {
+              "card": 16,
+              "note": "A clear title, scale, legend, orientation and source information help readers assess a map's purpose and reliability."
+            },
+            {
+              "card": 17,
+              "note": "Grid references identify positions within a map grid; a four-figure reference identifies a square and a six-figure reference gives a more precise location."
+            },
+            {
+              "card": 18,
+              "note": "Read eastings before northings, and locate a feature within its grid square rather than rounding to the nearest line."
+            },
+            {
+              "card": 19,
+              "note": "Maps support navigation, town planning, resource management, transport design, environmental monitoring and disaster response."
+            },
+            {
+              "card": 20,
+              "note": "Their usefulness depends on suitable scale, accurate data, clear symbols and an understanding of what the map does and does not show."
+            }
+          ]
+        },
+        {
+          "topic": "Scale and Measurement",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Map scale is the ratio between a distance on a map and the corresponding horizontal distance on the ground, expressed in matching units."
+            },
+            {
+              "card": 2,
+              "note": "Always convert units before calculating; mixing centimetres, metres and kilometres is a common source of incorrect answers."
+            },
+            {
+              "card": 3,
+              "note": "For a representative fraction of 1:100,000, one centimetre on the map represents 100,000 centimetres or one kilometre on the ground."
+            },
+            {
+              "card": 4,
+              "note": "Ground distance is found by multiplying map distance by the scale denominator after ensuring both use the same unit."
+            },
+            {
+              "card": 5,
+              "note": "Map distance is calculated by dividing ground distance by the scale denominator after converting the ground measurement into the map unit."
+            },
+            {
+              "card": 6,
+              "note": "For a statement scale of 1 cm to 2 km, 4 cm on the map represents 8 km on the ground."
+            },
+            {
+              "card": 7,
+              "note": "A linear scale is a graduated bar marked in ground-distance units and can be read with a ruler or pair of dividers."
+            },
+            {
+              "card": 8,
+              "note": "Unlike a written statement scale, a linear scale changes proportionally when the map is enlarged or reduced by photocopying."
+            },
+            {
+              "card": 9,
+              "note": "When a map is enlarged by a factor of two, all printed linear distances double and the representative-fraction denominator is halved."
+            },
+            {
+              "card": 10,
+              "note": "When a map is reduced to half its linear size, the denominator doubles, even though the actual ground distances represented do not change."
+            },
+            {
+              "card": 11,
+              "note": "Map area changes with the square of the linear scale factor; doubling both map length and width makes the printed area four times as large."
+            },
+            {
+              "card": 12,
+              "note": "To calculate ground area from map area, multiply by the square of the scale denominator and convert the resulting units carefully."
+            },
+            {
+              "card": 13,
+              "note": "Straight distances can be measured with a ruler, while curved roads and rivers can be measured with thread, paper strips or a curvimeter."
+            },
+            {
+              "card": 14,
+              "note": "Divide long curved routes into manageable sections and add them to reduce measurement error."
+            },
+            {
+              "card": 15,
+              "note": "A bearing is an angle measured clockwise from north and is normally written as a three-digit value from 000° to 360°."
+            },
+            {
+              "card": 16,
+              "note": "The reverse or back bearing differs from the fore bearing by 180°, with the result adjusted to remain within 000°–360°."
+            },
+            {
+              "card": 17,
+              "note": "Gradient expresses vertical change compared with horizontal distance and may be written as a ratio, fraction or percentage."
+            },
+            {
+              "card": 18,
+              "note": "Use compatible units for vertical interval and horizontal equivalent; a steeper slope has a greater gradient."
+            },
+            {
+              "card": 19,
+              "note": "Contour interval is the constant vertical difference between successive contour lines on a particular map."
+            },
+            {
+              "card": 20,
+              "note": "Closely spaced contours indicate steep slopes, while widely spaced contours indicate gentle slopes when the contour interval is constant."
+            }
+          ]
+        },
+        {
+          "topic": "Map Reading and Interpretation",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Map interpretation extracts information from the title, scale, grid, symbols, contours, drainage and arrangement of features."
+            },
+            {
+              "card": 2,
+              "note": "Start by checking the map key, north direction, contour interval and scale before describing the mapped area."
+            },
+            {
+              "card": 3,
+              "note": "Physical features include relief, drainage, vegetation, valleys, hills, ridges, plateaux, plains and coastlines."
+            },
+            {
+              "card": 4,
+              "note": "Human features include roads, railways, bridges, settlements, farms, schools, markets, industries and administrative boundaries."
+            },
+            {
+              "card": 5,
+              "note": "Contour lines join points of equal height above a stated datum, commonly mean sea level."
+            },
+            {
+              "card": 6,
+              "note": "Closed contours with heights increasing towards the centre usually indicate a hill; a depression has lower values towards its centre."
+            },
+            {
+              "card": 7,
+              "note": "Close contour spacing indicates a steep slope, whereas wide spacing indicates a gentle slope."
+            },
+            {
+              "card": 8,
+              "note": "Evenly spaced contours suggest a fairly uniform slope; changing spacing indicates a slope that becomes steeper or gentler."
+            },
+            {
+              "card": 9,
+              "note": "A cross-profile is a side-view drawing of the relief along a selected line between two points on a topographical map."
+            },
+            {
+              "card": 10,
+              "note": "Plot the heights where the section line crosses contours, transfer them to a vertical scale and join the points smoothly."
+            },
+            {
+              "card": 11,
+              "note": "A V-shaped contour pattern crossing a river valley usually points upstream, helping the reader identify the direction of river flow."
+            },
+            {
+              "card": 12,
+              "note": "The river flows from higher ground to lower ground, and contour values help confirm the direction."
+            },
+            {
+              "card": 13,
+              "note": "Intervisibility means that two points can be seen from one another without intervening high ground blocking the line of sight."
+            },
+            {
+              "card": 14,
+              "note": "Assess the heights along the line joining the points; a ridge higher than the sight line may obstruct visibility."
+            },
+            {
+              "card": 15,
+              "note": "Dendritic drainage resembles tree branches and commonly develops where rock resistance is relatively uniform."
+            },
+            {
+              "card": 16,
+              "note": "Trellis drainage is more structurally controlled, while radial drainage flows outward from a central highland."
+            },
+            {
+              "card": 17,
+              "note": "Settlement patterns may be nucleated, linear or dispersed, and their arrangement can reflect roads, rivers, relief and land use."
+            },
+            {
+              "card": 18,
+              "note": "A linear settlement follows a route or valley, while a nucleated settlement clusters around a central feature."
+            },
+            {
+              "card": 19,
+              "note": "Map descriptions should be supported by visible evidence and should separate observation from explanation."
+            },
+            {
+              "card": 20,
+              "note": "For example, state that contours are close together before concluding that the mapped slope is steep."
+            }
+          ]
+        },
+        {
+          "topic": "Interpretation of Statistical Data, Maps and Diagrams",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Geographical data may be qualitative, describing categories, or quantitative, expressing numerical measurements such as rainfall or population."
+            },
+            {
+              "card": 2,
+              "note": "Identify the unit, time period, location and source before comparing values or drawing conclusions."
+            },
+            {
+              "card": 3,
+              "note": "A bar graph uses separated rectangular bars to compare discrete categories, with bar height or length representing each value."
+            },
+            {
+              "card": 4,
+              "note": "A line graph joins plotted points and is suitable for continuous change, such as monthly temperature or annual population."
+            },
+            {
+              "card": 5,
+              "note": "A pie chart divides a circle into sectors whose angles represent each category's share of the total."
+            },
+            {
+              "card": 6,
+              "note": "Calculate a sector angle by dividing the category value by the total and multiplying by 360 degrees."
+            },
+            {
+              "card": 7,
+              "note": "A choropleth map shades areas according to statistical classes, while a dot map uses dots to show distribution or quantity."
+            },
+            {
+              "card": 8,
+              "note": "A dot map key must state the value represented by each dot; choropleth classes should use clear, non-overlapping ranges."
+            },
+            {
+              "card": 9,
+              "note": "An isoline joins places with equal values, such as isobars for pressure, isotherms for temperature and isohyets for rainfall."
+            },
+            {
+              "card": 10,
+              "note": "Isolines help reveal spatial patterns and gradients, but the interval between lines must be read from the legend."
+            },
+            {
+              "card": 11,
+              "note": "A flow map uses lines or arrows to represent movement of people, goods, traffic or other flows between places."
+            },
+            {
+              "card": 12,
+              "note": "Line width may indicate relative volume, while arrow direction shows the direction of movement."
+            },
+            {
+              "card": 13,
+              "note": "A population pyramid displays age and sex structure, usually with males on one side and females on the other."
+            },
+            {
+              "card": 14,
+              "note": "A broad base often indicates high birth rates, while a narrower base and larger older-age groups may indicate an ageing population."
+            },
+            {
+              "card": 15,
+              "note": "The arithmetic mean is the sum of all observations divided by the number of observations."
+            },
+            {
+              "card": 16,
+              "note": "The median is the middle value after arranging observations in order, and the mode is the most frequently occurring value."
+            },
+            {
+              "card": 17,
+              "note": "Range is the difference between the highest and lowest observations, providing a simple measure of spread."
+            },
+            {
+              "card": 18,
+              "note": "Population density is total population divided by land area and is commonly expressed as persons per square kilometre."
+            },
+            {
+              "card": 19,
+              "note": "A good interpretation identifies trends, contrasts, exceptions and possible explanations without claiming more than the data supports."
+            },
+            {
+              "card": 20,
+              "note": "Check whether axes begin at zero, whether intervals are equal and whether a graph uses misleading scales."
+            }
+          ]
+        },
+        {
+          "topic": "Elementary Surveying",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Surveying is the systematic measurement of distances, directions, angles and positions to establish the relative locations of points."
+            },
+            {
+              "card": 2,
+              "note": "It provides reliable spatial information for mapping, land administration, construction and engineering projects."
+            },
+            {
+              "card": 3,
+              "note": "Chain surveying measures linear distances using a chain or tape and is suitable for small, fairly level and open areas."
+            },
+            {
+              "card": 4,
+              "note": "It works best where details can be represented by a network of well-conditioned triangles."
+            },
+            {
+              "card": 5,
+              "note": "A baseline is the principal survey line, usually the longest, from which other measurements and offsets are taken."
+            },
+            {
+              "card": 6,
+              "note": "Survey stations are selected points marking the ends of survey lines and should be stable and clearly identifiable."
+            },
+            {
+              "card": 7,
+              "note": "Offsets are lateral measurements from a survey line to locate details such as buildings, fences, streams and field boundaries."
+            },
+            {
+              "card": 8,
+              "note": "Perpendicular offsets are generally preferred because they simplify plotting and reduce measurement complexity."
+            },
+            {
+              "card": 9,
+              "note": "Common chain-survey equipment includes chains or tapes, ranging rods, arrows, pegs, a cross-staff and a field book."
+            },
+            {
+              "card": 10,
+              "note": "Field observations should be recorded immediately and clearly to prevent omissions and transcription errors."
+            },
+            {
+              "card": 11,
+              "note": "Ranging establishes intermediate points on a straight line so that a chain or tape can be aligned accurately."
+            },
+            {
+              "card": 12,
+              "note": "Poor ranging can produce cumulative distance errors, especially over long or uneven ground."
+            },
+            {
+              "card": 13,
+              "note": "A traverse is a series of connected survey lines whose lengths and directions are measured to establish control points."
+            },
+            {
+              "card": 14,
+              "note": "A compass traverse measures bearings with a compass and distances with a tape, chain or suitable distance instrument."
+            },
+            {
+              "card": 15,
+              "note": "An open traverse does not return to its starting point or another known control point, making closure checks difficult."
+            },
+            {
+              "card": 16,
+              "note": "It may be used for route surveys, but accumulated errors are harder to detect than in a closed traverse."
+            },
+            {
+              "card": 17,
+              "note": "A closed traverse returns to its starting point or ends at another known control point, allowing a closure check."
+            },
+            {
+              "card": 18,
+              "note": "Any misclosure can be investigated and adjusted using appropriate surveying procedures."
+            },
+            {
+              "card": 19,
+              "note": "A prismatic compass measures magnetic bearings; local attraction from nearby magnetic materials or electrical sources can distort readings."
+            },
+            {
+              "card": 20,
+              "note": "A fore bearing is measured forward and a back bearing in reverse; for an undisturbed line they differ by 180 degrees."
+            }
+          ]
+        },
+        {
+          "topic": "Geographic Information System (GIS)",
+          "cards": [
+            {
+              "card": 1,
+              "note": "A Geographic Information System captures, stores, manages, analyses and displays geographically referenced information using computer technology."
+            },
+            {
+              "card": 2,
+              "note": "GIS links spatial data describing location and shape with attribute data describing the characteristics of each feature."
+            },
+            {
+              "card": 3,
+              "note": "The five major GIS components are hardware, software, data, people and methods or procedures."
+            },
+            {
+              "card": 4,
+              "note": "A weakness in any component can reduce the accuracy, usefulness or sustainability of a GIS project."
+            },
+            {
+              "card": 5,
+              "note": "Vector data represents geographic features as points, lines and polygons, making it useful for wells, roads, rivers and boundaries."
+            },
+            {
+              "card": 6,
+              "note": "Raster data represents space as a grid of cells and is useful for continuous information such as elevation, temperature and land cover."
+            },
+            {
+              "card": 7,
+              "note": "An attribute table stores descriptive information linked to spatial features, such as road names, settlement populations or land-use classes."
+            },
+            {
+              "card": 8,
+              "note": "Correctly linked attributes allow users to search, classify and analyse geographic features."
+            },
+            {
+              "card": 9,
+              "note": "Latitude and longitude provide a global coordinate framework for identifying positions on Earth's surface."
+            },
+            {
+              "card": 10,
+              "note": "A coordinate reference system explains how geographic positions are represented and helps different map layers align correctly."
+            },
+            {
+              "card": 11,
+              "note": "Remote sensing obtains information about the Earth's surface without direct physical contact, often through satellites or aircraft."
+            },
+            {
+              "card": 12,
+              "note": "Satellite imagery can monitor vegetation change, urban expansion, water bodies, fires and environmental conditions."
+            },
+            {
+              "card": 13,
+              "note": "Global Navigation Satellite Systems provide location and navigation information using satellite signals; GPS is one example."
+            },
+            {
+              "card": 14,
+              "note": "GNSS data can support field mapping, navigation, asset management and the collection of geographic coordinates."
+            },
+            {
+              "card": 15,
+              "note": "Digitising converts features from paper maps or images into digital spatial data, while georeferencing assigns geographic coordinates to an image."
+            },
+            {
+              "card": 16,
+              "note": "Accurate digitising and georeferencing are essential when combining older maps with modern datasets."
+            },
+            {
+              "card": 17,
+              "note": "Overlay analysis combines two or more spatial layers to identify relationships, while buffer analysis creates zones around selected features."
+            },
+            {
+              "card": 18,
+              "note": "These tools can identify settlements within flood-risk areas or locations within a chosen distance of roads and services."
+            },
+            {
+              "card": 19,
+              "note": "GIS is used in agriculture, defence, public health, urban planning, transport, disaster management and environmental protection."
+            },
+            {
+              "card": 20,
+              "note": "Challenges in Nigeria may include limited funding, incomplete datasets, weak infrastructure and shortages of trained personnel."
+            }
+          ]
+        },
+        {
+          "topic": "The Earth as a Planet",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Earth is the third planet from the Sun and the only known planet with abundant surface liquid water and life."
+            },
+            {
+              "card": 2,
+              "note": "The solar system also contains seven other recognised planets, dwarf planets, moons, asteroids, comets and smaller bodies."
+            },
+            {
+              "card": 3,
+              "note": "The planets in order from the Sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
+            },
+            {
+              "card": 4,
+              "note": "The inner planets are rocky, while Jupiter, Saturn, Uranus and Neptune are giant planets with extensive gaseous or icy envelopes."
+            },
+            {
+              "card": 5,
+              "note": "Earth is an oblate spheroid, slightly flattened at the poles and bulging around the Equator because of rotation."
+            },
+            {
+              "card": 6,
+              "note": "Evidence includes the curved horizon, changing visible stars with latitude, Earth's circular shadow during lunar eclipses and circumnavigation."
+            },
+            {
+              "card": 7,
+              "note": "Earth's equatorial circumference is about 40,075 kilometres, and its polar circumference is slightly shorter."
+            },
+            {
+              "card": 8,
+              "note": "The difference reflects Earth's rotation and its non-perfectly spherical shape."
+            },
+            {
+              "card": 9,
+              "note": "Rotation is Earth's spinning on its axis from west to east and takes approximately 24 hours relative to the Sun."
+            },
+            {
+              "card": 10,
+              "note": "Rotation causes the apparent daily movement of celestial bodies and the alternation of day and night."
+            },
+            {
+              "card": 11,
+              "note": "The Coriolis effect is the apparent deflection of moving air and water caused by Earth's rotation."
+            },
+            {
+              "card": 12,
+              "note": "Moving objects are deflected to the right in the Northern Hemisphere and to the left in the Southern Hemisphere."
+            },
+            {
+              "card": 13,
+              "note": "Revolution is Earth's annual movement around the Sun along an elliptical orbit and takes approximately 365¼ days."
+            },
+            {
+              "card": 14,
+              "note": "The extra quarter-day is accounted for through leap-year adjustments in the calendar."
+            },
+            {
+              "card": 15,
+              "note": "Earth's axial tilt of about 23.5 degrees, combined with revolution, produces seasons and changes in day length."
+            },
+            {
+              "card": 16,
+              "note": "The hemisphere tilted towards the Sun receives more direct sunlight and longer days during its summer."
+            },
+            {
+              "card": 17,
+              "note": "Equinoxes occur when the Sun is overhead at the Equator and day and night are approximately equal worldwide."
+            },
+            {
+              "card": 18,
+              "note": "Solstices occur when the Sun is overhead at one of the tropics and daylight reaches its annual extreme in each hemisphere."
+            },
+            {
+              "card": 19,
+              "note": "Latitude is angular distance north or south of the Equator, while longitude is angular distance east or west of the Prime Meridian."
+            },
+            {
+              "card": 20,
+              "note": "Earth rotates through 360 degrees in about 24 hours, so 15 degrees of longitude corresponds to approximately one hour of solar time."
+            }
+          ]
+        },
+        {
+          "topic": "The Earth's Crust",
+          "cards": [
+            {
+              "card": 1,
+              "note": "The crust is Earth's outermost solid layer and forms part of the lithosphere with the rigid uppermost mantle."
+            },
+            {
+              "card": 2,
+              "note": "Continental crust is generally thicker and less dense than oceanic crust, which is thinner and denser."
+            },
+            {
+              "card": 3,
+              "note": "Beneath the crust lies the mantle, a thick layer of hot rock that can flow slowly over geological timescales."
+            },
+            {
+              "card": 4,
+              "note": "The core has a liquid outer part and a solid inner part and is composed mainly of iron and nickel."
+            },
+            {
+              "card": 5,
+              "note": "The atmosphere is the gaseous envelope, the hydrosphere includes Earth's water, the lithosphere includes solid rock and the biosphere contains living organisms."
+            },
+            {
+              "card": 6,
+              "note": "Interactions among these spheres shape weather, soils, landforms, ecosystems and the availability of resources."
+            },
+            {
+              "card": 7,
+              "note": "Rocks are naturally occurring aggregates of minerals and are classified as igneous, sedimentary or metamorphic."
+            },
+            {
+              "card": 8,
+              "note": "Their mineral composition, grain size, texture and structure influence strength, permeability and economic uses."
+            },
+            {
+              "card": 9,
+              "note": "Igneous rocks form when magma or lava cools and solidifies; granite commonly forms underground while basalt forms from surface lava."
+            },
+            {
+              "card": 10,
+              "note": "Slow cooling underground often produces larger crystals, whereas rapid cooling at the surface usually produces finer textures."
+            },
+            {
+              "card": 11,
+              "note": "Sedimentary rocks form through deposition and lithification of sediments, chemical precipitation or accumulation of organic material."
+            },
+            {
+              "card": 12,
+              "note": "Examples include sandstone, shale and limestone; sedimentary layers may preserve fossils and evidence of past environments."
+            },
+            {
+              "card": 13,
+              "note": "Metamorphic rocks form when existing rocks are changed by heat, pressure or chemically active fluids without completely melting."
+            },
+            {
+              "card": 14,
+              "note": "Examples include marble from limestone and slate from shale under suitable metamorphic conditions."
+            },
+            {
+              "card": 15,
+              "note": "The rock cycle describes transformations through weathering, erosion, deposition, burial, heat, pressure, melting and cooling."
+            },
+            {
+              "card": 16,
+              "note": "A rock can change from one major group to another over geological time."
+            },
+            {
+              "card": 17,
+              "note": "Compressional forces push rock layers together and may produce folds, reverse faults and fold mountains."
+            },
+            {
+              "card": 18,
+              "note": "Tensional forces pull rock layers apart and may produce normal faults, rift valleys and block mountains."
+            },
+            {
+              "card": 19,
+              "note": "Major landforms include mountains, plateaux, plains, valleys, coastal features, karst landscapes and desert landforms."
+            },
+            {
+              "card": 20,
+              "note": "Rocks supply construction materials, industrial minerals and metals, but extraction can cause pollution and landscape disturbance."
+            }
+          ]
+        },
+        {
+          "topic": "Volcanism and Earthquakes",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Volcanism describes processes through which magma and associated gases move from Earth's interior towards or onto the surface."
+            },
+            {
+              "card": 2,
+              "note": "Magma is molten or partly molten rock below ground; once it reaches the surface it is called lava."
+            },
+            {
+              "card": 3,
+              "note": "A volcano is an opening or landform through which lava, ash, gases and other volcanic materials may be emitted."
+            },
+            {
+              "card": 4,
+              "note": "Volcanoes are common near tectonic plate boundaries and at some intraplate hotspots."
+            },
+            {
+              "card": 5,
+              "note": "Shield volcanoes are broad with gentle slopes and are built mainly by repeated flows of relatively fluid basaltic lava."
+            },
+            {
+              "card": 6,
+              "note": "Composite volcanoes are steeper cones built from alternating layers of lava and pyroclastic material."
+            },
+            {
+              "card": 7,
+              "note": "Cinder cones are generally small, steep-sided volcanoes formed mainly from loose fragments ejected during eruptions."
+            },
+            {
+              "card": 8,
+              "note": "Fissure eruptions release lava through long cracks and can build extensive lava plateaux."
+            },
+            {
+              "card": 9,
+              "note": "A crater is a bowl-shaped depression around a volcanic vent, while a caldera is a much larger collapse depression."
+            },
+            {
+              "card": 10,
+              "note": "Volcanic domes form when viscous lava accumulates close to a vent instead of flowing far away."
+            },
+            {
+              "card": 11,
+              "note": "Intrusive igneous features form when magma cools below the surface; examples include dykes, sills, laccoliths and batholiths."
+            },
+            {
+              "card": 12,
+              "note": "A dyke cuts across existing rock layers, while a sill lies broadly parallel to the layers."
+            },
+            {
+              "card": 13,
+              "note": "Earthquakes are ground vibrations caused by sudden energy release, commonly along faults or at tectonic plate boundaries."
+            },
+            {
+              "card": 14,
+              "note": "The focus is the point inside Earth where an earthquake begins; the epicentre is the surface point directly above it."
+            },
+            {
+              "card": 15,
+              "note": "P-waves travel through solids and liquids, whereas S-waves travel through solids only."
+            },
+            {
+              "card": 16,
+              "note": "Seismographs record ground motion, producing a record called a seismogram."
+            },
+            {
+              "card": 17,
+              "note": "Magnitude describes the size of an earthquake at its source, while intensity describes observed effects at a particular location."
+            },
+            {
+              "card": 18,
+              "note": "Earthquake impacts depend on magnitude, depth, distance, ground conditions, building quality and preparedness."
+            },
+            {
+              "card": 19,
+              "note": "Volcanic hazards include ash fall, lava flows, gases, pyroclastic flows and lahars; examples of major eruptions include Mount St Helens in 1980 and Pinatubo in 1991."
+            },
+            {
+              "card": 20,
+              "note": "Earthquake and volcano monitoring, land-use planning, public education and resilient construction help reduce losses."
+            }
+          ]
+        },
+        {
+          "topic": "Denudation Processes in the Tropics",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Denudation is the overall wearing down and lowering of Earth's surface through weathering, mass movement and erosion."
+            },
+            {
+              "card": 2,
+              "note": "It contributes to landscape development by breaking down rock, moving material and reshaping slopes and valleys."
+            },
+            {
+              "card": 3,
+              "note": "Weathering is the breakdown or decomposition of rock in place, whereas erosion involves removal and transportation of material."
+            },
+            {
+              "card": 4,
+              "note": "The distinction is important: weathering prepares material for transport, while erosion moves it."
+            },
+            {
+              "card": 5,
+              "note": "Mechanical weathering breaks rock into smaller pieces without changing its chemical composition."
+            },
+            {
+              "card": 6,
+              "note": "Thermal expansion, pressure release, salt crystallisation and freeze-thaw action are examples of physical weathering processes."
+            },
+            {
+              "card": 7,
+              "note": "Chemical weathering changes minerals through solution, carbonation, hydrolysis and oxidation."
+            },
+            {
+              "card": 8,
+              "note": "It is often intense in warm, humid tropical environments where water and high temperatures encourage chemical reactions."
+            },
+            {
+              "card": 9,
+              "note": "Carbonation occurs when carbon dioxide dissolves in water to form weak carbonic acid that reacts with susceptible rocks such as limestone."
+            },
+            {
+              "card": 10,
+              "note": "This process can produce caves, sinkholes and other karst features where limestone is extensive."
+            },
+            {
+              "card": 11,
+              "note": "Hydrolysis involves chemical reaction between minerals and water and can transform feldspar into clay minerals."
+            },
+            {
+              "card": 12,
+              "note": "Oxidation occurs when oxygen reacts with minerals, especially iron-bearing minerals, producing oxide compounds."
+            },
+            {
+              "card": 13,
+              "note": "Biological weathering occurs when plant roots, burrowing animals and microorganisms contribute to rock breakdown."
+            },
+            {
+              "card": 14,
+              "note": "Root growth can widen cracks, while organic acids from organisms can contribute to chemical decomposition."
+            },
+            {
+              "card": 15,
+              "note": "Erosion is the detachment and transportation of material by running water, wind, waves or ice."
+            },
+            {
+              "card": 16,
+              "note": "In many tropical landscapes, heavy rainfall and surface runoff are important agents of erosion."
+            },
+            {
+              "card": 17,
+              "note": "Sheet erosion removes a thin layer of soil over a broad surface, while rill erosion forms small channels in concentrated runoff."
+            },
+            {
+              "card": 18,
+              "note": "If rills enlarge, they may develop into gullies that remove large amounts of soil."
+            },
+            {
+              "card": 19,
+              "note": "Mass movement is downslope movement under gravity; soil creep is slow, while landslides and mudflows may occur rapidly."
+            },
+            {
+              "card": 20,
+              "note": "Vegetation cover, terracing, contour farming and careful drainage can reduce erosion and slope instability."
+            }
+          ]
+        },
+        {
+          "topic": "Water Bodies",
+          "cards": [
+            {
+              "card": 1,
+              "note": "The hydrosphere includes all Earth's water: oceans, seas, rivers, lakes, groundwater, glaciers and atmospheric moisture."
+            },
+            {
+              "card": 2,
+              "note": "Water is continuously exchanged through the hydrological cycle and supports ecosystems, climate and human activities."
+            },
+            {
+              "card": 3,
+              "note": "The five commonly recognised oceans are the Pacific, Atlantic, Indian, Southern and Arctic Oceans."
+            },
+            {
+              "card": 4,
+              "note": "Seas are smaller divisions of ocean water, often partly enclosed by land or associated with continental margins."
+            },
+            {
+              "card": 5,
+              "note": "Ocean salinity is the concentration of dissolved salts in seawater and averages about 35 parts per thousand."
+            },
+            {
+              "card": 6,
+              "note": "Strong evaporation generally increases salinity, while rainfall, river inflow and melting ice tend to reduce it."
+            },
+            {
+              "card": 7,
+              "note": "Oceans support fisheries, shipping, tourism, mineral extraction, energy production and climate regulation."
+            },
+            {
+              "card": 8,
+              "note": "Coastal communities depend on marine resources, but overfishing and pollution can damage the ecosystems that sustain them."
+            },
+            {
+              "card": 9,
+              "note": "Ocean currents are large-scale movements of seawater and may be warm or cold, surface or deep, permanent or seasonal."
+            },
+            {
+              "card": 10,
+              "note": "Surface currents are driven mainly by prevailing winds, while deep currents are strongly influenced by density differences."
+            },
+            {
+              "card": 11,
+              "note": "The Coriolis effect and the arrangement of continents help shape major ocean-current circulation patterns."
+            },
+            {
+              "card": 12,
+              "note": "Warm currents transport heat towards higher latitudes; cold currents can cool adjacent coasts and influence rainfall."
+            },
+            {
+              "card": 13,
+              "note": "The Gulf Stream is a warm current in the North Atlantic system, while the Canary Current is a cold current off north-west Africa."
+            },
+            {
+              "card": 14,
+              "note": "The Benguela Current is cold and flows along south-western Africa, supporting nutrient-rich waters and productive fisheries."
+            },
+            {
+              "card": 15,
+              "note": "Upwelling brings deeper, nutrient-rich water towards the surface and can support abundant marine life."
+            },
+            {
+              "card": 16,
+              "note": "Fishing grounds often develop near upwelling zones because nutrients encourage plankton growth and food-chain productivity."
+            },
+            {
+              "card": 17,
+              "note": "Lakes are inland bodies of standing water and may be freshwater or saline, permanent or seasonal."
+            },
+            {
+              "card": 18,
+              "note": "Tectonic lakes occupy depressions created by crustal movement; Lake Tanganyika is a well-known rift-valley example."
+            },
+            {
+              "card": 19,
+              "note": "Oxbow lakes form when a river meander is cut off, while reservoirs are artificial lakes created by damming rivers."
+            },
+            {
+              "card": 20,
+              "note": "Rivers create valleys, waterfalls, meanders, floodplains and deltas through erosion, transportation and deposition."
+            }
+          ]
+        },
+        {
+          "topic": "Weather and Climate",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Weather is the short-term state of the atmosphere at a place and time, while climate is the long-term pattern of weather conditions."
+            },
+            {
+              "card": 2,
+              "note": "Climate descriptions use averages and variability over long periods, rather than the conditions observed on a single day."
+            },
+            {
+              "card": 3,
+              "note": "The main elements of weather and climate include temperature, rainfall, humidity, pressure, wind, cloud cover and sunshine."
+            },
+            {
+              "card": 4,
+              "note": "Each element is measured with particular instruments and should be recorded with units and observation times."
+            },
+            {
+              "card": 5,
+              "note": "Temperature is measured with a thermometer, rainfall with a rain gauge and atmospheric pressure with a barometer."
+            },
+            {
+              "card": 6,
+              "note": "Wind speed is measured by an anemometer, wind direction by a wind vane and humidity by a hygrometer or psychrometer."
+            },
+            {
+              "card": 7,
+              "note": "Relative humidity compares the water vapour present with the maximum amount air could hold at the same temperature, expressed as a percentage."
+            },
+            {
+              "card": 8,
+              "note": "High relative humidity means air is close to saturation, although rainfall also depends on uplift and atmospheric conditions."
+            },
+            {
+              "card": 9,
+              "note": "Latitude affects climate because the angle and intensity of incoming solar radiation vary with distance from the Equator."
+            },
+            {
+              "card": 10,
+              "note": "Low latitudes generally receive more direct solar energy throughout the year than high latitudes."
+            },
+            {
+              "card": 11,
+              "note": "Altitude generally lowers temperature because air pressure and density decrease with height; the average environmental lapse rate is about 6.5°C per kilometre."
+            },
+            {
+              "card": 12,
+              "note": "Actual lapse rates vary with moisture, atmospheric stability and local conditions."
+            },
+            {
+              "card": 13,
+              "note": "Continentality describes the influence of distance from the sea; inland areas often have greater temperature ranges than coastal areas."
+            },
+            {
+              "card": 14,
+              "note": "The sea heats and cools more slowly than land, moderating temperatures in many coastal locations."
+            },
+            {
+              "card": 15,
+              "note": "Ocean currents influence coastal climates by transporting warm or cold water and modifying the air above them."
+            },
+            {
+              "card": 16,
+              "note": "Prevailing winds and air masses also transport heat and moisture and help determine regional rainfall patterns."
+            },
+            {
+              "card": 17,
+              "note": "The Greek climate classification uses broad temperature and rainfall characteristics, while Köppen classification relates climate to temperature, precipitation and vegetation."
+            },
+            {
+              "card": 18,
+              "note": "Köppen groups include tropical, dry, temperate, continental and polar climates, with further subdivisions."
+            },
+            {
+              "card": 19,
+              "note": "Tropical rainforest climates are hot and wet throughout the year, while savanna climates have distinct wet and dry seasons."
+            },
+            {
+              "card": 20,
+              "note": "Climate change refers to long-term shifts in climate; human greenhouse-gas emissions are a major driver of recent global warming."
+            }
+          ]
+        },
+        {
+          "topic": "Vegetation",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Vegetation is the plant cover of an area and includes natural plant communities growing under particular environmental conditions."
+            },
+            {
+              "card": 2,
+              "note": "A plant community consists of different species living together and interacting within a habitat."
+            },
+            {
+              "card": 3,
+              "note": "Climate, especially temperature and rainfall, is a major control of vegetation type, structure and distribution."
+            },
+            {
+              "card": 4,
+              "note": "Soil, relief, latitude, drainage, fire and human activity also influence plant growth."
+            },
+            {
+              "card": 5,
+              "note": "Tropical rainforest occurs in hot, wet regions and is typically dense, evergreen, multilayered and rich in species."
+            },
+            {
+              "card": 6,
+              "note": "Its structure may include emergent trees, a closed canopy, understorey layers, shrubs and ground vegetation."
+            },
+            {
+              "card": 7,
+              "note": "Tropical savanna consists mainly of grasses with scattered trees and shrubs, adapted to seasonal rainfall and periodic dry conditions."
+            },
+            {
+              "card": 8,
+              "note": "Many savanna plants have deep roots, thick bark or seasonal leaf shedding that helps them cope with drought and fire."
+            },
+            {
+              "card": 9,
+              "note": "Desert vegetation is sparse and includes drought-adapted plants with water-storage tissues, reduced leaves or extensive root systems."
+            },
+            {
+              "card": 10,
+              "note": "Plant distribution in deserts is strongly controlled by the limited and irregular availability of water."
+            },
+            {
+              "card": 11,
+              "note": "Mediterranean vegetation often includes hard-leaved evergreen shrubs and trees adapted to dry summers and periodic fires."
+            },
+            {
+              "card": 12,
+              "note": "Mangrove vegetation grows in sheltered tropical coasts and tolerates saline, waterlogged conditions."
+            },
+            {
+              "card": 13,
+              "note": "Mangroves stabilise shorelines, trap sediment, provide nursery habitats for fish and store significant amounts of carbon."
+            },
+            {
+              "card": 14,
+              "note": "Clearing mangroves can increase coastal erosion and reduce habitats that support fisheries."
+            },
+            {
+              "card": 15,
+              "note": "Plant succession is the gradual change in plant communities over time as species colonise and modify a site."
+            },
+            {
+              "card": 16,
+              "note": "Primary succession begins where little or no developed soil exists; secondary succession follows disturbance where soil remains."
+            },
+            {
+              "card": 17,
+              "note": "Human activities such as farming, logging, urban expansion, mining and repeated burning can alter vegetation cover."
+            },
+            {
+              "card": 18,
+              "note": "Deforestation can increase erosion, reduce habitat, change local water cycles and release stored carbon."
+            },
+            {
+              "card": 19,
+              "note": "Sustainable vegetation management includes protected areas, afforestation, agroforestry, controlled harvesting and restoration."
+            },
+            {
+              "card": 20,
+              "note": "Conservation should consider local livelihoods as well as biodiversity and ecosystem services."
+            }
+          ]
+        },
+        {
+          "topic": "Soils",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Soil is the upper layer of weathered material containing mineral particles, organic matter, water, air and living organisms."
+            },
+            {
+              "card": 2,
+              "note": "It supports plant growth, stores and filters water, cycles nutrients and provides habitat for many organisms."
+            },
+            {
+              "card": 3,
+              "note": "Soil texture refers to the relative proportions of sand, silt and clay particles."
+            },
+            {
+              "card": 4,
+              "note": "Sandy soils drain rapidly, clay soils retain more water, and loam has a balanced texture often suitable for cultivation."
+            },
+            {
+              "card": 5,
+              "note": "Soil structure describes how particles are arranged into aggregates and influences aeration, drainage and root penetration."
+            },
+            {
+              "card": 6,
+              "note": "Soil colour may provide clues about organic matter, drainage and mineral composition."
+            },
+            {
+              "card": 7,
+              "note": "Soil formation depends on parent material, climate, organisms, relief, time and human activity."
+            },
+            {
+              "card": 8,
+              "note": "Warm, wet climates often encourage rapid chemical weathering and leaching."
+            },
+            {
+              "card": 9,
+              "note": "Humification is the decomposition of plant and animal remains into humus, which improves soil structure and nutrient retention."
+            },
+            {
+              "card": 10,
+              "note": "Leaching occurs when percolating water carries dissolved materials from upper soil layers to lower horizons."
+            },
+            {
+              "card": 11,
+              "note": "A typical soil profile may contain O, A, E, B, C and R horizons, although not every soil has all horizons clearly developed."
+            },
+            {
+              "card": 12,
+              "note": "The O horizon contains surface organic litter, while the A horizon is commonly mineral topsoil mixed with humus."
+            },
+            {
+              "card": 13,
+              "note": "The E horizon is a zone of eluviation where clay, iron or other materials may be washed out."
+            },
+            {
+              "card": 14,
+              "note": "The B horizon is commonly a zone of accumulation, while the C horizon consists of partly weathered parent material."
+            },
+            {
+              "card": 15,
+              "note": "Lateritic soils are common in many tropical regions and may develop iron- and aluminium-rich horizons under strong weathering and leaching."
+            },
+            {
+              "card": 16,
+              "note": "Their properties vary, and some become hard when exposed and cemented, affecting land use."
+            },
+            {
+              "card": 17,
+              "note": "Alluvial soils form from river-deposited sediments and may be fertile, especially on floodplains and in river valleys."
+            },
+            {
+              "card": 18,
+              "note": "Their fertility and suitability depend on sediment composition, drainage, flooding and management."
+            },
+            {
+              "card": 19,
+              "note": "Soil erosion, compaction, salinisation, pollution and nutrient depletion reduce soil quality."
+            },
+            {
+              "card": 20,
+              "note": "Cover crops, mulching, contour farming, crop rotation and responsible irrigation can help maintain soil productivity."
+            }
+          ]
+        },
+        {
+          "topic": "Environmental Resources",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Environmental resources are useful materials, organisms and natural conditions obtained from the environment to support life and human activities."
+            },
+            {
+              "card": 2,
+              "note": "They include atmospheric, land, soil, vegetation, mineral and water resources."
+            },
+            {
+              "card": 3,
+              "note": "Atmospheric resources include air, wind and solar energy, supporting respiration, weather processes and renewable energy generation."
+            },
+            {
+              "card": 4,
+              "note": "Solar and wind resources are renewable when managed with attention to their environmental and infrastructure requirements."
+            },
+            {
+              "card": 5,
+              "note": "Land supports settlement, agriculture, transport, industry, recreation and extraction of minerals."
+            },
+            {
+              "card": 6,
+              "note": "Land-use decisions should consider soil capability, relief, water availability, ecological value and competing needs."
+            },
+            {
+              "card": 7,
+              "note": "Vegetation provides food, timber, fibre, medicines, fuel, habitat, carbon storage and protection against soil erosion."
+            },
+            {
+              "card": 8,
+              "note": "Forests and grasslands also regulate water flows and support livelihoods and biodiversity."
+            },
+            {
+              "card": 9,
+              "note": "Mineral resources are naturally occurring substances in the Earth's crust that can be extracted for economic use."
+            },
+            {
+              "card": 10,
+              "note": "Metallic minerals include iron ore, copper and tin; non-metallic examples include limestone, gypsum, salt and clay."
+            },
+            {
+              "card": 11,
+              "note": "Energy resources include fossil fuels such as petroleum, coal and natural gas, as well as renewable sources such as solar, wind and hydropower."
+            },
+            {
+              "card": 12,
+              "note": "Energy choices affect economic development, energy security, pollution and greenhouse-gas emissions."
+            },
+            {
+              "card": 13,
+              "note": "Renewable resources can be replenished naturally on a human timescale if use does not exceed their rate of regeneration."
+            },
+            {
+              "card": 14,
+              "note": "A renewable resource can still be depleted locally through overuse, pollution or destruction of its supporting ecosystem."
+            },
+            {
+              "card": 15,
+              "note": "Non-renewable resources are finite or form so slowly that they cannot be replaced within a human timescale once depleted."
+            },
+            {
+              "card": 16,
+              "note": "Efficient use, recycling and substitution can reduce pressure on non-renewable materials."
+            },
+            {
+              "card": 17,
+              "note": "Water is essential for domestic use, agriculture, industry, transport, sanitation and ecosystem functioning."
+            },
+            {
+              "card": 18,
+              "note": "Water scarcity may result from low rainfall, pollution, over-abstraction, poor infrastructure or unequal access."
+            },
+            {
+              "card": 19,
+              "note": "Resource management balances economic development, social needs, ecosystem health and the rights of future generations."
+            },
+            {
+              "card": 20,
+              "note": "Conservation, recycling, reuse and efficient technology reduce waste and help maintain resource availability."
+            }
+          ]
+        },
+        {
+          "topic": "Environmental Interaction",
+          "cards": [
+            {
+              "card": 1,
+              "note": "An ecosystem is a functional unit in which living organisms interact with one another and with the non-living environment."
+            },
+            {
+              "card": 2,
+              "note": "Biotic components are living organisms; abiotic components include water, air, soil, light and temperature."
+            },
+            {
+              "card": 3,
+              "note": "Producers such as green plants make organic food through photosynthesis and form the base of most land food chains."
+            },
+            {
+              "card": 4,
+              "note": "Consumers obtain energy by feeding on plants or other organisms, while decomposers break down dead material."
+            },
+            {
+              "card": 5,
+              "note": "A food chain shows a sequence of feeding relationships through which energy and nutrients move between organisms."
+            },
+            {
+              "card": 6,
+              "note": "A food web links several food chains and gives a more realistic picture of feeding relationships in an ecosystem."
+            },
+            {
+              "card": 7,
+              "note": "Energy flows through ecosystems and is lost at each trophic transfer, mainly as heat."
+            },
+            {
+              "card": 8,
+              "note": "Consequently, less energy is generally available at higher trophic levels than at lower ones."
+            },
+            {
+              "card": 9,
+              "note": "Nutrient cycles such as the carbon, nitrogen and water cycles move essential materials between organisms and the physical environment."
+            },
+            {
+              "card": 10,
+              "note": "Unlike energy, many nutrients are recycled repeatedly within ecosystems."
+            },
+            {
+              "card": 11,
+              "note": "The water cycle includes evaporation, transpiration, condensation, precipitation, infiltration, runoff and groundwater flow."
+            },
+            {
+              "card": 12,
+              "note": "Vegetation can influence the cycle by intercepting rainfall, increasing infiltration and releasing water vapour through transpiration."
+            },
+            {
+              "card": 13,
+              "note": "The carbon cycle involves photosynthesis, respiration, decomposition, ocean exchange and combustion of carbon-containing materials."
+            },
+            {
+              "card": 14,
+              "note": "Burning fossil fuels and clearing forests can increase the amount of carbon dioxide in the atmosphere."
+            },
+            {
+              "card": 15,
+              "note": "Environmental balance refers to dynamic conditions in which ecological processes and populations interact without persistent destructive disruption."
+            },
+            {
+              "card": 16,
+              "note": "Ecosystems change naturally, but rapid or intense disturbance can reduce their ability to recover."
+            },
+            {
+              "card": 17,
+              "note": "Carrying capacity is the population size an environment can support over time given available resources and prevailing conditions."
+            },
+            {
+              "card": 18,
+              "note": "If resource use exceeds regeneration, habitat quality and the long-term carrying capacity may decline."
+            },
+            {
+              "card": 19,
+              "note": "Human activities can modify habitats and disrupt ecological relationships; sustainable land use seeks to maintain soil, water and biodiversity."
+            },
+            {
+              "card": 20,
+              "note": "Environmental impact assessment identifies likely effects of projects and considers measures to avoid or reduce harm."
+            }
+          ]
+        },
+        {
+          "topic": "Environmental Hazards",
+          "cards": [
+            {
+              "card": 1,
+              "note": "An environmental hazard is a natural process or human activity that has the potential to harm people, property, livelihoods or ecosystems."
+            },
+            {
+              "card": 2,
+              "note": "Risk depends on the hazard, exposure, vulnerability and the capacity of communities to prepare and respond."
+            },
+            {
+              "card": 3,
+              "note": "Drought is a prolonged period of unusually low rainfall that reduces water availability, crop yields and pasture."
+            },
+            {
+              "card": 4,
+              "note": "Its effects may include food insecurity, livestock losses, migration and increased pressure on land resources."
+            },
+            {
+              "card": 5,
+              "note": "Flooding occurs when water covers normally dry land, often because rainfall, river discharge or coastal water levels exceed drainage capacity."
+            },
+            {
+              "card": 6,
+              "note": "Causes include intense rainfall, river overflow, storm surges, blocked drains and building on floodplains."
+            },
+            {
+              "card": 7,
+              "note": "Earthquakes can damage buildings, roads and utilities and may trigger landslides, fires, liquefaction or tsunamis."
+            },
+            {
+              "card": 8,
+              "note": "Impacts depend on magnitude, depth, distance, ground conditions, building quality and preparedness."
+            },
+            {
+              "card": 9,
+              "note": "Volcanic hazards include ash fall, lava flows, gases, pyroclastic flows and mudflows."
+            },
+            {
+              "card": 10,
+              "note": "The level of danger depends on eruption characteristics, distance from the volcano and the effectiveness of warning systems."
+            },
+            {
+              "card": 11,
+              "note": "Soil erosion removes topsoil by water or wind and can reduce agricultural productivity and cause sedimentation in waterways."
+            },
+            {
+              "card": 12,
+              "note": "Deforestation, overgrazing and poor cultivation practices can increase erosion on vulnerable land."
+            },
+            {
+              "card": 13,
+              "note": "Desertification is land degradation in drylands caused by climatic variations and human activities such as overgrazing and unsustainable cultivation."
+            },
+            {
+              "card": 14,
+              "note": "It can reduce soil productivity, vegetation cover and livelihood opportunities."
+            },
+            {
+              "card": 15,
+              "note": "Pollution hazards affect air, water and soil through industrial emissions, sewage, oil spills, chemicals and unmanaged waste."
+            },
+            {
+              "card": 16,
+              "note": "Pollution prevention and treatment protect ecosystems, public health and the quality of natural resources."
+            },
+            {
+              "card": 17,
+              "note": "Coastal erosion occurs when waves, currents and other processes remove shoreline material, threatening settlements and infrastructure."
+            },
+            {
+              "card": 18,
+              "note": "Coastal planning should consider sediment movement, natural buffers and the effects of poorly designed structures."
+            },
+            {
+              "card": 19,
+              "note": "Hazard management combines prevention, mitigation, preparedness, response and recovery."
+            },
+            {
+              "card": 20,
+              "note": "Hazard maps, early-warning systems, public education, land-use controls and resilient infrastructure reduce losses."
+            }
+          ]
+        },
+        {
+          "topic": "Environmental Conservation",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Environmental conservation is the protection and sustainable management of natural resources, habitats and ecological processes."
+            },
+            {
+              "card": 2,
+              "note": "It aims to maintain biodiversity and ecosystem services while allowing responsible use of resources."
+            },
+            {
+              "card": 3,
+              "note": "In-situ conservation protects species in their natural habitats through national parks, game reserves, forest reserves and marine protected areas."
+            },
+            {
+              "card": 4,
+              "note": "Its success depends on habitat integrity, enforcement, funding and cooperation with local communities."
+            },
+            {
+              "card": 5,
+              "note": "Ex-situ conservation protects organisms outside their natural habitats through botanical gardens, seed banks, gene banks and zoos."
+            },
+            {
+              "card": 6,
+              "note": "It can support research and breeding programmes but does not replace the need to conserve natural ecosystems."
+            },
+            {
+              "card": 7,
+              "note": "Afforestation establishes forest on land that has not recently carried forest cover, while reforestation restores forest to previously wooded land."
+            },
+            {
+              "card": 8,
+              "note": "Both can improve carbon storage and soil protection when suitable native species and local conditions are considered."
+            },
+            {
+              "card": 9,
+              "note": "Agroforestry combines trees with crops or livestock and can improve soil protection, diversify farm products and provide shade or fodder."
+            },
+            {
+              "card": 10,
+              "note": "It can strengthen farm resilience while producing timber, fruit and other useful resources."
+            },
+            {
+              "card": 11,
+              "note": "Soil conservation practices include terracing, contour ploughing, cover cropping, mulching, strip cropping and controlled grazing."
+            },
+            {
+              "card": 12,
+              "note": "These practices reduce runoff, protect topsoil and help maintain soil fertility."
+            },
+            {
+              "card": 13,
+              "note": "Watershed management coordinates land and water use across a drainage basin to reduce erosion and protect water quality."
+            },
+            {
+              "card": 14,
+              "note": "Actions may include vegetation restoration, erosion control, careful farming and protection of riverbanks."
+            },
+            {
+              "card": 15,
+              "note": "Wildlife conservation involves habitat protection, anti-poaching measures, ecological monitoring and community participation."
+            },
+            {
+              "card": 16,
+              "note": "Protected areas need adequate management and fair benefit-sharing to remain effective."
+            },
+            {
+              "card": 17,
+              "note": "Pollution control includes cleaner production, sewage treatment, emission standards, waste separation and safe disposal."
+            },
+            {
+              "card": 18,
+              "note": "The reduce, reuse and recycle approach conserves materials and energy while decreasing waste."
+            },
+            {
+              "card": 19,
+              "note": "Environmental laws, education and community participation support conservation and sustainable development."
+            },
+            {
+              "card": 20,
+              "note": "Conservation is important because ecosystems provide food, clean water, fertile soil, climate regulation and livelihoods."
+            }
+          ]
+        },
+        {
+          "topic": "Population",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Population is the total number of people living in a defined area at a particular time."
+            },
+            {
+              "card": 2,
+              "note": "Population distribution describes how people are spread across an area, while density measures people per unit of land."
+            },
+            {
+              "card": 3,
+              "note": "Arithmetic population density is calculated by dividing total population by total land area, usually in persons per square kilometre."
+            },
+            {
+              "card": 4,
+              "note": "It gives an average and may hide local differences between densely and sparsely populated parts of a country."
+            },
+            {
+              "card": 5,
+              "note": "Birth rate is the number of live births per 1,000 people in a population in one year, while death rate measures deaths per 1,000."
+            },
+            {
+              "card": 6,
+              "note": "Natural increase is the difference between birth rate and death rate, excluding migration."
+            },
+            {
+              "card": 7,
+              "note": "Total fertility rate estimates the average number of children a woman would have over her lifetime if current age-specific rates continued."
+            },
+            {
+              "card": 8,
+              "note": "Infant mortality rate measures deaths of children under one year per 1,000 live births."
+            },
+            {
+              "card": 9,
+              "note": "Life expectancy is the average number of years a person is expected to live under prevailing mortality conditions."
+            },
+            {
+              "card": 10,
+              "note": "It is influenced by healthcare, nutrition, sanitation, income, education and disease patterns."
+            },
+            {
+              "card": 11,
+              "note": "Population structure describes composition by age, sex, occupation and other characteristics."
+            },
+            {
+              "card": 12,
+              "note": "A population pyramid displays age and sex structure and can indicate whether a population is youthful, ageing or relatively stable."
+            },
+            {
+              "card": 13,
+              "note": "A broad-based population pyramid commonly indicates high birth rates and a large proportion of children."
+            },
+            {
+              "card": 14,
+              "note": "A narrower base and relatively large older-age groups may indicate lower fertility and an ageing population."
+            },
+            {
+              "card": 15,
+              "note": "Population distribution is influenced by climate, relief, water supply, soil fertility, minerals, employment, transport and historical factors."
+            },
+            {
+              "card": 16,
+              "note": "Dense concentrations often occur in fertile plains, industrial regions, coastal zones and major urban centres."
+            },
+            {
+              "card": 17,
+              "note": "Sparsely populated areas may include deserts, dense forests, high mountains and regions with limited economic opportunities."
+            },
+            {
+              "card": 18,
+              "note": "Technology, infrastructure and public policy can alter the attractiveness and carrying capacity of such regions."
+            },
+            {
+              "card": 19,
+              "note": "Migration is movement of people from one place to another with a change of usual residence; push factors encourage departure and pull factors attract migrants."
+            },
+            {
+              "card": 20,
+              "note": "Population can be a resource through labour, skills, markets and innovation, but rapid growth can strain services without planning."
+            }
+          ]
+        },
+        {
+          "topic": "Settlement",
+          "cards": [
+            {
+              "card": 1,
+              "note": "A settlement is a place where people live and carry out activities, ranging from isolated dwellings to large cities."
+            },
+            {
+              "card": 2,
+              "note": "Settlements may be classified by size, function, pattern, population density and administrative status."
+            },
+            {
+              "card": 3,
+              "note": "Rural settlements are generally smaller and have lower population densities, with livelihoods often linked to farming, fishing or forestry."
+            },
+            {
+              "card": 4,
+              "note": "Urban settlements have higher concentrations of people and a wider range of administrative, industrial, commercial and service functions."
+            },
+            {
+              "card": 5,
+              "note": "A nucleated settlement has buildings clustered closely together, often around a market, road junction or water source."
+            },
+            {
+              "card": 6,
+              "note": "A dispersed settlement consists of isolated homes or farmsteads spread across a wide area."
+            },
+            {
+              "card": 7,
+              "note": "A linear settlement develops along a route or physical feature such as a road, river, coastline or valley."
+            },
+            {
+              "card": 8,
+              "note": "The pattern may reflect transport access, water availability, relief or the shape of usable land."
+            },
+            {
+              "card": 9,
+              "note": "Site refers to the actual land on which a settlement is built, while situation describes its position relative to surrounding places."
+            },
+            {
+              "card": 10,
+              "note": "Site factors include water supply, drainage, relief, building materials and protection from hazards."
+            },
+            {
+              "card": 11,
+              "note": "Situation factors include access to markets, transport routes, administrative centres, resources and neighbouring settlements."
+            },
+            {
+              "card": 12,
+              "note": "A settlement's location advantage may change as transport networks and economic activities develop."
+            },
+            {
+              "card": 13,
+              "note": "Rural settlement functions include farming, fishing, mining, forestry, local trade, recreation and basic services."
+            },
+            {
+              "card": 14,
+              "note": "Rural settlements may be classified by size, shape, spacing, function and the activities of inhabitants."
+            },
+            {
+              "card": 15,
+              "note": "Urban functions include administration, manufacturing, commerce, transport, education, healthcare, finance and cultural services."
+            },
+            {
+              "card": 16,
+              "note": "Urban settlements may be classified by population size, legal status, functions and position in a settlement hierarchy."
+            },
+            {
+              "card": 17,
+              "note": "Urbanisation is the increasing proportion of a population living in urban areas, driven by migration and natural increase."
+            },
+            {
+              "card": 18,
+              "note": "Urban growth may create opportunities but can also place pressure on housing, transport, water and sanitation."
+            },
+            {
+              "card": 19,
+              "note": "Urban problems include congestion, housing shortages, informal settlements, unemployment, pollution and waste disposal."
+            },
+            {
+              "card": 20,
+              "note": "Balanced development improves rural livelihoods and services while guiding urban growth through land-use and infrastructure planning."
+            }
+          ]
+        },
+        {
+          "topic": "Selected Economic Activities",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Economic activities are actions through which people produce, distribute and consume goods and services to meet human needs."
+            },
+            {
+              "card": 2,
+              "note": "They are commonly grouped into primary, secondary, tertiary and quaternary sectors."
+            },
+            {
+              "card": 3,
+              "note": "Primary activities obtain resources directly from nature and include agriculture, fishing, forestry, mining and quarrying."
+            },
+            {
+              "card": 4,
+              "note": "Secondary activities process raw materials into finished or semi-finished goods, mainly through manufacturing and construction."
+            },
+            {
+              "card": 5,
+              "note": "Tertiary activities provide services such as transport, trade, banking, education, healthcare and tourism."
+            },
+            {
+              "card": 6,
+              "note": "Quaternary activities involve knowledge and information services such as research, data analysis and advanced technology."
+            },
+            {
+              "card": 7,
+              "note": "Subsistence agriculture produces mainly for the farmer's household, while commercial agriculture is organised primarily for sale."
+            },
+            {
+              "card": 8,
+              "note": "Arable farming produces crops, pastoral farming rears livestock and mixed farming combines crops with animals."
+            },
+            {
+              "card": 9,
+              "note": "Plantation agriculture is a large-scale commercial system often specialising in crops such as cocoa, tea, rubber or oil palm."
+            },
+            {
+              "card": 10,
+              "note": "Intensive farming uses high inputs per unit of land, while extensive farming uses lower inputs over larger areas."
+            },
+            {
+              "card": 11,
+              "note": "Agricultural location is influenced by climate, soil, relief, water, labour, capital, transport, markets and government policy."
+            },
+            {
+              "card": 12,
+              "note": "Problems in tropical Africa include uncertain rainfall, pests, limited finance, poor storage, weak transport and land degradation."
+            },
+            {
+              "card": 13,
+              "note": "Manufacturing transforms raw materials into goods and can be classified by scale, ownership, product type, technology and market."
+            },
+            {
+              "card": 14,
+              "note": "Heavy industries generally use large quantities of raw materials, energy and capital; light industries often produce consumer goods."
+            },
+            {
+              "card": 15,
+              "note": "Industrial location factors include raw materials, energy, labour, transport, markets, capital, land, water and agglomeration economies."
+            },
+            {
+              "card": 16,
+              "note": "Industrialisation can create employment, increase value added, expand exports and encourage technology transfer."
+            },
+            {
+              "card": 17,
+              "note": "Transport moves people and goods through road, rail, water, air and pipeline systems; communication transmits information through networks and media."
+            },
+            {
+              "card": 18,
+              "note": "Transport and communication connect producers, consumers and markets and are essential to economic development."
+            },
+            {
+              "card": 19,
+              "note": "World trade is influenced by resources, specialisation, technology, demand and trade policy; tourism can generate jobs and foreign exchange."
+            },
+            {
+              "card": 20,
+              "note": "Tourism development requires accessible transport, accommodation, attractions, security, environmental management and heritage protection."
+            }
+          ]
+        },
+        {
+          "topic": "Broad Outline of Nigeria",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Nigeria is located in West Africa, approximately between latitudes 4°N and 14°N and longitudes 3°E and 15°E."
+            },
+            {
+              "card": 2,
+              "note": "It is bordered by Benin to the west, Niger to the north, Chad to the north-east and Cameroon to the east."
+            },
+            {
+              "card": 3,
+              "note": "The Atlantic Ocean, specifically the Gulf of Guinea, lies south of Nigeria and provides a coastline of roughly 850 kilometres."
+            },
+            {
+              "card": 4,
+              "note": "Nigeria has an area of about 923,768 square kilometres and is one of the largest countries in West Africa."
+            },
+            {
+              "card": 5,
+              "note": "Nigeria is a federation of 36 states and the Federal Capital Territory, Abuja."
+            },
+            {
+              "card": 6,
+              "note": "The six geopolitical zones are North Central, North East, North West, South East, South South and South West."
+            },
+            {
+              "card": 7,
+              "note": "Abuja is Nigeria's federal capital in the FCT, while Lagos is the country's largest commercial city."
+            },
+            {
+              "card": 8,
+              "note": "Nigeria is ethnically diverse, with Hausa-Fulani, Yoruba and Igbo among the largest groups alongside many other communities."
+            },
+            {
+              "card": 9,
+              "note": "English is the official language, while Hausa, Yoruba, Igbo and numerous other Nigerian languages are widely spoken."
+            },
+            {
+              "card": 10,
+              "note": "Cultural diversity is reflected in languages, festivals, food, settlement patterns and traditional economic activities."
+            },
+            {
+              "card": 11,
+              "note": "Nigeria's broad relief includes coastal plains, the Niger-Benue trough, western and eastern highlands, the Jos Plateau and northern plains."
+            },
+            {
+              "card": 12,
+              "note": "The Jos Plateau is an elevated area in central Nigeria with distinctive relief and a history of tin-related mining."
+            },
+            {
+              "card": 13,
+              "note": "The Niger and Benue are Nigeria's principal rivers; they meet at Lokoja before the Niger continues south towards its delta."
+            },
+            {
+              "card": 14,
+              "note": "Other important rivers include the Kaduna, Gongola, Sokoto-Rima, Cross River, Ogun, Osun and Anambra systems."
+            },
+            {
+              "card": 15,
+              "note": "Nigeria's climate is tropical and varies from humid conditions in the south to drier savanna conditions in the north."
+            },
+            {
+              "card": 16,
+              "note": "Rainfall generally decreases from south to north, although relief and seasonal atmospheric patterns cause local variation."
+            },
+            {
+              "card": 17,
+              "note": "Major vegetation zones include mangrove and freshwater swamp forests, tropical rainforest, Guinea savanna, Sudan savanna and Sahel savanna."
+            },
+            {
+              "card": 18,
+              "note": "Vegetation distribution is closely related to rainfall, temperature, soils, drainage and human land use."
+            },
+            {
+              "card": 19,
+              "note": "Nigeria's resources include petroleum, natural gas, coal, limestone, iron ore, tin, lead-zinc, fertile soils, forests and water."
+            },
+            {
+              "card": 20,
+              "note": "Resource conservation requires responsible extraction, pollution control, reforestation, watershed protection and land restoration."
+            }
+          ]
+        },
+        {
+          "topic": "Economic and Human Geography of Nigeria",
+          "cards": [
+            {
+              "card": 1,
+              "note": "Nigeria's agriculture includes crop production, livestock rearing, fishing and forestry, with subsistence and commercial systems."
+            },
+            {
+              "card": 2,
+              "note": "Major food crops include yam, cassava, maize, rice, millet, sorghum, beans and plantain."
+            },
+            {
+              "card": 3,
+              "note": "Important cash crops include cocoa, oil palm, rubber, cotton, groundnuts, sesame and cashew."
+            },
+            {
+              "card": 4,
+              "note": "Crop distribution reflects rainfall, temperature, soils, market access and historical patterns of production."
+            },
+            {
+              "card": 5,
+              "note": "Livestock production includes cattle, sheep, goats, poultry and pigs; pastoral cattle rearing is historically prominent in parts of the north."
+            },
+            {
+              "card": 6,
+              "note": "Fishing takes place in rivers, lakes, reservoirs, coastal waters and aquaculture farms, providing food and employment."
+            },
+            {
+              "card": 7,
+              "note": "Agricultural development is constrained by finance, mechanisation gaps, land tenure, pests, diseases, storage losses and transport costs."
+            },
+            {
+              "card": 8,
+              "note": "Irrigation can extend growing seasons and reduce dependence on rainfall, especially in drier northern areas."
+            },
+            {
+              "card": 9,
+              "note": "Manufacturing industries include food processing, textiles, cement, chemicals, pharmaceuticals, metal products, plastics and vehicle assembly."
+            },
+            {
+              "card": 10,
+              "note": "Industrial location is influenced by raw materials, power, labour, transport, markets, land, water and finance."
+            },
+            {
+              "card": 11,
+              "note": "Industrial challenges include unreliable electricity, high operating costs, limited infrastructure, foreign-exchange constraints and skills gaps."
+            },
+            {
+              "card": 12,
+              "note": "Industrial clusters can provide shared infrastructure, supplier networks, labour pools and improved access to markets."
+            },
+            {
+              "card": 13,
+              "note": "Road transport is the most widespread mode for domestic movement of people and goods, but congestion and road condition affect efficiency."
+            },
+            {
+              "card": 14,
+              "note": "Rail can move large volumes over suitable corridors, while requiring substantial investment and maintenance."
+            },
+            {
+              "card": 15,
+              "note": "Inland waterways and coastal shipping can carry bulky goods at relatively low unit cost where navigable routes and port facilities exist."
+            },
+            {
+              "card": 16,
+              "note": "Air transport is fast for long-distance passengers and urgent cargo but generally has higher operating costs."
+            },
+            {
+              "card": 17,
+              "note": "Communication includes mobile telephony, internet services, broadcasting, postal services and satellite links."
+            },
+            {
+              "card": 18,
+              "note": "Trade links producers, wholesalers, retailers and consumers domestically and connects Nigeria with international markets."
+            },
+            {
+              "card": 19,
+              "note": "Nigeria's exports have historically been dominated by crude petroleum and gas, alongside agricultural products."
+            },
+            {
+              "card": 20,
+              "note": "Tourism assets include national parks, waterfalls, beaches, festivals and heritage sites; development depends on access, safety and conservation."
+            }
+          ]
+        },
+        {
+          "topic": "ECOWAS",
+          "cards": [
+            {
+              "card": 1,
+              "note": "ECOWAS means the Economic Community of West African States, established by the Treaty of Lagos in 1975."
+            },
+            {
+              "card": 2,
+              "note": "It was created to promote economic integration, cooperation and development among countries in West Africa."
+            },
+            {
+              "card": 3,
+              "note": "ECOWAS objectives include promoting trade, reducing barriers to regional exchange, coordinating economic policies and encouraging free movement."
+            },
+            {
+              "card": 4,
+              "note": "Regional integration seeks to expand markets and make it easier for goods, services, people and investment to cross borders."
+            },
+            {
+              "card": 5,
+              "note": "The ECOWAS Commission is based in Abuja, Nigeria, and performs administrative and policy-coordination functions."
+            },
+            {
+              "card": 6,
+              "note": "Other institutions include the ECOWAS Court of Justice, the ECOWAS Parliament and the ECOWAS Bank for Investment and Development."
+            },
+            {
+              "card": 7,
+              "note": "Protocols on free movement, residence and establishment are intended to facilitate movement and economic activity across the region."
+            },
+            {
+              "card": 8,
+              "note": "Effective implementation requires cooperation on documentation, border management, security and the rights of travellers."
+            },
+            {
+              "card": 9,
+              "note": "ECOWAS has promoted regional infrastructure links, including road corridors, energy networks, ports and telecommunications."
+            },
+            {
+              "card": 10,
+              "note": "Improved connectivity can reduce transport costs and strengthen trade between landlocked and coastal countries."
+            },
+            {
+              "card": 11,
+              "note": "ECOWAS membership has included Nigeria, Ghana, Senegal, Côte d'Ivoire, Liberia, Sierra Leone, The Gambia, Guinea, Guinea-Bissau, Togo, Benin, Burkina Faso, Mali, Niger and Cabo Verde."
+            },
+            {
+              "card": 12,
+              "note": "Burkina Faso, Mali and Niger's withdrawal took effect in January 2025, so candidates should check current official membership notices."
+            },
+            {
+              "card": 13,
+              "note": "The ECOWAS common external tariff is intended to harmonise customs duties on goods entering the regional customs area."
+            },
+            {
+              "card": 14,
+              "note": "Common trade rules can reduce administrative barriers, although implementation and national exceptions remain important issues."
+            },
+            {
+              "card": 15,
+              "note": "Regional integration can expand markets, encourage specialisation, attract investment and strengthen West Africa's bargaining position."
+            },
+            {
+              "card": 16,
+              "note": "Benefits depend on whether infrastructure, institutions and trade rules allow businesses and communities to participate."
+            },
+            {
+              "card": 17,
+              "note": "ECOWAS has supported peace and security through mediation, election observation and responses to political crises."
+            },
+            {
+              "card": 18,
+              "note": "Regional stability matters because insecurity and political uncertainty disrupt trade, investment, education and movement."
+            },
+            {
+              "card": 19,
+              "note": "Challenges include political instability, insecurity, weak infrastructure, trade barriers and uneven development among states."
+            },
+            {
+              "card": 20,
+              "note": "Prospects depend on political commitment, practical implementation, regional security cooperation and inclusive economic development."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
