@@ -52,7 +52,8 @@
     },
     {
       "name": "Geography",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/geography.json"
     },
     {
       "name": "Government",
@@ -115,7 +116,8 @@
     "Christian Religious Studies",
     "Commerce",
     "Economics",
-    "Government"
+    "Government",
+    "Geography"
   ],
-  "notes": "Government added: 33 official JAMB syllabus topic headings with 20 numbered study notes per topic."
+  "notes": "Geography added: 24 official JAMB syllabus topic headings with 20 numbered study notes per topic."
 }
