@@ -21,7 +21,7 @@
     },
     {
       "name": "Chemistry",
-      "status": "planned"
+      "status": "complete"
     },
     {
       "name": "Christian Religious Studies",
@@ -106,7 +106,8 @@
   ],
   "completed_subjects": [
     "Physics",
-    "Biology"
+    "Biology",
+    "Chemistry"
   ],
-  "notes": "Physics and Biology syllabus note sets are populated. Biology includes all 24 JAMB syllabus topics with 20 study-note cards per topic."
+  "notes": "Physics, Biology and Chemistry study-note files are populated. Chemistry contains 18 syllabus topics with 20 numbered study notes per topic."
 }
