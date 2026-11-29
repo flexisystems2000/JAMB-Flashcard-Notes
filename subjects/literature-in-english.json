@@ -1,0 +1,776 @@
+[
+  {
+    "subject": "Literature in English",
+    "topic": "Literary genres and forms",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Literature is imaginative or artistic writing that explores human experience through language."
+      },
+      {
+        "card": 2,
+        "note": "The three broad literary genres are prose, poetry and drama."
+      },
+      {
+        "card": 3,
+        "note": "Prose is written in ordinary sentence and paragraph forms."
+      },
+      {
+        "card": 4,
+        "note": "Fiction presents imagined characters and events, even when it reflects real-life issues."
+      },
+      {
+        "card": 5,
+        "note": "Non-fiction presents factual material such as biography, autobiography and essays."
+      },
+      {
+        "card": 6,
+        "note": "A novel is an extended work of prose fiction with developed characters and plot."
+      },
+      {
+        "card": 7,
+        "note": "A novella is shorter than a typical novel but more extended than a short story."
+      },
+      {
+        "card": 8,
+        "note": "A short story is a brief prose narrative usually organised around a limited set of events."
+      },
+      {
+        "card": 9,
+        "note": "A biography presents the life of a person written by someone else."
+      },
+      {
+        "card": 10,
+        "note": "An autobiography is an account of a person's life written by that person."
+      },
+      {
+        "card": 11,
+        "note": "An essay develops an argument, explanation or reflection on a subject."
+      },
+      {
+        "card": 12,
+        "note": "Poetry uses concentrated language, rhythm, imagery and sound to create effects."
+      },
+      {
+        "card": 13,
+        "note": "Drama is literature designed primarily for performance through speech and action."
+      },
+      {
+        "card": 14,
+        "note": "A tragedy presents serious conflict and often ends in suffering or downfall."
+      },
+      {
+        "card": 15,
+        "note": "A comedy commonly uses humour and may end in reconciliation or a positive resolution."
+      },
+      {
+        "card": 16,
+        "note": "A tragicomedy combines serious and comic elements."
+      },
+      {
+        "card": 17,
+        "note": "A lyric poem expresses personal emotion or reflection."
+      },
+      {
+        "card": 18,
+        "note": "A narrative poem tells a story through verse."
+      },
+      {
+        "card": 19,
+        "note": "An epic is an extended narrative poem about heroic or culturally significant events."
+      },
+      {
+        "card": 20,
+        "note": "Recognising genre helps readers understand the conventions and expectations of a text."
+      }
+    ]
+  },
+  {
+    "subject": "Literature in English",
+    "topic": "Elements of prose fiction",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Plot is the organised sequence of events in a narrative."
+      },
+      {
+        "card": 2,
+        "note": "Exposition introduces important background, characters and setting."
+      },
+      {
+        "card": 3,
+        "note": "Rising action develops conflict and increases tension."
+      },
+      {
+        "card": 4,
+        "note": "Climax is the point of greatest intensity or decisive change in the plot."
+      },
+      {
+        "card": 5,
+        "note": "Falling action presents developments after the climax."
+      },
+      {
+        "card": 6,
+        "note": "Resolution shows how the central conflict or major events conclude."
+      },
+      {
+        "card": 7,
+        "note": "Characterisation is the method used to present a character's qualities and development."
+      },
+      {
+        "card": 8,
+        "note": "A protagonist is the central character in a narrative."
+      },
+      {
+        "card": 9,
+        "note": "An antagonist opposes the protagonist or creates a major obstacle."
+      },
+      {
+        "card": 10,
+        "note": "A round character is complex and may show several dimensions of personality."
+      },
+      {
+        "card": 11,
+        "note": "A flat character is presented with a limited range of traits."
+      },
+      {
+        "card": 12,
+        "note": "A dynamic character undergoes significant change during the story."
+      },
+      {
+        "card": 13,
+        "note": "A static character remains largely unchanged."
+      },
+      {
+        "card": 14,
+        "note": "Setting includes the time, place and social environment of a story."
+      },
+      {
+        "card": 15,
+        "note": "Conflict may be internal, between people, or between individuals and society or nature."
+      },
+      {
+        "card": 16,
+        "note": "Point of view concerns the position from which the story is narrated."
+      },
+      {
+        "card": 17,
+        "note": "First-person narration uses a narrator who participates in or observes events as I."
+      },
+      {
+        "card": 18,
+        "note": "Third-person narration refers to characters as he, she or they."
+      },
+      {
+        "card": 19,
+        "note": "Theme is the central idea or insight explored through the events and characters."
+      },
+      {
+        "card": 20,
+        "note": "Style includes the writer's characteristic choices of vocabulary, sentence structure and narrative method."
+      }
+    ]
+  },
+  {
+    "subject": "Literature in English",
+    "topic": "Narrative techniques and language",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Foreshadowing gives clues about events that may occur later in a narrative."
+      },
+      {
+        "card": 2,
+        "note": "Flashback interrupts the present sequence to present an earlier event."
+      },
+      {
+        "card": 3,
+        "note": "Suspense creates uncertainty about what may happen next."
+      },
+      {
+        "card": 4,
+        "note": "Irony involves a contrast between appearance and reality or between expectation and outcome."
+      },
+      {
+        "card": 5,
+        "note": "Verbal irony occurs when intended meaning differs from the literal words."
+      },
+      {
+        "card": 6,
+        "note": "Dramatic irony occurs when the audience knows something a character does not."
+      },
+      {
+        "card": 7,
+        "note": "Situational irony occurs when an outcome differs sharply from expectation."
+      },
+      {
+        "card": 8,
+        "note": "Symbolism uses an object, character or event to represent a wider idea."
+      },
+      {
+        "card": 9,
+        "note": "Imagery appeals to the senses and helps readers form mental pictures."
+      },
+      {
+        "card": 10,
+        "note": "Dialogue reveals character, advances plot and presents relationships."
+      },
+      {
+        "card": 11,
+        "note": "Interior monologue presents a character's inner thoughts."
+      },
+      {
+        "card": 12,
+        "note": "Stream of consciousness attempts to represent the flow of a character's thoughts."
+      },
+      {
+        "card": 13,
+        "note": "An unreliable narrator gives an account that readers have reason to question."
+      },
+      {
+        "card": 14,
+        "note": "Satire uses humour, irony or exaggeration to criticise human behaviour or institutions."
+      },
+      {
+        "card": 15,
+        "note": "Humour can expose weaknesses, relieve tension or develop character."
+      },
+      {
+        "card": 16,
+        "note": "Repetition can emphasise an idea, establish rhythm or create a pattern."
+      },
+      {
+        "card": 17,
+        "note": "Contrast places different characters, settings or ideas side by side."
+      },
+      {
+        "card": 18,
+        "note": "Allusion refers indirectly to a known person, event, text or cultural idea."
+      },
+      {
+        "card": 19,
+        "note": "Tone reveals the writer's or speaker's attitude towards the subject."
+      },
+      {
+        "card": 20,
+        "note": "Mood is the emotional atmosphere created for the reader."
+      }
+    ]
+  },
+  {
+    "subject": "Literature in English",
+    "topic": "Poetic forms and structure",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A stanza is a grouped unit of lines in a poem."
+      },
+      {
+        "card": 2,
+        "note": "A verse line is a single line of poetry."
+      },
+      {
+        "card": 3,
+        "note": "A couplet consists of two lines, often linked by rhyme or meaning."
+      },
+      {
+        "card": 4,
+        "note": "A tercet is a stanza or group of three lines."
+      },
+      {
+        "card": 5,
+        "note": "A quatrain consists of four lines."
+      },
+      {
+        "card": 6,
+        "note": "A sonnet traditionally has fourteen lines and follows established structural patterns."
+      },
+      {
+        "card": 7,
+        "note": "An ode is a formal lyric poem that addresses or celebrates a subject."
+      },
+      {
+        "card": 8,
+        "note": "An elegy is a poem of mourning or reflection on loss."
+      },
+      {
+        "card": 9,
+        "note": "A ballad is a narrative poem often associated with song-like qualities."
+      },
+      {
+        "card": 10,
+        "note": "A free-verse poem does not follow a regular metre or fixed rhyme scheme."
+      },
+      {
+        "card": 11,
+        "note": "A blank-verse poem commonly uses unrhymed iambic pentameter."
+      },
+      {
+        "card": 12,
+        "note": "A dramatic monologue presents one speaker addressing a listener in a revealing situation."
+      },
+      {
+        "card": 13,
+        "note": "An epic poem presents an extended story of heroic or culturally significant events."
+      },
+      {
+        "card": 14,
+        "note": "A refrain is a repeated line or group of lines in a poem or song."
+      },
+      {
+        "card": 15,
+        "note": "Enjambment occurs when a sentence continues beyond the end of a poetic line."
+      },
+      {
+        "card": 16,
+        "note": "End-stopping occurs when a line ends with a strong grammatical or punctuation pause."
+      },
+      {
+        "card": 17,
+        "note": "Caesura is a pause within a line of poetry."
+      },
+      {
+        "card": 18,
+        "note": "Rhyme is the correspondence of sounds, commonly at the ends of lines."
+      },
+      {
+        "card": 19,
+        "note": "Rhyme scheme describes the pattern of end rhymes using letters."
+      },
+      {
+        "card": 20,
+        "note": "Poetic structure contributes to pace, emphasis, sound and meaning."
+      }
+    ]
+  },
+  {
+    "subject": "Literature in English",
+    "topic": "Poetic devices and sound",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Alliteration repeats initial consonant sounds in nearby words."
+      },
+      {
+        "card": 2,
+        "note": "Assonance repeats vowel sounds within nearby words."
+      },
+      {
+        "card": 3,
+        "note": "Consonance repeats consonant sounds, often within or at the ends of words."
+      },
+      {
+        "card": 4,
+        "note": "Onomatopoeia uses words that imitate or suggest sounds."
+      },
+      {
+        "card": 5,
+        "note": "Rhyme creates sound correspondence between words."
+      },
+      {
+        "card": 6,
+        "note": "Rhythm is the pattern of beats or movement in spoken language."
+      },
+      {
+        "card": 7,
+        "note": "Metre is a regular pattern of stressed and unstressed syllables."
+      },
+      {
+        "card": 8,
+        "note": "An iamb is a metrical foot with an unstressed syllable followed by a stressed one."
+      },
+      {
+        "card": 9,
+        "note": "Trochee has a stressed syllable followed by an unstressed syllable."
+      },
+      {
+        "card": 10,
+        "note": "Anapest has two unstressed syllables followed by a stressed syllable."
+      },
+      {
+        "card": 11,
+        "note": "Dactyl has one stressed syllable followed by two unstressed syllables."
+      },
+      {
+        "card": 12,
+        "note": "Repetition draws attention to an idea or creates a musical effect."
+      },
+      {
+        "card": 13,
+        "note": "Parallelism repeats a grammatical structure to create balance or emphasis."
+      },
+      {
+        "card": 14,
+        "note": "Onomatopoeic words can make a scene sound vivid."
+      },
+      {
+        "card": 15,
+        "note": "Sound devices may reinforce a poem's mood or subject."
+      },
+      {
+        "card": 16,
+        "note": "Internal rhyme occurs within a line rather than only at line endings."
+      },
+      {
+        "card": 17,
+        "note": "Masculine rhyme ends on a stressed syllable."
+      },
+      {
+        "card": 18,
+        "note": "Feminine rhyme commonly extends over a stressed syllable and an unstressed syllable."
+      },
+      {
+        "card": 19,
+        "note": "Rhythm can vary to reflect emotion, movement or speech."
+      },
+      {
+        "card": 20,
+        "note": "Sound patterns should be interpreted in relation to the poem's meaning."
+      }
+    ]
+  },
+  {
+    "subject": "Literature in English",
+    "topic": "Figures of speech and imagery",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A simile compares two things using words such as like or as."
+      },
+      {
+        "card": 2,
+        "note": "A metaphor describes one thing as another to suggest a relationship."
+      },
+      {
+        "card": 3,
+        "note": "Personification gives human qualities or actions to non-human things."
+      },
+      {
+        "card": 4,
+        "note": "Hyperbole is deliberate exaggeration for emphasis or effect."
+      },
+      {
+        "card": 5,
+        "note": "Understatement deliberately presents something as less significant than it is."
+      },
+      {
+        "card": 6,
+        "note": "Oxymoron combines apparently contradictory terms."
+      },
+      {
+        "card": 7,
+        "note": "Paradox presents an apparently contradictory statement that may reveal a truth."
+      },
+      {
+        "card": 8,
+        "note": "Metonymy refers to something through a closely associated name or concept."
+      },
+      {
+        "card": 9,
+        "note": "Synecdoche uses a part to represent a whole or a whole to represent a part."
+      },
+      {
+        "card": 10,
+        "note": "Euphemism replaces a harsh expression with a milder one."
+      },
+      {
+        "card": 11,
+        "note": "Litotes expresses an idea through negating its opposite."
+      },
+      {
+        "card": 12,
+        "note": "Apostrophe directly addresses an absent person, abstract idea or inanimate object."
+      },
+      {
+        "card": 13,
+        "note": "Rhetorical question is asked for effect rather than to obtain an answer."
+      },
+      {
+        "card": 14,
+        "note": "Transferred epithet shifts an adjective from its logical subject to another noun."
+      },
+      {
+        "card": 15,
+        "note": "Symbolism gives an object, colour or event a wider representative meaning."
+      },
+      {
+        "card": 16,
+        "note": "Visual imagery appeals to sight."
+      },
+      {
+        "card": 17,
+        "note": "Aural imagery appeals to hearing."
+      },
+      {
+        "card": 18,
+        "note": "Tactile imagery appeals to touch."
+      },
+      {
+        "card": 19,
+        "note": "Kinesthetic imagery suggests movement or physical action."
+      },
+      {
+        "card": 20,
+        "note": "Figures of speech make language expressive and should be explained through their effect in context."
+      }
+    ]
+  },
+  {
+    "subject": "Literature in English",
+    "topic": "Drama: elements and conventions",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Drama is a literary form intended primarily for presentation by actors before an audience."
+      },
+      {
+        "card": 2,
+        "note": "Dialogue is speech exchanged between characters."
+      },
+      {
+        "card": 3,
+        "note": "Monologue is an extended speech by one character."
+      },
+      {
+        "card": 4,
+        "note": "Soliloquy is a speech in which a character expresses private thoughts, often while alone."
+      },
+      {
+        "card": 5,
+        "note": "An aside is a remark intended for the audience or selected listeners rather than all characters."
+      },
+      {
+        "card": 6,
+        "note": "Stage directions guide actors' movements, gestures, tone or positioning."
+      },
+      {
+        "card": 7,
+        "note": "Acts are major divisions of a play."
+      },
+      {
+        "card": 8,
+        "note": "Scenes are subdivisions within acts or structural units of a play."
+      },
+      {
+        "card": 9,
+        "note": "Plot in drama is developed through dialogue, action and conflict."
+      },
+      {
+        "card": 10,
+        "note": "Exposition introduces the situation and characters."
+      },
+      {
+        "card": 11,
+        "note": "Conflict drives dramatic action and creates tension."
+      },
+      {
+        "card": 12,
+        "note": "Climax is the point of greatest dramatic intensity."
+      },
+      {
+        "card": 13,
+        "note": "Denouement or resolution brings the dramatic action towards its conclusion."
+      },
+      {
+        "card": 14,
+        "note": "Tragedy explores serious conflict and may end in the downfall of a central character."
+      },
+      {
+        "card": 15,
+        "note": "Comedy often uses misunderstanding, wit and social reversal."
+      },
+      {
+        "card": 16,
+        "note": "Farce uses exaggerated situations and improbable events for comic effect."
+      },
+      {
+        "card": 17,
+        "note": "Tragicomedy combines serious and comic features."
+      },
+      {
+        "card": 18,
+        "note": "Costume and props help establish character, period and setting."
+      },
+      {
+        "card": 19,
+        "note": "Lighting and sound contribute to atmosphere and dramatic emphasis."
+      },
+      {
+        "card": 20,
+        "note": "Performance choices influence how an audience interprets the written play."
+      }
+    ]
+  },
+  {
+    "subject": "Literature in English",
+    "topic": "Dramatic techniques and characterisation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A protagonist is the central figure whose actions drive the play."
+      },
+      {
+        "card": 2,
+        "note": "An antagonist creates opposition to the protagonist's aims."
+      },
+      {
+        "card": 3,
+        "note": "A foil is a character whose qualities highlight those of another character."
+      },
+      {
+        "card": 4,
+        "note": "A confidant is a character to whom another reveals private thoughts."
+      },
+      {
+        "card": 5,
+        "note": "A stock character is a familiar type presented with recognisable traits."
+      },
+      {
+        "card": 6,
+        "note": "Character development may be revealed through speech, action and reactions."
+      },
+      {
+        "card": 7,
+        "note": "Stage business refers to meaningful physical actions performed during a scene."
+      },
+      {
+        "card": 8,
+        "note": "Entrances and exits affect pacing and the audience's knowledge of events."
+      },
+      {
+        "card": 9,
+        "note": "Suspense keeps the audience uncertain about the outcome of a situation."
+      },
+      {
+        "card": 10,
+        "note": "Recognition occurs when a character discovers an important truth."
+      },
+      {
+        "card": 11,
+        "note": "Reversal is a change in the direction of the action or a character's fortune."
+      },
+      {
+        "card": 12,
+        "note": "Dramatic irony occurs when the audience knows information unknown to a character."
+      },
+      {
+        "card": 13,
+        "note": "Comic relief introduces humour into a serious or tense play."
+      },
+      {
+        "card": 14,
+        "note": "Chorus may comment on events or provide a collective voice in some dramatic traditions."
+      },
+      {
+        "card": 15,
+        "note": "Subplot is a secondary line of action related to the main plot."
+      },
+      {
+        "card": 16,
+        "note": "Scene changes can indicate a shift in place or time."
+      },
+      {
+        "card": 17,
+        "note": "Conflict may arise from family, politics, social class, love or personal ambition."
+      },
+      {
+        "card": 18,
+        "note": "Dialogue can reveal power relationships and hidden motives."
+      },
+      {
+        "card": 19,
+        "note": "An audience interprets drama through both spoken language and visible performance."
+      },
+      {
+        "card": 20,
+        "note": "Analysing a play requires attention to text, action, character and theatrical effect."
+      }
+    ]
+  },
+  {
+    "subject": "Literature in English",
+    "topic": "Literary appreciation and critical analysis",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Literary appreciation involves close reading and reasoned interpretation of a text."
+      },
+      {
+        "card": 2,
+        "note": "A sound analysis identifies a point and supports it with evidence from the text."
+      },
+      {
+        "card": 3,
+        "note": "Theme should be distinguished from topic: a theme expresses an insight about the topic."
+      },
+      {
+        "card": 4,
+        "note": "Character analysis considers actions, speech, motives and development."
+      },
+      {
+        "card": 5,
+        "note": "Setting should be linked to its influence on character, conflict and meaning."
+      },
+      {
+        "card": 6,
+        "note": "Imagery should be identified and its contribution to meaning explained."
+      },
+      {
+        "card": 7,
+        "note": "Tone and mood are related but refer to different aspects of literary effect."
+      },
+      {
+        "card": 8,
+        "note": "Structure concerns how a text is organised and how that organisation shapes meaning."
+      },
+      {
+        "card": 9,
+        "note": "Context may illuminate a text but should not replace evidence from the work."
+      },
+      {
+        "card": 10,
+        "note": "An author's purpose may include entertaining, criticising, persuading or exploring experience."
+      },
+      {
+        "card": 11,
+        "note": "Quotation should be brief, accurate and relevant to the point being discussed."
+      },
+      {
+        "card": 12,
+        "note": "Paraphrase restates an idea in one's own words without changing its meaning."
+      },
+      {
+        "card": 13,
+        "note": "Comparison identifies meaningful similarities and differences between texts."
+      },
+      {
+        "card": 14,
+        "note": "A critical response should distinguish personal reaction from evidence-based interpretation."
+      },
+      {
+        "card": 15,
+        "note": "Ambiguity occurs when a text permits more than one plausible interpretation."
+      },
+      {
+        "card": 16,
+        "note": "Language choice can reveal social class, education, identity or relationships."
+      },
+      {
+        "card": 17,
+        "note": "Literary conventions should be considered in relation to the period and genre."
+      },
+      {
+        "card": 18,
+        "note": "An effective essay has a clear argument and logically arranged paragraphs."
+      },
+      {
+        "card": 19,
+        "note": "Each analytical paragraph should develop one main point with relevant textual support."
+      },
+      {
+        "card": 20,
+        "note": "A conclusion should draw together the argument rather than introduce unrelated material."
+      }
+    ]
+  }
+]
