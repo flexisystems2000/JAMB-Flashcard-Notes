@@ -1,0 +1,1808 @@
+[
+  {
+    "subject": "Mathematics",
+    "topic": "Number bases",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A number base determines how many distinct digits are used before place values increase."
+      },
+      {
+        "card": 2,
+        "note": "The decimal system is base ten and uses digits 0 to 9."
+      },
+      {
+        "card": 3,
+        "note": "The binary system is base two and uses only 0 and 1."
+      },
+      {
+        "card": 4,
+        "note": "The octal system is base eight and uses digits 0 to 7."
+      },
+      {
+        "card": 5,
+        "note": "The hexadecimal system is base sixteen and uses digits 0 to 9 and letters A to F."
+      },
+      {
+        "card": 6,
+        "note": "In positional notation, each digit is multiplied by a power of the base."
+      },
+      {
+        "card": 7,
+        "note": "To convert a whole number from another base to decimal, expand it using powers of that base."
+      },
+      {
+        "card": 8,
+        "note": "Repeated division by the new base converts a decimal whole number to another base."
+      },
+      {
+        "card": 9,
+        "note": "The remainders from repeated division are read from last to first."
+      },
+      {
+        "card": 10,
+        "note": "Binary place values from right to left are 1, 2, 4, 8, 16 and higher powers of two."
+      },
+      {
+        "card": 11,
+        "note": "A binary fraction uses negative powers of two after the point."
+      },
+      {
+        "card": 12,
+        "note": "Addition in any base follows the usual carrying principle but carries at the base value."
+      },
+      {
+        "card": 13,
+        "note": "Subtraction in another base may require borrowing one unit of the next place value."
+      },
+      {
+        "card": 14,
+        "note": "Binary addition uses 0+0=0, 0+1=1, 1+0=1 and 1+1=10."
+      },
+      {
+        "card": 15,
+        "note": "Binary multiplication follows the same distributive place-value principles as decimal multiplication."
+      },
+      {
+        "card": 16,
+        "note": "Like bases are required for direct addition or subtraction of positional numerals."
+      },
+      {
+        "card": 17,
+        "note": "Hexadecimal digits A, B, C, D, E and F represent decimal values 10 through 15."
+      },
+      {
+        "card": 18,
+        "note": "One hexadecimal digit corresponds to four binary digits."
+      },
+      {
+        "card": 19,
+        "note": "Number bases are used in computing and digital representation."
+      },
+      {
+        "card": 20,
+        "note": "Conversion answers should be checked by converting back to the original base."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Fractions, decimals and percentages",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A fraction represents part of a whole or a ratio of two quantities."
+      },
+      {
+        "card": 2,
+        "note": "The numerator is the number above the fraction bar and the denominator is below it."
+      },
+      {
+        "card": 3,
+        "note": "A proper fraction has a numerator smaller than its positive denominator."
+      },
+      {
+        "card": 4,
+        "note": "An improper fraction has a numerator greater than or equal to its denominator."
+      },
+      {
+        "card": 5,
+        "note": "A mixed number combines a whole number and a proper fraction."
+      },
+      {
+        "card": 6,
+        "note": "Equivalent fractions represent the same value despite having different numerators and denominators."
+      },
+      {
+        "card": 7,
+        "note": "A fraction is simplified by dividing numerator and denominator by their highest common factor."
+      },
+      {
+        "card": 8,
+        "note": "To add fractions, express them with a common denominator."
+      },
+      {
+        "card": 9,
+        "note": "To subtract fractions, use a common denominator and subtract the numerators."
+      },
+      {
+        "card": 10,
+        "note": "Multiplication of fractions involves multiplying numerators together and denominators together."
+      },
+      {
+        "card": 11,
+        "note": "Division by a fraction is performed by multiplying by its reciprocal."
+      },
+      {
+        "card": 12,
+        "note": "A terminating decimal has a finite number of decimal places."
+      },
+      {
+        "card": 13,
+        "note": "A recurring decimal has a digit or block of digits that repeats indefinitely."
+      },
+      {
+        "card": 14,
+        "note": "To convert a fraction to a decimal, divide the numerator by the denominator."
+      },
+      {
+        "card": 15,
+        "note": "To convert a decimal to a percentage, multiply by 100 and attach the percent sign."
+      },
+      {
+        "card": 16,
+        "note": "A percentage is a fraction expressed out of one hundred."
+      },
+      {
+        "card": 17,
+        "note": "To find a percentage of a quantity, multiply the quantity by the percentage divided by 100."
+      },
+      {
+        "card": 18,
+        "note": "Percentage increase is measured relative to the original value."
+      },
+      {
+        "card": 19,
+        "note": "Percentage decrease is measured relative to the original value."
+      },
+      {
+        "card": 20,
+        "note": "Rounding should follow the required number of decimal places or significant figures."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Indices, logarithms and standard form",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An index or exponent indicates how many times a base is used as a factor."
+      },
+      {
+        "card": 2,
+        "note": "For a non-zero base, a power of zero equals one."
+      },
+      {
+        "card": 3,
+        "note": "Multiplying powers with the same base requires adding their indices."
+      },
+      {
+        "card": 4,
+        "note": "Dividing powers with the same non-zero base requires subtracting their indices."
+      },
+      {
+        "card": 5,
+        "note": "Raising a power to another power requires multiplying the indices."
+      },
+      {
+        "card": 6,
+        "note": "A negative index represents the reciprocal of the corresponding positive power."
+      },
+      {
+        "card": 7,
+        "note": "A fractional index represents a root and a power."
+      },
+      {
+        "card": 8,
+        "note": "Standard form expresses a number as a times ten to a power, with 1 less than or equal to a and a less than 10 for positive magnitudes."
+      },
+      {
+        "card": 9,
+        "note": "Standard form is useful for very large and very small quantities."
+      },
+      {
+        "card": 10,
+        "note": "Logarithms are the inverse operation of exponentiation."
+      },
+      {
+        "card": 11,
+        "note": "The logarithm of a product is the sum of the logarithms of its factors."
+      },
+      {
+        "card": 12,
+        "note": "The logarithm of a quotient is the difference of the logarithms."
+      },
+      {
+        "card": 13,
+        "note": "The logarithm of a power brings the exponent in front as a multiplier."
+      },
+      {
+        "card": 14,
+        "note": "The common logarithm has base ten."
+      },
+      {
+        "card": 15,
+        "note": "The natural logarithm has base e."
+      },
+      {
+        "card": 16,
+        "note": "A logarithm is defined only for a positive argument in the real number system."
+      },
+      {
+        "card": 17,
+        "note": "Logarithmic equations can often be solved by rewriting them in exponential form."
+      },
+      {
+        "card": 18,
+        "note": "An antilogarithm reverses the logarithm operation."
+      },
+      {
+        "card": 19,
+        "note": "Logarithm laws simplify multiplication, division and powers."
+      },
+      {
+        "card": 20,
+        "note": "Calculator results should be checked for the correct base and required accuracy."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Sets",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A set is a well-defined collection of distinct objects."
+      },
+      {
+        "card": 2,
+        "note": "Objects belonging to a set are called its elements or members."
+      },
+      {
+        "card": 3,
+        "note": "Set notation commonly uses capital letters to name sets."
+      },
+      {
+        "card": 4,
+        "note": "Roster notation lists the elements of a set within braces."
+      },
+      {
+        "card": 5,
+        "note": "Set-builder notation describes elements by a defining property."
+      },
+      {
+        "card": 6,
+        "note": "The empty set contains no elements and is denoted by an empty-set symbol."
+      },
+      {
+        "card": 7,
+        "note": "A universal set contains all objects under consideration in a particular problem."
+      },
+      {
+        "card": 8,
+        "note": "A subset contains only elements that also belong to another set."
+      },
+      {
+        "card": 9,
+        "note": "Two sets are equal when they contain exactly the same elements."
+      },
+      {
+        "card": 10,
+        "note": "The union of sets contains elements belonging to either set or both."
+      },
+      {
+        "card": 11,
+        "note": "The intersection contains elements common to the sets."
+      },
+      {
+        "card": 12,
+        "note": "The complement contains elements in the universal set but not in the given set."
+      },
+      {
+        "card": 13,
+        "note": "The difference A minus B contains elements in A that are not in B."
+      },
+      {
+        "card": 14,
+        "note": "Disjoint sets have no common elements."
+      },
+      {
+        "card": 15,
+        "note": "A Venn diagram represents sets using enclosed regions."
+      },
+      {
+        "card": 16,
+        "note": "The number of elements in a finite set is its cardinality."
+      },
+      {
+        "card": 17,
+        "note": "The power set is the set of all subsets of a given set."
+      },
+      {
+        "card": 18,
+        "note": "For a set with n elements, its power set has 2 to the power n subsets."
+      },
+      {
+        "card": 19,
+        "note": "De Morgan's laws relate complements of unions and intersections."
+      },
+      {
+        "card": 20,
+        "note": "Set operations are useful for classifying information and solving counting problems."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Surds",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A surd is an irrational root expressed in exact radical form."
+      },
+      {
+        "card": 2,
+        "note": "The square root of a perfect square is rational and is not usually treated as a surd."
+      },
+      {
+        "card": 3,
+        "note": "Surds should be simplified by removing perfect-square factors from under the radical."
+      },
+      {
+        "card": 4,
+        "note": "Like surds have the same radical part after simplification."
+      },
+      {
+        "card": 5,
+        "note": "Like surds can be added or subtracted by combining their coefficients."
+      },
+      {
+        "card": 6,
+        "note": "Unlike surds cannot generally be combined into one term by addition."
+      },
+      {
+        "card": 7,
+        "note": "Multiplication of square roots can be simplified by multiplying the radicands when the values are non-negative."
+      },
+      {
+        "card": 8,
+        "note": "Division of surds can be simplified by dividing suitable radicands."
+      },
+      {
+        "card": 9,
+        "note": "Rationalising a denominator removes a surd from the denominator."
+      },
+      {
+        "card": 10,
+        "note": "The conjugate of a binomial surd changes the sign between its two terms."
+      },
+      {
+        "card": 11,
+        "note": "Multiplying by a conjugate uses the difference of two squares identity."
+      },
+      {
+        "card": 12,
+        "note": "Surds may be compared by squaring positive quantities carefully."
+      },
+      {
+        "card": 13,
+        "note": "An exact surd form is often preferable to a rounded decimal."
+      },
+      {
+        "card": 14,
+        "note": "Decimal approximations are useful for checking the size of a surd."
+      },
+      {
+        "card": 15,
+        "note": "Care is needed when squaring equations because extraneous solutions may arise."
+      },
+      {
+        "card": 16,
+        "note": "Square roots represent non-negative principal roots in ordinary real arithmetic."
+      },
+      {
+        "card": 17,
+        "note": "Cube roots may be negative when their radicands are negative."
+      },
+      {
+        "card": 18,
+        "note": "Surds occur in geometry, especially when calculating lengths and diagonals."
+      },
+      {
+        "card": 19,
+        "note": "Surd simplification should preserve the exact value."
+      },
+      {
+        "card": 20,
+        "note": "Substitution can verify algebraic operations involving surds."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Algebraic expressions and operations",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An algebraic expression combines variables, constants and operations."
+      },
+      {
+        "card": 2,
+        "note": "A variable is a symbol representing a quantity that may change."
+      },
+      {
+        "card": 3,
+        "note": "A constant has a fixed value in a given expression."
+      },
+      {
+        "card": 4,
+        "note": "A term is a part of an expression separated by addition or subtraction."
+      },
+      {
+        "card": 5,
+        "note": "A coefficient is the numerical factor multiplying a variable term."
+      },
+      {
+        "card": 6,
+        "note": "Like terms have the same variable part raised to the same powers."
+      },
+      {
+        "card": 7,
+        "note": "Like terms can be combined by adding or subtracting their coefficients."
+      },
+      {
+        "card": 8,
+        "note": "The distributive law multiplies a factor by every term inside a bracket."
+      },
+      {
+        "card": 9,
+        "note": "Removing brackets requires attention to signs, especially when subtracting a bracket."
+      },
+      {
+        "card": 10,
+        "note": "An algebraic expression is simplified by collecting like terms."
+      },
+      {
+        "card": 11,
+        "note": "Substitution replaces variables with given numerical values."
+      },
+      {
+        "card": 12,
+        "note": "An identity is true for all permitted values of its variables."
+      },
+      {
+        "card": 13,
+        "note": "An equation is true only for values satisfying its condition."
+      },
+      {
+        "card": 14,
+        "note": "Common factors can be taken outside a bracket by factorisation."
+      },
+      {
+        "card": 15,
+        "note": "Factorisation reverses expansion."
+      },
+      {
+        "card": 16,
+        "note": "The difference of two squares factors into the sum and difference of the roots."
+      },
+      {
+        "card": 17,
+        "note": "Perfect-square trinomials have a special factorised form."
+      },
+      {
+        "card": 18,
+        "note": "Algebraic fractions contain algebraic expressions in the numerator or denominator."
+      },
+      {
+        "card": 19,
+        "note": "Denominators of algebraic fractions must not be zero."
+      },
+      {
+        "card": 20,
+        "note": "Checking an expansion by substituting a simple value can reveal sign errors."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Linear equations and inequalities",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A linear equation has a variable whose highest power is one."
+      },
+      {
+        "card": 2,
+        "note": "Solving an equation means finding values that make both sides equal."
+      },
+      {
+        "card": 3,
+        "note": "An operation applied to one side of an equation must also be applied to the other side."
+      },
+      {
+        "card": 4,
+        "note": "Like terms should be collected before isolating the unknown."
+      },
+      {
+        "card": 5,
+        "note": "Brackets should be expanded carefully when solving equations."
+      },
+      {
+        "card": 6,
+        "note": "An equation may have one solution, no solution or infinitely many solutions."
+      },
+      {
+        "card": 7,
+        "note": "A formula can be rearranged to make a different variable the subject."
+      },
+      {
+        "card": 8,
+        "note": "A linear inequality compares two expressions using less than or greater than symbols."
+      },
+      {
+        "card": 9,
+        "note": "Adding or subtracting the same value preserves an inequality direction."
+      },
+      {
+        "card": 10,
+        "note": "Multiplying or dividing an inequality by a negative number reverses its direction."
+      },
+      {
+        "card": 11,
+        "note": "The solution of an inequality can be represented on a number line."
+      },
+      {
+        "card": 12,
+        "note": "Interval notation can describe ranges of solutions."
+      },
+      {
+        "card": 13,
+        "note": "Compound inequalities impose two conditions on the same variable."
+      },
+      {
+        "card": 14,
+        "note": "Word problems should be translated into equations using clearly defined variables."
+      },
+      {
+        "card": 15,
+        "note": "Units should be consistent when forming equations from measurements."
+      },
+      {
+        "card": 16,
+        "note": "Checking a solution by substitution confirms whether it satisfies the original equation."
+      },
+      {
+        "card": 17,
+        "note": "Linear equations can model costs, distances and other constant-rate situations."
+      },
+      {
+        "card": 18,
+        "note": "An inequality may represent a maximum or minimum constraint."
+      },
+      {
+        "card": 19,
+        "note": "Boundary values require attention when deciding whether endpoints are included."
+      },
+      {
+        "card": 20,
+        "note": "Clear algebraic working makes the reasoning and any error easier to identify."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Quadratic equations",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A quadratic equation has a non-zero coefficient of the squared variable and degree two."
+      },
+      {
+        "card": 2,
+        "note": "The standard form is ax squared plus bx plus c equals zero, where a is non-zero."
+      },
+      {
+        "card": 3,
+        "note": "Factorisation solves a quadratic when it can be expressed as a product of linear factors."
+      },
+      {
+        "card": 4,
+        "note": "The zero-product property states that a product is zero only if at least one factor is zero."
+      },
+      {
+        "card": 5,
+        "note": "Completing the square rewrites a quadratic expression as a squared bracket plus a constant."
+      },
+      {
+        "card": 6,
+        "note": "The quadratic formula gives solutions for any quadratic equation with real coefficients."
+      },
+      {
+        "card": 7,
+        "note": "The discriminant is b squared minus four ac."
+      },
+      {
+        "card": 8,
+        "note": "A positive discriminant gives two distinct real roots."
+      },
+      {
+        "card": 9,
+        "note": "A zero discriminant gives equal real roots."
+      },
+      {
+        "card": 10,
+        "note": "A negative discriminant gives no real roots."
+      },
+      {
+        "card": 11,
+        "note": "The sum of roots is negative b divided by a."
+      },
+      {
+        "card": 12,
+        "note": "The product of roots is c divided by a."
+      },
+      {
+        "card": 13,
+        "note": "The graph of a quadratic function is a parabola."
+      },
+      {
+        "card": 14,
+        "note": "The sign of a determines whether the parabola opens upwards or downwards."
+      },
+      {
+        "card": 15,
+        "note": "The axis of symmetry passes through the vertex of the parabola."
+      },
+      {
+        "card": 16,
+        "note": "The vertex is the maximum or minimum point of a quadratic graph."
+      },
+      {
+        "card": 17,
+        "note": "Roots are the x-intercepts of the graph when real roots exist."
+      },
+      {
+        "card": 18,
+        "note": "Quadratic models appear in area, motion and optimisation problems."
+      },
+      {
+        "card": 19,
+        "note": "Substitution of calculated roots into the original equation checks the result."
+      },
+      {
+        "card": 20,
+        "note": "Extraneous solutions may arise in transformed equations and should be checked."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Polynomials and factorisation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A polynomial is an expression formed from terms with non-negative integer powers of a variable."
+      },
+      {
+        "card": 2,
+        "note": "The degree of a polynomial is the highest power with a non-zero coefficient."
+      },
+      {
+        "card": 3,
+        "note": "A monomial has one term, a binomial has two and a trinomial has three."
+      },
+      {
+        "card": 4,
+        "note": "Polynomial addition combines coefficients of like powers."
+      },
+      {
+        "card": 5,
+        "note": "Polynomial subtraction requires careful handling of negative signs."
+      },
+      {
+        "card": 6,
+        "note": "Polynomial multiplication uses the distributive law."
+      },
+      {
+        "card": 7,
+        "note": "Long division can divide one polynomial by another."
+      },
+      {
+        "card": 8,
+        "note": "The remainder theorem relates the remainder to the value of a polynomial at a given number."
+      },
+      {
+        "card": 9,
+        "note": "The factor theorem states that x minus a is a factor when f(a) equals zero."
+      },
+      {
+        "card": 10,
+        "note": "A root of a polynomial is a value that makes the polynomial equal zero."
+      },
+      {
+        "card": 11,
+        "note": "Factorisation expresses a polynomial as a product of simpler factors."
+      },
+      {
+        "card": 12,
+        "note": "Common-factor extraction is often the first step in factorising."
+      },
+      {
+        "card": 13,
+        "note": "Grouping can reveal common factors in polynomials with several terms."
+      },
+      {
+        "card": 14,
+        "note": "The difference of two squares is a useful factorisation identity."
+      },
+      {
+        "card": 15,
+        "note": "Polynomial identities hold for all values of the variable."
+      },
+      {
+        "card": 16,
+        "note": "Like powers must be collected when simplifying polynomial expressions."
+      },
+      {
+        "card": 17,
+        "note": "A polynomial graph is continuous and has no breaks or jumps."
+      },
+      {
+        "card": 18,
+        "note": "The leading coefficient influences the end behaviour of a polynomial graph."
+      },
+      {
+        "card": 19,
+        "note": "Repeated roots may cause a graph to touch an axis without crossing it."
+      },
+      {
+        "card": 20,
+        "note": "Substitution of a proposed root can test whether it is a factor."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Sequences and series",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A sequence is an ordered list of terms following a rule."
+      },
+      {
+        "card": 2,
+        "note": "A series is the sum of the terms of a sequence."
+      },
+      {
+        "card": 3,
+        "note": "An arithmetic sequence has a constant difference between consecutive terms."
+      },
+      {
+        "card": 4,
+        "note": "The common difference is found by subtracting one term from the next."
+      },
+      {
+        "card": 5,
+        "note": "The nth term of an arithmetic sequence is obtained from its first term and common difference."
+      },
+      {
+        "card": 6,
+        "note": "An arithmetic series is the sum of a specified number of arithmetic terms."
+      },
+      {
+        "card": 7,
+        "note": "A geometric sequence has a constant ratio between consecutive non-zero terms."
+      },
+      {
+        "card": 8,
+        "note": "The common ratio is found by dividing a term by the preceding term."
+      },
+      {
+        "card": 9,
+        "note": "The nth term of a geometric sequence depends on its first term and common ratio."
+      },
+      {
+        "card": 10,
+        "note": "A finite geometric series has a formula involving its first term and common ratio."
+      },
+      {
+        "card": 11,
+        "note": "An infinite geometric series converges when the absolute value of its common ratio is less than one."
+      },
+      {
+        "card": 12,
+        "note": "A sequence may be increasing, decreasing, constant or alternating."
+      },
+      {
+        "card": 13,
+        "note": "A recursive rule defines a term using one or more earlier terms."
+      },
+      {
+        "card": 14,
+        "note": "Patterns can be represented using tables, formulas or diagrams."
+      },
+      {
+        "card": 15,
+        "note": "Sigma notation is used to represent sums compactly."
+      },
+      {
+        "card": 16,
+        "note": "Arithmetic sequences model situations with a constant additive change."
+      },
+      {
+        "card": 17,
+        "note": "Geometric sequences model repeated multiplication or percentage growth."
+      },
+      {
+        "card": 18,
+        "note": "Care is needed to distinguish the nth term from the sum of n terms."
+      },
+      {
+        "card": 19,
+        "note": "Check the first few terms of a formula against the given sequence."
+      },
+      {
+        "card": 20,
+        "note": "Sequences and series are used in finance, population models and repeated processes."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Variation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Variation describes how one quantity changes in relation to another."
+      },
+      {
+        "card": 2,
+        "note": "Direct variation means one quantity is proportional to another."
+      },
+      {
+        "card": 3,
+        "note": "In direct variation, the ratio of the two quantities is constant."
+      },
+      {
+        "card": 4,
+        "note": "Inverse variation means one quantity is proportional to the reciprocal of another."
+      },
+      {
+        "card": 5,
+        "note": "In inverse variation, the product of the two quantities is constant."
+      },
+      {
+        "card": 6,
+        "note": "Joint variation describes proportionality to the product of two or more variables."
+      },
+      {
+        "card": 7,
+        "note": "Partial variation includes a fixed component and a variable component."
+      },
+      {
+        "card": 8,
+        "note": "The constant of proportionality is found using known values."
+      },
+      {
+        "card": 9,
+        "note": "Equations of variation can be formed from verbal statements."
+      },
+      {
+        "card": 10,
+        "note": "Units help identify whether a proposed variation equation is reasonable."
+      },
+      {
+        "card": 11,
+        "note": "If y varies directly as x, y equals kx for a constant k."
+      },
+      {
+        "card": 12,
+        "note": "If y varies inversely as x, y equals k divided by x for a non-zero x."
+      },
+      {
+        "card": 13,
+        "note": "Graphs of direct variation pass through the origin."
+      },
+      {
+        "card": 14,
+        "note": "The graph of inverse variation is a rectangular hyperbola in the usual positive domain."
+      },
+      {
+        "card": 15,
+        "note": "Changing one variable in an inverse relationship changes the other in the opposite direction."
+      },
+      {
+        "card": 16,
+        "note": "Variation problems often involve speed, time, work or physical quantities."
+      },
+      {
+        "card": 17,
+        "note": "Substitution of known values determines the constant of variation."
+      },
+      {
+        "card": 18,
+        "note": "After finding the constant, use the relationship to calculate an unknown value."
+      },
+      {
+        "card": 19,
+        "note": "Check whether the problem describes direct, inverse, joint or partial variation."
+      },
+      {
+        "card": 20,
+        "note": "Variation equations express proportional relationships mathematically."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Functions and graphs",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A function assigns exactly one output to each input in its domain."
+      },
+      {
+        "card": 2,
+        "note": "The domain is the set of permitted input values."
+      },
+      {
+        "card": 3,
+        "note": "The range is the set of output values produced by the function."
+      },
+      {
+        "card": 4,
+        "note": "Function notation f(x) names the output corresponding to input x."
+      },
+      {
+        "card": 5,
+        "note": "A one-to-one function maps different inputs to different outputs."
+      },
+      {
+        "card": 6,
+        "note": "A many-to-one function can map different inputs to the same output."
+      },
+      {
+        "card": 7,
+        "note": "A composite function applies one function to the output of another."
+      },
+      {
+        "card": 8,
+        "note": "An inverse function reverses the input-output relationship when an inverse exists."
+      },
+      {
+        "card": 9,
+        "note": "The vertical line test determines whether a graph represents y as a function of x."
+      },
+      {
+        "card": 10,
+        "note": "The horizontal line test can help determine whether a function is one-to-one."
+      },
+      {
+        "card": 11,
+        "note": "The graph of a linear function is a straight line."
+      },
+      {
+        "card": 12,
+        "note": "The gradient measures the rate of change of y with respect to x."
+      },
+      {
+        "card": 13,
+        "note": "The y-intercept is where a graph crosses the vertical axis."
+      },
+      {
+        "card": 14,
+        "note": "The x-intercepts are where a graph crosses the horizontal axis."
+      },
+      {
+        "card": 15,
+        "note": "A quadratic function has a parabolic graph."
+      },
+      {
+        "card": 16,
+        "note": "Transformations can shift, reflect or stretch a graph."
+      },
+      {
+        "card": 17,
+        "note": "A table of values can be used to plot a graph."
+      },
+      {
+        "card": 18,
+        "note": "Scales and axes should be labelled clearly when drawing graphs."
+      },
+      {
+        "card": 19,
+        "note": "An intersection of graphs represents a point satisfying both equations."
+      },
+      {
+        "card": 20,
+        "note": "Graphs help interpret relationships, trends and solutions."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Coordinate geometry",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The Cartesian plane consists of two perpendicular number axes."
+      },
+      {
+        "card": 2,
+        "note": "The horizontal axis is the x-axis and the vertical axis is the y-axis."
+      },
+      {
+        "card": 3,
+        "note": "The origin is the point where the axes meet and has coordinates zero, zero."
+      },
+      {
+        "card": 4,
+        "note": "An ordered pair gives the horizontal and vertical coordinates of a point."
+      },
+      {
+        "card": 5,
+        "note": "The plane is divided into four quadrants by the axes."
+      },
+      {
+        "card": 6,
+        "note": "The gradient of a line is the change in y divided by the change in x."
+      },
+      {
+        "card": 7,
+        "note": "A positive gradient indicates that y increases as x increases."
+      },
+      {
+        "card": 8,
+        "note": "A negative gradient indicates that y decreases as x increases."
+      },
+      {
+        "card": 9,
+        "note": "A horizontal line has zero gradient."
+      },
+      {
+        "card": 10,
+        "note": "A vertical line has an undefined gradient."
+      },
+      {
+        "card": 11,
+        "note": "The midpoint formula gives the point halfway between two endpoints."
+      },
+      {
+        "card": 12,
+        "note": "The distance formula is based on Pythagoras' theorem."
+      },
+      {
+        "card": 13,
+        "note": "The equation y equals mx plus c represents a straight line with gradient m and y-intercept c."
+      },
+      {
+        "card": 14,
+        "note": "Parallel non-vertical lines have equal gradients."
+      },
+      {
+        "card": 15,
+        "note": "Perpendicular non-vertical lines have gradients whose product is negative one."
+      },
+      {
+        "card": 16,
+        "note": "A line can be determined by its gradient and one point."
+      },
+      {
+        "card": 17,
+        "note": "The intercept form can describe a line using its axis intercepts."
+      },
+      {
+        "card": 18,
+        "note": "Collinear points lie on the same straight line."
+      },
+      {
+        "card": 19,
+        "note": "Coordinate geometry converts geometric relationships into algebraic equations."
+      },
+      {
+        "card": 20,
+        "note": "Substitution of points into a line equation checks whether they lie on the line."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Plane geometry and angles",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An angle is formed by two rays with a common endpoint."
+      },
+      {
+        "card": 2,
+        "note": "A right angle measures ninety degrees."
+      },
+      {
+        "card": 3,
+        "note": "An acute angle is less than ninety degrees."
+      },
+      {
+        "card": 4,
+        "note": "An obtuse angle is greater than ninety but less than one hundred and eighty degrees."
+      },
+      {
+        "card": 5,
+        "note": "A straight angle measures one hundred and eighty degrees."
+      },
+      {
+        "card": 6,
+        "note": "Angles around a point sum to three hundred and sixty degrees."
+      },
+      {
+        "card": 7,
+        "note": "Angles on a straight line sum to one hundred and eighty degrees."
+      },
+      {
+        "card": 8,
+        "note": "Vertically opposite angles are equal."
+      },
+      {
+        "card": 9,
+        "note": "Corresponding angles are equal when parallel lines are cut by a transversal."
+      },
+      {
+        "card": 10,
+        "note": "Alternate interior angles are equal for parallel lines."
+      },
+      {
+        "card": 11,
+        "note": "Co-interior angles on the same side of a transversal sum to one hundred and eighty degrees."
+      },
+      {
+        "card": 12,
+        "note": "The sum of interior angles of a triangle is one hundred and eighty degrees."
+      },
+      {
+        "card": 13,
+        "note": "An exterior angle of a triangle equals the sum of the two opposite interior angles."
+      },
+      {
+        "card": 14,
+        "note": "An isosceles triangle has two equal sides and equal base angles."
+      },
+      {
+        "card": 15,
+        "note": "An equilateral triangle has three equal sides and three sixty-degree angles."
+      },
+      {
+        "card": 16,
+        "note": "A scalene triangle has three unequal sides."
+      },
+      {
+        "card": 17,
+        "note": "The sum of interior angles of a quadrilateral is three hundred and sixty degrees."
+      },
+      {
+        "card": 18,
+        "note": "Opposite angles of a parallelogram are equal."
+      },
+      {
+        "card": 19,
+        "note": "The diagonals of a rectangle are equal and bisect each other."
+      },
+      {
+        "card": 20,
+        "note": "Accurate geometric diagrams should mark equal lengths, angles and parallel lines."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Triangles, polygons and circles",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A polygon is a closed plane figure made from straight line segments."
+      },
+      {
+        "card": 2,
+        "note": "The sum of interior angles of an n-sided polygon is (n minus two) multiplied by one hundred and eighty degrees."
+      },
+      {
+        "card": 3,
+        "note": "Each interior angle of a regular polygon is equal to the total interior angle sum divided by the number of sides."
+      },
+      {
+        "card": 4,
+        "note": "An exterior angle of a regular polygon is three hundred and sixty degrees divided by the number of sides."
+      },
+      {
+        "card": 5,
+        "note": "A triangle is a polygon with three sides."
+      },
+      {
+        "card": 6,
+        "note": "The area of a triangle is one half multiplied by base and perpendicular height."
+      },
+      {
+        "card": 7,
+        "note": "Heron's formula finds a triangle's area from its three side lengths."
+      },
+      {
+        "card": 8,
+        "note": "A circle is the set of points in a plane at a fixed distance from a centre."
+      },
+      {
+        "card": 9,
+        "note": "The radius is the distance from the centre to the circumference."
+      },
+      {
+        "card": 10,
+        "note": "The diameter is twice the radius."
+      },
+      {
+        "card": 11,
+        "note": "The circumference of a circle is two pi r."
+      },
+      {
+        "card": 12,
+        "note": "The area of a circle is pi r squared."
+      },
+      {
+        "card": 13,
+        "note": "A chord joins two points on a circle."
+      },
+      {
+        "card": 14,
+        "note": "A tangent touches a circle at exactly one point."
+      },
+      {
+        "card": 15,
+        "note": "A secant cuts a circle at two points."
+      },
+      {
+        "card": 16,
+        "note": "The angle at the centre is twice the angle at the circumference standing on the same arc."
+      },
+      {
+        "card": 17,
+        "note": "An angle in a semicircle is a right angle."
+      },
+      {
+        "card": 18,
+        "note": "Opposite angles of a cyclic quadrilateral sum to one hundred and eighty degrees."
+      },
+      {
+        "card": 19,
+        "note": "Equal chords in the same circle subtend equal angles at the centre."
+      },
+      {
+        "card": 20,
+        "note": "Circle theorems should be applied only after identifying the relevant geometric relationship."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Mensuration",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Mensuration deals with measurement of lengths, areas, surface areas and volumes."
+      },
+      {
+        "card": 2,
+        "note": "Perimeter is the total distance around a plane shape."
+      },
+      {
+        "card": 3,
+        "note": "The area of a rectangle is length multiplied by width."
+      },
+      {
+        "card": 4,
+        "note": "The area of a square is the square of its side length."
+      },
+      {
+        "card": 5,
+        "note": "The area of a parallelogram is base multiplied by perpendicular height."
+      },
+      {
+        "card": 6,
+        "note": "The area of a trapezium is half the sum of parallel sides multiplied by height."
+      },
+      {
+        "card": 7,
+        "note": "The circumference of a circle is pi multiplied by its diameter."
+      },
+      {
+        "card": 8,
+        "note": "The area of a sector is the corresponding fraction of the circle's area."
+      },
+      {
+        "card": 9,
+        "note": "Arc length is the corresponding fraction of the circumference."
+      },
+      {
+        "card": 10,
+        "note": "The volume of a cuboid is length multiplied by width multiplied by height."
+      },
+      {
+        "card": 11,
+        "note": "The volume of a cube is the cube of its side length."
+      },
+      {
+        "card": 12,
+        "note": "The volume of a cylinder is pi r squared h."
+      },
+      {
+        "card": 13,
+        "note": "The volume of a cone is one third pi r squared h."
+      },
+      {
+        "card": 14,
+        "note": "The volume of a sphere is four thirds pi r cubed."
+      },
+      {
+        "card": 15,
+        "note": "The surface area of a sphere is four pi r squared."
+      },
+      {
+        "card": 16,
+        "note": "The volume of a prism is cross-sectional area multiplied by length."
+      },
+      {
+        "card": 17,
+        "note": "The volume of a pyramid is one third multiplied by base area and perpendicular height."
+      },
+      {
+        "card": 18,
+        "note": "Surface area is measured in square units and volume in cubic units."
+      },
+      {
+        "card": 19,
+        "note": "All dimensions should be expressed in consistent units before calculation."
+      },
+      {
+        "card": 20,
+        "note": "Diagrams and formula selection help prevent confusion between area and volume."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Trigonometry",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Trigonometry studies relationships between angles and sides of triangles."
+      },
+      {
+        "card": 2,
+        "note": "In a right-angled triangle, sine is opposite divided by hypotenuse."
+      },
+      {
+        "card": 3,
+        "note": "Cosine in a right-angled triangle is adjacent divided by hypotenuse."
+      },
+      {
+        "card": 4,
+        "note": "Tangent in a right-angled triangle is opposite divided by adjacent."
+      },
+      {
+        "card": 5,
+        "note": "The mnemonic SOH CAH TOA helps recall the three basic ratios."
+      },
+      {
+        "card": 6,
+        "note": "The hypotenuse is the side opposite the right angle and is the longest side."
+      },
+      {
+        "card": 7,
+        "note": "The sine rule relates a side to the sine of its opposite angle."
+      },
+      {
+        "card": 8,
+        "note": "The cosine rule relates a side or angle to the other sides and included angle."
+      },
+      {
+        "card": 9,
+        "note": "The area of a triangle can be found using one half ab sine C."
+      },
+      {
+        "card": 10,
+        "note": "Angles may be measured in degrees or radians."
+      },
+      {
+        "card": 11,
+        "note": "One full revolution is three hundred and sixty degrees or two pi radians."
+      },
+      {
+        "card": 12,
+        "note": "Special angles include zero, thirty, forty-five, sixty and ninety degrees."
+      },
+      {
+        "card": 13,
+        "note": "The tangent function is undefined where cosine is zero."
+      },
+      {
+        "card": 14,
+        "note": "Sine and cosine have values between negative one and one."
+      },
+      {
+        "card": 15,
+        "note": "The sine graph repeats after three hundred and sixty degrees."
+      },
+      {
+        "card": 16,
+        "note": "The cosine graph also has a period of three hundred and sixty degrees."
+      },
+      {
+        "card": 17,
+        "note": "Angles of elevation are measured upwards from a horizontal line."
+      },
+      {
+        "card": 18,
+        "note": "Angles of depression are measured downwards from a horizontal line."
+      },
+      {
+        "card": 19,
+        "note": "Bearings are measured clockwise from north and written using three digits."
+      },
+      {
+        "card": 20,
+        "note": "Trigonometry is used in surveying, navigation, construction and height calculations."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Statistics and data presentation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Statistics involves collecting, organising, analysing and interpreting data."
+      },
+      {
+        "card": 2,
+        "note": "Population is the complete group being studied."
+      },
+      {
+        "card": 3,
+        "note": "A sample is a subset selected from a population."
+      },
+      {
+        "card": 4,
+        "note": "Qualitative data describe categories or qualities."
+      },
+      {
+        "card": 5,
+        "note": "Quantitative data are numerical measurements or counts."
+      },
+      {
+        "card": 6,
+        "note": "Discrete data take distinct countable values."
+      },
+      {
+        "card": 7,
+        "note": "Continuous data can take any value within an interval."
+      },
+      {
+        "card": 8,
+        "note": "A frequency table records how often each value or class occurs."
+      },
+      {
+        "card": 9,
+        "note": "A bar chart represents categories using separated rectangular bars."
+      },
+      {
+        "card": 10,
+        "note": "A histogram represents grouped continuous data using adjoining bars."
+      },
+      {
+        "card": 11,
+        "note": "A pie chart displays categories as sectors of a circle."
+      },
+      {
+        "card": 12,
+        "note": "A line graph shows how a quantity changes across an ordered variable."
+      },
+      {
+        "card": 13,
+        "note": "The arithmetic mean is the sum of observations divided by their number."
+      },
+      {
+        "card": 14,
+        "note": "The median is the middle value after data are arranged in order."
+      },
+      {
+        "card": 15,
+        "note": "The mode is the value or category occurring most frequently."
+      },
+      {
+        "card": 16,
+        "note": "The range is the difference between the largest and smallest observations."
+      },
+      {
+        "card": 17,
+        "note": "Quartiles divide ordered data into four parts."
+      },
+      {
+        "card": 18,
+        "note": "An outlier is an observation unusually far from the general pattern."
+      },
+      {
+        "card": 19,
+        "note": "An appropriate graph depends on the type and purpose of the data."
+      },
+      {
+        "card": 20,
+        "note": "Statistical conclusions should consider sample size, sampling method and possible bias."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Probability measures how likely an event is to occur."
+      },
+      {
+        "card": 2,
+        "note": "Probability values range from zero to one inclusive."
+      },
+      {
+        "card": 3,
+        "note": "An impossible event has probability zero."
+      },
+      {
+        "card": 4,
+        "note": "A certain event has probability one."
+      },
+      {
+        "card": 5,
+        "note": "For equally likely outcomes, probability is favourable outcomes divided by total outcomes."
+      },
+      {
+        "card": 6,
+        "note": "The sample space is the set of all possible outcomes."
+      },
+      {
+        "card": 7,
+        "note": "An event is a subset of the sample space."
+      },
+      {
+        "card": 8,
+        "note": "The complement of an event consists of outcomes where the event does not occur."
+      },
+      {
+        "card": 9,
+        "note": "The probability of an event and its complement sum to one."
+      },
+      {
+        "card": 10,
+        "note": "Mutually exclusive events cannot occur at the same time."
+      },
+      {
+        "card": 11,
+        "note": "For mutually exclusive events, the probability of either event is the sum of their probabilities."
+      },
+      {
+        "card": 12,
+        "note": "Independent events do not change one another's probabilities."
+      },
+      {
+        "card": 13,
+        "note": "For independent events, the probability of both occurring is the product of their probabilities."
+      },
+      {
+        "card": 14,
+        "note": "A tree diagram displays sequences of possible outcomes."
+      },
+      {
+        "card": 15,
+        "note": "A two-way table organises outcomes for two categorical variables."
+      },
+      {
+        "card": 16,
+        "note": "Experimental probability is based on observed frequencies."
+      },
+      {
+        "card": 17,
+        "note": "Theoretical probability is based on a mathematical model of possible outcomes."
+      },
+      {
+        "card": 18,
+        "note": "Repeated trials may produce relative frequencies that approach theoretical probability."
+      },
+      {
+        "card": 19,
+        "note": "Conditional probability considers the probability of an event given another event."
+      },
+      {
+        "card": 20,
+        "note": "Probability models are useful in games, risk assessment and decision-making."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Vectors and transformations",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A vector has both magnitude and direction."
+      },
+      {
+        "card": 2,
+        "note": "A scalar has magnitude but no direction."
+      },
+      {
+        "card": 3,
+        "note": "A vector can be represented by a directed line segment."
+      },
+      {
+        "card": 4,
+        "note": "Equal vectors have the same magnitude and direction."
+      },
+      {
+        "card": 5,
+        "note": "The negative of a vector has the same magnitude but opposite direction."
+      },
+      {
+        "card": 6,
+        "note": "Vectors can be added using the triangle or parallelogram law."
+      },
+      {
+        "card": 7,
+        "note": "Vector subtraction is addition of the negative vector."
+      },
+      {
+        "card": 8,
+        "note": "Multiplying a vector by a scalar changes its magnitude and may reverse its direction."
+      },
+      {
+        "card": 9,
+        "note": "A position vector describes a point relative to an origin."
+      },
+      {
+        "card": 10,
+        "note": "A unit vector has magnitude one."
+      },
+      {
+        "card": 11,
+        "note": "Parallel vectors are scalar multiples of one another."
+      },
+      {
+        "card": 12,
+        "note": "Translation moves every point by the same vector."
+      },
+      {
+        "card": 13,
+        "note": "Reflection maps a figure across a line called the mirror line."
+      },
+      {
+        "card": 14,
+        "note": "Rotation turns a figure around a fixed centre through a stated angle."
+      },
+      {
+        "card": 15,
+        "note": "Enlargement changes the size of a figure using a centre and scale factor."
+      },
+      {
+        "card": 16,
+        "note": "A transformation preserves some properties, such as angle or length, depending on its type."
+      },
+      {
+        "card": 17,
+        "note": "Congruent shapes have equal corresponding sides and angles."
+      },
+      {
+        "card": 18,
+        "note": "Similar shapes have equal corresponding angles and proportional corresponding sides."
+      },
+      {
+        "card": 19,
+        "note": "Column vectors can represent horizontal and vertical movement."
+      },
+      {
+        "card": 20,
+        "note": "Transformation questions require attention to the centre, direction, angle and scale factor."
+      }
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Differentiation and integration",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Differentiation measures the rate at which a function changes with respect to a variable."
+      },
+      {
+        "card": 2,
+        "note": "The derivative represents the gradient of a curve at a point."
+      },
+      {
+        "card": 3,
+        "note": "The derivative of a constant is zero."
+      },
+      {
+        "card": 4,
+        "note": "For a power of x, differentiation brings the power down and reduces it by one."
+      },
+      {
+        "card": 5,
+        "note": "The derivative of x is one."
+      },
+      {
+        "card": 6,
+        "note": "The sum rule allows terms to be differentiated separately."
+      },
+      {
+        "card": 7,
+        "note": "A constant multiplier remains as a factor when differentiating."
+      },
+      {
+        "card": 8,
+        "note": "The gradient function can be used to find stationary points."
+      },
+      {
+        "card": 9,
+        "note": "A stationary point occurs where the first derivative is zero."
+      },
+      {
+        "card": 10,
+        "note": "A second derivative can help classify a stationary point as a local maximum or minimum."
+      },
+      {
+        "card": 11,
+        "note": "Integration is the reverse process of differentiation for many elementary functions."
+      },
+      {
+        "card": 12,
+        "note": "An indefinite integral includes a constant of integration."
+      },
+      {
+        "card": 13,
+        "note": "The power rule for integration increases the power by one and divides by the new power, with the logarithmic exception."
+      },
+      {
+        "card": 14,
+        "note": "A definite integral has upper and lower limits."
+      },
+      {
+        "card": 15,
+        "note": "Definite integration can calculate signed area under a curve."
+      },
+      {
+        "card": 16,
+        "note": "Area below the horizontal axis contributes negatively to a definite integral."
+      },
+      {
+        "card": 17,
+        "note": "An integration constant is determined when a boundary condition is supplied."
+      },
+      {
+        "card": 18,
+        "note": "Applications include rates of change, displacement and area."
+      },
+      {
+        "card": 19,
+        "note": "Differentiation and integration are linked by the fundamental theorem of calculus."
+      },
+      {
+        "card": 20,
+        "note": "Results should be checked by differentiating an antiderivative or verifying a gradient."
+      }
+    ]
+  }
+]
