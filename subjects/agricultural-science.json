@@ -600,5 +600,607 @@
         "note": "Effective policy requires farmer participation, reliable data, adequate funding and continuity beyond short political cycles."
       }
     ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Rocks and Soil Formation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Rocks are naturally occurring aggregates of minerals forming the solid part of Earth's crust."
+      },
+      {
+        "card": 2,
+        "note": "Igneous rocks form when magma or lava cools and solidifies; granite and basalt are examples."
+      },
+      {
+        "card": 3,
+        "note": "Sedimentary rocks form from deposited particles or chemical precipitates that become compacted or cemented."
+      },
+      {
+        "card": 4,
+        "note": "Metamorphic rocks form when existing rocks are changed by heat, pressure or chemically active fluids without completely melting."
+      },
+      {
+        "card": 5,
+        "note": "Weathering is the breakdown of rocks at or near the surface and may be physical, chemical or biological."
+      },
+      {
+        "card": 6,
+        "note": "Physical weathering breaks rock into smaller pieces without changing its chemical composition."
+      },
+      {
+        "card": 7,
+        "note": "Chemical weathering changes minerals through oxidation, hydration, carbonation and solution."
+      },
+      {
+        "card": 8,
+        "note": "Biological weathering results from roots, burrowing animals and microorganisms acting on rocks."
+      },
+      {
+        "card": 9,
+        "note": "Parent material is the mineral or organic material from which soil develops."
+      },
+      {
+        "card": 10,
+        "note": "Climate affects soil formation through rainfall and temperature, which control weathering and leaching."
+      },
+      {
+        "card": 11,
+        "note": "Living organisms contribute to soil formation by adding residues, mixing soil and releasing acids."
+      },
+      {
+        "card": 12,
+        "note": "Relief influences drainage and erosion; steep slopes often have thinner soils than stable level land."
+      },
+      {
+        "card": 13,
+        "note": "Time allows soil horizons to develop as weathering and biological processes continue."
+      },
+      {
+        "card": 14,
+        "note": "Topsoil is usually the most biologically active mineral layer and often contains much soil organic matter."
+      },
+      {
+        "card": 15,
+        "note": "A soil profile is a vertical section showing soil horizons from the surface towards parent material."
+      },
+      {
+        "card": 16,
+        "note": "The O horizon contains surface litter and decomposing organic matter where present."
+      },
+      {
+        "card": 17,
+        "note": "The A horizon is commonly mineral topsoil mixed with humus and biological activity."
+      },
+      {
+        "card": 18,
+        "note": "The B horizon is subsoil where clay or iron compounds may accumulate."
+      },
+      {
+        "card": 19,
+        "note": "The C horizon consists largely of partly weathered parent material above solid bedrock."
+      },
+      {
+        "card": 20,
+        "note": "Soil texture is the relative proportion of sand, silt and clay and affects drainage, aeration and water retention."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Soil Water and Soil Conservation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Soil water is water held in soil pores and on soil particles; it supplies plants and supports soil organisms."
+      },
+      {
+        "card": 2,
+        "note": "Gravitational water drains downward through large pores under gravity and is usually unavailable to plants for long."
+      },
+      {
+        "card": 3,
+        "note": "Capillary water is held in small pores by surface tension and is the main source of water available to many plants."
+      },
+      {
+        "card": 4,
+        "note": "Hygroscopic water forms a thin film tightly attached to soil particles and is generally unavailable to roots."
+      },
+      {
+        "card": 5,
+        "note": "Field capacity is the soil water content remaining after excess gravitational water has drained away."
+      },
+      {
+        "card": 6,
+        "note": "Permanent wilting point is the water content at which plants cannot recover turgidity in a humid environment."
+      },
+      {
+        "card": 7,
+        "note": "Available water capacity is approximately the difference between field capacity and permanent wilting point."
+      },
+      {
+        "card": 8,
+        "note": "Water-holding capacity is influenced by texture, structure, organic matter and soil depth."
+      },
+      {
+        "card": 9,
+        "note": "Sandy soils drain quickly and usually hold less plant-available water than well-structured loamy soils."
+      },
+      {
+        "card": 10,
+        "note": "Clay soils can hold much water, but some is held too tightly for roots to absorb."
+      },
+      {
+        "card": 11,
+        "note": "Mulching reduces evaporation, moderates soil temperature and protects the surface from raindrop impact."
+      },
+      {
+        "card": 12,
+        "note": "Cover crops protect bare soil, reduce runoff and may add organic matter when residues are incorporated."
+      },
+      {
+        "card": 13,
+        "note": "Contour farming follows lines of equal elevation to slow water movement down slopes."
+      },
+      {
+        "card": 14,
+        "note": "Terracing creates steps that reduce runoff speed on suitable hillsides."
+      },
+      {
+        "card": 15,
+        "note": "Windbreaks reduce wind speed and protect exposed soil from wind erosion."
+      },
+      {
+        "card": 16,
+        "note": "Leaching is the downward movement of soluble nutrients beyond the main root zone as water percolates."
+      },
+      {
+        "card": 17,
+        "note": "Sheet erosion removes a thin layer of topsoil; rill erosion forms small channels and gully erosion forms larger channels."
+      },
+      {
+        "card": 18,
+        "note": "Overgrazing removes protective vegetation and exposes soil to erosion and compaction."
+      },
+      {
+        "card": 19,
+        "note": "Irrigation supplies water artificially; common methods include surface, sprinkler and drip irrigation."
+      },
+      {
+        "card": 20,
+        "note": "Drainage removes excess water from poorly drained land, improving root aeration and field access."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Soil Fertility",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Soil fertility is the capacity of soil to supply essential nutrients in available forms and suitable proportions for plant growth."
+      },
+      {
+        "card": 2,
+        "note": "Soil productivity is broader than fertility because it also depends on climate, water and management."
+      },
+      {
+        "card": 3,
+        "note": "Macronutrients are required in relatively large quantities; primary examples are nitrogen, phosphorus and potassium."
+      },
+      {
+        "card": 4,
+        "note": "Secondary macronutrients include calcium, magnesium and sulphur."
+      },
+      {
+        "card": 5,
+        "note": "Micronutrients are needed in small quantities and include iron, zinc, copper, manganese, boron, molybdenum, chlorine and nickel."
+      },
+      {
+        "card": 6,
+        "note": "Nitrogen supports amino acids, proteins and chlorophyll formation; deficiency commonly yellows older leaves."
+      },
+      {
+        "card": 7,
+        "note": "Phosphorus is important in energy transfer, root development and seed formation; deficiency may cause poor growth and purplish foliage."
+      },
+      {
+        "card": 8,
+        "note": "Potassium regulates water balance and enzyme activity; deficiency often causes leaf-edge scorching."
+      },
+      {
+        "card": 9,
+        "note": "Magnesium is the central atom in chlorophyll, so deficiency may cause interveinal chlorosis on older leaves."
+      },
+      {
+        "card": 10,
+        "note": "Iron is required for chlorophyll formation; deficiency often causes yellowing of young leaves."
+      },
+      {
+        "card": 11,
+        "note": "Chlorosis means loss or reduction of green colour in plant tissue, often linked to nutrient deficiency or disease."
+      },
+      {
+        "card": 12,
+        "note": "Nitrogen fixation converts atmospheric nitrogen into forms plants can use, often through bacteria in legume root nodules."
+      },
+      {
+        "card": 13,
+        "note": "The nitrogen cycle includes fixation, ammonification, nitrification, plant uptake and denitrification."
+      },
+      {
+        "card": 14,
+        "note": "The carbon cycle moves carbon through photosynthesis, feeding, respiration, decomposition and combustion."
+      },
+      {
+        "card": 15,
+        "note": "Water moves through the soil-plant-atmosphere system by infiltration, root uptake, transpiration and evaporation."
+      },
+      {
+        "card": 16,
+        "note": "Soil bacteria and fungi decompose residues and release nutrients through mineralisation."
+      },
+      {
+        "card": 17,
+        "note": "Earthworms mix soil, create channels and produce casts that can improve structure and nutrient cycling."
+      },
+      {
+        "card": 18,
+        "note": "Farmyard manure adds organic matter and nutrients, but its nutrient content varies with animal type, bedding and storage."
+      },
+      {
+        "card": 19,
+        "note": "Green manure crops are grown and incorporated to add organic matter and may add biologically fixed nitrogen."
+      },
+      {
+        "card": 20,
+        "note": "Fertiliser grades state nutrient percentages, commonly N, available phosphate as P2O5 and potash as K2O."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Land Preparation and Soil Tillage",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Land preparation creates suitable field conditions for planting and subsequent farm operations."
+      },
+      {
+        "card": 2,
+        "note": "Clearing removes unwanted vegetation, while stumping removes tree stumps that obstruct cultivation."
+      },
+      {
+        "card": 3,
+        "note": "Ploughing loosens and turns soil, buries some residues and may incorporate organic materials."
+      },
+      {
+        "card": 4,
+        "note": "Harrows break clods, level the surface and prepare a finer seedbed after primary tillage."
+      },
+      {
+        "card": 5,
+        "note": "Ridging forms raised rows that can improve drainage and provide planting positions for crops such as yam."
+      },
+      {
+        "card": 6,
+        "note": "Making mounds creates raised planting sites that may improve drainage and root-zone conditions."
+      },
+      {
+        "card": 7,
+        "note": "Zero tillage establishes crops with little or no soil disturbance, often retaining residues on the surface."
+      },
+      {
+        "card": 8,
+        "note": "Minimum tillage reduces the number or intensity of operations compared with conventional cultivation."
+      },
+      {
+        "card": 9,
+        "note": "Conventional tillage may improve seedbed preparation but repeated disturbance can increase erosion."
+      },
+      {
+        "card": 10,
+        "note": "The choice of tillage depends on crop, soil, slope, moisture, weed pressure, machinery and cost."
+      },
+      {
+        "card": 11,
+        "note": "Heavy machinery used on wet soil can cause compaction, reducing pore space and restricting root growth."
+      },
+      {
+        "card": 12,
+        "note": "Excessive tillage can break down soil aggregates and leave soil vulnerable to erosion."
+      },
+      {
+        "card": 13,
+        "note": "Residue retention protects soil from raindrop impact, reduces evaporation and supports soil organisms."
+      },
+      {
+        "card": 14,
+        "note": "Contour tillage across a slope can reduce runoff speed compared with tillage up and down the slope."
+      },
+      {
+        "card": 15,
+        "note": "Seedbed preparation should provide good seed-soil contact while retaining structure for infiltration and aeration."
+      },
+      {
+        "card": 16,
+        "note": "Primary tillage is the first major soil-working operation; secondary tillage refines and levels the seedbed."
+      },
+      {
+        "card": 17,
+        "note": "Mechanical, manual and animal-drawn methods differ in labour needs, speed, cost and suitability."
+      },
+      {
+        "card": 18,
+        "note": "Timely land preparation helps farmers plant within the appropriate rainfall and growing-season window."
+      },
+      {
+        "card": 19,
+        "note": "Land preparation should avoid unnecessary burning because fire can destroy organic matter and soil organisms."
+      },
+      {
+        "card": 20,
+        "note": "Conservation tillage combines reduced disturbance with practices such as cover cropping and residue retention."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Plant Forms and Functions",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A typical flowering plant has roots, a stem, leaves and reproductive structures such as flowers, fruits and seeds."
+      },
+      {
+        "card": 2,
+        "note": "Roots anchor plants, absorb water and mineral salts, and may store food in cassava and sweet potato."
+      },
+      {
+        "card": 3,
+        "note": "Root hairs increase the surface area available for absorption of water and dissolved minerals."
+      },
+      {
+        "card": 4,
+        "note": "The stem supports leaves and reproductive organs and transports materials through vascular tissues."
+      },
+      {
+        "card": 5,
+        "note": "Xylem transports water and mineral salts mainly from roots towards aerial plant parts."
+      },
+      {
+        "card": 6,
+        "note": "Phloem transports sugars and other organic substances from sources to growing or storage sinks."
+      },
+      {
+        "card": 7,
+        "note": "Leaves are the main sites of photosynthesis and also allow gaseous exchange and transpiration."
+      },
+      {
+        "card": 8,
+        "note": "Stomata are pores controlled by guard cells through which carbon dioxide enters and water vapour exits."
+      },
+      {
+        "card": 9,
+        "note": "Chlorophyll absorbs light energy used in photosynthesis to produce carbohydrates from carbon dioxide and water."
+      },
+      {
+        "card": 10,
+        "note": "Flowers contain reproductive organs; the stamen is generally male and the carpel or pistil female."
+      },
+      {
+        "card": 11,
+        "note": "The ovary contains ovules; after fertilisation the ovary commonly develops into a fruit and ovules into seeds."
+      },
+      {
+        "card": 12,
+        "note": "Monocotyledonous plants usually have one seed leaf, parallel venation and floral parts in threes or multiples of three."
+      },
+      {
+        "card": 13,
+        "note": "Dicotyledonous plants usually have two seed leaves, net-like venation and floral parts in fours or fives."
+      },
+      {
+        "card": 14,
+        "note": "Many monocots have fibrous roots, while many dicots develop taproots, although exceptions occur."
+      },
+      {
+        "card": 15,
+        "note": "Maize is a monocot with narrow leaves, parallel venation and a fibrous root system."
+      },
+      {
+        "card": 16,
+        "note": "Bean is a dicot with broad leaves, net venation and a developing taproot system."
+      },
+      {
+        "card": 17,
+        "note": "Storage roots such as cassava roots store carbohydrates in enlarged root tissues."
+      },
+      {
+        "card": 18,
+        "note": "Stem tubers such as Irish potato are swollen underground stems bearing nodes called eyes."
+      },
+      {
+        "card": 19,
+        "note": "Bulbs such as onion consist of a short stem surrounded by fleshy leaf bases that store food."
+      },
+      {
+        "card": 20,
+        "note": "Rhizomes such as ginger are horizontal underground stems with nodes, buds and scale leaves."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Growth, Development and Reproduction",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Plant growth is an irreversible increase in size, dry mass or cell number through cell division and enlargement."
+      },
+      {
+        "card": 2,
+        "note": "Plant development includes qualitative changes such as flowering, fruit formation, maturation and senescence."
+      },
+      {
+        "card": 3,
+        "note": "Meristematic tissues contain actively dividing cells and are responsible for growth in length and thickness."
+      },
+      {
+        "card": 4,
+        "note": "Apical meristems at root and shoot tips bring about primary growth and increase plant length."
+      },
+      {
+        "card": 5,
+        "note": "Lateral meristems, including vascular cambium, contribute to secondary growth and increased girth."
+      },
+      {
+        "card": 6,
+        "note": "Germination begins when a viable seed absorbs water and resumes metabolism under suitable conditions."
+      },
+      {
+        "card": 7,
+        "note": "Most seeds require moisture, oxygen and suitable temperature; some species also require particular light conditions."
+      },
+      {
+        "card": 8,
+        "note": "Epigeal germination lifts cotyledons above the soil surface, as commonly seen in beans."
+      },
+      {
+        "card": 9,
+        "note": "Hypogeal germination keeps cotyledons below the soil surface, as commonly seen in maize and pea."
+      },
+      {
+        "card": 10,
+        "note": "Gametogenesis is the formation of male and female gametes through specialised cell division and development."
+      },
+      {
+        "card": 11,
+        "note": "Pollination is the transfer of pollen grains from an anther to a receptive stigma."
+      },
+      {
+        "card": 12,
+        "note": "Self-pollination occurs within the same flower or between flowers on the same plant, depending on species."
+      },
+      {
+        "card": 13,
+        "note": "Cross-pollination transfers pollen between flowers on different plants of the same species."
+      },
+      {
+        "card": 14,
+        "note": "Wind, water, insects, birds and other animals can act as pollinating agents."
+      },
+      {
+        "card": 15,
+        "note": "After compatible pollen lands on a stigma, a pollen tube may grow through the style towards an ovule."
+      },
+      {
+        "card": 16,
+        "note": "Fertilisation occurs when male and female gamete nuclei fuse, producing a zygote."
+      },
+      {
+        "card": 17,
+        "note": "In flowering plants, double fertilisation produces a diploid zygote and typically a triploid endosperm nucleus."
+      },
+      {
+        "card": 18,
+        "note": "The zygote develops into an embryo, while endosperm or cotyledons provide nourishment during seed development or germination."
+      },
+      {
+        "card": 19,
+        "note": "Fruit development usually follows fertilisation and protects seeds while helping their dispersal."
+      },
+      {
+        "card": 20,
+        "note": "Drought, heat and nutrient deficiency can reduce flowering, fertilisation, seed set and final yield."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Plant Propagation Methods",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Plant propagation multiplies plants by sexual methods using seeds or asexual vegetative methods."
+      },
+      {
+        "card": 2,
+        "note": "Sexual propagation involves fusion of male and female gametes and usually produces genetically variable offspring."
+      },
+      {
+        "card": 3,
+        "note": "Asexual propagation uses vegetative parts and can preserve the characteristics of a selected parent plant."
+      },
+      {
+        "card": 4,
+        "note": "Seed viability is the ability of a seed to germinate and produce a normal seedling under suitable conditions."
+      },
+      {
+        "card": 5,
+        "note": "A germination test estimates viability by placing a seed sample under suitable moisture, temperature and aeration."
+      },
+      {
+        "card": 6,
+        "note": "Seed vigour describes how rapidly and uniformly viable seeds germinate and establish under field conditions."
+      },
+      {
+        "card": 7,
+        "note": "Seed rate is the quantity of seed required to plant a given area at recommended spacing and population."
+      },
+      {
+        "card": 8,
+        "note": "Seed rate calculations depend on target plant population, seed purity, germination percentage and field establishment."
+      },
+      {
+        "card": 9,
+        "note": "Seed dormancy prevents germination even when some external conditions are suitable; species-specific treatments may break it."
+      },
+      {
+        "card": 10,
+        "note": "Nurseries provide controlled conditions for raising seedlings before they are transplanted to the field."
+      },
+      {
+        "card": 11,
+        "note": "A good nursery site should have reliable water, suitable soil, drainage, access, protection and convenient transport."
+      },
+      {
+        "card": 12,
+        "note": "Hardening-off gradually exposes nursery seedlings to field conditions so they can withstand transplanting stress."
+      },
+      {
+        "card": 13,
+        "note": "Transplanting is best done when seedlings are strong and soil moisture is adequate, often during cool hours."
+      },
+      {
+        "card": 14,
+        "note": "Cuttings are pieces of stem, root or leaf induced to form new plants; cassava is commonly propagated by stem cuttings."
+      },
+      {
+        "card": 15,
+        "note": "Layering encourages roots to form on a stem while it remains attached to the parent plant, after which it is separated."
+      },
+      {
+        "card": 16,
+        "note": "Grafting joins a scion from a desired plant to a compatible rooted stock so they grow as one plant."
+      },
+      {
+        "card": 17,
+        "note": "Budding is a form of grafting in which a single bud is inserted into a rootstock."
+      },
+      {
+        "card": 18,
+        "note": "Vegetative propagation is useful for crops that do not produce viable seed or do not breed true from seed."
+      },
+      {
+        "card": 19,
+        "note": "Planting materials should be healthy and free from visible pests and diseases to reduce infection spread."
+      },
+      {
+        "card": 20,
+        "note": "Propagation method depends on crop biology, cost, speed, material availability and desired uniformity."
+      }
+    ]
   }
 ]
