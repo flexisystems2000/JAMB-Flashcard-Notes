@@ -1,259 +1,775 @@
 [
   {
     "subject": "English Language",
-    "topic": "Comprehension and Summary",
+    "topic": "Comprehension Passages and Text Types",
     "cards": [
       {
         "card": 1,
-        "note": "A comprehension passage communicates a central subject through supporting details; identify the subject before interpreting individual sentences."
+        "note": "A comprehension passage is a connected piece of writing that presents information, events, ideas or arguments for a reader to understand."
       },
       {
         "card": 2,
-        "note": "The main idea is the controlling point of a passage, while a topic sentence often states it directly."
+        "note": "Descriptive passages create a picture of a person, place, object or experience through carefully selected details."
       },
       {
         "card": 3,
-        "note": "Supporting details include facts, examples, explanations and descriptions that develop the main idea."
+        "note": "Narrative passages recount events in a sequence and commonly identify participants, setting, conflict and outcome."
       },
       {
         "card": 4,
-        "note": "An inference is a conclusion supported by clues in the passage, not an idea introduced from personal opinion."
+        "note": "Expository passages explain a subject, process or idea by presenting information in a logical order."
       },
       {
         "card": 5,
-        "note": "A writer's purpose may be to inform, explain, persuade, entertain, criticise or describe."
+        "note": "Argumentative passages advance a position and support it with reasons, evidence and examples."
       },
       {
         "card": 6,
-        "note": "Tone is the writer's attitude, which may be serious, humorous, sympathetic, doubtful or critical."
+        "note": "Persuasive writing attempts to influence the reader's beliefs or actions through claims and supporting reasons."
       },
       {
         "card": 7,
-        "note": "Mood is the feeling created in the reader by the language and situation of a passage."
+        "note": "A passage may combine description, narration, exposition and argument rather than use only one mode."
       },
       {
         "card": 8,
-        "note": "Context determines the intended meaning of an unfamiliar word; nearby clauses often provide useful clues."
+        "note": "The topic is the general subject discussed, while the main idea expresses the writer's central point about that subject."
       },
       {
         "card": 9,
-        "note": "A pronoun reference question asks which earlier noun or idea a pronoun represents."
+        "note": "A topic sentence states or introduces the controlling idea of a paragraph."
       },
       {
         "card": 10,
-        "note": "A phrase functions as a unit but normally lacks the subject–finite-verb structure of a clause."
+        "note": "Supporting details develop a main idea through explanation, examples, facts, comparison or illustration."
       },
       {
         "card": 11,
-        "note": "A clause contains a subject and a predicate; it may be independent or dependent."
+        "note": "A relevant detail directly contributes to the point being discussed; an irrelevant detail does not."
       },
       {
         "card": 12,
-        "note": "Cause-and-effect relationships explain why an event occurs and what follows from it."
+        "note": "Chronological order presents events according to the time at which they occur."
       },
       {
         "card": 13,
-        "note": "Contrast markers such as 'however' and 'although' signal a difference between ideas."
+        "note": "Cause-and-effect organisation explains the reasons for an event and the results that follow from it."
       },
       {
         "card": 14,
-        "note": "Sequence markers such as 'first', 'subsequently' and 'finally' organise events or arguments."
+        "note": "Comparison identifies similarities, while contrast identifies differences between people, ideas or situations."
       },
       {
         "card": 15,
-        "note": "A summary preserves essential ideas while removing examples, repetition and minor details."
+        "note": "An explicitly stated answer is directly supported by words in the passage."
       },
       {
         "card": 16,
-        "note": "A good summary uses clear, economical wording and does not add personal judgement."
+        "note": "An implied answer is not stated directly but can be deduced from clues and relationships in the passage."
       },
       {
         "card": 17,
-        "note": "Synthesis combines related information from different parts of a passage into one coherent statement."
+        "note": "An inference must be supported by textual evidence rather than personal belief or unsupported assumptions."
       },
       {
         "card": 18,
-        "note": "A cloze passage tests understanding of grammar, vocabulary and logical connection in context."
+        "note": "The writer's purpose may include informing, explaining, entertaining, describing, criticising or persuading."
       },
       {
         "card": 19,
-        "note": "Figures of speech should be interpreted according to their contextual meaning rather than literally."
+        "note": "Tone reveals the writer's attitude and may be approving, doubtful, sarcastic, serious, sympathetic or critical."
       },
       {
         "card": 20,
-        "note": "When answering passage questions, locate textual evidence and ensure the answer addresses exactly what is asked."
+        "note": "To answer accurately, identify the exact part of the passage relevant to the question and interpret it in context."
       }
     ]
   },
   {
     "subject": "English Language",
-    "topic": "Lexis and Structure",
+    "topic": "Summary, Coherence and Synthesis",
     "cards": [
       {
         "card": 1,
-        "note": "Lexis refers to the vocabulary of a language, including word meaning, usage and relationships."
+        "note": "A summary presents the essential ideas of a passage in a shorter form without changing their meaning."
       },
       {
         "card": 2,
-        "note": "A synonym has a meaning similar to another word, but suitability depends on the sentence context."
+        "note": "A good summary keeps the central points and removes repetition, illustrations and minor details."
       },
       {
         "card": 3,
-        "note": "An antonym expresses an opposite meaning; some words have different opposites in different contexts."
+        "note": "Summary writing requires selection of relevant information rather than copying every sentence."
       },
       {
         "card": 4,
-        "note": "Homonyms share spelling or pronunciation while having different meanings; context distinguishes them."
+        "note": "Use your own clear wording where possible while preserving the meaning of the original passage."
       },
       {
         "card": 5,
-        "note": "A homophone shares pronunciation with another word but differs in spelling or meaning."
+        "note": "A summary should not introduce opinions, facts or conclusions that the passage does not contain."
       },
       {
         "card": 6,
-        "note": "A noun names a person, place, thing, quality or idea and can function as subject or object."
+        "note": "Combine related points when they express one broader idea."
       },
       {
         "card": 7,
-        "note": "A pronoun replaces a noun or noun phrase and must agree with its antecedent."
+        "note": "Do not combine unrelated points merely to reduce the number of sentences."
       },
       {
         "card": 8,
-        "note": "A verb expresses an action, occurrence or state and may be finite or non-finite."
+        "note": "Synthesis means bringing separate pieces of relevant information together to form one coherent whole."
       },
       {
         "card": 9,
-        "note": "An adjective modifies a noun or pronoun by describing or limiting it."
+        "note": "A synthesis may connect information from different paragraphs that discuss the same issue."
       },
       {
         "card": 10,
-        "note": "An adverb modifies a verb, adjective, another adverb or an entire clause."
+        "note": "A topic sentence can help identify the controlling point that a summary statement should preserve."
       },
       {
         "card": 11,
-        "note": "A preposition expresses relationships such as place, time, direction, cause or manner."
+        "note": "Pronoun reference contributes to cohesion by linking a pronoun to the noun or idea it represents."
       },
       {
         "card": 12,
-        "note": "A conjunction links words, phrases or clauses and shows relationships between them."
+        "note": "Connectives signal relationships such as addition, contrast, cause, result, condition and sequence."
       },
       {
         "card": 13,
+        "note": "Words such as 'therefore' and 'consequently' commonly introduce a result or conclusion."
+      },
+      {
+        "card": 14,
+        "note": "Words such as 'although', 'whereas' and 'nevertheless' indicate contrast or concession."
+      },
+      {
+        "card": 15,
+        "note": "Words such as 'furthermore' and 'in addition' introduce related supporting information."
+      },
+      {
+        "card": 16,
+        "note": "A paragraph is coherent when its sentences follow a clear and logical progression."
+      },
+      {
+        "card": 17,
+        "note": "An idea may be grammatically correct but incoherent if it does not logically connect with the surrounding ideas."
+      },
+      {
+        "card": 18,
+        "note": "A cloze passage removes selected words and tests grammar, vocabulary and understanding of context."
+      },
+      {
+        "card": 19,
+        "note": "Read the complete sentence and the surrounding passage before choosing a word for a cloze gap."
+      },
+      {
+        "card": 20,
+        "note": "After writing a summary, check that it is accurate, concise, complete and logically connected."
+      }
+    ]
+  },
+  {
+    "subject": "English Language",
+    "topic": "Prescribed Reading Text and Literary Appreciation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The prescribed reading text is examined as part of Use of English comprehension and should be read in full."
+      },
+      {
+        "card": 2,
+        "note": "Begin studying a prescribed text by identifying its title, author, genre and general setting."
+      },
+      {
+        "card": 3,
+        "note": "The setting of a literary text includes the time, place and social environment in which events occur."
+      },
+      {
+        "card": 4,
+        "note": "Plot refers to the organised sequence of events that forms the story."
+      },
+      {
+        "card": 5,
+        "note": "Exposition introduces important background information, characters and the situation at the beginning of a narrative."
+      },
+      {
+        "card": 6,
+        "note": "A conflict is a struggle between opposing forces and often drives the development of a story."
+      },
+      {
+        "card": 7,
+        "note": "The climax is the point of greatest tension or a major turning point in the plot."
+      },
+      {
+        "card": 8,
+        "note": "The resolution shows how the central conflict or major events are brought to a conclusion."
+      },
+      {
+        "card": 9,
+        "note": "A protagonist is the central character whose experiences are important to the story."
+      },
+      {
+        "card": 10,
+        "note": "An antagonist is a character or force that opposes the protagonist or creates a major obstacle."
+      },
+      {
+        "card": 11,
+        "note": "Characterisation is the way a writer presents a character's personality, motives and development."
+      },
+      {
+        "card": 12,
+        "note": "Direct characterisation tells readers about a character, while indirect characterisation allows readers to infer traits from actions and speech."
+      },
+      {
+        "card": 13,
+        "note": "Dialogue reveals relationships, attitudes, conflict and information about characters."
+      },
+      {
+        "card": 14,
+        "note": "Theme is a central idea or concern explored through the events and characters of a literary work."
+      },
+      {
+        "card": 15,
+        "note": "A motif is a recurring image, phrase, situation or idea that contributes to a text's meaning."
+      },
+      {
+        "card": 16,
+        "note": "The narrator is the voice that tells a story; the narrator should not automatically be confused with the author."
+      },
+      {
+        "card": 17,
+        "note": "First-person narration uses a narrator who speaks as 'I' or 'we', while third-person narration refers to characters as 'he', 'she' or 'they'."
+      },
+      {
+        "card": 18,
+        "note": "Irony occurs when there is a meaningful contrast between expectation and reality, or between words and intended meaning."
+      },
+      {
+        "card": 19,
+        "note": "An allusion is an indirect reference to a recognised person, event, place or work."
+      },
+      {
+        "card": 20,
+        "note": "When answering questions on a prescribed text, support interpretations with accurate events, character actions and details from the text."
+      }
+    ]
+  },
+  {
+    "subject": "English Language",
+    "topic": "Vocabulary, Synonyms, Antonyms and Usage",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Lexis refers to the vocabulary of a language and includes the meanings and uses of individual words."
+      },
+      {
+        "card": 2,
+        "note": "A synonym is a word with a meaning similar to that of another word in a particular context."
+      },
+      {
+        "card": 3,
+        "note": "Synonyms are not always interchangeable because their shades of meaning, tone or grammatical use may differ."
+      },
+      {
+        "card": 4,
+        "note": "An antonym is a word with an opposite meaning to another word in a given context."
+      },
+      {
+        "card": 5,
+        "note": "Some words have more than one antonym because their meanings change with context."
+      },
+      {
+        "card": 6,
+        "note": "Choose a synonym or antonym by reading the whole sentence rather than considering the target word in isolation."
+      },
+      {
+        "card": 7,
+        "note": "Homonyms are words that share a form or pronunciation but have different meanings; the exact classification depends on the feature shared."
+      },
+      {
+        "card": 8,
+        "note": "Homophones are words pronounced alike but differing in meaning and often in spelling, such as 'right' and 'write'."
+      },
+      {
+        "card": 9,
+        "note": "Homographs share spelling but may differ in meaning and pronunciation."
+      },
+      {
+        "card": 10,
+        "note": "Denotation is a word's direct or dictionary meaning."
+      },
+      {
+        "card": 11,
+        "note": "Connotation is the additional feeling or association that a word may suggest."
+      },
+      {
+        "card": 12,
+        "note": "Words with positive connotations can create approval, while words with negative connotations can suggest criticism or disapproval."
+      },
+      {
+        "card": 13,
+        "note": "An idiom is an established expression whose overall meaning cannot always be worked out from its individual words."
+      },
+      {
+        "card": 14,
+        "note": "An idiom should be interpreted according to its accepted meaning and the context in which it is used."
+      },
+      {
+        "card": 15,
+        "note": "Formal idiomatic usage in the examination follows Standard British English conventions."
+      },
+      {
+        "card": 16,
+        "note": "Figurative language uses words beyond their strictly literal meanings to create an effect or comparison."
+      },
+      {
+        "card": 17,
+        "note": "A metaphor describes one thing in terms of another without using an explicit comparison word."
+      },
+      {
+        "card": 18,
+        "note": "A simile makes an explicit comparison, commonly using 'like' or 'as'."
+      },
+      {
+        "card": 19,
+        "note": "Personification gives human qualities or actions to animals, objects or abstract ideas."
+      },
+      {
+        "card": 20,
+        "note": "Choose words that fit the meaning, grammar, register and collocation of the sentence."
+      }
+    ]
+  },
+  {
+    "subject": "English Language",
+    "topic": "Word Classes and Their Grammatical Functions",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A noun names a person, place, thing, quality, state or abstract idea."
+      },
+      {
+        "card": 2,
+        "note": "A common noun names a general class, while a proper noun identifies a particular person, place or organisation."
+      },
+      {
+        "card": 3,
+        "note": "A countable noun can form a plural and can be used with numbers; an uncountable noun is not normally counted in this way."
+      },
+      {
+        "card": 4,
+        "note": "A pronoun stands in place of a noun phrase and should have a clear antecedent."
+      },
+      {
+        "card": 5,
+        "note": "Personal pronouns indicate grammatical person and may change form according to subject or object function."
+      },
+      {
+        "card": 6,
+        "note": "Possessive pronouns show ownership, while possessive determiners occur before the nouns they qualify."
+      },
+      {
+        "card": 7,
+        "note": "A verb expresses an action, event, process or state."
+      },
+      {
+        "card": 8,
+        "note": "An auxiliary verb helps another verb form a tense, voice, question or negative construction."
+      },
+      {
+        "card": 9,
+        "note": "A modal auxiliary expresses meanings such as ability, possibility, permission, obligation or prediction."
+      },
+      {
+        "card": 10,
+        "note": "An adjective modifies a noun or pronoun by describing a quality, quantity or identifying feature."
+      },
+      {
+        "card": 11,
+        "note": "An adverb may modify a verb, adjective, another adverb or a whole clause."
+      },
+      {
+        "card": 12,
+        "note": "A determiner comes before a noun to identify or limit its reference, as in 'this book' or 'several students'."
+      },
+      {
+        "card": 13,
+        "note": "A preposition introduces a phrase that commonly expresses relationships of time, place, direction, cause or means."
+      },
+      {
+        "card": 14,
+        "note": "A conjunction joins words, phrases or clauses and indicates a relationship between them."
+      },
+      {
+        "card": 15,
+        "note": "A coordinating conjunction joins units of similar grammatical status, as in 'and', 'but' and 'or'."
+      },
+      {
+        "card": 16,
+        "note": "A subordinating conjunction introduces a dependent clause and shows its relationship to a main clause."
+      },
+      {
+        "card": 17,
+        "note": "An interjection expresses a sudden feeling or reaction and is often grammatically independent."
+      },
+      {
+        "card": 18,
+        "note": "The same word may belong to different word classes in different sentences."
+      },
+      {
+        "card": 19,
+        "note": "Identify a word's grammatical class by examining how it functions in its sentence, not by looking at the word alone."
+      },
+      {
+        "card": 20,
+        "note": "Grammatical function describes the role a word or phrase performs, such as subject, object, complement or modifier."
+      }
+    ]
+  },
+  {
+    "subject": "English Language",
+    "topic": "Clauses, Sentence Patterns and Concord",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A sentence is a grammatical unit that expresses a complete statement, question, command or exclamation."
+      },
+      {
+        "card": 2,
+        "note": "A clause contains a subject and a predicate, although the subject may be understood in some command structures."
+      },
+      {
+        "card": 3,
+        "note": "An independent clause can stand alone as a complete sentence."
+      },
+      {
+        "card": 4,
+        "note": "A dependent clause cannot normally stand alone and functions as part of a larger sentence."
+      },
+      {
+        "card": 5,
+        "note": "A noun clause performs a function normally performed by a noun, such as subject or object."
+      },
+      {
+        "card": 6,
+        "note": "An adjective clause modifies a noun or pronoun and is commonly introduced by a relative word."
+      },
+      {
+        "card": 7,
+        "note": "An adverbial clause modifies a verb or clause by expressing time, reason, condition, purpose, concession or result."
+      },
+      {
+        "card": 8,
+        "note": "A phrase is a group of related words that functions as a unit but does not contain a complete subject–predicate structure."
+      },
+      {
+        "card": 9,
+        "note": "A simple sentence contains one independent clause."
+      },
+      {
+        "card": 10,
+        "note": "A compound sentence contains two or more independent clauses joined appropriately."
+      },
+      {
+        "card": 11,
+        "note": "A complex sentence contains one independent clause and at least one dependent clause."
+      },
+      {
+        "card": 12,
+        "note": "A compound-complex sentence contains multiple independent clauses and at least one dependent clause."
+      },
+      {
+        "card": 13,
+        "note": "The subject identifies who or what the sentence is about."
+      },
+      {
+        "card": 14,
+        "note": "The predicate says something about the subject and normally contains the verb."
+      },
+      {
+        "card": 15,
+        "note": "An object receives the action of a transitive verb or completes its meaning."
+      },
+      {
+        "card": 16,
+        "note": "A subject complement follows a linking verb and describes or identifies the subject."
+      },
+      {
+        "card": 17,
         "note": "Subject–verb concord requires the verb to agree with its subject in person and number."
       },
       {
-        "card": 14,
-        "note": "In sentences beginning with 'each', 'every' or 'neither', the grammatical subject is commonly singular."
-      },
-      {
-        "card": 15,
-        "note": "Tense locates an event in time, while aspect shows whether it is complete, ongoing or repeated."
-      },
-      {
-        "card": 16,
-        "note": "The passive voice makes the receiver of an action the grammatical subject; the active voice foregrounds the doer."
-      },
-      {
-        "card": 17,
-        "note": "A conditional sentence links a condition with a possible or imagined result."
-      },
-      {
         "card": 18,
-        "note": "A question tag normally uses an auxiliary verb and a pronoun that agree with the statement."
+        "note": "With a singular subject, a present-tense lexical verb commonly takes the third-person singular form."
       },
       {
         "card": 19,
-        "note": "Punctuation clarifies sentence boundaries and meaning; a comma cannot normally join two independent clauses by itself."
+        "note": "When a subject consists of two nouns joined by 'and', it normally takes a plural verb."
       },
       {
         "card": 20,
-        "note": "Idioms have conventional meanings that cannot always be worked out from the literal meanings of their words."
+        "note": "With expressions such as 'each of', 'every one of' and 'neither of', the grammatical head is generally singular in formal agreement."
       }
     ]
   },
   {
     "subject": "English Language",
-    "topic": "Oral Forms",
+    "topic": "Tense, Aspect, Mood, Degree and Question Tags",
     "cards": [
       {
         "card": 1,
-        "note": "A vowel is produced without a major obstruction to airflow through the vocal tract."
+        "note": "Tense locates an event in time through the form of the verb."
       },
       {
         "card": 2,
-        "note": "A consonant is produced with a narrowing or closure that affects the airflow."
+        "note": "The simple present commonly describes habits, general truths and repeated actions."
       },
       {
         "card": 3,
-        "note": "A monophthong has one relatively stable vowel quality within a syllable."
+        "note": "The present continuous commonly describes an action in progress around the time of speaking."
       },
       {
         "card": 4,
-        "note": "A diphthong involves a glide from one vowel quality towards another within one syllable."
+        "note": "The present perfect connects a past event or state with the present."
       },
       {
         "card": 5,
-        "note": "A triphthong involves a glide through three vowel qualities in one syllable."
+        "note": "The present perfect continuous emphasises duration or continuation from the past up to the present."
       },
       {
         "card": 6,
-        "note": "Vowel length and quality can distinguish words, so careful listening is important."
+        "note": "The simple past commonly describes a completed event at a definite or understood past time."
       },
       {
         "card": 7,
-        "note": "Consonants may be classified by place of articulation, manner of articulation and voicing."
+        "note": "The past continuous describes an action that was in progress at a particular past time."
       },
       {
         "card": 8,
-        "note": "Bilabial sounds are articulated with both lips, while labiodental sounds involve the lower lip and upper teeth."
+        "note": "The past perfect identifies an event that occurred before another past event or reference time."
       },
       {
         "card": 9,
-        "note": "Alveolar consonants are produced with the tongue near the alveolar ridge behind the upper teeth."
+        "note": "The simple future commonly uses 'will' to express prediction, decision or willingness."
       },
       {
         "card": 10,
-        "note": "Plosives involve a complete closure followed by release of air."
+        "note": "Aspect shows how an action or state is viewed, for example as complete, continuing or repeated."
       },
       {
         "card": 11,
-        "note": "Fricatives are produced when air passes through a narrow constriction, creating friction."
+        "note": "Mood expresses the speaker's attitude or the grammatical type of clause, including indicative, imperative and subjunctive uses."
       },
       {
         "card": 12,
-        "note": "Nasals allow air to pass through the nasal cavity while the oral passage is blocked."
+        "note": "The imperative mood is commonly used for commands, instructions, requests and advice."
       },
       {
         "card": 13,
-        "note": "A consonant cluster contains two or more consonant sounds occurring together without an intervening vowel."
+        "note": "Positive degree expresses a quality without comparison."
       },
       {
         "card": 14,
-        "note": "A syllable is a unit of pronunciation organised around a vowel sound or syllabic consonant."
+        "note": "Comparative degree compares two people or things, while superlative degree identifies the highest or lowest within a group."
       },
       {
         "card": 15,
-        "note": "Word stress gives one syllable greater prominence than the others in a word."
+        "note": "Short adjectives commonly form the comparative with '-er' and the superlative with '-est', while longer adjectives often use 'more' and 'most'."
       },
       {
         "card": 16,
-        "note": "Incorrect stress placement can make a familiar word difficult to recognise or may change its grammatical category."
+        "note": "Irregular forms such as 'good, better, best' must be learnt rather than formed by the regular pattern."
       },
       {
         "card": 17,
-        "note": "Emphatic stress highlights a word to correct, contrast or strengthen a point in connected speech."
+        "note": "A question tag is a short question added to a statement to seek confirmation or invite a response."
       },
       {
         "card": 18,
-        "note": "Rhymes share similar final sounds, especially the vowel and any following consonants."
+        "note": "A positive statement commonly takes a negative tag, while a negative statement commonly takes a positive tag."
       },
       {
         "card": 19,
-        "note": "Homophones sound alike but have different meanings; spelling and context distinguish them."
+        "note": "The auxiliary in a question tag should agree with the tense and verb construction of the statement."
       },
       {
         "card": 20,
-        "note": "Pronunciation practice should focus on sound contrasts, syllable division, stress and clear connected speech."
+        "note": "Use the correct pronoun in a question tag to refer to the subject of the statement."
+      }
+    ]
+  },
+  {
+    "subject": "English Language",
+    "topic": "Mechanics, Spelling, Punctuation and Idiomatic Expressions",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Mechanics refers to conventions of written language, including spelling, capitalisation and punctuation."
+      },
+      {
+        "card": 2,
+        "note": "Standard British English spelling is expected in formal examination writing and usage."
+      },
+      {
+        "card": 3,
+        "note": "Words that sound alike may have different spellings, so meaning and grammatical function must guide the choice."
+      },
+      {
+        "card": 4,
+        "note": "An apostrophe may indicate possession or omitted letters in a contraction."
+      },
+      {
+        "card": 5,
+        "note": "A comma separates items in a list and can mark certain introductory or parenthetical elements."
+      },
+      {
+        "card": 6,
+        "note": "A comma splice occurs when two independent clauses are joined by a comma without an appropriate conjunction or punctuation."
+      },
+      {
+        "card": 7,
+        "note": "A full stop marks the end of a statement."
+      },
+      {
+        "card": 8,
+        "note": "A question mark is used at the end of a direct question."
+      },
+      {
+        "card": 9,
+        "note": "An exclamation mark may express strong feeling or emphasis but should not be overused in formal writing."
+      },
+      {
+        "card": 10,
+        "note": "A colon can introduce an explanation, example or list after a complete introductory clause."
+      },
+      {
+        "card": 11,
+        "note": "A semicolon can link closely related independent clauses or separate complex items in a list."
+      },
+      {
+        "card": 12,
+        "note": "Quotation marks identify direct speech or quoted words, according to the style being used."
+      },
+      {
+        "card": 13,
+        "note": "Capital letters are used at the beginning of sentences and for proper nouns and other established cases."
+      },
+      {
+        "card": 14,
+        "note": "An apostrophe should not be used to form an ordinary plural."
+      },
+      {
+        "card": 15,
+        "note": "An idiom has a conventional meaning that may differ from the literal meanings of its component words."
+      },
+      {
+        "card": 16,
+        "note": "An idiom should be used in a grammatical form that fits the sentence."
+      },
+      {
+        "card": 17,
+        "note": "Collocation refers to words that conventionally occur together, such as 'make a decision' and 'heavy rain'."
+      },
+      {
+        "card": 18,
+        "note": "Register is the level or style of language appropriate to a particular audience and situation."
+      },
+      {
+        "card": 19,
+        "note": "Choose between commonly confused forms by checking their grammatical role, such as 'their', 'there' and 'they're'."
+      },
+      {
+        "card": 20,
+        "note": "Proofreading should check spelling, punctuation, agreement, word choice and sentence completeness."
+      }
+    ]
+  },
+  {
+    "subject": "English Language",
+    "topic": "Oral Forms: Vowels, Consonants, Rhymes and Stress",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Speech sounds are studied as units of pronunciation rather than as letters of the alphabet."
+      },
+      {
+        "card": 2,
+        "note": "A vowel is produced with no major obstruction to the airflow through the vocal tract."
+      },
+      {
+        "card": 3,
+        "note": "A consonant is produced with a narrowing or closure that affects the airflow."
+      },
+      {
+        "card": 4,
+        "note": "A monophthong is a vowel sound with a relatively steady quality throughout its production."
+      },
+      {
+        "card": 5,
+        "note": "A diphthong is a vowel sound involving a glide from one vowel quality towards another within one syllable."
+      },
+      {
+        "card": 6,
+        "note": "A triphthong is a glide involving three vowel qualities within one syllable."
+      },
+      {
+        "card": 7,
+        "note": "Vowel sounds can be distinguished by tongue height, tongue position and lip shape."
+      },
+      {
+        "card": 8,
+        "note": "Consonants can be classified by place of articulation, manner of articulation and voicing."
+      },
+      {
+        "card": 9,
+        "note": "Place of articulation identifies where the airflow is obstructed or narrowed in the vocal tract."
+      },
+      {
+        "card": 10,
+        "note": "Manner of articulation describes how the airflow is obstructed, as in plosives, fricatives and nasals."
+      },
+      {
+        "card": 11,
+        "note": "Voiced consonants are produced with vibration of the vocal folds, while voiceless consonants are produced without that vibration."
+      },
+      {
+        "card": 12,
+        "note": "A consonant cluster contains two or more consonant sounds together without an intervening vowel sound."
+      },
+      {
+        "card": 13,
+        "note": "An initial consonant cluster occurs at the beginning of a syllable or word."
+      },
+      {
+        "card": 14,
+        "note": "A final consonant cluster occurs at the end of a syllable or word."
+      },
+      {
+        "card": 15,
+        "note": "A syllable is a unit of pronunciation organised around a vowel sound or syllabic consonant."
+      },
+      {
+        "card": 16,
+        "note": "Rhyme involves similarity between sounds, especially at the ends of words or lines."
+      },
+      {
+        "card": 17,
+        "note": "Homophones have the same pronunciation but different meanings and often different spellings."
+      },
+      {
+        "card": 18,
+        "note": "Word stress gives one syllable greater prominence than other syllables in a word."
+      },
+      {
+        "card": 19,
+        "note": "Emphatic stress gives special prominence to a word in connected speech to highlight contrast, correction or importance."
+      },
+      {
+        "card": 20,
+        "note": "Pronunciation questions require attention to sound, syllable structure, stress placement and the context of connected speech."
       }
     ]
   }
