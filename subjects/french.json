@@ -1,0 +1,948 @@
+[
+  {
+    "subject": "French",
+    "topic": "Compréhension de textes",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Reading comprehension tests the ability to identify the main idea, supporting details and purpose of a French passage."
+      },
+      {
+        "card": 2,
+        "note": "The title and opening sentences often introduce the subject and help predict the direction of a text."
+      },
+      {
+        "card": 3,
+        "note": "Skimming means reading quickly to understand the general message without translating every word."
+      },
+      {
+        "card": 4,
+        "note": "Scanning means searching for a particular fact such as a date, name, place or number."
+      },
+      {
+        "card": 5,
+        "note": "Context can reveal the meaning of an unfamiliar word from the surrounding sentence."
+      },
+      {
+        "card": 6,
+        "note": "Pronoun references should be traced to the nouns or ideas they replace."
+      },
+      {
+        "card": 7,
+        "note": "Connectors such as mais, donc, parce que and pourtant show contrast, consequence, reason or opposition."
+      },
+      {
+        "card": 8,
+        "note": "The writer's attitude may be approving, critical, doubtful, humorous or neutral."
+      },
+      {
+        "card": 9,
+        "note": "A factual passage reports information, while a narrative relates events in sequence."
+      },
+      {
+        "card": 10,
+        "note": "An instruction text commonly uses imperative forms and a clear order of actions."
+      },
+      {
+        "card": 11,
+        "note": "Questions on a passage should be answered from the information given rather than unsupported assumptions."
+      },
+      {
+        "card": 12,
+        "note": "True-or-false statements must be checked against the exact meaning of the passage."
+      },
+      {
+        "card": 13,
+        "note": "Words such as toujours, jamais, souvent and parfois indicate frequency and can change a statement's meaning."
+      },
+      {
+        "card": 14,
+        "note": "Time expressions help establish whether events occur in the past, present or future."
+      },
+      {
+        "card": 15,
+        "note": "An inference is a conclusion supported by clues even when it is not directly stated."
+      },
+      {
+        "card": 16,
+        "note": "Identifying who speaks, who is addressed and who is described prevents confusion in dialogue."
+      },
+      {
+        "card": 17,
+        "note": "Paragraph divisions often signal a change of point, time, speaker or stage in an argument."
+      },
+      {
+        "card": 18,
+        "note": "Summarising requires selecting essential ideas and omitting repeated examples and minor details."
+      },
+      {
+        "card": 19,
+        "note": "False friends resemble English words but may have different meanings, so context is important."
+      },
+      {
+        "card": 20,
+        "note": "Accurate comprehension depends on grammar, vocabulary and the relationships between sentences."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Vocabulary and everyday expressions",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Bonjour is a standard greeting used during the day, while bonsoir is commonly used in the evening."
+      },
+      {
+        "card": 2,
+        "note": "Salut is an informal greeting or farewell among people who know one another."
+      },
+      {
+        "card": 3,
+        "note": "Au revoir is a common expression for saying goodbye."
+      },
+      {
+        "card": 4,
+        "note": "Merci means thank you, and merci beaucoup expresses stronger appreciation."
+      },
+      {
+        "card": 5,
+        "note": "S'il vous plaît is a polite request expression; s'il te plaît is informal singular."
+      },
+      {
+        "card": 6,
+        "note": "Excusez-moi is a polite way to attract attention or apologise."
+      },
+      {
+        "card": 7,
+        "note": "Comment allez-vous? is a formal or plural way to ask how someone is."
+      },
+      {
+        "card": 8,
+        "note": "Ça va? is an informal expression asking how things are going."
+      },
+      {
+        "card": 9,
+        "note": "Je m'appelle introduces a person's name."
+      },
+      {
+        "card": 10,
+        "note": "J'habite à introduces the place where someone lives."
+      },
+      {
+        "card": 11,
+        "note": "Numbers are used in dates, prices, ages, addresses and quantities."
+      },
+      {
+        "card": 12,
+        "note": "Days of the week in French are lundi, mardi, mercredi, jeudi, vendredi, samedi and dimanche."
+      },
+      {
+        "card": 13,
+        "note": "The months are janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre and décembre."
+      },
+      {
+        "card": 14,
+        "note": "Common family words include père, mère, frère, sœur, fils, fille and parents."
+      },
+      {
+        "card": 15,
+        "note": "Food vocabulary includes pain, riz, eau, lait, viande, poisson, fruits and légumes."
+      },
+      {
+        "card": 16,
+        "note": "School vocabulary includes école, classe, professeur, élève, livre, cahier and tableau."
+      },
+      {
+        "card": 17,
+        "note": "Transport vocabulary includes voiture, autobus, train, avion, vélo and gare."
+      },
+      {
+        "card": 18,
+        "note": "Place vocabulary includes maison, marché, hôpital, banque, rue and village."
+      },
+      {
+        "card": 19,
+        "note": "Adjectives such as grand, petit, beau, bon and mauvais describe people and things."
+      },
+      {
+        "card": 20,
+        "note": "Vocabulary is best learned with gender, plural form, pronunciation and an example phrase."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Nouns, gender and number",
+    "cards": [
+      {
+        "card": 1,
+        "note": "French nouns are grammatically masculine or feminine, and their gender affects articles and adjectives."
+      },
+      {
+        "card": 2,
+        "note": "Le and un are masculine singular definite and indefinite articles."
+      },
+      {
+        "card": 3,
+        "note": "La and une are feminine singular definite and indefinite articles."
+      },
+      {
+        "card": 4,
+        "note": "Les is the plural definite article for both masculine and feminine nouns."
+      },
+      {
+        "card": 5,
+        "note": "Des is commonly used as the plural indefinite article."
+      },
+      {
+        "card": 6,
+        "note": "Elision changes le or la to l' before a vowel sound or mute h."
+      },
+      {
+        "card": 7,
+        "note": "Many feminine nouns are formed by adding -e, although numerous irregular forms exist."
+      },
+      {
+        "card": 8,
+        "note": "Some nouns change their ending in the feminine, for example acteur and actrice."
+      },
+      {
+        "card": 9,
+        "note": "Most nouns form the plural by adding -s, which is usually not pronounced."
+      },
+      {
+        "card": 10,
+        "note": "Nouns ending in -s, -x or -z often keep the same written form in the plural."
+      },
+      {
+        "card": 11,
+        "note": "Some nouns ending in -al form the plural in -aux, though exceptions occur."
+      },
+      {
+        "card": 12,
+        "note": "Compound nouns may have special plural rules depending on their components."
+      },
+      {
+        "card": 13,
+        "note": "Proper nouns name particular people, places or institutions."
+      },
+      {
+        "card": 14,
+        "note": "Common nouns name general classes of people, places, objects or ideas."
+      },
+      {
+        "card": 15,
+        "note": "Countable nouns can be counted individually, while mass nouns refer to substances or quantities."
+      },
+      {
+        "card": 16,
+        "note": "Partitive articles du, de la, de l' and des express an unspecified quantity."
+      },
+      {
+        "card": 17,
+        "note": "After a negative expression, the partitive or indefinite article commonly changes to de or d'."
+      },
+      {
+        "card": 18,
+        "note": "Gender should be learned with each noun because it is not always predictable from meaning."
+      },
+      {
+        "card": 19,
+        "note": "Plural agreement affects determiners, adjectives and sometimes related verb forms."
+      },
+      {
+        "card": 20,
+        "note": "Correct noun phrases require agreement between the noun and the words that accompany it."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Articles, determiners and adjectives",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Definite articles identify a specific or familiar noun."
+      },
+      {
+        "card": 2,
+        "note": "Indefinite articles introduce a non-specific countable noun."
+      },
+      {
+        "card": 3,
+        "note": "Partitive articles express an unspecified amount of something."
+      },
+      {
+        "card": 4,
+        "note": "Possessive adjectives indicate ownership or relationship, as in mon, ma, mes."
+      },
+      {
+        "card": 5,
+        "note": "Demonstrative adjectives point out a noun, using ce, cet, cette or ces."
+      },
+      {
+        "card": 6,
+        "note": "Interrogative adjectives quel, quelle, quels and quelles ask which or what."
+      },
+      {
+        "card": 7,
+        "note": "Adjectives normally agree with the noun in gender and number."
+      },
+      {
+        "card": 8,
+        "note": "Many descriptive adjectives follow the noun, but common short adjectives may precede it."
+      },
+      {
+        "card": 9,
+        "note": "Some adjectives change meaning according to whether they come before or after the noun."
+      },
+      {
+        "card": 10,
+        "note": "Beau, nouveau and vieux have special forms before masculine nouns beginning with a vowel sound."
+      },
+      {
+        "card": 11,
+        "note": "Adjectives ending in -e often have identical masculine and feminine written forms."
+      },
+      {
+        "card": 12,
+        "note": "Colour adjectives generally agree, but certain compound or borrowed colour terms are invariable."
+      },
+      {
+        "card": 13,
+        "note": "Comparative forms use plus, moins or aussi with an adjective and que."
+      },
+      {
+        "card": 14,
+        "note": "Superlatives commonly use le, la or les with plus or moins."
+      },
+      {
+        "card": 15,
+        "note": "Numeral adjectives express exact quantities and usually do not change for gender."
+      },
+      {
+        "card": 16,
+        "note": "Ordinal adjectives indicate order, such as premier and deuxième."
+      },
+      {
+        "card": 17,
+        "note": "Tout can function as a determiner and agrees with the noun it qualifies."
+      },
+      {
+        "card": 18,
+        "note": "Each determiner must match the noun's number and, where relevant, gender."
+      },
+      {
+        "card": 19,
+        "note": "Adjective placement can affect emphasis and occasionally meaning."
+      },
+      {
+        "card": 20,
+        "note": "Agreement errors are avoided by identifying the head noun before choosing the adjective form."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Pronouns",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Subject pronouns je, tu, il, elle, nous, vous, ils and elles identify the subject of a verb."
+      },
+      {
+        "card": 2,
+        "note": "On is commonly used for people in general and often corresponds to an informal we."
+      },
+      {
+        "card": 3,
+        "note": "Direct object pronouns replace a noun receiving the action directly."
+      },
+      {
+        "card": 4,
+        "note": "Indirect object pronouns replace a person introduced by à in many verb constructions."
+      },
+      {
+        "card": 5,
+        "note": "Me, te, nous and vous can function as direct or indirect object pronouns depending on the verb."
+      },
+      {
+        "card": 6,
+        "note": "Le, la and les are common direct object pronouns."
+      },
+      {
+        "card": 7,
+        "note": "Lui and leur are common indirect object pronouns referring to people."
+      },
+      {
+        "card": 8,
+        "note": "Y commonly replaces a place or a phrase introduced by à."
+      },
+      {
+        "card": 9,
+        "note": "En commonly replaces a phrase introduced by de or an expression of quantity."
+      },
+      {
+        "card": 10,
+        "note": "Reflexive pronouns accompany pronominal verbs such as se laver and s'habiller."
+      },
+      {
+        "card": 11,
+        "note": "Stressed pronouns moi, toi, lui, elle, nous, vous, eux and elles follow prepositions and add emphasis."
+      },
+      {
+        "card": 12,
+        "note": "Demonstrative pronouns celui, celle, ceux and celles replace nouns and may be followed by -ci or -là."
+      },
+      {
+        "card": 13,
+        "note": "Possessive pronouns indicate ownership and agree with the item possessed."
+      },
+      {
+        "card": 14,
+        "note": "Relative pronouns qui, que, dont and où connect a clause to a noun or idea."
+      },
+      {
+        "card": 15,
+        "note": "Qui commonly functions as the subject within a relative clause."
+      },
+      {
+        "card": 16,
+        "note": "Que commonly functions as the direct object within a relative clause."
+      },
+      {
+        "card": 17,
+        "note": "Dont replaces a complement introduced by de."
+      },
+      {
+        "card": 18,
+        "note": "Où can refer to a place or a time."
+      },
+      {
+        "card": 19,
+        "note": "Pronoun order before a conjugated verb follows established patterns and must be learned carefully."
+      },
+      {
+        "card": 20,
+        "note": "Pronouns prevent unnecessary repetition and make spoken and written French more coherent."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Verbs and conjugation",
+    "cards": [
+      {
+        "card": 1,
+        "note": "French verbs are commonly grouped by their infinitive endings, especially -er, -ir and -re patterns."
+      },
+      {
+        "card": 2,
+        "note": "The infinitive is the unconjugated form of a verb, such as parler or finir."
+      },
+      {
+        "card": 3,
+        "note": "The verb stem is the part to which person and tense endings are added in regular conjugation."
+      },
+      {
+        "card": 4,
+        "note": "Regular -er verbs commonly use -e, -es, -e, -ons, -ez and -ent in the present tense."
+      },
+      {
+        "card": 5,
+        "note": "Many regular -ir verbs such as finir use -is, -is, -it, -issons, -issez and -issent."
+      },
+      {
+        "card": 6,
+        "note": "Regular -re verbs such as vendre use -s, -s, no ending, -ons, -ez and -ent."
+      },
+      {
+        "card": 7,
+        "note": "Être and avoir are essential auxiliary verbs and have irregular present forms."
+      },
+      {
+        "card": 8,
+        "note": "Aller is irregular and is used to form the near future with an infinitive."
+      },
+      {
+        "card": 9,
+        "note": "Faire is irregular and appears in many expressions about activities and weather."
+      },
+      {
+        "card": 10,
+        "note": "Venir is used in expressions of origin and in the recent past construction venir de plus infinitive."
+      },
+      {
+        "card": 11,
+        "note": "Reflexive verbs use a reflexive pronoun that agrees with the subject in person."
+      },
+      {
+        "card": 12,
+        "note": "Pronominal verbs may describe routine actions, reciprocal actions or changes of state."
+      },
+      {
+        "card": 13,
+        "note": "Some verbs change spelling to preserve pronunciation in particular conjugated forms."
+      },
+      {
+        "card": 14,
+        "note": "Some verbs have irregular stems and must be learned individually."
+      },
+      {
+        "card": 15,
+        "note": "Subject pronouns normally identify the person and number controlling the verb ending."
+      },
+      {
+        "card": 16,
+        "note": "Negation commonly places ne before the conjugated verb and pas after it."
+      },
+      {
+        "card": 17,
+        "note": "In compound tenses, the auxiliary is conjugated while the past participle carries the lexical meaning."
+      },
+      {
+        "card": 18,
+        "note": "Past participles of regular -er verbs commonly end in -é."
+      },
+      {
+        "card": 19,
+        "note": "Past participles of many -ir verbs end in -i and many -re verbs end in -u, with exceptions."
+      },
+      {
+        "card": 20,
+        "note": "Correct conjugation requires matching tense, mood, person and number to the intended meaning."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Tenses and moods",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The présent describes current actions, habits, general truths and sometimes planned events."
+      },
+      {
+        "card": 2,
+        "note": "Le passé composé commonly describes completed past events and uses avoir or être with a past participle."
+      },
+      {
+        "card": 3,
+        "note": "Most verbs form the passé composé with avoir, while certain movement and pronominal verbs use être."
+      },
+      {
+        "card": 4,
+        "note": "With être in the passé composé, the past participle generally agrees with the subject."
+      },
+      {
+        "card": 5,
+        "note": "L'imparfait describes past habits, background conditions and ongoing past situations."
+      },
+      {
+        "card": 6,
+        "note": "The passé composé often presents a completed event, while the imparfait gives background or duration."
+      },
+      {
+        "card": 7,
+        "note": "Le plus-que-parfait expresses an action completed before another past action."
+      },
+      {
+        "card": 8,
+        "note": "Le futur simple expresses future events and is formed with future stems and endings."
+      },
+      {
+        "card": 9,
+        "note": "Le futur proche uses a present form of aller followed by an infinitive."
+      },
+      {
+        "card": 10,
+        "note": "Le conditionnel présent can express politeness, possibility or an action dependent on a condition."
+      },
+      {
+        "card": 11,
+        "note": "Le subjonctif is used in certain dependent clauses after expressions of necessity, emotion, doubt or desire."
+      },
+      {
+        "card": 12,
+        "note": "The imperative gives commands, instructions or advice and commonly omits the subject pronoun."
+      },
+      {
+        "card": 13,
+        "note": "Negative forms place ne and the second negative element around the relevant verb group."
+      },
+      {
+        "card": 14,
+        "note": "Time markers such as hier, aujourd'hui, demain and autrefois help select an appropriate tense."
+      },
+      {
+        "card": 15,
+        "note": "Depuis often expresses an action or state that began in the past and continues."
+      },
+      {
+        "card": 16,
+        "note": "Pendant can indicate the duration of an action or event."
+      },
+      {
+        "card": 17,
+        "note": "Quand and lorsque introduce time relationships between clauses."
+      },
+      {
+        "card": 18,
+        "note": "Si clauses follow specific tense patterns depending on whether the condition is real, possible or hypothetical."
+      },
+      {
+        "card": 19,
+        "note": "Sequence of tenses helps keep the time relationship between main and subordinate clauses clear."
+      },
+      {
+        "card": 20,
+        "note": "Choosing a tense depends on whether an action is completed, ongoing, habitual, future or hypothetical."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Prepositions, adverbs and conjunctions",
+    "cards": [
+      {
+        "card": 1,
+        "note": "À can indicate a destination, location, time or an indirect relationship depending on context."
+      },
+      {
+        "card": 2,
+        "note": "De can express origin, possession, material, quantity or a complement required by a verb."
+      },
+      {
+        "card": 3,
+        "note": "En may indicate a country, material, means of transport or a time period."
+      },
+      {
+        "card": 4,
+        "note": "Dans commonly locates something inside a place or indicates a period before an event."
+      },
+      {
+        "card": 5,
+        "note": "Chez refers to someone's home, workplace or professional premises."
+      },
+      {
+        "card": 6,
+        "note": "Pour expresses purpose, intended recipient or a period of time in relevant contexts."
+      },
+      {
+        "card": 7,
+        "note": "Par can indicate means, route, distribution or the agent in certain constructions."
+      },
+      {
+        "card": 8,
+        "note": "Adverbs modify verbs, adjectives, other adverbs or entire statements."
+      },
+      {
+        "card": 9,
+        "note": "Many adverbs of manner are formed from the feminine adjective plus -ment."
+      },
+      {
+        "card": 10,
+        "note": "Très intensifies an adjective or adverb, while beaucoup commonly modifies a verb or quantity."
+      },
+      {
+        "card": 11,
+        "note": "Bien and bon are not interchangeable: bien commonly functions as an adverb and bon as an adjective."
+      },
+      {
+        "card": 12,
+        "note": "Adverbs of frequency include toujours, souvent, quelquefois, rarement and jamais."
+      },
+      {
+        "card": 13,
+        "note": "Adverbs of time include aujourd'hui, bientôt, hier, demain and maintenant."
+      },
+      {
+        "card": 14,
+        "note": "Conjunctions connect words, phrases or clauses."
+      },
+      {
+        "card": 15,
+        "note": "Et adds information, while ou presents alternatives."
+      },
+      {
+        "card": 16,
+        "note": "Mais introduces contrast, and donc commonly introduces a consequence."
+      },
+      {
+        "card": 17,
+        "note": "Parce que introduces a reason, while puisque often presents a reason treated as known."
+      },
+      {
+        "card": 18,
+        "note": "Quand and lorsque introduce time clauses."
+      },
+      {
+        "card": 19,
+        "note": "Although pourtant and cependant both express contrast, their placement and register may differ."
+      },
+      {
+        "card": 20,
+        "note": "Correct connectors make relationships between ideas explicit and improve coherence."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Negation, questions and sentence structure",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A basic French sentence commonly follows subject, verb and object order."
+      },
+      {
+        "card": 2,
+        "note": "Ne...pas is the standard pattern for ordinary negation in formal written French."
+      },
+      {
+        "card": 3,
+        "note": "Ne...jamais expresses never, while ne...plus expresses no longer or not anymore."
+      },
+      {
+        "card": 4,
+        "note": "Ne...rien means nothing or not anything, and ne...personne means nobody or not anybody."
+      },
+      {
+        "card": 5,
+        "note": "Ne...que expresses restriction and means only rather than ordinary negation."
+      },
+      {
+        "card": 6,
+        "note": "With an infinitive, negative elements are commonly placed together before the infinitive."
+      },
+      {
+        "card": 7,
+        "note": "A yes-or-no question can be formed through intonation in everyday speech."
+      },
+      {
+        "card": 8,
+        "note": "Est-ce que introduces a direct question without changing ordinary subject-verb order."
+      },
+      {
+        "card": 9,
+        "note": "Inversion places the verb before the subject pronoun in formal or carefully structured questions."
+      },
+      {
+        "card": 10,
+        "note": "Question words include qui, que, quoi, où, quand, comment, pourquoi and combien."
+      },
+      {
+        "card": 11,
+        "note": "Quel agrees with the noun it asks about and may be masculine, feminine or plural."
+      },
+      {
+        "card": 12,
+        "note": "Indirect questions use statement word order rather than direct-question inversion."
+      },
+      {
+        "card": 13,
+        "note": "Imperative sentences give instructions and commonly begin with a verb form."
+      },
+      {
+        "card": 14,
+        "note": "Exclamations express strong feeling and may use quel or comme."
+      },
+      {
+        "card": 15,
+        "note": "Coordination joins elements of equal grammatical status."
+      },
+      {
+        "card": 16,
+        "note": "Subordination places one clause within another and expresses a relationship such as cause or time."
+      },
+      {
+        "card": 17,
+        "note": "Word order changes when object pronouns are placed before the conjugated verb."
+      },
+      {
+        "card": 18,
+        "note": "Adjectives and determiners must agree with the nouns they modify."
+      },
+      {
+        "card": 19,
+        "note": "Capital letters are used for sentence beginnings and proper names, but language names are not capitalised in French."
+      },
+      {
+        "card": 20,
+        "note": "Clear sentence construction depends on agreement, correct word order and suitable punctuation."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Translation and composition",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Translation should preserve meaning rather than reproduce English word order mechanically."
+      },
+      {
+        "card": 2,
+        "note": "Identify the tense of the source sentence before selecting a French verb form."
+      },
+      {
+        "card": 3,
+        "note": "French nouns have grammatical gender, so articles and adjectives must be selected accordingly."
+      },
+      {
+        "card": 4,
+        "note": "English possessive forms may require a French possessive adjective or a construction with de."
+      },
+      {
+        "card": 5,
+        "note": "False friends should be checked because similar-looking words can have different meanings."
+      },
+      {
+        "card": 6,
+        "note": "Idiomatic expressions should be translated by meaning rather than word for word."
+      },
+      {
+        "card": 7,
+        "note": "Names, dates, numbers and measurements should be transferred accurately."
+      },
+      {
+        "card": 8,
+        "note": "Pronouns in the translated sentence must refer clearly to the correct people or things."
+      },
+      {
+        "card": 9,
+        "note": "A paragraph should have a clear topic and a logical sequence of supporting ideas."
+      },
+      {
+        "card": 10,
+        "note": "Linking expressions such as d'abord, ensuite, puis and enfin organise a composition."
+      },
+      {
+        "card": 11,
+        "note": "An informal letter uses an appropriate greeting, familiar tone and suitable closing."
+      },
+      {
+        "card": 12,
+        "note": "A formal letter uses polite expressions and a more conventional structure."
+      },
+      {
+        "card": 13,
+        "note": "A short essay should introduce its subject, develop relevant points and end coherently."
+      },
+      {
+        "card": 14,
+        "note": "Descriptions commonly use precise nouns and adjectives in the correct agreement."
+      },
+      {
+        "card": 15,
+        "note": "Narratives use time expressions and consistent past-tense choices."
+      },
+      {
+        "card": 16,
+        "note": "Instructions often use the imperative and sequence markers."
+      },
+      {
+        "card": 17,
+        "note": "Proofreading should check accents, spelling, verb endings, gender and number agreement."
+      },
+      {
+        "card": 18,
+        "note": "Accents such as é, è, ê and ç can distinguish correct spelling and pronunciation."
+      },
+      {
+        "card": 19,
+        "note": "An answer should meet the required topic and length without irrelevant material."
+      },
+      {
+        "card": 20,
+        "note": "Good composition combines grammatical accuracy, varied vocabulary and connected ideas."
+      }
+    ]
+  },
+  {
+    "subject": "French",
+    "topic": "Pronunciation and spelling",
+    "cards": [
+      {
+        "card": 1,
+        "note": "French spelling and pronunciation do not always correspond letter for letter."
+      },
+      {
+        "card": 2,
+        "note": "Many final consonants are silent, although liaison or a following vowel may affect pronunciation."
+      },
+      {
+        "card": 3,
+        "note": "Accent aigu appears on é and commonly indicates a closed vowel sound."
+      },
+      {
+        "card": 4,
+        "note": "Accent grave appears on è and may distinguish pronunciation or grammatical forms."
+      },
+      {
+        "card": 5,
+        "note": "Accent circonflexe appears on â, ê, î, ô and û and may reflect historical spelling."
+      },
+      {
+        "card": 6,
+        "note": "The cedilla in ç gives c an s sound before a, o or u."
+      },
+      {
+        "card": 7,
+        "note": "An apostrophe marks elision, as in l'école and j'aime."
+      },
+      {
+        "card": 8,
+        "note": "Vowel combinations such as ou, oi and eau represent characteristic French sounds."
+      },
+      {
+        "card": 9,
+        "note": "French nasal vowels occur when a vowel is followed by certain nasal consonant combinations."
+      },
+      {
+        "card": 10,
+        "note": "Liaison links a normally silent final consonant to a following vowel sound in specified contexts."
+      },
+      {
+        "card": 11,
+        "note": "Enchaînement joins a pronounced final consonant to the following vowel sound."
+      },
+      {
+        "card": 12,
+        "note": "French stress is commonly associated with the final pronounced syllable of a rhythmic group."
+      },
+      {
+        "card": 13,
+        "note": "Question intonation can rise in informal yes-or-no questions."
+      },
+      {
+        "card": 14,
+        "note": "Letter h may be mute or aspirated; aspirated h blocks elision and liaison in specified words."
+      },
+      {
+        "card": 15,
+        "note": "Plural -s is usually silent, so number is often identified through determiners and context."
+      },
+      {
+        "card": 16,
+        "note": "Homophones sound alike but have different spellings or meanings."
+      },
+      {
+        "card": 17,
+        "note": "Accurate spelling requires attention to accents, apostrophes and agreement endings."
+      },
+      {
+        "card": 18,
+        "note": "Reading aloud helps connect written forms with rhythm and pronunciation."
+      },
+      {
+        "card": 19,
+        "note": "Dictionary pronunciation guides can clarify unfamiliar sounds."
+      },
+      {
+        "card": 20,
+        "note": "Pronunciation practice should focus on intelligibility, rhythm and distinguishing important sound contrasts."
+      }
+    ]
+  }
+]
