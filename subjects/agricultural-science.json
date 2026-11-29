@@ -3180,5 +3180,693 @@
         "note": "Effective extension uses feedback, follow-up visits and evaluation to determine whether advice is adopted and improves results."
       }
     ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Farm Surveying and Farmstead Planning",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Farm surveying is the measurement and mapping of land features to support farm planning, layout and development."
+      },
+      {
+        "card": 2,
+        "note": "Farm surveys help determine farm boundaries, area, slope, elevation, drainage and the position of existing features."
+      },
+      {
+        "card": 3,
+        "note": "A farmstead is the part of a farm where buildings, yards, roads and service facilities are located."
+      },
+      {
+        "card": 4,
+        "note": "Farmstead planning arranges buildings and facilities to reduce unnecessary movement and improve work efficiency."
+      },
+      {
+        "card": 5,
+        "note": "Site selection for a farmstead should consider access, drainage, water supply, soil stability, security and distance from markets."
+      },
+      {
+        "card": 6,
+        "note": "Farm buildings should be located with regard to prevailing winds, sunlight, noise, odour and the welfare of people and animals."
+      },
+      {
+        "card": 7,
+        "note": "A chain or tape is used to measure horizontal distances during simple field surveys."
+      },
+      {
+        "card": 8,
+        "note": "Ranging poles help establish straight survey lines and mark stations on the ground."
+      },
+      {
+        "card": 9,
+        "note": "Arrows or chain pins mark the end of chain lengths during chain surveying."
+      },
+      {
+        "card": 10,
+        "note": "An optical square or cross-staff can be used to set out right angles from a survey line."
+      },
+      {
+        "card": 11,
+        "note": "A compass helps determine direction and bearings during land surveying."
+      },
+      {
+        "card": 12,
+        "note": "A level and staff are used to determine differences in elevation between points."
+      },
+      {
+        "card": 13,
+        "note": "A ranging line is a straight line established between survey stations for measurement."
+      },
+      {
+        "card": 14,
+        "note": "Chain surveying is suitable for relatively small, open and fairly level areas where details can be located by linear measurements."
+      },
+      {
+        "card": 15,
+        "note": "Offset measurements locate features to the side of a main survey line, commonly at right angles."
+      },
+      {
+        "card": 16,
+        "note": "An area can be calculated from a plan by dividing the land into regular shapes such as triangles and rectangles."
+      },
+      {
+        "card": 17,
+        "note": "A farm layout should allow convenient movement of workers, animals, vehicles and farm produce."
+      },
+      {
+        "card": 18,
+        "note": "Livestock houses should be positioned to support drainage, ventilation, hygiene and separation from sensitive activities."
+      },
+      {
+        "card": 19,
+        "note": "Farm roads should connect production fields, stores, workshops, water points and loading areas efficiently."
+      },
+      {
+        "card": 20,
+        "note": "Accurate survey notes and a scale drawing help prevent layout errors and support future farm expansion."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Simple Farm Tools",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Simple farm tools are manually operated implements used for land preparation, planting, weeding, harvesting and other tasks."
+      },
+      {
+        "card": 2,
+        "note": "A cutlass is used for clearing light vegetation, cutting stakes and harvesting some crops."
+      },
+      {
+        "card": 3,
+        "note": "A hoe is used for weeding, making ridges, forming mounds and loosening surface soil."
+      },
+      {
+        "card": 4,
+        "note": "A spade has a flat blade and is used for digging, lifting and moving soil or compost."
+      },
+      {
+        "card": 5,
+        "note": "A shovel commonly has a scooped blade for lifting and transferring loose materials."
+      },
+      {
+        "card": 6,
+        "note": "A garden fork loosens soil, turns compost and lifts root crops with less cutting than a spade."
+      },
+      {
+        "card": 7,
+        "note": "A rake gathers plant residues, levels soil and breaks small surface clods."
+      },
+      {
+        "card": 8,
+        "note": "A hand trowel is useful for transplanting seedlings and carrying out small nursery tasks."
+      },
+      {
+        "card": 9,
+        "note": "A dibber makes planting holes for seeds, bulbs or seedlings at controlled positions."
+      },
+      {
+        "card": 10,
+        "note": "A watering can applies water gently to nursery beds and young plants."
+      },
+      {
+        "card": 11,
+        "note": "A wheelbarrow transports soil, manure, harvested produce and other materials around the farm."
+      },
+      {
+        "card": 12,
+        "note": "A sickle is a curved hand tool used for cutting grasses and harvesting some crops."
+      },
+      {
+        "card": 13,
+        "note": "A pruning saw cuts thicker branches during orchard and tree maintenance."
+      },
+      {
+        "card": 14,
+        "note": "Secateurs are hand-operated shears used to prune small stems and branches."
+      },
+      {
+        "card": 15,
+        "note": "A pickaxe breaks hard ground and helps loosen compacted soil or remove stones."
+      },
+      {
+        "card": 16,
+        "note": "A harvesting knife is used to cut selected fruits, vegetables or crop parts from plants."
+      },
+      {
+        "card": 17,
+        "note": "Tool handles should be firmly attached and checked for cracks, splinters or looseness before use."
+      },
+      {
+        "card": 18,
+        "note": "Metal blades should be cleaned, dried and stored safely to reduce rust and accidental injury."
+      },
+      {
+        "card": 19,
+        "note": "Sharpening cutting edges improves work efficiency, but tools must be handled and stored carefully."
+      },
+      {
+        "card": 20,
+        "note": "Regular cleaning, inspection, repair and proper storage extend tool life and reduce replacement costs."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Farm Machinery and Implements",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Farm machinery refers to powered equipment used to perform agricultural operations with reduced manual effort."
+      },
+      {
+        "card": 2,
+        "note": "Farm implements are attachments or equipment used with tractors or other power sources to carry out field operations."
+      },
+      {
+        "card": 3,
+        "note": "A tractor supplies power for pulling implements, operating machinery and transporting materials."
+      },
+      {
+        "card": 4,
+        "note": "A mouldboard plough cuts, lifts and turns soil, burying residues and weeds during primary tillage."
+      },
+      {
+        "card": 5,
+        "note": "A disc plough uses rotating discs to cut and turn soil and can work in some heavier or trash-covered conditions."
+      },
+      {
+        "card": 6,
+        "note": "A harrow breaks clods, levels soil and prepares a seedbed after ploughing."
+      },
+      {
+        "card": 7,
+        "note": "A ridger forms ridges for crops that benefit from raised planting rows."
+      },
+      {
+        "card": 8,
+        "note": "A planter places seeds at controlled depth and spacing, improving uniformity of crop establishment."
+      },
+      {
+        "card": 9,
+        "note": "A seed drill places seeds in rows and can help control seed rate and planting depth."
+      },
+      {
+        "card": 10,
+        "note": "A fertiliser distributor applies fertiliser across a field or in rows at a selected rate."
+      },
+      {
+        "card": 11,
+        "note": "A boom sprayer distributes liquid treatments across crops, with output depending on nozzle, pressure and forward speed."
+      },
+      {
+        "card": 12,
+        "note": "A combine harvester performs several grain-harvesting operations, commonly cutting, threshing and separating."
+      },
+      {
+        "card": 13,
+        "note": "A forage harvester cuts and chops forage crops for livestock feed or silage making."
+      },
+      {
+        "card": 14,
+        "note": "A milking machine removes milk from dairy animals using a controlled vacuum system."
+      },
+      {
+        "card": 15,
+        "note": "A sheller separates grain kernels from cobs or pods, depending on the crop and machine design."
+      },
+      {
+        "card": 16,
+        "note": "Machinery selection should consider farm size, crop, soil, terrain, power availability, purchase cost and repair support."
+      },
+      {
+        "card": 17,
+        "note": "Daily maintenance includes cleaning, checking fluid levels, inspecting moving parts and following the manufacturer's schedule."
+      },
+      {
+        "card": 18,
+        "note": "Lubrication reduces friction and wear between moving machine parts."
+      },
+      {
+        "card": 19,
+        "note": "Machine operators need appropriate training and should follow safety instructions and guards supplied with equipment."
+      },
+      {
+        "card": 20,
+        "note": "Preventive maintenance reduces breakdowns during time-sensitive operations such as planting and harvesting."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Mechanization and Sources of Farm Power",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Farm power is the energy used to perform agricultural operations such as tillage, pumping, transport and processing."
+      },
+      {
+        "card": 2,
+        "note": "Human power is supplied by workers and is flexible but limited by physical strength, endurance and working time."
+      },
+      {
+        "card": 3,
+        "note": "Animal power uses draught animals such as oxen, horses or donkeys to pull implements and transport loads."
+      },
+      {
+        "card": 4,
+        "note": "Mechanical power is supplied by engines and motors and can perform heavy tasks over larger areas."
+      },
+      {
+        "card": 5,
+        "note": "Tractors are widely used sources of mechanical power for pulling implements and operating some stationary equipment."
+      },
+      {
+        "card": 6,
+        "note": "Electrical power can operate pumps, milking equipment, processing machines, lighting and cold-storage facilities."
+      },
+      {
+        "card": 7,
+        "note": "Solar energy can power water pumps, lighting and some small-scale agricultural systems where suitable equipment is available."
+      },
+      {
+        "card": 8,
+        "note": "Mechanisation can increase the area cultivated per worker and improve the timeliness of farm operations."
+      },
+      {
+        "card": 9,
+        "note": "Timely mechanised land preparation and planting can help farmers use short rainfall windows effectively."
+      },
+      {
+        "card": 10,
+        "note": "Mechanisation may reduce drudgery and make some farm tasks more attractive to workers."
+      },
+      {
+        "card": 11,
+        "note": "Appropriate machinery can improve uniformity in planting, fertiliser application, harvesting and processing."
+      },
+      {
+        "card": 12,
+        "note": "High purchase costs and maintenance expenses can prevent small-scale farmers from owning machinery."
+      },
+      {
+        "card": 13,
+        "note": "Small or fragmented farm holdings may make large machinery uneconomical or difficult to operate."
+      },
+      {
+        "card": 14,
+        "note": "Shortages of spare parts, trained operators, fuel and repair services can reduce machinery availability."
+      },
+      {
+        "card": 15,
+        "note": "Poorly selected machinery can compact soil, waste fuel or cause damage to crops and the environment."
+      },
+      {
+        "card": 16,
+        "note": "Custom-hiring services allow farmers to pay for machinery operations without owning expensive equipment."
+      },
+      {
+        "card": 17,
+        "note": "Cooperative ownership can spread machinery costs among farmers, provided scheduling and maintenance are well managed."
+      },
+      {
+        "card": 18,
+        "note": "Animal traction may remain useful where farms are small, terrain is suitable and machinery services are unavailable."
+      },
+      {
+        "card": 19,
+        "note": "Mechanisation should match local crops, soils, farm sizes, labour conditions and available technical support."
+      },
+      {
+        "card": 20,
+        "note": "Sustainable mechanisation combines suitable technology, operator training, maintenance planning and responsible resource use."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Processing and Storage",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Agricultural processing changes raw produce into forms that are safer, more useful, durable or marketable."
+      },
+      {
+        "card": 2,
+        "note": "Processing can reduce post-harvest losses, add value, create employment and extend the period products can be sold."
+      },
+      {
+        "card": 3,
+        "note": "Traditional processing methods include drying, fermentation, smoking, pounding, milling and roasting."
+      },
+      {
+        "card": 4,
+        "note": "Modern processing may use mechanised cleaning, grading, milling, pasteurisation, freezing and packaging."
+      },
+      {
+        "card": 5,
+        "note": "Gari production involves peeling, washing, grating, fermenting, pressing, sieving and roasting cassava mash."
+      },
+      {
+        "card": 6,
+        "note": "Rice processing commonly includes threshing, drying, cleaning, dehusking, milling, polishing and grading."
+      },
+      {
+        "card": 7,
+        "note": "Groundnut processing may involve shelling, sorting, roasting or pressing to produce oil and cake."
+      },
+      {
+        "card": 8,
+        "note": "Palm fruit processing separates oil from the fruit mesocarp through heating, digestion, pressing and clarification."
+      },
+      {
+        "card": 9,
+        "note": "Cocoa beans are fermented and dried before grading, storage and further industrial processing."
+      },
+      {
+        "card": 10,
+        "note": "Fermentation uses microorganisms or their enzymes to transform food components and develop desired characteristics."
+      },
+      {
+        "card": 11,
+        "note": "Drying reduces moisture content and slows the growth of many spoilage organisms."
+      },
+      {
+        "card": 12,
+        "note": "Smoking exposes food to smoke and heat, helping preserve it while changing flavour and colour."
+      },
+      {
+        "card": 13,
+        "note": "Pasteurisation uses controlled heat to reduce harmful microorganisms in products such as milk and fruit juice."
+      },
+      {
+        "card": 14,
+        "note": "Refrigeration slows microbial growth and chemical reactions, helping preserve perishable produce."
+      },
+      {
+        "card": 15,
+        "note": "Freezing stores produce at low temperatures that greatly slow microbial activity and deterioration."
+      },
+      {
+        "card": 16,
+        "note": "Proper packaging protects produce from contamination, moisture changes, pests and physical damage."
+      },
+      {
+        "card": 17,
+        "note": "Grain should be dried to a safe moisture level before storage to reduce mould growth and insect damage."
+      },
+      {
+        "card": 18,
+        "note": "Ventilated stores help remove excess heat and moisture, while waterproof roofs prevent rain from entering."
+      },
+      {
+        "card": 19,
+        "note": "Storage pests include insects and rodents; good sanitation, inspection and suitable store design reduce losses."
+      },
+      {
+        "card": 20,
+        "note": "First-in, first-out stock rotation helps prevent older stored products from remaining unused for too long."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Introduction to Biotechnology",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Biotechnology uses living organisms, cells or biological processes to develop products and improve useful activities."
+      },
+      {
+        "card": 2,
+        "note": "Traditional biotechnology includes fermentation used in foods such as yoghurt, bread and fermented cassava products."
+      },
+      {
+        "card": 3,
+        "note": "Modern biotechnology may use cell culture, molecular methods and genetic engineering."
+      },
+      {
+        "card": 4,
+        "note": "Tissue culture grows plant cells, tissues or organs on a sterile nutrient medium under controlled conditions."
+      },
+      {
+        "card": 5,
+        "note": "Micropropagation is rapid multiplication of plants through tissue culture, often producing many uniform plantlets."
+      },
+      {
+        "card": 6,
+        "note": "Anther culture grows cells from anthers and can be used to produce haploid plants in some crop-breeding programmes."
+      },
+      {
+        "card": 7,
+        "note": "In vitro means carried out outside a living organism under controlled laboratory conditions."
+      },
+      {
+        "card": 8,
+        "note": "Genetic engineering changes an organism's genetic material using biotechnology techniques to introduce or alter selected traits."
+      },
+      {
+        "card": 9,
+        "note": "Marker-assisted selection uses genetic markers linked to useful traits to help breeders select plants or animals."
+      },
+      {
+        "card": 10,
+        "note": "Biotechnology can support the development of crop varieties with improved disease resistance or tolerance to environmental stress."
+      },
+      {
+        "card": 11,
+        "note": "Plant tissue culture can help multiply disease-free planting materials when suitable protocols and sanitation are used."
+      },
+      {
+        "card": 12,
+        "note": "Embryo transfer moves an embryo from a donor female to a recipient female to increase the reproductive use of selected animals."
+      },
+      {
+        "card": 13,
+        "note": "In vitro fertilisation involves fertilising an egg with sperm outside the body before the embryo is transferred or studied."
+      },
+      {
+        "card": 14,
+        "note": "Biofertilisers contain beneficial microorganisms that help make nutrients available to plants or support plant growth."
+      },
+      {
+        "card": 15,
+        "note": "Biopesticides use organisms or naturally derived substances to manage pests and may be more target-specific than some conventional products."
+      },
+      {
+        "card": 16,
+        "note": "Biotechnology can help conserve valuable plant genetic resources through controlled storage and propagation methods."
+      },
+      {
+        "card": 17,
+        "note": "Potential benefits include faster breeding, uniform planting materials, improved productivity and reduced losses."
+      },
+      {
+        "card": 18,
+        "note": "Limitations may include high costs, technical requirements, regulatory needs and limited access to specialised facilities."
+      },
+      {
+        "card": 19,
+        "note": "Risk assessment considers possible effects on human health, non-target organisms, biodiversity and the environment."
+      },
+      {
+        "card": 20,
+        "note": "Biotechnology should be evaluated using scientific evidence, biosafety rules and the needs of farmers and consumers."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Application of ICT in Agriculture",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Information and communication technology includes computers, mobile devices, networks, software and digital communication systems."
+      },
+      {
+        "card": 2,
+        "note": "Computer hardware includes physical components such as the processor, memory, storage, keyboard, screen and input devices."
+      },
+      {
+        "card": 3,
+        "note": "Software consists of programmes and instructions that enable computers to perform tasks."
+      },
+      {
+        "card": 4,
+        "note": "Spreadsheets help farmers organise budgets, calculate costs, analyse yields and maintain farm records."
+      },
+      {
+        "card": 5,
+        "note": "Database systems store and retrieve information about fields, livestock, inputs, sales and customers."
+      },
+      {
+        "card": 6,
+        "note": "Weather information supports decisions about planting dates, irrigation, harvesting and disease-risk monitoring."
+      },
+      {
+        "card": 7,
+        "note": "Mobile phones allow farmers to receive market prices, extension messages, weather alerts and buyer information."
+      },
+      {
+        "card": 8,
+        "note": "Geographic information systems organise and analyse location-based data such as soil types, farm boundaries and water resources."
+      },
+      {
+        "card": 9,
+        "note": "Global positioning systems help record field locations, map farm boundaries and guide some precision-farming operations."
+      },
+      {
+        "card": 10,
+        "note": "Remote sensing uses satellite or aerial observations to monitor vegetation, land cover, water stress and crop conditions."
+      },
+      {
+        "card": 11,
+        "note": "Digital platforms can connect farmers with input suppliers, extension officers, transporters and produce buyers."
+      },
+      {
+        "card": 12,
+        "note": "Electronic payment systems can make agricultural transactions faster and reduce the need to carry cash."
+      },
+      {
+        "card": 13,
+        "note": "Online learning resources can provide training materials, demonstrations and technical information to farmers."
+      },
+      {
+        "card": 14,
+        "note": "Farm-management software can track planting schedules, input use, labour, livestock health and financial performance."
+      },
+      {
+        "card": 15,
+        "note": "Precision agriculture uses data to apply inputs according to differences within a field rather than treating every area identically."
+      },
+      {
+        "card": 16,
+        "note": "Sensor systems can monitor soil moisture, temperature, humidity and other conditions relevant to crop or livestock management."
+      },
+      {
+        "card": 17,
+        "note": "Digital records should be backed up to reduce the risk of losing important farm information."
+      },
+      {
+        "card": 18,
+        "note": "Farmers should verify the reliability of digital advice and compare it with local conditions and trusted extension guidance."
+      },
+      {
+        "card": 19,
+        "note": "Poor connectivity, electricity shortages, device costs and limited digital skills can restrict ICT adoption."
+      },
+      {
+        "card": 20,
+        "note": "Protecting passwords and personal or business records helps reduce fraud and unauthorised access to farm information."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Introduction to Agricultural Research and Statistics",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Agricultural research uses systematic investigation to solve problems and improve crop, livestock, soil and farm-management practices."
+      },
+      {
+        "card": 2,
+        "note": "An experiment tests a defined idea by comparing treatments under planned conditions."
+      },
+      {
+        "card": 3,
+        "note": "A hypothesis is a testable statement or prediction about a relationship or expected experimental result."
+      },
+      {
+        "card": 4,
+        "note": "A treatment is a condition or procedure deliberately applied to an experimental unit."
+      },
+      {
+        "card": 5,
+        "note": "A control is a comparison condition that does not receive the tested treatment or receives a standard treatment."
+      },
+      {
+        "card": 6,
+        "note": "An experimental unit is the smallest unit to which a treatment is independently assigned."
+      },
+      {
+        "card": 7,
+        "note": "Replication repeats treatments across several experimental units and helps estimate natural variation."
+      },
+      {
+        "card": 8,
+        "note": "Randomisation assigns treatments by chance to reduce bias from systematic differences among experimental units."
+      },
+      {
+        "card": 9,
+        "note": "Local control or blocking groups similar experimental units to reduce the effect of known sources of variation."
+      },
+      {
+        "card": 10,
+        "note": "An independent variable is the factor deliberately changed by the researcher, while a dependent variable is the measured response."
+      },
+      {
+        "card": 11,
+        "note": "Data are observations or measurements collected during an investigation, such as plant height, yield or egg production."
+      },
+      {
+        "card": 12,
+        "note": "Qualitative data describe categories or characteristics, while quantitative data are expressed numerically."
+      },
+      {
+        "card": 13,
+        "note": "Primary data are collected directly for a study, while secondary data come from existing records or publications."
+      },
+      {
+        "card": 14,
+        "note": "The mean is calculated by adding observations and dividing by the number of observations."
+      },
+      {
+        "card": 15,
+        "note": "The median is the middle value after observations have been arranged in order; for an even number, it is the average of the two middle values."
+      },
+      {
+        "card": 16,
+        "note": "The mode is the value or category that occurs most frequently in a data set."
+      },
+      {
+        "card": 17,
+        "note": "The range is the difference between the largest and smallest observations."
+      },
+      {
+        "card": 18,
+        "note": "Experimental error is the difference between an observed result and the true or accepted value, or variation arising from measurement and other causes."
+      },
+      {
+        "card": 19,
+        "note": "Tables, charts and graphs help summarise results and reveal patterns, differences and possible relationships."
+      },
+      {
+        "card": 20,
+        "note": "Conclusions should be based on the data, recognise limitations and avoid claiming that an experiment proves more than it tested."
+      }
+    ]
   }
 ]
