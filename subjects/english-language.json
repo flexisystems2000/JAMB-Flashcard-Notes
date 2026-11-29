@@ -1,0 +1,260 @@
+[
+  {
+    "subject": "English Language",
+    "topic": "Comprehension and Summary",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A comprehension passage communicates a central subject through supporting details; identify the subject before interpreting individual sentences."
+      },
+      {
+        "card": 2,
+        "note": "The main idea is the controlling point of a passage, while a topic sentence often states it directly."
+      },
+      {
+        "card": 3,
+        "note": "Supporting details include facts, examples, explanations and descriptions that develop the main idea."
+      },
+      {
+        "card": 4,
+        "note": "An inference is a conclusion supported by clues in the passage, not an idea introduced from personal opinion."
+      },
+      {
+        "card": 5,
+        "note": "A writer's purpose may be to inform, explain, persuade, entertain, criticise or describe."
+      },
+      {
+        "card": 6,
+        "note": "Tone is the writer's attitude, which may be serious, humorous, sympathetic, doubtful or critical."
+      },
+      {
+        "card": 7,
+        "note": "Mood is the feeling created in the reader by the language and situation of a passage."
+      },
+      {
+        "card": 8,
+        "note": "Context determines the intended meaning of an unfamiliar word; nearby clauses often provide useful clues."
+      },
+      {
+        "card": 9,
+        "note": "A pronoun reference question asks which earlier noun or idea a pronoun represents."
+      },
+      {
+        "card": 10,
+        "note": "A phrase functions as a unit but normally lacks the subject–finite-verb structure of a clause."
+      },
+      {
+        "card": 11,
+        "note": "A clause contains a subject and a predicate; it may be independent or dependent."
+      },
+      {
+        "card": 12,
+        "note": "Cause-and-effect relationships explain why an event occurs and what follows from it."
+      },
+      {
+        "card": 13,
+        "note": "Contrast markers such as 'however' and 'although' signal a difference between ideas."
+      },
+      {
+        "card": 14,
+        "note": "Sequence markers such as 'first', 'subsequently' and 'finally' organise events or arguments."
+      },
+      {
+        "card": 15,
+        "note": "A summary preserves essential ideas while removing examples, repetition and minor details."
+      },
+      {
+        "card": 16,
+        "note": "A good summary uses clear, economical wording and does not add personal judgement."
+      },
+      {
+        "card": 17,
+        "note": "Synthesis combines related information from different parts of a passage into one coherent statement."
+      },
+      {
+        "card": 18,
+        "note": "A cloze passage tests understanding of grammar, vocabulary and logical connection in context."
+      },
+      {
+        "card": 19,
+        "note": "Figures of speech should be interpreted according to their contextual meaning rather than literally."
+      },
+      {
+        "card": 20,
+        "note": "When answering passage questions, locate textual evidence and ensure the answer addresses exactly what is asked."
+      }
+    ]
+  },
+  {
+    "subject": "English Language",
+    "topic": "Lexis and Structure",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Lexis refers to the vocabulary of a language, including word meaning, usage and relationships."
+      },
+      {
+        "card": 2,
+        "note": "A synonym has a meaning similar to another word, but suitability depends on the sentence context."
+      },
+      {
+        "card": 3,
+        "note": "An antonym expresses an opposite meaning; some words have different opposites in different contexts."
+      },
+      {
+        "card": 4,
+        "note": "Homonyms share spelling or pronunciation while having different meanings; context distinguishes them."
+      },
+      {
+        "card": 5,
+        "note": "A homophone shares pronunciation with another word but differs in spelling or meaning."
+      },
+      {
+        "card": 6,
+        "note": "A noun names a person, place, thing, quality or idea and can function as subject or object."
+      },
+      {
+        "card": 7,
+        "note": "A pronoun replaces a noun or noun phrase and must agree with its antecedent."
+      },
+      {
+        "card": 8,
+        "note": "A verb expresses an action, occurrence or state and may be finite or non-finite."
+      },
+      {
+        "card": 9,
+        "note": "An adjective modifies a noun or pronoun by describing or limiting it."
+      },
+      {
+        "card": 10,
+        "note": "An adverb modifies a verb, adjective, another adverb or an entire clause."
+      },
+      {
+        "card": 11,
+        "note": "A preposition expresses relationships such as place, time, direction, cause or manner."
+      },
+      {
+        "card": 12,
+        "note": "A conjunction links words, phrases or clauses and shows relationships between them."
+      },
+      {
+        "card": 13,
+        "note": "Subject–verb concord requires the verb to agree with its subject in person and number."
+      },
+      {
+        "card": 14,
+        "note": "In sentences beginning with 'each', 'every' or 'neither', the grammatical subject is commonly singular."
+      },
+      {
+        "card": 15,
+        "note": "Tense locates an event in time, while aspect shows whether it is complete, ongoing or repeated."
+      },
+      {
+        "card": 16,
+        "note": "The passive voice makes the receiver of an action the grammatical subject; the active voice foregrounds the doer."
+      },
+      {
+        "card": 17,
+        "note": "A conditional sentence links a condition with a possible or imagined result."
+      },
+      {
+        "card": 18,
+        "note": "A question tag normally uses an auxiliary verb and a pronoun that agree with the statement."
+      },
+      {
+        "card": 19,
+        "note": "Punctuation clarifies sentence boundaries and meaning; a comma cannot normally join two independent clauses by itself."
+      },
+      {
+        "card": 20,
+        "note": "Idioms have conventional meanings that cannot always be worked out from the literal meanings of their words."
+      }
+    ]
+  },
+  {
+    "subject": "English Language",
+    "topic": "Oral Forms",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A vowel is produced without a major obstruction to airflow through the vocal tract."
+      },
+      {
+        "card": 2,
+        "note": "A consonant is produced with a narrowing or closure that affects the airflow."
+      },
+      {
+        "card": 3,
+        "note": "A monophthong has one relatively stable vowel quality within a syllable."
+      },
+      {
+        "card": 4,
+        "note": "A diphthong involves a glide from one vowel quality towards another within one syllable."
+      },
+      {
+        "card": 5,
+        "note": "A triphthong involves a glide through three vowel qualities in one syllable."
+      },
+      {
+        "card": 6,
+        "note": "Vowel length and quality can distinguish words, so careful listening is important."
+      },
+      {
+        "card": 7,
+        "note": "Consonants may be classified by place of articulation, manner of articulation and voicing."
+      },
+      {
+        "card": 8,
+        "note": "Bilabial sounds are articulated with both lips, while labiodental sounds involve the lower lip and upper teeth."
+      },
+      {
+        "card": 9,
+        "note": "Alveolar consonants are produced with the tongue near the alveolar ridge behind the upper teeth."
+      },
+      {
+        "card": 10,
+        "note": "Plosives involve a complete closure followed by release of air."
+      },
+      {
+        "card": 11,
+        "note": "Fricatives are produced when air passes through a narrow constriction, creating friction."
+      },
+      {
+        "card": 12,
+        "note": "Nasals allow air to pass through the nasal cavity while the oral passage is blocked."
+      },
+      {
+        "card": 13,
+        "note": "A consonant cluster contains two or more consonant sounds occurring together without an intervening vowel."
+      },
+      {
+        "card": 14,
+        "note": "A syllable is a unit of pronunciation organised around a vowel sound or syllabic consonant."
+      },
+      {
+        "card": 15,
+        "note": "Word stress gives one syllable greater prominence than the others in a word."
+      },
+      {
+        "card": 16,
+        "note": "Incorrect stress placement can make a familiar word difficult to recognise or may change its grammatical category."
+      },
+      {
+        "card": 17,
+        "note": "Emphatic stress highlights a word to correct, contrast or strengthen a point in connected speech."
+      },
+      {
+        "card": 18,
+        "note": "Rhymes share similar final sounds, especially the vowel and any following consonants."
+      },
+      {
+        "card": 19,
+        "note": "Homophones sound alike but have different meanings; spelling and context distinguish them."
+      },
+      {
+        "card": 20,
+        "note": "Pronunciation practice should focus on sound contrasts, syllable division, stress and clear connected speech."
+      }
+    ]
+  }
+]
