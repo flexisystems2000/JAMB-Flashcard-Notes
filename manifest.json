@@ -10,11 +10,13 @@
     },
     {
       "name": "Arabic",
-      "status": "planned"
+      "status": "in_progress",
+      "file": "subjects/arabic.json"
     },
     {
       "name": "Art",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/art.json"
     },
     {
       "name": "Biology",
@@ -36,7 +38,8 @@
     },
     {
       "name": "Computer Studies",
-      "status": "planned"
+      "status": "in_progress",
+      "file": "subjects/computer-studies.json"
     },
     {
       "name": "Economics",
@@ -45,7 +48,8 @@
     },
     {
       "name": "English Language",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/english-language.json"
     },
     {
       "name": "French",
@@ -121,7 +125,9 @@
     "Government",
     "Geography",
     "History",
-    "Agricultural Science"
+    "Agricultural Science",
+    "Art",
+    "English Language"
   ],
-  "notes": "Agricultural Science added: 45 official JAMB syllabus topics with 20 numbered note cards per topic."
+  "notes": "Batch 1 files uploaded and checked: Art (13 topics, 260 cards) and English Language (3 syllabus sections, 60 cards) complete. Arabic (5 major sections, 100 cards) and Computer Studies (9 major sections, 180 cards) uploaded at section level and remain in progress pending expansion to all numbered syllabus topics. All uploaded topic groups have 20 sequential, non-empty notes."
 }
