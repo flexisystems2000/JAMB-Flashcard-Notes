@@ -38,7 +38,7 @@
     },
     {
       "name": "Computer Studies",
-      "status": "in_progress",
+      "status": "complete",
       "file": "subjects/computer-studies.json"
     },
     {
@@ -128,7 +128,8 @@
     "Agricultural Science",
     "Art",
     "English Language",
-    "Arabic"
+    "Arabic",
+    "Computer Studies"
   ],
-  "notes": "Arabic expanded to 26 syllabus topics with 20 sequential note cards each (520 total). Computer Studies remains in progress pending expansion."
+  "notes": "Arabic expanded to 26 syllabus topics with 20 sequential note cards each (520 total). Computer Studies expanded to 36 syllabus topics with 20 sequential note cards each (720 total)."
 }
