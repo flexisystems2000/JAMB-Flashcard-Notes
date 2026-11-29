@@ -1030,5 +1030,435 @@
         "note": "Endocrine glands release hormones into the blood. Pituitary, thyroid, parathyroid, adrenal glands, pancreas and gonads produce hormones that regulate growth, metabolism, stress, blood glucose and reproduction."
       }
     ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Factors Affecting the Distribution of Organisms",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The distribution of organisms is the pattern of where species occur. It is influenced by abiotic conditions, biotic interactions, dispersal, barriers and the ability of organisms to tolerate environmental conditions."
+      },
+      {
+        "card": 2,
+        "note": "Abiotic factors are non-living components of the environment, including temperature, light, water, rainfall, humidity, wind, soil, pH, salinity and dissolved oxygen."
+      },
+      {
+        "card": 3,
+        "note": "Biotic factors are living influences on organisms, including competition, predation, parasitism, disease, mutualism and the availability of food or pollinators."
+      },
+      {
+        "card": 4,
+        "note": "Temperature affects enzyme activity, metabolic rate, growth, reproduction and geographical distribution. Each species has a tolerance range with minimum, optimum and maximum values."
+      },
+      {
+        "card": 5,
+        "note": "Rainfall and water availability influence plant growth, breeding sites and the distribution of terrestrial animals. Water shortage limits productivity in dry regions."
+      },
+      {
+        "card": 6,
+        "note": "Relative humidity is the amount of water vapour in air compared with the maximum amount possible at that temperature. It affects evaporation and transpiration."
+      },
+      {
+        "card": 7,
+        "note": "Wind influences evaporation, transpiration, seed and pollen dispersal, and the shape of exposed plants. Strong winds may limit the growth of tall trees in some habitats."
+      },
+      {
+        "card": 8,
+        "note": "Light intensity and day length affect photosynthesis, flowering, animal activity and seasonal behaviour. Shade-tolerant and sun-loving plants occupy different light environments."
+      },
+      {
+        "card": 9,
+        "note": "Salinity affects water movement by osmosis and determines which organisms can survive in freshwater, marine or brackish habitats."
+      },
+      {
+        "card": 10,
+        "note": "Water turbidity describes cloudiness caused by suspended particles. High turbidity reduces light penetration and may limit photosynthesis in aquatic plants and algae."
+      },
+      {
+        "card": 11,
+        "note": "pH affects enzyme function and the availability of nutrients. Different species tolerate different pH ranges, influencing their distribution in soil and water."
+      },
+      {
+        "card": 12,
+        "note": "Edaphic factors are soil-related conditions such as texture, structure, mineral content, organic matter, moisture, aeration and pH."
+      },
+      {
+        "card": 13,
+        "note": "Altitude affects temperature, atmospheric pressure, wind exposure and oxygen availability. These changes create distinct vegetation zones on high mountains."
+      },
+      {
+        "card": 14,
+        "note": "Competition occurs when organisms use the same limited resource. It may occur within a species or between species and can influence abundance and distribution."
+      },
+      {
+        "card": 15,
+        "note": "Predation affects prey populations and may influence habitat use, behaviour and the distribution of both predator and prey species."
+      },
+      {
+        "card": 16,
+        "note": "Human activities such as farming, deforestation, urbanisation, mining, pollution and dam construction can alter habitats and change species distribution."
+      },
+      {
+        "card": 17,
+        "note": "Thermometers measure temperature, rain gauges measure rainfall, and hygrometers measure humidity. Instruments should be used consistently and readings recorded with units."
+      },
+      {
+        "card": 18,
+        "note": "A Secchi disc estimates water transparency or turbidity by recording the depth at which the disc disappears from view. It is commonly used in aquatic field studies."
+      },
+      {
+        "card": 19,
+        "note": "Quadrats are used to estimate abundance or percentage cover of organisms that do not move rapidly. Random placement helps reduce sampling bias."
+      },
+      {
+        "card": 20,
+        "note": "Transects are used to study changes in species distribution across an environmental gradient. Belt transects combine a line transect with quadrat sampling."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Symbiotic Interactions of Plants and Animals",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An ecosystem includes a community of organisms and the non-living environment with which they interact. Energy flows through ecosystems, while materials are recycled."
+      },
+      {
+        "card": 2,
+        "note": "Mutualism is an interaction in which both species benefit. Examples include pollinating insects obtaining nectar while transferring pollen between flowers."
+      },
+      {
+        "card": 3,
+        "note": "Commensalism benefits one species while the other is neither significantly helped nor harmed. An example is an epiphyte growing on a tree for support without taking food from it."
+      },
+      {
+        "card": 4,
+        "note": "Parasitism benefits a parasite while harming its host. Endoparasites live inside hosts, while ectoparasites live on external surfaces."
+      },
+      {
+        "card": 5,
+        "note": "Predation occurs when one organism captures and feeds on another. Predators can regulate prey populations and influence community structure."
+      },
+      {
+        "card": 6,
+        "note": "Competition occurs when organisms require the same limited resource, such as food, light, water, space or mates. It can reduce the growth or reproductive success of competitors."
+      },
+      {
+        "card": 7,
+        "note": "Saprophytism is a mode of nutrition in which organisms obtain nutrients from dead and decaying organic matter by secreting enzymes and absorbing soluble products. Many fungi are saprotrophs."
+      },
+      {
+        "card": 8,
+        "note": "Amensalism is an interaction in which one species is harmed while the other is not significantly affected. Some microorganisms release substances that inhibit other microbes."
+      },
+      {
+        "card": 9,
+        "note": "Cooperation occurs when individuals work together in ways that improve success, such as group defence, cooperative hunting or division of labour in social insects."
+      },
+      {
+        "card": 10,
+        "note": "A food chain shows a sequence of feeding relationships through which energy and nutrients pass. Arrows point from the organism eaten to the organism that eats it."
+      },
+      {
+        "card": 11,
+        "note": "A food web consists of interconnected food chains. It represents the multiple feeding relationships in a community and is generally more realistic than a single food chain."
+      },
+      {
+        "card": 12,
+        "note": "Trophic levels describe feeding positions in a food chain. Producers occupy the first trophic level, primary consumers the second, and higher consumers occupy successive levels."
+      },
+      {
+        "card": 13,
+        "note": "Green plants and algae are primary producers because they convert light energy into chemical energy. Consumers obtain energy by eating producers or other consumers."
+      },
+      {
+        "card": 14,
+        "note": "Energy transfer between trophic levels is inefficient because organisms use energy in respiration, movement and other activities, and some biomass is not eaten or digested."
+      },
+      {
+        "card": 15,
+        "note": "Decomposers such as bacteria and fungi break down dead organisms and wastes. They release mineral nutrients back into the environment for reuse by producers."
+      },
+      {
+        "card": 16,
+        "note": "The carbon cycle moves carbon among the atmosphere, organisms, oceans and rocks. Photosynthesis removes carbon dioxide from air or water, while respiration and decomposition release it."
+      },
+      {
+        "card": 17,
+        "note": "Combustion of wood and fossil fuels releases carbon dioxide. Deforestation also reduces carbon uptake by photosynthesis and may increase atmospheric carbon dioxide."
+      },
+      {
+        "card": 18,
+        "note": "The water cycle involves evaporation, transpiration, condensation, precipitation, infiltration and runoff. Solar energy drives evaporation, and gravity moves water back towards oceans and lower areas."
+      },
+      {
+        "card": 19,
+        "note": "The nitrogen cycle includes nitrogen fixation, nitrification, assimilation, ammonification and denitrification. These processes convert nitrogen between atmospheric, inorganic and organic forms."
+      },
+      {
+        "card": 20,
+        "note": "Leguminous plants often have root nodules containing nitrogen-fixing bacteria such as Rhizobium. The bacteria convert atmospheric nitrogen into compounds the plant can use, while receiving carbohydrates and shelter."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Natural Habitats",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A habitat is the natural place where an organism lives and obtains resources. A habitat provides conditions and resources such as food, water, shelter, space and suitable breeding sites."
+      },
+      {
+        "card": 2,
+        "note": "Aquatic habitats include ponds, streams, rivers, lakes, seashores, estuaries and mangrove swamps. Their conditions vary in salinity, depth, current, light and dissolved oxygen."
+      },
+      {
+        "card": 3,
+        "note": "Ponds are relatively small bodies of standing freshwater. They may contain algae, rooted aquatic plants, insect larvae, snails, fish, amphibians and microorganisms."
+      },
+      {
+        "card": 4,
+        "note": "Streams and rivers are flowing-water habitats. Organisms may show adaptations for attachment, streamlined bodies or movement against currents."
+      },
+      {
+        "card": 5,
+        "note": "Lakes are larger bodies of standing water and may show zones that differ in light penetration, temperature and oxygen concentration."
+      },
+      {
+        "card": 6,
+        "note": "Seashores experience changing tides, wave action and salinity. Organisms living there may attach firmly to rocks, burrow in sand or tolerate exposure to air."
+      },
+      {
+        "card": 7,
+        "note": "Estuaries are areas where freshwater meets seawater. Salinity changes with tides and river flow, so resident organisms must tolerate variable salt concentrations."
+      },
+      {
+        "card": 8,
+        "note": "Mangrove swamps occur along sheltered tropical coasts and estuaries. Mangrove plants tolerate saline conditions and waterlogged soils, and their roots provide habitat for many animals."
+      },
+      {
+        "card": 9,
+        "note": "Terrestrial habitats include forests, grasslands, deserts, farmland and urban areas. Temperature, rainfall, soil and vegetation strongly influence the organisms present."
+      },
+      {
+        "card": 10,
+        "note": "Arboreal organisms live mainly on trees. Climbing limbs, grasping structures, claws, adhesive pads or prehensile tails may help them move and remain attached."
+      },
+      {
+        "card": 11,
+        "note": "Burrowing animals live in soil or underground spaces. Strong forelimbs, compact bodies and sensory adaptations may assist digging and movement in tunnels."
+      },
+      {
+        "card": 12,
+        "note": "Organisms in open grassland habitats may show adaptations for running, grazing, camouflage or avoiding predators where shelter is limited."
+      },
+      {
+        "card": 13,
+        "note": "Forest habitats have layered vegetation, including canopy, understory, shrub and ground layers. Different species occupy different layers according to light, food and shelter needs."
+      },
+      {
+        "card": 14,
+        "note": "Desert habitats receive little or irregular rainfall. Plants may have reduced leaves, water-storage tissues and extensive roots, while animals may avoid daytime heat."
+      },
+      {
+        "card": 15,
+        "note": "Habitat conditions can vary over time. Seasonal changes in rainfall, temperature and food availability influence migration, breeding, dormancy and population size."
+      },
+      {
+        "card": 16,
+        "note": "Microhabitats are small areas within a larger habitat that have distinctive conditions, such as beneath a stone, inside rotting wood or among leaf litter."
+      },
+      {
+        "card": 17,
+        "note": "Ecological niches describe how organisms use resources and interact with their environment. Two species with very similar niches may compete strongly."
+      },
+      {
+        "card": 18,
+        "note": "Adaptations to aquatic life include streamlined shapes, gills, fins, buoyancy mechanisms and salt-balance processes, depending on the organism and habitat."
+      },
+      {
+        "card": 19,
+        "note": "Plants in waterlogged habitats may possess air spaces called aerenchyma that assist internal gas movement. Some mangroves develop aerial roots for gas exchange."
+      },
+      {
+        "card": 20,
+        "note": "Habitat destruction and fragmentation reduce available living space and can isolate populations. Conservation protects habitats and the ecological processes they support."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Local (Nigerian) Biomes",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A biome is a large ecological region characterised by its climate, dominant vegetation and associated animal communities. Nigerian biomes vary mainly with rainfall, temperature and altitude."
+      },
+      {
+        "card": 2,
+        "note": "The tropical rainforest occurs mainly in southern Nigeria, where rainfall is relatively high and vegetation is dense, evergreen and arranged in layers."
+      },
+      {
+        "card": 3,
+        "note": "Rainforest trees are often tall and broad-leaved, with lianas and epiphytes. Limited light reaches the forest floor, so shade-tolerant plants are common below the canopy."
+      },
+      {
+        "card": 4,
+        "note": "Rainforest biodiversity is high because warm temperatures and abundant moisture support many plant, insect, bird and mammal species."
+      },
+      {
+        "card": 5,
+        "note": "Guinea savanna occurs across a broad belt of Nigeria between rainforest and drier savanna zones. It is characterised by grasses with scattered trees and a marked wet and dry season."
+      },
+      {
+        "card": 6,
+        "note": "Southern Guinea savanna generally receives more rainfall and supports taller grasses and more trees than the northern Guinea savanna."
+      },
+      {
+        "card": 7,
+        "note": "Northern Guinea savanna is relatively drier, with shorter grasses and more widely spaced trees. Fire and grazing can influence vegetation structure."
+      },
+      {
+        "card": 8,
+        "note": "Sudan savanna occurs farther north and has lower rainfall and a longer dry season than Guinea savanna. Grasses are generally shorter and trees are more drought-tolerant."
+      },
+      {
+        "card": 9,
+        "note": "Common savanna trees include species such as acacias and baobabs in suitable areas. Deep roots, small leaves or seasonal leaf fall help some trees withstand dry conditions."
+      },
+      {
+        "card": 10,
+        "note": "Desert conditions are extremely dry, with sparse vegetation and large differences between day and night temperatures. Nigeria's far north-eastern region grades towards the Sahel rather than a true extensive hot desert."
+      },
+      {
+        "card": 11,
+        "note": "Plants in arid zones may have small leaves, thorns, waxy surfaces, deep roots or short life cycles timed to rainfall. These features reduce water loss or improve water use."
+      },
+      {
+        "card": 12,
+        "note": "Animals in dry savanna and Sahel environments may be nocturnal, burrowing or able to travel long distances in search of water and food."
+      },
+      {
+        "card": 13,
+        "note": "Montane vegetation occurs at high elevations where cooler temperatures, wind and other conditions differ from surrounding lowlands."
+      },
+      {
+        "card": 14,
+        "note": "The Jos Plateau supports highland grassland and patches of woodland, influenced by elevation, soils, land use and local climate."
+      },
+      {
+        "card": 15,
+        "note": "The Mambilla Plateau has highland grasslands and montane vegetation in cooler, wetter conditions than many surrounding lowland areas."
+      },
+      {
+        "card": 16,
+        "note": "The Obudu Plateau includes montane grassland and forest habitats. Elevation creates distinctive plant communities and cooler conditions."
+      },
+      {
+        "card": 17,
+        "note": "Vegetation zones in Nigeria generally change from wetter forest in the south towards drier savanna and Sahel vegetation in the north."
+      },
+      {
+        "card": 18,
+        "note": "Rainfall is a major factor determining biome distribution in Nigeria. The length of the dry season generally increases towards the north."
+      },
+      {
+        "card": 19,
+        "note": "Human activities including farming, logging, grazing, burning and urban expansion have altered many Nigerian biomes and reduced natural habitat in some regions."
+      },
+      {
+        "card": 20,
+        "note": "Conservation of Nigerian biomes includes protected areas, sustainable farming, restoration of degraded land, controlled grazing and protection of forests and wildlife."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "The Ecology of Populations",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A population is a group of individuals of the same species living in a particular area at the same time and capable of interbreeding."
+      },
+      {
+        "card": 2,
+        "note": "Population size is the total number of individuals in a population. Population density is the number of individuals per unit area or volume."
+      },
+      {
+        "card": 3,
+        "note": "Population distribution describes how individuals are spaced within a habitat. Common patterns are clumped, uniform and random distributions."
+      },
+      {
+        "card": 4,
+        "note": "Population size changes through births, deaths, immigration and emigration. Births and immigration increase population size, while deaths and emigration reduce it."
+      },
+      {
+        "card": 5,
+        "note": "Population growth rate is the change in population size over a given period. It depends on birth rate, death rate and movement into or out of the population."
+      },
+      {
+        "card": 6,
+        "note": "Exponential growth occurs when resources are abundant and population increase is proportional to current population size. It produces a J-shaped growth curve under ideal conditions."
+      },
+      {
+        "card": 7,
+        "note": "Logistic growth occurs when environmental resistance increases as population size approaches carrying capacity. The curve is S-shaped and growth eventually levels off."
+      },
+      {
+        "card": 8,
+        "note": "Carrying capacity is the largest population an environment can support over time under prevailing conditions. It may change when food, water, shelter or other resources change."
+      },
+      {
+        "card": 9,
+        "note": "Density-dependent factors have stronger effects as population density rises. Examples include competition, disease transmission and some forms of predation."
+      },
+      {
+        "card": 10,
+        "note": "Density-independent factors affect populations regardless of density. Examples include severe storms, drought, floods and sudden habitat destruction."
+      },
+      {
+        "card": 11,
+        "note": "Competition for limited resources can slow population growth, reduce reproductive success and cause individuals to move to other areas."
+      },
+      {
+        "card": 12,
+        "note": "Predators can reduce prey numbers, while prey availability can influence predator population size. These interactions may produce population fluctuations."
+      },
+      {
+        "card": 13,
+        "note": "Quadrat sampling estimates the abundance or frequency of stationary organisms such as plants. Several randomly placed quadrats improve reliability."
+      },
+      {
+        "card": 14,
+        "note": "Mark-release-recapture estimates the size of mobile animal populations. A sample is captured, marked harmlessly, released and later resampled; assumptions must be considered."
+      },
+      {
+        "card": 15,
+        "note": "The Lincoln index estimates population size as N ≈ (number first captured × number in second sample) ÷ number of marked individuals recaptured."
+      },
+      {
+        "card": 16,
+        "note": "Reliable population sampling assumes marks are retained and recognisable, marking does not alter survival or behaviour, and the population is reasonably closed during sampling."
+      },
+      {
+        "card": 17,
+        "note": "Survivorship curves show the proportion of a cohort surviving at different ages. Type I has high survival until old age, Type II has a roughly constant mortality rate, and Type III has high early mortality."
+      },
+      {
+        "card": 18,
+        "note": "Life tables summarise survival and reproduction at different ages. They help compare population patterns and estimate demographic trends."
+      },
+      {
+        "card": 19,
+        "note": "Population pyramids display age and sex structure. A broad base often indicates many young individuals and potential future growth, while a narrow base may indicate low birth rates."
+      },
+      {
+        "card": 20,
+        "note": "Human population growth is influenced by fertility, mortality, migration, education, healthcare, economic conditions and access to family planning."
+      }
+    ]
   }
 ]
