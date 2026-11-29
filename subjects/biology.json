@@ -514,5 +514,521 @@
         "note": "The mammalian heart has four chambers. The right side pumps blood to the lungs for oxygenation, while the left side pumps oxygenated blood to the rest of the body; valves maintain one-way flow."
       }
     ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Respiration",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Respiration is the enzyme-controlled release of energy from organic molecules in living cells. Energy is transferred to ATP, which powers processes such as active transport, movement and biosynthesis."
+      },
+      {
+        "card": 2,
+        "note": "Aerobic respiration uses oxygen to break down glucose completely, producing carbon dioxide, water and a large yield of ATP. Its overall equation is C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy."
+      },
+      {
+        "card": 3,
+        "note": "Anaerobic respiration releases energy without oxygen and yields much less ATP per glucose molecule because glucose is only partially broken down."
+      },
+      {
+        "card": 4,
+        "note": "In human muscle cells, anaerobic respiration converts glucose to lactate. Lactate accumulation is associated with intense exercise and is later metabolised or processed when oxygen is available."
+      },
+      {
+        "card": 5,
+        "note": "In yeast, anaerobic respiration (alcoholic fermentation) converts glucose into ethanol and carbon dioxide. This process is important in bread-making and production of some fermented foods."
+      },
+      {
+        "card": 6,
+        "note": "Glycolysis occurs in the cytoplasm and splits one glucose molecule into two pyruvate molecules. It produces a net gain of two ATP and reduced NAD."
+      },
+      {
+        "card": 7,
+        "note": "In aerobic cells, pyruvate enters mitochondria and is converted to acetyl coenzyme A, releasing carbon dioxide and producing reduced NAD."
+      },
+      {
+        "card": 8,
+        "note": "The Krebs cycle occurs in the mitochondrial matrix. Acetyl groups are oxidised, carbon dioxide is released, and reduced coenzymes are formed for the electron transport chain."
+      },
+      {
+        "card": 9,
+        "note": "The electron transport chain is located on the inner mitochondrial membrane. Electrons pass through carriers, energy drives proton pumping, and ATP synthase uses the proton gradient to make ATP."
+      },
+      {
+        "card": 10,
+        "note": "Oxygen acts as the final electron acceptor in aerobic respiration and combines with electrons and protons to form water. Without oxygen, the electron transport chain cannot continue normally."
+      },
+      {
+        "card": 11,
+        "note": "Respiratory quotient (RQ) is the volume of carbon dioxide produced divided by the volume of oxygen consumed over the same period. Carbohydrate oxidation has an RQ close to 1."
+      },
+      {
+        "card": 12,
+        "note": "Lipids generally have a lower respiratory quotient than carbohydrates because their oxidation consumes proportionally more oxygen. Protein RQ is variable and depends on the substrate and conditions."
+      },
+      {
+        "card": 13,
+        "note": "Plants respire continuously, during both day and night. Photosynthesis occurs only when suitable light is available, so net gas exchange depends on the balance between the two processes."
+      },
+      {
+        "card": 14,
+        "note": "Respiratory surfaces are adapted for gas exchange by having a large surface area, thin exchange barriers, moisture and an effective ventilation or transport system."
+      },
+      {
+        "card": 15,
+        "note": "Human gas exchange occurs in alveoli. Their thin moist walls, dense capillary supply and large combined surface area support rapid diffusion of oxygen into blood and carbon dioxide out."
+      },
+      {
+        "card": 16,
+        "note": "During inhalation, the diaphragm contracts and flattens, and external intercostal muscles lift the ribs. Thoracic volume increases, pressure falls and air enters the lungs."
+      },
+      {
+        "card": 17,
+        "note": "During quiet exhalation, the diaphragm and external intercostal muscles relax. Thoracic volume decreases, pressure rises and air moves out of the lungs."
+      },
+      {
+        "card": 18,
+        "note": "Haemoglobin in red blood cells binds oxygen in the lungs to form oxyhaemoglobin and releases oxygen in tissues where oxygen partial pressure is lower."
+      },
+      {
+        "card": 19,
+        "note": "Carbon dioxide is transported in blood mainly as hydrogencarbonate ions in plasma, with smaller amounts dissolved or bound to haemoglobin."
+      },
+      {
+        "card": 20,
+        "note": "Smoking damages cilia and lung tissues and increases the risk of respiratory diseases. Clean air, physical activity and avoiding tobacco smoke support respiratory health."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Excretion",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Excretion is the removal of metabolic waste products and substances present in excess of the body's needs. It helps prevent toxic accumulation and maintain a stable internal environment."
+      },
+      {
+        "card": 2,
+        "note": "Egestion is the removal of undigested food from the alimentary canal, whereas excretion removes substances produced by metabolism, such as carbon dioxide and nitrogenous wastes."
+      },
+      {
+        "card": 3,
+        "note": "Carbon dioxide is produced during cellular respiration and removed mainly through gas exchange surfaces. If it accumulates, it affects blood pH and normal cell function."
+      },
+      {
+        "card": 4,
+        "note": "Ammonia is highly toxic and requires much water for safe elimination. Many aquatic animals excrete it directly into surrounding water."
+      },
+      {
+        "card": 5,
+        "note": "Urea is produced in the liver from excess amino acids through deamination and the urea cycle. It is less toxic than ammonia and is excreted by mammals in urine."
+      },
+      {
+        "card": 6,
+        "note": "Uric acid is relatively insoluble and can be excreted with little water loss. It is the main nitrogenous waste in birds and many reptiles and insects."
+      },
+      {
+        "card": 7,
+        "note": "The human urinary system consists of kidneys, ureters, urinary bladder and urethra. The kidneys filter blood, regulate water and ion balance, and remove nitrogenous waste."
+      },
+      {
+        "card": 8,
+        "note": "A kidney contains an outer cortex, inner medulla and renal pelvis. Blood enters through the renal artery, and filtered blood leaves through the renal vein."
+      },
+      {
+        "card": 9,
+        "note": "The nephron is the functional unit of the kidney. It includes a renal corpuscle (glomerulus and Bowman's capsule), proximal convoluted tubule, loop of Henle, distal convoluted tubule and collecting duct."
+      },
+      {
+        "card": 10,
+        "note": "Ultrafiltration occurs in the glomerulus. High blood pressure forces water and small dissolved substances into Bowman's capsule, while blood cells and most plasma proteins remain in the capillaries."
+      },
+      {
+        "card": 11,
+        "note": "Selective reabsorption returns useful substances such as glucose, amino acids, needed ions and much water from the filtrate to the blood. Most reabsorption occurs in the proximal convoluted tubule."
+      },
+      {
+        "card": 12,
+        "note": "The loop of Henle establishes an osmotic gradient in the kidney medulla. This gradient enables water reabsorption from the collecting duct and helps produce concentrated urine."
+      },
+      {
+        "card": 13,
+        "note": "Antidiuretic hormone (ADH) increases the water permeability of collecting ducts. More ADH generally causes more water reabsorption and a smaller volume of more concentrated urine."
+      },
+      {
+        "card": 14,
+        "note": "The kidneys regulate blood pH by controlling hydrogen ion secretion and bicarbonate reabsorption. They also help maintain electrolyte balance and blood volume."
+      },
+      {
+        "card": 15,
+        "note": "Urine normally contains water, urea and dissolved salts. Glucose and significant amounts of protein are not normally present in healthy urine; their presence may indicate a health problem."
+      },
+      {
+        "card": 16,
+        "note": "The liver performs deamination of excess amino acids and converts the resulting ammonia into urea. It also detoxifies some substances and processes haemoglobin breakdown products."
+      },
+      {
+        "card": 17,
+        "note": "The skin contributes to excretion through sweat, which contains water, salts and small amounts of urea. Its major role is temperature regulation rather than removal of nitrogenous waste."
+      },
+      {
+        "card": 18,
+        "note": "Plants do not have specialised excretory organs. Waste products may diffuse out, be stored in leaves, bark or vacuoles, or be released as gums, resins and latex."
+      },
+      {
+        "card": 19,
+        "note": "Plants remove oxygen produced in photosynthesis and carbon dioxide produced in respiration by diffusion through stomata, lenticels and other surfaces."
+      },
+      {
+        "card": 20,
+        "note": "Homeostasis is the maintenance of relatively stable internal conditions. Excretion supports homeostasis by regulating water, salts, pH and concentrations of metabolic wastes."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Support and Movement",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Support maintains body shape and positions organs, while movement changes the position of an organism or its parts. Support systems may be hydrostatic, exoskeletal or endoskeletal."
+      },
+      {
+        "card": 2,
+        "note": "A hydrostatic skeleton uses fluid pressure within a body cavity, together with surrounding muscles, to support the body and produce movement. It occurs in organisms such as earthworms."
+      },
+      {
+        "card": 3,
+        "note": "An exoskeleton is a rigid external supporting structure. In arthropods it protects the body and provides sites for muscle attachment, but growth requires periodic moulting."
+      },
+      {
+        "card": 4,
+        "note": "An endoskeleton is an internal framework of cartilage and/or bone. It grows with the animal and provides support, protection and attachment points for muscles."
+      },
+      {
+        "card": 5,
+        "note": "Plant support comes from turgor pressure, cell walls and specialised strengthening tissues. Water-filled vacuoles press the cytoplasm against the cell wall and help keep herbaceous plants upright."
+      },
+      {
+        "card": 6,
+        "note": "Collenchyma consists of living cells with unevenly thickened walls and provides flexible support in growing plant regions such as young stems and leaf stalks."
+      },
+      {
+        "card": 7,
+        "note": "Sclerenchyma has thick, lignified walls and provides rigid support. Fibres and sclereids are common forms, and their cells are often dead at maturity."
+      },
+      {
+        "card": 8,
+        "note": "Xylem vessels strengthen plant organs because their walls contain lignin. This reinforcement helps stems resist bending and prevents water-conducting tubes from collapsing."
+      },
+      {
+        "card": 9,
+        "note": "The mammalian skeleton is divided into axial and appendicular parts. The axial skeleton includes the skull, vertebral column and rib cage; the appendicular skeleton includes limbs and girdles."
+      },
+      {
+        "card": 10,
+        "note": "Bone is a living connective tissue containing collagen and mineral salts, especially calcium phosphate. Collagen provides flexibility, while mineral deposits provide hardness."
+      },
+      {
+        "card": 11,
+        "note": "Cartilage is a flexible connective tissue found at joint surfaces, in the nose and ear, and in structures such as the tracheal rings. It reduces friction and absorbs shock."
+      },
+      {
+        "card": 12,
+        "note": "Joints are places where bones meet. Immovable joints provide stability, slightly movable joints allow limited movement, and synovial joints permit a wide range of movement."
+      },
+      {
+        "card": 13,
+        "note": "A synovial joint has a joint cavity containing synovial fluid, articular cartilage, a capsule and supporting ligaments. These features reduce friction and stabilise the joint."
+      },
+      {
+        "card": 14,
+        "note": "Ligaments connect bone to bone and stabilise joints. Tendons connect muscle to bone and transmit the pulling force generated by muscle contraction."
+      },
+      {
+        "card": 15,
+        "note": "Skeletal muscles usually work in antagonistic pairs. At the elbow, the biceps flexes the forearm while the triceps extends it; one contracts as the other relaxes."
+      },
+      {
+        "card": 16,
+        "note": "Muscle contraction involves interaction between actin and myosin filaments. Calcium ions and ATP are required for the cross-bridge cycle and sliding of filaments."
+      },
+      {
+        "card": 17,
+        "note": "Earthworms move using circular and longitudinal muscles acting against a fluid-filled body cavity. Setae grip the soil and help anchor segments during movement."
+      },
+      {
+        "card": 18,
+        "note": "Fish move through water using body muscles and fins. The streamlined body reduces drag, the tail provides thrust, and other fins assist steering and stability."
+      },
+      {
+        "card": 19,
+        "note": "Birds have lightweight but strong skeletons, powerful flight muscles and wings bearing feathers. Their body shape and feathers reduce drag and support flight."
+      },
+      {
+        "card": 20,
+        "note": "Locomotion in mammals involves coordinated action of bones, joints, muscles and nervous control. The arrangement of limbs and muscles differs according to habitat and mode of movement."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Reproduction",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Reproduction is the biological process by which organisms produce new individuals. It ensures continuity of a species but is not required for the survival of an individual organism."
+      },
+      {
+        "card": 2,
+        "note": "Asexual reproduction involves one parent and no fusion of gametes. Offspring are usually genetically very similar to the parent, apart from mutations."
+      },
+      {
+        "card": 3,
+        "note": "Binary fission is asexual reproduction in which one cell copies its genetic material and divides into two daughter cells. It is common in bacteria and occurs in some unicellular eukaryotes."
+      },
+      {
+        "card": 4,
+        "note": "Budding occurs when a small outgrowth develops on the parent and eventually separates or remains attached as a colony. Yeast and Hydra are common examples."
+      },
+      {
+        "card": 5,
+        "note": "Vegetative propagation in plants produces new individuals from roots, stems or leaves. Natural examples include runners, bulbs, rhizomes, tubers and suckers."
+      },
+      {
+        "card": 6,
+        "note": "Artificial vegetative propagation includes cutting, layering, grafting and budding. These methods preserve desirable characteristics and can produce plants that mature earlier than seed-grown plants."
+      },
+      {
+        "card": 7,
+        "note": "Sexual reproduction involves the formation of haploid gametes and their fusion at fertilisation to form a diploid zygote. It generates genetic variation among offspring."
+      },
+      {
+        "card": 8,
+        "note": "Meiosis reduces chromosome number by half and produces genetically varied haploid cells. Fertilisation restores the diploid chromosome number in the zygote."
+      },
+      {
+        "card": 9,
+        "note": "Flowers are the reproductive structures of angiosperms. The stamen is the male part, consisting of anther and filament; the carpel is the female part, including stigma, style and ovary."
+      },
+      {
+        "card": 10,
+        "note": "Pollination is the transfer of pollen grains from anther to stigma. It may be self-pollination within the same plant or cross-pollination between different plants of the same species."
+      },
+      {
+        "card": 11,
+        "note": "Wind-pollinated flowers commonly have exposed anthers, feathery stigmas and abundant light pollen. Insect-pollinated flowers often have scent, nectar, conspicuous petals and sticky pollen."
+      },
+      {
+        "card": 12,
+        "note": "After compatible pollen reaches a stigma, it may germinate and form a pollen tube that grows through the style to an ovule. Male nuclei travel through the tube for fertilisation."
+      },
+      {
+        "card": 13,
+        "note": "Double fertilisation in flowering plants involves one male nucleus fusing with the egg to form a diploid zygote and another fusing with polar nuclei to form triploid endosperm."
+      },
+      {
+        "card": 14,
+        "note": "After fertilisation, the ovule develops into a seed and the ovary usually develops into a fruit. The zygote forms the embryo, while endosperm commonly provides nourishment."
+      },
+      {
+        "card": 15,
+        "note": "Seed germination requires water, oxygen and a suitable temperature. Water activates enzymes and metabolism; oxygen supports respiration, and suitable warmth enables enzyme activity."
+      },
+      {
+        "card": 16,
+        "note": "Human male reproductive organs include testes, sperm ducts, accessory glands, urethra and penis. The testes produce sperm and testosterone."
+      },
+      {
+        "card": 17,
+        "note": "Human female reproductive organs include ovaries, oviducts, uterus, cervix and vagina. Ovaries produce ova and hormones; the uterus supports development of the embryo and foetus."
+      },
+      {
+        "card": 18,
+        "note": "Spermatogenesis occurs in seminiferous tubules of the testes and produces haploid sperm cells. Oogenesis occurs in the ovaries and produces an ovum through meiotic divisions."
+      },
+      {
+        "card": 19,
+        "note": "Fertilisation in humans usually occurs in the oviduct. The zygote divides by mitosis as it travels towards the uterus, where implantation occurs in the endometrium."
+      },
+      {
+        "card": 20,
+        "note": "The placenta allows exchange of oxygen, nutrients and wastes between maternal and foetal blood without normally mixing the two blood supplies. It also produces hormones that help maintain pregnancy."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Growth",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Growth is a permanent increase in size, dry mass or cell number. It results from cell division, cell enlargement and, in many organisms, differentiation."
+      },
+      {
+        "card": 2,
+        "note": "Development includes changes in form and function as an organism matures. Growth is quantitative, while development includes qualitative changes such as tissue specialisation."
+      },
+      {
+        "card": 3,
+        "note": "Cell division by mitosis produces genetically similar daughter cells and is important for growth, tissue repair and replacement of worn-out cells."
+      },
+      {
+        "card": 4,
+        "note": "Cell enlargement occurs when cells increase their volume through synthesis of cytoplasm and other components. In plants, water uptake and vacuole expansion contribute strongly to cell enlargement."
+      },
+      {
+        "card": 5,
+        "note": "Meristems are regions of actively dividing plant cells. Apical meristems at root and shoot tips cause primary growth, increasing length."
+      },
+      {
+        "card": 6,
+        "note": "Lateral meristems, including vascular cambium and cork cambium, contribute to secondary growth in many woody plants by increasing thickness."
+      },
+      {
+        "card": 7,
+        "note": "Plant growth is often indeterminate because meristems remain active throughout life. Animal growth is commonly more determinate, although patterns vary among species."
+      },
+      {
+        "card": 8,
+        "note": "Growth in animals depends on inherited factors, nutrition, hormones, health and environmental conditions. Adequate protein, energy, minerals and vitamins are essential for normal development."
+      },
+      {
+        "card": 9,
+        "note": "Auxins are plant growth regulators that promote cell elongation in many shoots and are involved in apical dominance, root initiation and tropic responses."
+      },
+      {
+        "card": 10,
+        "note": "Gibberellins promote stem elongation, seed germination and, in some plants, flowering and fruit development. They can break dormancy in certain seeds."
+      },
+      {
+        "card": 11,
+        "note": "Cytokinins stimulate cell division and can delay leaf senescence. Their interaction with auxins influences organ formation in plant tissues."
+      },
+      {
+        "card": 12,
+        "note": "Ethylene is a gaseous plant hormone involved in fruit ripening, leaf abscission and responses to stress. Commercial fruit storage may control ethylene exposure to manage ripening."
+      },
+      {
+        "card": 13,
+        "note": "Growth curves show changes in size or mass over time. Many organisms display a lag phase, rapid growth phase and slowing or stationary phase as resources or developmental limits intervene."
+      },
+      {
+        "card": 14,
+        "note": "During seed germination, stored food is mobilised by enzymes to support embryo growth before the seedling becomes fully photosynthetic."
+      },
+      {
+        "card": 15,
+        "note": "Metamorphosis is a developmental change in body form. In insects it may be complete, with egg, larva, pupa and adult stages, or incomplete, with nymphs resembling small adults."
+      },
+      {
+        "card": 16,
+        "note": "Amphibians commonly undergo metamorphosis from aquatic larvae to adults. Changes include development of limbs and lungs and modification of the digestive and respiratory systems."
+      },
+      {
+        "card": 17,
+        "note": "Ageing involves progressive changes in cells and tissues that can reduce function. It is influenced by genetic, environmental and lifestyle factors."
+      },
+      {
+        "card": 18,
+        "note": "Growth can be measured using length, height, fresh mass, dry mass or cell number. Dry mass is often more reliable for plant growth studies because it is less affected by water content."
+      },
+      {
+        "card": 19,
+        "note": "An organism's growth rate is the change in a measured quantity divided by the time taken. Comparisons require consistent methods and suitable time intervals."
+      },
+      {
+        "card": 20,
+        "note": "Balanced nutrition, clean water, suitable temperature and disease prevention support healthy growth. Deficiencies or chronic illness can slow normal development."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Coordination and Control",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Coordination is the integration of activities of different organs and systems so that an organism responds appropriately to internal and external changes."
+      },
+      {
+        "card": 2,
+        "note": "In animals, coordination is achieved mainly by the nervous system and endocrine system. Nervous responses are usually rapid and short-lived; hormonal responses are often slower and longer-lasting."
+      },
+      {
+        "card": 3,
+        "note": "A neurone is a specialised cell that transmits nerve impulses. Typical parts include dendrites, a cell body containing the nucleus and an axon."
+      },
+      {
+        "card": 4,
+        "note": "sensory neurones carry impulses from receptors towards the central nervous system, motor neurones carry impulses from the central nervous system to effectors, and relay neurones connect neurones within the CNS."
+      },
+      {
+        "card": 5,
+        "note": "A synapse is a junction between neurones or between a neurone and an effector. Chemical neurotransmitters cross the synaptic cleft and bind to receptors on the next cell."
+      },
+      {
+        "card": 6,
+        "note": "A reflex action is a rapid, automatic response to a stimulus. It helps protect the body and may occur without conscious decision-making."
+      },
+      {
+        "card": 7,
+        "note": "A reflex arc commonly includes a receptor, sensory neurone, relay neurone in the CNS, motor neurone and effector. The exact pathway depends on the reflex."
+      },
+      {
+        "card": 8,
+        "note": "Receptors detect stimuli such as light, sound, pressure, temperature and chemicals. Effectors, usually muscles or glands, produce the response."
+      },
+      {
+        "card": 9,
+        "note": "The central nervous system consists of the brain and spinal cord. The peripheral nervous system consists of nerves and ganglia connecting the CNS to the rest of the body."
+      },
+      {
+        "card": 10,
+        "note": "The cerebrum is involved in conscious thought, memory, interpretation of sensory information and voluntary movement. Different regions have specialised functions."
+      },
+      {
+        "card": 11,
+        "note": "The cerebellum coordinates muscle activity, posture and balance. The medulla oblongata controls vital involuntary functions such as breathing rate and heart activity."
+      },
+      {
+        "card": 12,
+        "note": "The spinal cord conducts impulses between the brain and body and coordinates many reflex actions. Vertebrae and meninges help protect it."
+      },
+      {
+        "card": 13,
+        "note": "The eye focuses light onto the retina. The cornea and lens refract light, the iris controls pupil size, and photoreceptors convert light into nerve signals."
+      },
+      {
+        "card": 14,
+        "note": "Rods are sensitive to low light and support dim-light vision but do not distinguish colour well. Cones function best in brighter light and provide colour vision and high visual acuity."
+      },
+      {
+        "card": 15,
+        "note": "Accommodation is adjustment of lens shape to focus objects at different distances. Ciliary muscles and suspensory ligaments alter lens curvature."
+      },
+      {
+        "card": 16,
+        "note": "The ear is involved in hearing and balance. Sound vibrations pass through the outer and middle ear to the cochlea, where hair cells convert mechanical movement into nerve impulses."
+      },
+      {
+        "card": 17,
+        "note": "The semicircular canals detect rotational movements of the head, while the utricle and saccule detect linear acceleration and head position relative to gravity."
+      },
+      {
+        "card": 18,
+        "note": "The skin contains receptors for touch, pressure, pain and temperature. It also protects the body and contributes to temperature regulation through sweating and changes in blood flow."
+      },
+      {
+        "card": 19,
+        "note": "The nose contains olfactory receptors that detect airborne chemicals, while taste buds on the tongue detect dissolved chemicals associated with taste."
+      },
+      {
+        "card": 20,
+        "note": "Endocrine glands release hormones into the blood. Pituitary, thyroid, parathyroid, adrenal glands, pancreas and gonads produce hormones that regulate growth, metabolism, stress, blood glucose and reproduction."
+      }
+    ]
   }
 ]
