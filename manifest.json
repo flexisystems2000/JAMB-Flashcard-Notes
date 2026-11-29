@@ -20,11 +20,13 @@
     },
     {
       "name": "Biology",
-      "status": "complete"
+      "status": "complete",
+      "file": "subjects/biology.json"
     },
     {
       "name": "Chemistry",
-      "status": "complete"
+      "status": "complete",
+      "file": "subjects/chemistry.json"
     },
     {
       "name": "Christian Religious Studies",
@@ -113,7 +115,8 @@
     },
     {
       "name": "Physics",
-      "status": "complete"
+      "status": "complete",
+      "file": "subjects/physics.json"
     },
     {
       "name": "Principles of Accounts",
@@ -153,5 +156,5 @@
     "Principles of Accounts",
     "Yoruba"
   ],
-  "notes": "All 25 JAMB subjects are marked complete. Final batch uploaded: Physical and Health Education, Principles of Accounts and Yoruba. Each topic contains 20 sequential revision notes."
+  "notes": "All 25 JAMB subjects are marked complete and linked to their subject JSON files. Most topics contain 20 sequential revision notes; Physics contains some topics with more than 20 notes."
 }
