@@ -2234,5 +2234,435 @@
         "note": "Good reproductive management includes sound nutrition, disease prevention, breeding records and appropriate care of pregnant animals and newborns."
       }
     ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Animal Nutrition",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Animal nutrition is the study of feed nutrients, their digestion, absorption and use by farm animals."
+      },
+      {
+        "card": 2,
+        "note": "Carbohydrates are major energy sources in animal diets and are abundant in grains and many plant feeds."
+      },
+      {
+        "card": 3,
+        "note": "Proteins supply amino acids needed for growth, tissue repair, enzymes, hormones and production."
+      },
+      {
+        "card": 4,
+        "note": "Fats and oils are concentrated energy sources and help the body absorb fat-soluble vitamins."
+      },
+      {
+        "card": 5,
+        "note": "Minerals support bones, teeth, fluid balance, nerve function, enzyme activity and other body processes."
+      },
+      {
+        "card": 6,
+        "note": "Calcium and phosphorus are important for bones and eggshell formation; their balance is important in livestock diets."
+      },
+      {
+        "card": 7,
+        "note": "Vitamins are organic nutrients required in small amounts for normal metabolism and health."
+      },
+      {
+        "card": 8,
+        "note": "Vitamin A supports vision and epithelial tissues, while vitamin D helps regulate calcium and phosphorus use."
+      },
+      {
+        "card": 9,
+        "note": "Water is essential for digestion, transport, temperature regulation, waste removal and milk production."
+      },
+      {
+        "card": 10,
+        "note": "Roughages contain relatively high fibre and include pasture grasses, hay and some crop residues."
+      },
+      {
+        "card": 11,
+        "note": "Concentrates are relatively rich in energy or protein and include cereal grains, oilseed cakes and bran."
+      },
+      {
+        "card": 12,
+        "note": "Energy feeds such as maize and sorghum provide carbohydrates, while oilseed cakes are common protein supplements."
+      },
+      {
+        "card": 13,
+        "note": "A balanced ration supplies nutrients in appropriate amounts for an animal's species, age, body size and production level."
+      },
+      {
+        "card": 14,
+        "note": "A maintenance ration meets basic needs for body upkeep without supporting significant growth, pregnancy or production."
+      },
+      {
+        "card": 15,
+        "note": "A production ration supplies nutrients beyond maintenance for growth, pregnancy, milk, eggs, work or meat gain."
+      },
+      {
+        "card": 16,
+        "note": "Hay is forage preserved by drying, whereas silage is forage preserved by controlled fermentation in airtight conditions."
+      },
+      {
+        "card": 17,
+        "note": "Ration formulation considers nutrient requirements, feed availability, cost, palatability and digestibility."
+      },
+      {
+        "card": 18,
+        "note": "Protein deficiency can cause poor growth, reduced production, weight loss and impaired tissue repair."
+      },
+      {
+        "card": 19,
+        "note": "Mineral deficiency may cause weak bones, poor eggshell quality, reproductive problems or abnormal appetite depending on the mineral."
+      },
+      {
+        "card": 20,
+        "note": "Feed should be clean, suitable for the animal and stored to prevent mould, contamination and nutrient loss."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Livestock Management",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Livestock management covers housing, feeding, breeding, sanitation, health care and routine handling of farm animals."
+      },
+      {
+        "card": 2,
+        "note": "Extensive management allows animals to obtain much of their feed by grazing over relatively large areas."
+      },
+      {
+        "card": 3,
+        "note": "Semi-intensive management combines grazing or outdoor access with supplementary feeding and housing."
+      },
+      {
+        "card": 4,
+        "note": "Intensive management keeps animals in a controlled area where feeding, housing and production are closely managed."
+      },
+      {
+        "card": 5,
+        "note": "Good livestock housing protects animals from rain, excessive heat, predators and theft while allowing ventilation."
+      },
+      {
+        "card": 6,
+        "note": "Floor space should be adequate for the species and age group to reduce stress, injury and disease transmission."
+      },
+      {
+        "card": 7,
+        "note": "Clean drinking water must be continuously available because water shortage quickly reduces feed intake and performance."
+      },
+      {
+        "card": 8,
+        "note": "Feed troughs and drinkers should be positioned and cleaned to reduce contamination and competition."
+      },
+      {
+        "card": 9,
+        "note": "Newly purchased animals should be observed separately before joining the main herd or flock."
+      },
+      {
+        "card": 10,
+        "note": "Quarantine helps prevent the introduction of infectious diseases and parasites into a livestock unit."
+      },
+      {
+        "card": 11,
+        "note": "Routine sanitation includes removing waste, cleaning equipment and keeping pens and surroundings dry where appropriate."
+      },
+      {
+        "card": 12,
+        "note": "Manure can be composted and used as an organic fertiliser when handled and applied properly."
+      },
+      {
+        "card": 13,
+        "note": "Brooding provides young chicks with suitable warmth, ventilation, feed and water during early life."
+      },
+      {
+        "card": 14,
+        "note": "Young ruminants need adequate colostrum soon after birth to receive maternal antibodies and early nutrition."
+      },
+      {
+        "card": 15,
+        "note": "Breeding stock should be selected for health, fertility, adaptation and productive traits."
+      },
+      {
+        "card": 16,
+        "note": "Accurate records of births, deaths, feed use, treatments and production help evaluate livestock performance."
+      },
+      {
+        "card": 17,
+        "note": "Stocking density should match housing capacity, ventilation, feed supply and welfare needs."
+      },
+      {
+        "card": 18,
+        "note": "Routine observation helps detect reduced appetite, abnormal behaviour, lameness or other early signs of illness."
+      },
+      {
+        "card": 19,
+        "note": "Humane handling reduces fear and injury and makes weighing, examination and movement safer."
+      },
+      {
+        "card": 20,
+        "note": "Marketing or slaughter planning should consider animal condition, buyer requirements, transport and applicable welfare rules."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Animal Health",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Animal health is the state of physical and functional well-being that allows livestock to grow, reproduce and produce normally."
+      },
+      {
+        "card": 2,
+        "note": "Pathology is the study of diseases and the structural or functional changes they cause in animals."
+      },
+      {
+        "card": 3,
+        "note": "Pathogens that cause livestock disease include viruses, bacteria, fungi and protozoa."
+      },
+      {
+        "card": 4,
+        "note": "Environmental stress, poor nutrition, overcrowding and unhygienic housing can increase susceptibility to disease."
+      },
+      {
+        "card": 5,
+        "note": "Foot-and-mouth disease is a highly contagious viral disease of cloven-hoofed animals and can cause fever and lesions around the mouth and feet."
+      },
+      {
+        "card": 6,
+        "note": "Newcastle disease is a contagious viral disease of poultry that may cause respiratory, digestive or nervous signs."
+      },
+      {
+        "card": 7,
+        "note": "Rinderpest was a devastating viral disease of cattle and has been declared eradicated globally."
+      },
+      {
+        "card": 8,
+        "note": "Anthrax is a serious bacterial disease affecting livestock and people; suspected cases require urgent official veterinary attention."
+      },
+      {
+        "card": 9,
+        "note": "Brucellosis is a bacterial disease that can cause reproductive losses in animals and may also infect humans."
+      },
+      {
+        "card": 10,
+        "note": "Coccidiosis is caused by protozoan parasites and commonly affects the intestinal tract of young livestock and poultry."
+      },
+      {
+        "card": 11,
+        "note": "Ringworm is a contagious fungal skin infection that can spread between animals and sometimes to people."
+      },
+      {
+        "card": 12,
+        "note": "Endoparasites live inside the host, including roundworms, tapeworms and flukes."
+      },
+      {
+        "card": 13,
+        "note": "Ectoparasites live on the body surface and include ticks, lice, mites and fleas."
+      },
+      {
+        "card": 14,
+        "note": "Ticks can weaken animals through blood feeding and may transmit disease-causing organisms."
+      },
+      {
+        "card": 15,
+        "note": "Parasite life cycles may involve eggs, larvae, intermediate hosts and adult stages depending on the species."
+      },
+      {
+        "card": 16,
+        "note": "Vaccination stimulates immunity against specified infectious diseases and should follow veterinary schedules."
+      },
+      {
+        "card": 17,
+        "note": "Biosecurity includes controlling animal movement, cleaning equipment, isolating sick animals and managing visitors."
+      },
+      {
+        "card": 18,
+        "note": "Dipping and spraying are methods used to control certain external parasites when approved products and directions are followed."
+      },
+      {
+        "card": 19,
+        "note": "Deworming programmes should be based on veterinary advice and local parasite risks to reduce treatment failure and resistance."
+      },
+      {
+        "card": 20,
+        "note": "Prompt diagnosis, appropriate treatment, isolation and good records help limit disease spread and production losses."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Fisheries and Wildlife",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Fisheries deals with the breeding, harvesting, processing and management of fish and other aquatic resources."
+      },
+      {
+        "card": 2,
+        "note": "Aquaculture is the controlled farming of aquatic organisms, while capture fisheries harvest naturally occurring stocks."
+      },
+      {
+        "card": 3,
+        "note": "Tilapia and catfish are important farmed fish groups in West Africa because they can perform well in suitable pond systems."
+      },
+      {
+        "card": 4,
+        "note": "Extensive fish production depends largely on natural food and relatively low stocking and input levels."
+      },
+      {
+        "card": 5,
+        "note": "Semi-intensive fish culture supplements natural pond productivity with inputs such as fertiliser and supplementary feed."
+      },
+      {
+        "card": 6,
+        "note": "Intensive fish culture uses higher stocking densities and greater management of feeding, water quality and health."
+      },
+      {
+        "card": 7,
+        "note": "Site selection for a fish pond should consider reliable water, soil suitability, drainage, access, security and market distance."
+      },
+      {
+        "card": 8,
+        "note": "Clayey soils often hold pond water better than very sandy soils, although site assessment is still necessary."
+      },
+      {
+        "card": 9,
+        "note": "Pond liming can help correct acidity and improve conditions for natural food production when soil and water tests indicate a need."
+      },
+      {
+        "card": 10,
+        "note": "Pond fertilisation increases natural food organisms when applied appropriately and monitored to avoid poor water quality."
+      },
+      {
+        "card": 11,
+        "note": "Desilting removes accumulated sediment from ponds and can restore depth and water-holding capacity."
+      },
+      {
+        "card": 12,
+        "note": "Dissolved oxygen is essential for fish respiration; low levels can cause stress, poor feeding and fish deaths."
+      },
+      {
+        "card": 13,
+        "note": "Overfeeding wastes feed, increases organic loading and can reduce water quality."
+      },
+      {
+        "card": 14,
+        "note": "Fish harvesting methods include nets, traps, hooks and lines, selected according to species and production system."
+      },
+      {
+        "card": 15,
+        "note": "Fish preservation methods include icing, freezing, smoking, salting, drying and appropriate packaging."
+      },
+      {
+        "card": 16,
+        "note": "Smoking reduces moisture and can add flavour, but safe processing and storage are needed to prevent contamination."
+      },
+      {
+        "card": 17,
+        "note": "Fishery regulations control matters such as mesh size, closed seasons, protected species and fishing areas."
+      },
+      {
+        "card": 18,
+        "note": "Wildlife management protects wild animal populations and their habitats while regulating sustainable use."
+      },
+      {
+        "card": 19,
+        "note": "Game reserves and national parks help conserve wildlife, habitats, biodiversity and opportunities for research and tourism."
+      },
+      {
+        "card": 20,
+        "note": "Habitat destruction, illegal hunting, pollution and unsustainable harvesting threaten wildlife populations."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Bee-keeping (Apiculture)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Apiculture is the keeping and management of honeybees for honey, beeswax and other products and services."
+      },
+      {
+        "card": 2,
+        "note": "Honeybees contribute to crop pollination, which can improve fruit and seed set in many flowering plants."
+      },
+      {
+        "card": 3,
+        "note": "A honeybee colony commonly contains one queen, many worker bees and seasonally present drones."
+      },
+      {
+        "card": 4,
+        "note": "The queen is the main reproductive female and lays eggs that maintain the colony population."
+      },
+      {
+        "card": 5,
+        "note": "Worker bees are non-reproductive females that perform tasks such as cleaning, nursing, guarding and foraging."
+      },
+      {
+        "card": 6,
+        "note": "Drones are male bees whose main biological role is mating with a queen."
+      },
+      {
+        "card": 7,
+        "note": "Bees undergo complete metamorphosis through egg, larva, pupa and adult stages."
+      },
+      {
+        "card": 8,
+        "note": "Worker bees collect nectar, which is processed and stored as honey in wax comb cells."
+      },
+      {
+        "card": 9,
+        "note": "Bees collect pollen as a major source of protein and other nutrients for developing brood."
+      },
+      {
+        "card": 10,
+        "note": "Beeswax is secreted by worker bees and used to construct the hexagonal cells of the comb."
+      },
+      {
+        "card": 11,
+        "note": "Traditional bee-keeping may use locally made hives, while modern systems often use movable-frame hives."
+      },
+      {
+        "card": 12,
+        "note": "Movable-frame hives allow inspection and honey harvesting with less destruction of the colony than many traditional methods."
+      },
+      {
+        "card": 13,
+        "note": "Common equipment includes a hive, protective veil, suit, gloves, smoker, hive tool and suitable honey containers."
+      },
+      {
+        "card": 14,
+        "note": "A smoker produces cool smoke that can calm bees during hive inspection when used correctly."
+      },
+      {
+        "card": 15,
+        "note": "Protective clothing reduces the risk of stings during hive management."
+      },
+      {
+        "card": 16,
+        "note": "Bee colonies should be located where there is forage, water, suitable shade, low disturbance and safe access."
+      },
+      {
+        "card": 17,
+        "note": "Beekeepers should avoid disturbing colonies unnecessarily and should inspect hives at suitable times and conditions."
+      },
+      {
+        "card": 18,
+        "note": "Harvested honey should be extracted and stored in clean, food-grade containers to prevent contamination."
+      },
+      {
+        "card": 19,
+        "note": "Colony pests, diseases, pesticide exposure and shortage of flowering plants can reduce bee productivity."
+      },
+      {
+        "card": 20,
+        "note": "Apiculture provides income, pollination services and products such as honey, beeswax, propolis and pollen."
+      }
+    ]
   }
 ]
