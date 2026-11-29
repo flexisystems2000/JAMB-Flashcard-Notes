@@ -53,7 +53,8 @@
     },
     {
       "name": "French",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/french.json"
     },
     {
       "name": "Geography",
@@ -67,7 +68,8 @@
     },
     {
       "name": "Hausa",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/hausa.json"
     },
     {
       "name": "History",
@@ -76,11 +78,13 @@
     },
     {
       "name": "Home Economics",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/home-economics.json"
     },
     {
       "name": "Igbo",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/igbo.json"
     },
     {
       "name": "Islamic Religious Studies",
@@ -129,7 +133,11 @@
     "Art",
     "English Language",
     "Arabic",
-    "Computer Studies"
+    "Computer Studies",
+    "French",
+    "Hausa",
+    "Igbo",
+    "Home Economics"
   ],
-  "notes": "Arabic expanded to 26 syllabus topics with 20 sequential note cards each (520 total). Computer Studies expanded to 36 syllabus topics with 20 sequential note cards each (720 total)."
+  "notes": "French, Hausa, Igbo and Home Economics added in the second batch. Each uploaded file has 20 sequential notes per listed topic."
 }
