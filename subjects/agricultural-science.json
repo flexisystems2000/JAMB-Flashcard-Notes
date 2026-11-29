@@ -1804,5 +1804,435 @@
         "note": "Pesticide misuse can cause residues, poisoning of non-target organisms, resistance and environmental contamination."
       }
     ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Forest Management (Silviculture)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Silviculture is the science and practice of establishing, tending, regenerating and managing forest stands."
+      },
+      {
+        "card": 2,
+        "note": "Forests provide timber for construction, furniture, poles, paper pulp and manufactured products."
+      },
+      {
+        "card": 3,
+        "note": "Non-timber forest products include fruits, nuts, medicinal plants, fibres, gums, resins, honey and fuelwood."
+      },
+      {
+        "card": 4,
+        "note": "Forests protect watersheds by intercepting rainfall, improving infiltration and reducing rapid surface runoff."
+      },
+      {
+        "card": 5,
+        "note": "Forest vegetation stores carbon in trunks, branches, roots and soil, contributing to climate regulation."
+      },
+      {
+        "card": 6,
+        "note": "Biodiversity conservation protects the variety of organisms and the habitats on which they depend."
+      },
+      {
+        "card": 7,
+        "note": "Deforestation is the conversion or permanent removal of forest cover, often for farming, settlement, logging or infrastructure."
+      },
+      {
+        "card": 8,
+        "note": "Forest degradation reduces the quality and ecological functions of a forest even when some tree cover remains."
+      },
+      {
+        "card": 9,
+        "note": "Afforestation establishes forest on land that has not recently carried forest, while reforestation restores tree cover on previously forested land."
+      },
+      {
+        "card": 10,
+        "note": "Natural regeneration allows trees to re-establish from seeds, sprouts or existing seedlings without full replanting."
+      },
+      {
+        "card": 11,
+        "note": "Selective logging removes chosen trees while retaining part of the forest stand, but poor practice can still damage vegetation."
+      },
+      {
+        "card": 12,
+        "note": "Clear-felling removes most or all trees from a defined area and requires planning for regeneration and soil protection."
+      },
+      {
+        "card": 13,
+        "note": "Taungya combines tree establishment with temporary crop cultivation between young trees during early plantation development."
+      },
+      {
+        "card": 14,
+        "note": "Alley cropping grows crops between rows of trees or shrubs, often to provide mulch, fodder or soil improvement."
+      },
+      {
+        "card": 15,
+        "note": "Agroforestry integrates trees with crops and/or livestock to provide multiple products and environmental benefits."
+      },
+      {
+        "card": 16,
+        "note": "Forest reserves are areas set aside for regulated conservation and use under applicable laws and management plans."
+      },
+      {
+        "card": 17,
+        "note": "Fire management includes prevention, monitoring and controlled responses to reduce destructive wildfires."
+      },
+      {
+        "card": 18,
+        "note": "Illegal logging and uncontrolled fuelwood collection can reduce forest resources and damage habitats."
+      },
+      {
+        "card": 19,
+        "note": "Sustainable forest management balances present use with regeneration, biodiversity, soil protection and future needs."
+      },
+      {
+        "card": 20,
+        "note": "Community participation and clear tenure arrangements can improve compliance with forest conservation programmes."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Forms and Classification of Major Farm Animals in West Africa",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Farm animals are domesticated or managed animals kept for food, raw materials, work, income or other useful services."
+      },
+      {
+        "card": 2,
+        "note": "Livestock can be classified into ruminants and non-ruminants according to digestive anatomy and feeding physiology."
+      },
+      {
+        "card": 3,
+        "note": "Cattle are large ruminants kept for meat, milk, hides, manure and draught power in some production systems."
+      },
+      {
+        "card": 4,
+        "note": "Sheep are small ruminants kept mainly for meat, skin, wool in some breeds and manure."
+      },
+      {
+        "card": 5,
+        "note": "Goats are hardy small ruminants valued for meat, milk, skin and their ability to browse shrubs and trees."
+      },
+      {
+        "card": 6,
+        "note": "Pigs are non-ruminants with rapid growth and high reproductive potential when properly managed."
+      },
+      {
+        "card": 7,
+        "note": "Domestic fowl are kept for eggs, meat, feathers and income in backyard and commercial systems."
+      },
+      {
+        "card": 8,
+        "note": "Rabbits are small mammals kept mainly for meat, breeding stock and manure."
+      },
+      {
+        "card": 9,
+        "note": "Indigenous cattle breeds in West Africa include White Fulani, Sokoto Gudali and N'Dama."
+      },
+      {
+        "card": 10,
+        "note": "White Fulani cattle are known for their white coat, often with dark points, and are widely associated with northern Nigeria."
+      },
+      {
+        "card": 11,
+        "note": "Sokoto Gudali cattle are a zebu type valued for beef and adaptation to hot environments."
+      },
+      {
+        "card": 12,
+        "note": "N'Dama cattle are trypanotolerant and are important in some humid and sub-humid West African areas."
+      },
+      {
+        "card": 13,
+        "note": "West African Dwarf sheep are adapted to humid zones and are relatively small-bodied."
+      },
+      {
+        "card": 14,
+        "note": "West African Dwarf goats are small, hardy and adapted to humid environments where some larger breeds face disease pressure."
+      },
+      {
+        "card": 15,
+        "note": "Local poultry breeds are often hardy under scavenging systems but generally have lower output than specialised commercial strains."
+      },
+      {
+        "card": 16,
+        "note": "Broiler chickens are selected for rapid meat production, while layers are selected for sustained egg production."
+      },
+      {
+        "card": 17,
+        "note": "Animal breed selection should consider adaptation, productivity, disease resistance, feed availability and market demand."
+      },
+      {
+        "card": 18,
+        "note": "External features help identify species and breeds, including body shape, coat, horns, ears, tail and feet."
+      },
+      {
+        "card": 19,
+        "note": "Ruminants have a multi-compartment stomach, while pigs, rabbits and poultry are non-ruminants with different digestive structures."
+      },
+      {
+        "card": 20,
+        "note": "Farm animal distribution is influenced by climate, feed resources, disease prevalence, cultural preferences and market access."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "General Terminologies in Animal Production",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Animal husbandry is the care, breeding, feeding and management of farm animals for useful products."
+      },
+      {
+        "card": 2,
+        "note": "Calving is the process of giving birth in cattle."
+      },
+      {
+        "card": 3,
+        "note": "Kidding is the process of giving birth in goats."
+      },
+      {
+        "card": 4,
+        "note": "Lambing is the process of giving birth in sheep."
+      },
+      {
+        "card": 5,
+        "note": "Farrowing is the process of giving birth in pigs."
+      },
+      {
+        "card": 6,
+        "note": "Parturition is the general biological term for the act of giving birth."
+      },
+      {
+        "card": 7,
+        "note": "Incubation is the maintenance of fertilised eggs under suitable conditions until hatching."
+      },
+      {
+        "card": 8,
+        "note": "Hatching is the emergence of a young bird from an egg."
+      },
+      {
+        "card": 9,
+        "note": "Castration is the removal or inactivation of the testes to prevent reproduction and influence management."
+      },
+      {
+        "card": 10,
+        "note": "Capons are castrated male chickens raised for meat in some production systems."
+      },
+      {
+        "card": 11,
+        "note": "Veal is meat from a young calf, while beef is meat from cattle more generally."
+      },
+      {
+        "card": 12,
+        "note": "Mutton is meat from an adult sheep, while lamb is meat from a young sheep."
+      },
+      {
+        "card": 13,
+        "note": "Chevon is meat from goats, while kid meat refers to meat from a young goat."
+      },
+      {
+        "card": 14,
+        "note": "Gestation is the period during which the embryo or foetus develops in the uterus before birth."
+      },
+      {
+        "card": 15,
+        "note": "Lactation is the production and secretion of milk by the mammary glands after birth."
+      },
+      {
+        "card": 16,
+        "note": "Weaning is the gradual or complete change of a young animal from milk to other feeds."
+      },
+      {
+        "card": 17,
+        "note": "Ration is the total quantity of feed offered to an animal over a specified period, commonly one day."
+      },
+      {
+        "card": 18,
+        "note": "Balanced ration supplies nutrients in suitable amounts and proportions for an animal's needs."
+      },
+      {
+        "card": 19,
+        "note": "Brooding is the provision of warmth and care to young chicks during their early life."
+      },
+      {
+        "card": 20,
+        "note": "Flock refers to a group of birds or sheep managed together, while herd commonly refers to cattle or goats."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Anatomy and Physiology of Farm Animals",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Anatomy studies the structures of animal bodies, while physiology studies how those structures function."
+      },
+      {
+        "card": 2,
+        "note": "Cells are the basic structural and functional units of animal tissues and organs."
+      },
+      {
+        "card": 3,
+        "note": "Tissues are groups of similar cells working together; major types include epithelial, connective, muscle and nervous tissue."
+      },
+      {
+        "card": 4,
+        "note": "The skeletal system supports the body, protects organs and provides attachment points for muscles."
+      },
+      {
+        "card": 5,
+        "note": "Muscles produce movement by contracting and relaxing in response to nerve signals."
+      },
+      {
+        "card": 6,
+        "note": "The digestive system breaks feed into absorbable nutrients and removes undigested material."
+      },
+      {
+        "card": 7,
+        "note": "Ruminants have a four-compartment stomach: rumen, reticulum, omasum and abomasum."
+      },
+      {
+        "card": 8,
+        "note": "The rumen contains microorganisms that ferment fibrous feed and produce volatile fatty acids used for energy."
+      },
+      {
+        "card": 9,
+        "note": "The reticulum works with the rumen in mixing feed and may trap heavy foreign materials."
+      },
+      {
+        "card": 10,
+        "note": "The omasum absorbs water and some minerals and further reduces feed particle size."
+      },
+      {
+        "card": 11,
+        "note": "The abomasum is the true glandular stomach where acid and digestive enzymes act on feed."
+      },
+      {
+        "card": 12,
+        "note": "Non-ruminants such as pigs have a simple stomach and rely more heavily on enzymatic digestion."
+      },
+      {
+        "card": 13,
+        "note": "Poultry have a crop for temporary feed storage, a proventriculus for chemical digestion and a gizzard for grinding."
+      },
+      {
+        "card": 14,
+        "note": "The respiratory system exchanges oxygen and carbon dioxide between the animal and its environment."
+      },
+      {
+        "card": 15,
+        "note": "The circulatory system transports oxygen, nutrients, hormones and waste products through blood."
+      },
+      {
+        "card": 16,
+        "note": "The urinary system removes metabolic wastes and helps regulate water and salt balance."
+      },
+      {
+        "card": 17,
+        "note": "The nervous system coordinates movement, sensation and responses to internal and external conditions."
+      },
+      {
+        "card": 18,
+        "note": "The reproductive system produces gametes and supports fertilisation and development of offspring."
+      },
+      {
+        "card": 19,
+        "note": "Heat stress can reduce feed intake, growth, fertility and milk or egg production in farm animals."
+      },
+      {
+        "card": 20,
+        "note": "Ventilation, shade, clean water and appropriate stocking density help reduce environmental stress in livestock housing."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Reproduction in Farm Animals",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Reproduction ensures continuation of farm animal populations and the transfer of desirable traits to offspring."
+      },
+      {
+        "card": 2,
+        "note": "Gametogenesis is the process by which male and female reproductive cells are formed."
+      },
+      {
+        "card": 3,
+        "note": "Spermatogenesis occurs in the testes and produces sperm cells."
+      },
+      {
+        "card": 4,
+        "note": "Oogenesis occurs in the ovaries and produces ova or egg cells."
+      },
+      {
+        "card": 5,
+        "note": "Fertilisation is the fusion of male and female gametes to form a zygote."
+      },
+      {
+        "card": 6,
+        "note": "The oestrous cycle is the recurring reproductive cycle of female mammals that are not pregnant."
+      },
+      {
+        "card": 7,
+        "note": "Heat or oestrus is the period when a female is sexually receptive and may accept mating."
+      },
+      {
+        "card": 8,
+        "note": "Signs of heat in cattle can include restlessness, mounting other animals, standing to be mounted and clear mucus discharge."
+      },
+      {
+        "card": 9,
+        "note": "Ovulation is the release of an egg from a mature ovarian follicle."
+      },
+      {
+        "card": 10,
+        "note": "Estrogen is associated with signs of heat, while progesterone helps maintain the uterine environment during pregnancy."
+      },
+      {
+        "card": 11,
+        "note": "Gestation is the interval between conception and birth; its length differs among farm animal species."
+      },
+      {
+        "card": 12,
+        "note": "Parturition is the process of giving birth and involves coordinated hormonal and muscular changes."
+      },
+      {
+        "card": 13,
+        "note": "Secondary sexual characteristics are physical differences between males and females that are not the reproductive organs themselves."
+      },
+      {
+        "card": 14,
+        "note": "The placenta allows exchange of nutrients, gases and waste products between the mother and developing foetus in placental mammals."
+      },
+      {
+        "card": 15,
+        "note": "Colostrum is the first milk produced after birth and provides antibodies and nutrients to the newborn."
+      },
+      {
+        "card": 16,
+        "note": "Lactation is stimulated and maintained through hormonal and nervous mechanisms involving prolactin and oxytocin."
+      },
+      {
+        "card": 17,
+        "note": "Mammary glands produce milk, while suckling helps trigger milk let-down."
+      },
+      {
+        "card": 18,
+        "note": "In poultry, the ovary produces yolks and the oviduct adds albumen, membranes and shell components."
+      },
+      {
+        "card": 19,
+        "note": "Incubation requires suitable temperature, humidity, ventilation and turning of eggs for successful embryo development."
+      },
+      {
+        "card": 20,
+        "note": "Good reproductive management includes sound nutrition, disease prevention, breeding records and appropriate care of pregnant animals and newborns."
+      }
+    ]
   }
 ]
