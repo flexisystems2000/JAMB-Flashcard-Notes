@@ -1,0 +1,1550 @@
+[
+  {
+    "subject": "Chemistry",
+    "topic": "Separation of Mixtures and Purification of Chemical Substances",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Matter has mass and occupies space; chemistry studies its composition, properties and changes."
+      },
+      {
+        "card": 2,
+        "note": "An element is a pure substance containing one type of atom and cannot be decomposed by ordinary chemical methods."
+      },
+      {
+        "card": 3,
+        "note": "A compound contains two or more elements chemically combined in a fixed ratio and has properties different from its elements."
+      },
+      {
+        "card": 4,
+        "note": "A mixture contains substances physically combined in variable proportions; components retain their properties and can often be separated physically."
+      },
+      {
+        "card": 5,
+        "note": "A homogeneous mixture has uniform composition, while a heterogeneous mixture has distinguishable regions or phases."
+      },
+      {
+        "card": 6,
+        "note": "A pure substance has a fixed composition and characteristic properties; a pure solid usually melts sharply at a stated pressure."
+      },
+      {
+        "card": 7,
+        "note": "Impurities commonly lower and broaden a solid's melting range and may alter its boiling behaviour."
+      },
+      {
+        "card": 8,
+        "note": "A physical change alters state or form without creating a new substance; melting and dissolving are examples."
+      },
+      {
+        "card": 9,
+        "note": "A chemical change forms new substances with different compositions and properties; rusting and combustion are examples."
+      },
+      {
+        "card": 10,
+        "note": "Filtration separates an insoluble solid from a fluid using a porous barrier; retained solid is residue and collected liquid is filtrate."
+      },
+      {
+        "card": 11,
+        "note": "Decantation separates a liquid from a settled solid or separates immiscible liquid layers by careful pouring."
+      },
+      {
+        "card": 12,
+        "note": "Evaporation removes a volatile solvent from a solution, leaving dissolved solid behind; the solvent is not usually recovered."
+      },
+      {
+        "card": 13,
+        "note": "Crystallisation obtains a dissolved solid as crystals by producing a saturated or supersaturated solution."
+      },
+      {
+        "card": 14,
+        "note": "Recrystallisation purifies a solid by dissolving it in a suitable hot solvent and forming purer crystals on cooling."
+      },
+      {
+        "card": 15,
+        "note": "Simple distillation separates a volatile liquid from non-volatile solute or liquids with widely different boiling points."
+      },
+      {
+        "card": 16,
+        "note": "Fractional distillation separates miscible liquids with closer boiling points through repeated vaporisation and condensation in a fractionating column."
+      },
+      {
+        "card": 17,
+        "note": "Sublimation separates a solid that changes directly to vapour from material that does not sublime under the same conditions."
+      },
+      {
+        "card": 18,
+        "note": "Chromatography separates substances by their different distributions between a stationary phase and a moving mobile phase."
+      },
+      {
+        "card": 19,
+        "note": "Paper chromatography uses paper as stationary phase and solvent as mobile phase; components travel different distances."
+      },
+      {
+        "card": 20,
+        "note": "Rf = distance travelled by component ÷ distance travelled by solvent front; compare values only under identical conditions."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Chemical Combination",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The law of conservation of mass states that total mass remains constant in a chemical reaction in a closed system."
+      },
+      {
+        "card": 2,
+        "note": "The law of definite proportions states that a pure compound contains elements in a fixed mass ratio."
+      },
+      {
+        "card": 3,
+        "note": "The law of multiple proportions applies when two elements form several compounds; masses combining with a fixed mass occur in simple whole-number ratios."
+      },
+      {
+        "card": 4,
+        "note": "The law of reciprocal proportions compares masses of two elements that separately combine with a fixed mass of a third element."
+      },
+      {
+        "card": 5,
+        "note": "Gay-Lussac's law states that reacting gas volumes and gaseous product volumes are in simple whole-number ratios at equal temperature and pressure."
+      },
+      {
+        "card": 6,
+        "note": "Avogadro's law states that equal gas volumes at equal temperature and pressure contain equal numbers of molecules."
+      },
+      {
+        "card": 7,
+        "note": "A chemical symbol is a one- or two-letter abbreviation for an element; the first letter is uppercase."
+      },
+      {
+        "card": 8,
+        "note": "A chemical formula shows which elements occur in a substance and their relative numbers in a molecule or formula unit."
+      },
+      {
+        "card": 9,
+        "note": "A chemical equation represents a reaction using formulae and must conserve each element's atoms and total charge."
+      },
+      {
+        "card": 10,
+        "note": "Balancing an equation changes coefficients, not subscripts in the correct chemical formulae."
+      },
+      {
+        "card": 11,
+        "note": "Relative atomic mass is the weighted mean atomic mass compared with one-twelfth the mass of a carbon-12 atom."
+      },
+      {
+        "card": 12,
+        "note": "Relative molecular mass is the sum of relative atomic masses of atoms in a molecule and has no unit."
+      },
+      {
+        "card": 13,
+        "note": "One mole contains approximately 6.02 × 10²³ specified entities; this is Avogadro's constant."
+      },
+      {
+        "card": 14,
+        "note": "Molar mass is the mass of one mole, usually expressed in g mol⁻¹."
+      },
+      {
+        "card": 15,
+        "note": "Amount in moles n = mass m ÷ molar mass M; rearrange as m = nM."
+      },
+      {
+        "card": 16,
+        "note": "Concentration c = amount n ÷ volume V, with V in dm³ for c in mol dm⁻³."
+      },
+      {
+        "card": 17,
+        "note": "Convert volume from cm³ to dm³ by dividing by 1000."
+      },
+      {
+        "card": 18,
+        "note": "At the same temperature and pressure, gas volume is proportional to amount; school problems often use 24 dm³ mol⁻¹ at room conditions."
+      },
+      {
+        "card": 19,
+        "note": "Stoichiometry uses coefficients in a balanced equation to relate mole amounts of reactants and products."
+      },
+      {
+        "card": 20,
+        "note": "Empirical formula gives the simplest whole-number atom ratio; molecular formula gives the actual number of atoms in a molecule."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Kinetic Theory of Matter and Gas Laws",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Kinetic theory explains matter through particles in continuous random motion."
+      },
+      {
+        "card": 2,
+        "note": "In solids, particles are closely packed and vibrate about fixed positions; solids have fixed shape and volume."
+      },
+      {
+        "card": 3,
+        "note": "In liquids, particles remain close but slide past one another; liquids have fixed volume and take container shape."
+      },
+      {
+        "card": 4,
+        "note": "In gases, particles are far apart and move rapidly; gases have no fixed shape or volume and are compressible."
+      },
+      {
+        "card": 5,
+        "note": "Diffusion is net particle spreading from higher to lower concentration due to random motion."
+      },
+      {
+        "card": 6,
+        "note": "Brownian motion is irregular movement of tiny suspended particles caused by collisions with fluid molecules."
+      },
+      {
+        "card": 7,
+        "note": "Heating increases average particle kinetic energy; cooling decreases it."
+      },
+      {
+        "card": 8,
+        "note": "Melting changes solid to liquid and freezing changes liquid to solid; temperature stays constant during a pure substance's phase change."
+      },
+      {
+        "card": 9,
+        "note": "Evaporation occurs at a liquid surface below boiling point, while boiling occurs throughout the liquid at its boiling point."
+      },
+      {
+        "card": 10,
+        "note": "Condensation changes vapour to liquid when particles lose energy or conditions favour the liquid state."
+      },
+      {
+        "card": 11,
+        "note": "Boyle's law: at constant temperature, pressure is inversely proportional to volume; P₁V₁ = P₂V₂."
+      },
+      {
+        "card": 12,
+        "note": "Charles's law: at constant pressure, volume is proportional to absolute temperature; V₁/T₁ = V₂/T₂."
+      },
+      {
+        "card": 13,
+        "note": "The pressure law: at constant volume, gas pressure is proportional to absolute temperature; P₁/T₁ = P₂/T₂."
+      },
+      {
+        "card": 14,
+        "note": "Convert Celsius to kelvin using T(K) = θ(°C) + 273; gas-law temperatures must be kelvin."
+      },
+      {
+        "card": 15,
+        "note": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed amount of gas."
+      },
+      {
+        "card": 16,
+        "note": "Avogadro's law gives V₁/n₁ = V₂/n₂ at constant temperature and pressure."
+      },
+      {
+        "card": 17,
+        "note": "Ideal gas equation: PV = nRT, where P is pressure, V volume, n moles, T kelvin and R gas constant."
+      },
+      {
+        "card": 18,
+        "note": "Real gases deviate from ideal behaviour especially at high pressure and low temperature."
+      },
+      {
+        "card": 19,
+        "note": "Atmospheric pressure is caused by the weight and motion of air above a surface and generally decreases with altitude."
+      },
+      {
+        "card": 20,
+        "note": "Gas pressure results from particle collisions with container walls; at fixed volume, heating increases collision energy and pressure."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Atomic Structure and Bonding",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An atom is the smallest unit of an element that retains its chemical identity."
+      },
+      {
+        "card": 2,
+        "note": "The nucleus contains positive protons and neutral neutrons; negative electrons occupy regions around it."
+      },
+      {
+        "card": 3,
+        "note": "Atomic number Z equals the number of protons and identifies the element."
+      },
+      {
+        "card": 4,
+        "note": "Mass number A is protons plus neutrons; neutron number = A − Z."
+      },
+      {
+        "card": 5,
+        "note": "Isotopes have the same atomic number but different neutron numbers and mass numbers."
+      },
+      {
+        "card": 6,
+        "note": "A neutral atom has equal proton and electron numbers; an ion forms by electron loss or gain."
+      },
+      {
+        "card": 7,
+        "note": "Cations are positive ions formed by electron loss; anions are negative ions formed by electron gain."
+      },
+      {
+        "card": 8,
+        "note": "Dalton proposed an early atomic theory; Thomson, Rutherford and Bohr contributed to later atomic models."
+      },
+      {
+        "card": 9,
+        "note": "Rutherford's scattering experiment showed that atoms have a tiny, dense, positively charged nucleus and are mostly empty space."
+      },
+      {
+        "card": 10,
+        "note": "Bohr described electrons in quantised energy levels; modern theory describes electron probability in orbitals."
+      },
+      {
+        "card": 11,
+        "note": "For the first 20 elements, introductory shell filling is commonly 2, 8, 8, then 2 electrons."
+      },
+      {
+        "card": 12,
+        "note": "An s orbital is spherical; p orbitals have two-lobed shapes and different orientations."
+      },
+      {
+        "card": 13,
+        "note": "The periodic table is arranged by increasing atomic number; elements in a group have related outer electron arrangements."
+      },
+      {
+        "card": 14,
+        "note": "Atomic radius generally decreases across a period as nuclear charge increases."
+      },
+      {
+        "card": 15,
+        "note": "Atomic radius generally increases down a group because additional electron shells are occupied."
+      },
+      {
+        "card": 16,
+        "note": "Ionisation energy is energy needed to remove an electron from a gaseous atom; it generally rises across a period."
+      },
+      {
+        "card": 17,
+        "note": "Electronegativity measures attraction for shared electrons and generally increases across a period."
+      },
+      {
+        "card": 18,
+        "note": "Ionic bonding is electrostatic attraction between oppositely charged ions, often formed by electron transfer."
+      },
+      {
+        "card": 19,
+        "note": "Covalent bonding involves shared electron pairs; a coordinate covalent bond has both shared electrons donated by one atom."
+      },
+      {
+        "card": 20,
+        "note": "Metallic bonding is attraction between positive metal ions and delocalised electrons; hydrogen bonding and van der Waals forces are intermolecular attractions."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Air",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Air is a mixture of gases surrounding Earth; dry air near the surface is mainly nitrogen and oxygen."
+      },
+      {
+        "card": 2,
+        "note": "Nitrogen makes up about 78% of dry air by volume and is relatively unreactive because N₂ has a strong triple bond."
+      },
+      {
+        "card": 3,
+        "note": "Oxygen makes up about 21% of dry air and supports respiration and combustion but is not itself flammable."
+      },
+      {
+        "card": 4,
+        "note": "Argon is a noble gas present in small quantities; its low reactivity is useful in lamps and protective atmospheres."
+      },
+      {
+        "card": 5,
+        "note": "Carbon dioxide occurs in a small variable proportion and is used by plants in photosynthesis."
+      },
+      {
+        "card": 6,
+        "note": "Water vapour varies with weather and location and is important in humidity, clouds and precipitation."
+      },
+      {
+        "card": 7,
+        "note": "Industrial separation of air involves removing impurities and moisture, liquefying air and fractional distillation."
+      },
+      {
+        "card": 8,
+        "note": "Nitrogen has a lower boiling point than oxygen and is collected earlier in fractional distillation of liquid air."
+      },
+      {
+        "card": 9,
+        "note": "Oxygen is used in steel manufacture and processes requiring oxidation; medical oxygen is used under appropriate professional care."
+      },
+      {
+        "card": 10,
+        "note": "Nitrogen provides inert atmospheres for packaging and industry and is a raw material for ammonia."
+      },
+      {
+        "card": 11,
+        "note": "Carbon dioxide turns limewater milky by forming calcium carbonate."
+      },
+      {
+        "card": 12,
+        "note": "Oxygen relights a glowing splint in a standard qualitative laboratory test."
+      },
+      {
+        "card": 13,
+        "note": "Carbon dioxide extinguishes a flame in a suitable test and is denser than air under comparable conditions."
+      },
+      {
+        "card": 14,
+        "note": "Carbon monoxide forms during incomplete combustion and is toxic because it binds strongly to haemoglobin."
+      },
+      {
+        "card": 15,
+        "note": "Sulfur dioxide from sulfur-containing fuels irritates airways and contributes to acid deposition."
+      },
+      {
+        "card": 16,
+        "note": "Nitrogen oxides form in high-temperature combustion and contribute to smog and acid deposition."
+      },
+      {
+        "card": 17,
+        "note": "Stratospheric ozone absorbs much harmful ultraviolet radiation; ground-level ozone is an air pollutant."
+      },
+      {
+        "card": 18,
+        "note": "Rusting of iron requires oxygen and water; salt and acidic conditions can accelerate corrosion."
+      },
+      {
+        "card": 19,
+        "note": "Air pollution includes harmful gases and particles from transport, industries, open burning and natural sources."
+      },
+      {
+        "card": 20,
+        "note": "The atmosphere supplies essential gases, transports water, moderates temperature and filters some incoming radiation."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Water",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Water is a polar H₂O molecule with a bent shape and polar O–H bonds."
+      },
+      {
+        "card": 2,
+        "note": "Hydrogen bonding contributes to water's high boiling point, surface tension and heat capacity."
+      },
+      {
+        "card": 3,
+        "note": "Natural water may contain dissolved gases, mineral ions, suspended particles and microorganisms."
+      },
+      {
+        "card": 4,
+        "note": "Hard water contains dissolved calcium or magnesium ions and forms scum with soap."
+      },
+      {
+        "card": 5,
+        "note": "Temporary hardness is mainly due to calcium and magnesium hydrogencarbonates and can be reduced by boiling."
+      },
+      {
+        "card": 6,
+        "note": "Permanent hardness is commonly due to calcium and magnesium sulfates or chlorides and is not removed by boiling."
+      },
+      {
+        "card": 7,
+        "note": "Water hardness can be reduced by ion exchange or suitable chemical treatment depending on intended use."
+      },
+      {
+        "card": 8,
+        "note": "Water treatment may include screening, sedimentation, filtration and disinfection to make water suitable for use."
+      },
+      {
+        "card": 9,
+        "note": "Controlled chlorination is used in public water treatment to reduce harmful microorganisms."
+      },
+      {
+        "card": 10,
+        "note": "Distillation vaporises water and condenses it, leaving many non-volatile impurities behind."
+      },
+      {
+        "card": 11,
+        "note": "Water dissolves many ionic and polar substances because its polar molecules interact with ions and polar molecules."
+      },
+      {
+        "card": 12,
+        "note": "Electrolysis decomposes water into hydrogen and oxygen when a suitable electrolyte improves conductivity."
+      },
+      {
+        "card": 13,
+        "note": "The overall electrolysis equation is 2H₂O(l) → 2H₂(g) + O₂(g); gas volume ratio hydrogen:oxygen is 2:1."
+      },
+      {
+        "card": 14,
+        "note": "During water electrolysis hydrogen forms at the cathode and oxygen at the anode under common conditions."
+      },
+      {
+        "card": 15,
+        "note": "Reactive metals may react with water to form hydroxides or oxides and hydrogen, depending on the metal."
+      },
+      {
+        "card": 16,
+        "note": "Some metal oxides form alkaline solutions with water; many non-metal oxides form acidic solutions."
+      },
+      {
+        "card": 17,
+        "note": "Water of crystallisation is water incorporated in a crystal structure in a definite proportion."
+      },
+      {
+        "card": 18,
+        "note": "Efflorescent substances lose water to air; deliquescent substances absorb moisture until they dissolve."
+      },
+      {
+        "card": 19,
+        "note": "Water pollution can result from sewage, industrial waste, agricultural runoff, oil and plastics."
+      },
+      {
+        "card": 20,
+        "note": "The water cycle includes evaporation, transpiration, condensation, precipitation, infiltration and runoff."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Solubility",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A solution is a homogeneous mixture of a solute dissolved in a solvent."
+      },
+      {
+        "card": 2,
+        "note": "Solubility is the maximum amount of solute that dissolves in a stated solvent amount at a specified temperature."
+      },
+      {
+        "card": 3,
+        "note": "An unsaturated solution contains less dissolved solute than the saturation limit and can dissolve more."
+      },
+      {
+        "card": 4,
+        "note": "A saturated solution contains the maximum equilibrium amount of dissolved solute at a given temperature."
+      },
+      {
+        "card": 5,
+        "note": "A supersaturated solution contains more dissolved solute than normally stable and may crystallise when disturbed."
+      },
+      {
+        "card": 6,
+        "note": "Solubility is often expressed as grams of solute per 100 g of solvent at a stated temperature."
+      },
+      {
+        "card": 7,
+        "note": "For many solids, solubility increases with temperature, although some substances show different trends."
+      },
+      {
+        "card": 8,
+        "note": "Gas solubility in liquids generally increases with pressure and decreases as temperature rises."
+      },
+      {
+        "card": 9,
+        "note": "A solubility curve plots solubility against temperature and helps predict crystallisation."
+      },
+      {
+        "card": 10,
+        "note": "A point below a solubility curve represents an unsaturated solution; a point on it represents saturation."
+      },
+      {
+        "card": 11,
+        "note": "Crystallisation occurs when dissolved particles form an ordered solid structure from solution."
+      },
+      {
+        "card": 12,
+        "note": "The amount of crystals recovered depends on initial solute amount and solubility at the final temperature."
+      },
+      {
+        "card": 13,
+        "note": "Concentration expresses amount of solute per amount of solution or solvent and may use mol dm⁻³ or g dm⁻³."
+      },
+      {
+        "card": 14,
+        "note": "Molar concentration c = n/V, with amount n in moles and volume V in dm³."
+      },
+      {
+        "card": 15,
+        "note": "Dilution adds solvent without changing solute amount; C₁V₁ = C₂V₂ for simple dilution."
+      },
+      {
+        "card": 16,
+        "note": "Like dissolves like: polar solvents tend to dissolve polar or ionic substances; non-polar solvents dissolve non-polar substances."
+      },
+      {
+        "card": 17,
+        "note": "Stirring and crushing generally increase dissolving rate by improving contact or surface area, not equilibrium solubility."
+      },
+      {
+        "card": 18,
+        "note": "Solubility depends on the nature of solute and solvent, temperature and, for gases, pressure."
+      },
+      {
+        "card": 19,
+        "note": "Hydration occurs when water molecules surround dissolved ions and help stabilise them in solution."
+      },
+      {
+        "card": 20,
+        "note": "Precipitation occurs when dissolved ions combine to form a sparingly soluble solid."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Environmental Pollution",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Environmental pollution introduces substances or energy that cause harmful changes to air, water or land."
+      },
+      {
+        "card": 2,
+        "note": "Air pollution includes gases, smoke and particles from transport, industries, burning and natural events."
+      },
+      {
+        "card": 3,
+        "note": "Particulate matter consists of tiny suspended solids or droplets; fine particles can penetrate deep into the respiratory system."
+      },
+      {
+        "card": 4,
+        "note": "Carbon monoxide is a toxic product of incomplete combustion and reduces blood oxygen transport."
+      },
+      {
+        "card": 5,
+        "note": "Sulfur dioxide from sulfur-containing fuels irritates airways and contributes to acid deposition."
+      },
+      {
+        "card": 6,
+        "note": "Nitrogen oxides from high-temperature combustion contribute to smog, ground-level ozone and acid deposition."
+      },
+      {
+        "card": 7,
+        "note": "Acid rain forms when sulfur dioxide and nitrogen oxides are converted to acids in the atmosphere and deposited."
+      },
+      {
+        "card": 8,
+        "note": "Acid deposition can acidify lakes and soils, damage vegetation and corrode susceptible building materials."
+      },
+      {
+        "card": 9,
+        "note": "Greenhouse gases absorb and re-emit infrared radiation; increased concentrations contribute to global warming."
+      },
+      {
+        "card": 10,
+        "note": "Human activities including fossil-fuel use and deforestation increase greenhouse gas concentrations."
+      },
+      {
+        "card": 11,
+        "note": "Water pollution includes sewage, pathogens, fertilisers, pesticides, heavy metals, oil and plastics."
+      },
+      {
+        "card": 12,
+        "note": "Eutrophication occurs when excess nutrients stimulate algal growth and later decomposition reduces dissolved oxygen."
+      },
+      {
+        "card": 13,
+        "note": "Biochemical oxygen demand is oxygen used by microorganisms to decompose biodegradable organic matter in water under specified conditions."
+      },
+      {
+        "card": 14,
+        "note": "High BOD often indicates organic pollution and can lead to oxygen depletion harmful to aquatic organisms."
+      },
+      {
+        "card": 15,
+        "note": "Oil pollution can damage shorelines and aquatic habitats and interfere with organisms' feeding and reproduction."
+      },
+      {
+        "card": 16,
+        "note": "Soil pollution can result from waste disposal, agrochemicals, industrial spills and mining residues."
+      },
+      {
+        "card": 17,
+        "note": "Noise pollution is unwanted sound that can disturb sleep, communication, learning and wildlife."
+      },
+      {
+        "card": 18,
+        "note": "Radioactive pollution involves radioactive materials entering the environment; exposure risk depends on source and exposure conditions."
+      },
+      {
+        "card": 19,
+        "note": "Pollution control includes cleaner production, emissions treatment, waste management, sewage treatment and monitoring."
+      },
+      {
+        "card": 20,
+        "note": "Reduce, reuse and recycle help lower resource use and the quantity of waste requiring disposal."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Acids, Bases and Salts",
+    "cards": [
+      {
+        "card": 1,
+        "note": "An acid produces hydrogen ions in aqueous solution or donates a proton in a Brønsted–Lowry reaction."
+      },
+      {
+        "card": 2,
+        "note": "A base accepts protons; an alkali is a soluble base that produces hydroxide ions in water."
+      },
+      {
+        "card": 3,
+        "note": "A strong acid ionises almost completely; a weak acid ionises partially. Strength differs from concentration."
+      },
+      {
+        "card": 4,
+        "note": "A concentrated solution has much solute per volume; a dilute solution has less, regardless of acid strength."
+      },
+      {
+        "card": 5,
+        "note": "At 25°C, pH below 7 is acidic, pH 7 neutral and pH above 7 alkaline."
+      },
+      {
+        "card": 6,
+        "note": "For dilute aqueous solutions, pH = −log₁₀[H⁺]."
+      },
+      {
+        "card": 7,
+        "note": "Indicators change colour over characteristic pH ranges; litmus, methyl orange and phenolphthalein are common examples."
+      },
+      {
+        "card": 8,
+        "note": "Acid + reactive metal → salt + hydrogen, subject to the metal's reactivity and reaction conditions."
+      },
+      {
+        "card": 9,
+        "note": "Acid + base → salt + water; the net ionic equation is H⁺ + OH⁻ → H₂O."
+      },
+      {
+        "card": 10,
+        "note": "Acid + carbonate → salt + water + carbon dioxide; carbon dioxide turns limewater milky."
+      },
+      {
+        "card": 11,
+        "note": "A salt is an ionic compound in which acidic hydrogen is replaced by metal or ammonium ions."
+      },
+      {
+        "card": 12,
+        "note": "Normal salts have all replaceable acidic hydrogen replaced; acid salts retain acidic hydrogen in their anions."
+      },
+      {
+        "card": 13,
+        "note": "Soluble salts may be prepared by reacting an acid with a suitable excess insoluble base or carbonate, then filtering and crystallising."
+      },
+      {
+        "card": 14,
+        "note": "Titration determines the volume of one solution required to react with a measured volume of another solution."
+      },
+      {
+        "card": 15,
+        "note": "At equivalence, reacting amounts follow the mole ratio in the balanced equation."
+      },
+      {
+        "card": 16,
+        "note": "A standard solution has accurately known concentration and is used in quantitative analysis."
+      },
+      {
+        "card": 17,
+        "note": "Efflorescent salts lose water of crystallisation; deliquescent materials absorb moisture until they dissolve."
+      },
+      {
+        "card": 18,
+        "note": "Amphoteric oxides or hydroxides react with both acids and bases; aluminium oxide and zinc oxide are examples."
+      },
+      {
+        "card": 19,
+        "note": "A buffer resists large pH changes when small quantities of acid or base are added."
+      },
+      {
+        "card": 20,
+        "note": "Solubility rules help predict precipitates; most nitrates and sodium, potassium and ammonium salts are soluble."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Oxidation and Reduction (Redox)",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Oxidation and reduction occur together because electrons lost by one species are gained by another."
+      },
+      {
+        "card": 2,
+        "note": "Oxidation is loss of electrons, gain of oxygen, loss of hydrogen or increase in oxidation number."
+      },
+      {
+        "card": 3,
+        "note": "Reduction is gain of electrons, loss of oxygen, gain of hydrogen or decrease in oxidation number."
+      },
+      {
+        "card": 4,
+        "note": "An oxidising agent causes oxidation and is itself reduced by accepting electrons."
+      },
+      {
+        "card": 5,
+        "note": "A reducing agent causes reduction and is itself oxidised by donating electrons."
+      },
+      {
+        "card": 6,
+        "note": "Oxidation number is a formal charge assigned by rules and helps track electron transfer."
+      },
+      {
+        "card": 7,
+        "note": "An uncombined element has oxidation number zero; a monatomic ion has oxidation number equal to its charge."
+      },
+      {
+        "card": 8,
+        "note": "Oxidation numbers sum to zero in a neutral compound and to the ion charge in a polyatomic ion."
+      },
+      {
+        "card": 9,
+        "note": "Oxygen is usually −2 in compounds; hydrogen is usually +1 with non-metals and −1 in metal hydrides."
+      },
+      {
+        "card": 10,
+        "note": "An increase in oxidation number indicates oxidation; a decrease indicates reduction."
+      },
+      {
+        "card": 11,
+        "note": "A half-equation shows electron loss or gain; electrons are products in oxidation and reactants in reduction."
+      },
+      {
+        "card": 12,
+        "note": "A balanced ionic redox equation conserves atoms and charge; acidic or alkaline conditions affect balancing."
+      },
+      {
+        "card": 13,
+        "note": "Displacement reactions can be redox reactions when a more reactive element transfers electrons to another element's ions."
+      },
+      {
+        "card": 14,
+        "note": "The reactivity series helps predict metal displacement and reactions with acids or water."
+      },
+      {
+        "card": 15,
+        "note": "Combustion is commonly oxidation by oxygen and usually releases energy."
+      },
+      {
+        "card": 16,
+        "note": "Corrosion is deterioration through chemical or electrochemical reactions; rusting is corrosion of iron."
+      },
+      {
+        "card": 17,
+        "note": "Rusting requires oxygen and water; coatings and suitable alloys can slow corrosion."
+      },
+      {
+        "card": 18,
+        "note": "Disproportionation is a reaction in which the same element is simultaneously oxidised and reduced."
+      },
+      {
+        "card": 19,
+        "note": "Redox reactions are important in batteries, respiration, photosynthesis, metal extraction and bleaching."
+      },
+      {
+        "card": 20,
+        "note": "Electrochemical cells convert chemical energy to electrical energy through paired oxidation and reduction reactions."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Electrolysis",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Electrolysis is decomposition of an electrolyte by direct electric current through its molten or aqueous form."
+      },
+      {
+        "card": 2,
+        "note": "An electrolyte conducts when molten or dissolved because it contains mobile ions; a non-electrolyte does not."
+      },
+      {
+        "card": 3,
+        "note": "The cathode is where reduction occurs; positive ions move towards it and may gain electrons."
+      },
+      {
+        "card": 4,
+        "note": "The anode is where oxidation occurs; negative ions move towards it and may lose electrons."
+      },
+      {
+        "card": 5,
+        "note": "In an electrolytic cell, the cathode is negative and the anode positive due to the external power supply."
+      },
+      {
+        "card": 6,
+        "note": "Cations move towards the cathode and anions towards the anode; electron transfer occurs at electrode interfaces."
+      },
+      {
+        "card": 7,
+        "note": "Molten ionic compounds contain their constituent ions; metal ions are reduced at the cathode."
+      },
+      {
+        "card": 8,
+        "note": "Aqueous electrolysis also involves water, so products depend on ion concentration, electrode material and discharge tendencies."
+      },
+      {
+        "card": 9,
+        "note": "In aqueous solutions hydrogen may form at the cathode instead of a very reactive metal."
+      },
+      {
+        "card": 10,
+        "note": "Inert electrodes conduct current but are not intended to participate in the chemical reaction."
+      },
+      {
+        "card": 11,
+        "note": "Active electrodes can take part in reactions; copper electrodes may dissolve or deposit in copper salt electrolysis."
+      },
+      {
+        "card": 12,
+        "note": "Faraday's first law states that deposited mass is proportional to the quantity of electricity passed."
+      },
+      {
+        "card": 13,
+        "note": "Quantity of electricity Q = It, where Q is coulombs, I amperes and t seconds."
+      },
+      {
+        "card": 14,
+        "note": "One faraday is charge per mole of electrons, approximately 96 500 C mol⁻¹."
+      },
+      {
+        "card": 15,
+        "note": "Moles of electrons n(e⁻) = Q/F; electrode equations relate electrons to product amount."
+      },
+      {
+        "card": 16,
+        "note": "Electroplating coats an object with a thin metal layer by electrolysis."
+      },
+      {
+        "card": 17,
+        "note": "Electrorefining purifies a metal by dissolving it from an impure anode and depositing purer metal at the cathode."
+      },
+      {
+        "card": 18,
+        "note": "Electrolysis is used in industrial production of metals and chemicals and in surface treatment."
+      },
+      {
+        "card": 19,
+        "note": "The electrochemical series arranges electrode systems by standard reduction potentials."
+      },
+      {
+        "card": 20,
+        "note": "Electrode potentials help predict redox direction and cell voltage when conditions and conventions are stated."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Energy Changes",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Chemical reactions involve energy changes because bonds are broken and formed and particles interact."
+      },
+      {
+        "card": 2,
+        "note": "An exothermic reaction releases heat; its enthalpy change ΔH is negative at constant pressure."
+      },
+      {
+        "card": 3,
+        "note": "An endothermic reaction absorbs heat; its enthalpy change ΔH is positive at constant pressure."
+      },
+      {
+        "card": 4,
+        "note": "Enthalpy change is heat transferred at constant pressure, commonly expressed in kJ mol⁻¹."
+      },
+      {
+        "card": 5,
+        "note": "Breaking bonds requires energy; forming bonds releases energy; the balance determines overall heat change."
+      },
+      {
+        "card": 6,
+        "note": "A reaction profile shows energy levels of reactants and products; their enthalpy difference is ΔH."
+      },
+      {
+        "card": 7,
+        "note": "Activation energy is the energy barrier that reacting particles must overcome."
+      },
+      {
+        "card": 8,
+        "note": "A catalyst provides an alternative pathway with lower activation energy and does not change ΔH."
+      },
+      {
+        "card": 9,
+        "note": "Standard enthalpy of formation is the enthalpy change when one mole of compound forms from elements in standard states."
+      },
+      {
+        "card": 10,
+        "note": "Standard enthalpy of combustion is the enthalpy change when one mole of substance burns completely in oxygen."
+      },
+      {
+        "card": 11,
+        "note": "Enthalpy of neutralisation is the heat change when acid and base react to form one mole of water."
+      },
+      {
+        "card": 12,
+        "note": "Hess's law states that total enthalpy change is independent of route when initial and final states are the same."
+      },
+      {
+        "card": 13,
+        "note": "Calorimetry estimates heat transfer using q = mcΔT, where m is mass, c specific heat capacity and ΔT temperature change."
+      },
+      {
+        "card": 14,
+        "note": "Specific heat capacity is energy needed to raise one kilogram of substance by one kelvin."
+      },
+      {
+        "card": 15,
+        "note": "Entropy describes energy dispersal and the number of accessible arrangements of a system."
+      },
+      {
+        "card": 16,
+        "note": "Mixing gases and dissolving many solids commonly increase entropy because more arrangements become possible."
+      },
+      {
+        "card": 17,
+        "note": "Gibbs free-energy change is ΔG = ΔH − TΔS, using consistent units and temperature in kelvin."
+      },
+      {
+        "card": 18,
+        "note": "At constant temperature and pressure, negative ΔG indicates a thermodynamically spontaneous forward change."
+      },
+      {
+        "card": 19,
+        "note": "At equilibrium, ΔG for the stated reaction direction is zero; forward and reverse processes continue dynamically."
+      },
+      {
+        "card": 20,
+        "note": "A spontaneous reaction may be slow if activation energy is high; thermodynamic favourability and rate are different."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Rates of Chemical Reaction",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Reaction rate measures how quickly reactants are consumed or products formed over time."
+      },
+      {
+        "card": 2,
+        "note": "Average rate is concentration change divided by time and may have units mol dm⁻³ s⁻¹."
+      },
+      {
+        "card": 3,
+        "note": "Collision theory states reacting particles must collide with sufficient energy and suitable orientation."
+      },
+      {
+        "card": 4,
+        "note": "Activation energy is the minimum energy required for a collision to result in reaction."
+      },
+      {
+        "card": 5,
+        "note": "Increasing temperature generally increases rate because particles move faster and more have energy above activation energy."
+      },
+      {
+        "card": 6,
+        "note": "Increasing solution concentration generally increases rate by increasing collision frequency per unit volume."
+      },
+      {
+        "card": 7,
+        "note": "Increasing gas pressure at constant temperature generally increases reaction rate when gaseous reactants are involved."
+      },
+      {
+        "card": 8,
+        "note": "Increasing solid surface area generally increases rate by exposing more particles for collisions."
+      },
+      {
+        "card": 9,
+        "note": "A catalyst increases rate by providing an alternative pathway with lower activation energy."
+      },
+      {
+        "card": 10,
+        "note": "Enzymes are biological catalysts with specific active sites; temperature and pH affect their activity."
+      },
+      {
+        "card": 11,
+        "note": "On a concentration-time graph, gradient represents rate; a steeper gradient means a faster reaction."
+      },
+      {
+        "card": 12,
+        "note": "Initial rate is the rate at the start and can be estimated from a tangent at time zero."
+      },
+      {
+        "card": 13,
+        "note": "Reactions often slow as reactants are consumed and their concentrations fall."
+      },
+      {
+        "card": 14,
+        "note": "Powdered solids often react faster than lumps of equal mass because total exposed surface area is greater."
+      },
+      {
+        "card": 15,
+        "note": "Light can initiate photochemical reactions; the effect depends on the substance and light wavelength."
+      },
+      {
+        "card": 16,
+        "note": "A catalyst speeds forward and reverse reactions and does not change equilibrium composition at fixed temperature."
+      },
+      {
+        "card": 17,
+        "note": "Homogeneous catalysts are in the same phase as reactants; heterogeneous catalysts are in a different phase."
+      },
+      {
+        "card": 18,
+        "note": "Industrial catalysts can improve rate and selectivity and reduce energy use."
+      },
+      {
+        "card": 19,
+        "note": "Reaction mechanisms describe elementary steps; a slow step can limit the overall rate."
+      },
+      {
+        "card": 20,
+        "note": "Rate experiments vary one factor while controlling others to identify its effect."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Chemical Equilibrium",
+    "cards": [
+      {
+        "card": 1,
+        "note": "A reversible reaction proceeds in both forward and reverse directions under the same conditions."
+      },
+      {
+        "card": 2,
+        "note": "Dynamic equilibrium occurs in a closed system when forward and reverse rates are equal."
+      },
+      {
+        "card": 3,
+        "note": "At equilibrium concentrations remain constant but are not necessarily equal."
+      },
+      {
+        "card": 4,
+        "note": "The equilibrium constant K expresses the ratio of product activities to reactant activities at equilibrium."
+      },
+      {
+        "card": 5,
+        "note": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d ÷ ([A]^a[B]^b), omitting pure solids and liquids."
+      },
+      {
+        "card": 6,
+        "note": "A large K generally indicates products are favoured; a small K indicates reactants are favoured."
+      },
+      {
+        "card": 7,
+        "note": "Le Chatelier's principle says an equilibrium shifts to oppose an imposed change."
+      },
+      {
+        "card": 8,
+        "note": "Adding reactant generally shifts equilibrium towards products; removing product also tends to shift it forwards."
+      },
+      {
+        "card": 9,
+        "note": "Increasing pressure favours the side with fewer moles of gas if gaseous mole numbers differ."
+      },
+      {
+        "card": 10,
+        "note": "Changing gas volume changes pressure and may shift equilibrium according to gaseous mole numbers."
+      },
+      {
+        "card": 11,
+        "note": "Increasing temperature favours the endothermic direction; lowering temperature favours the exothermic direction."
+      },
+      {
+        "card": 12,
+        "note": "A catalyst speeds both directions equally and does not change equilibrium position or K."
+      },
+      {
+        "card": 13,
+        "note": "For a given reaction, only temperature changes K; concentration and pressure can shift position but not K at fixed temperature."
+      },
+      {
+        "card": 14,
+        "note": "For an exothermic forward reaction, heat can be treated as a product when applying Le Chatelier's principle."
+      },
+      {
+        "card": 15,
+        "note": "The Haber process produces ammonia from nitrogen and hydrogen; industrial conditions balance rate, yield and cost."
+      },
+      {
+        "card": 16,
+        "note": "The Contact process makes sulfur trioxide as an intermediate in sulfuric acid manufacture."
+      },
+      {
+        "card": 17,
+        "note": "Reaction quotient Q uses current concentrations in the K expression and predicts the direction of net change."
+      },
+      {
+        "card": 18,
+        "note": "If Q < K, net reaction proceeds forward; if Q > K, it proceeds in reverse."
+      },
+      {
+        "card": 19,
+        "note": "Homogeneous equilibrium has all reacting species in one phase; heterogeneous equilibrium involves more than one phase."
+      },
+      {
+        "card": 20,
+        "note": "Equilibrium concepts apply in industrial manufacture, acid-base systems, gas reactions and biological processes."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Non-Metals and Their Compounds",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Non-metals generally lack metallic lustre, malleability and high electrical conductivity, although properties vary."
+      },
+      {
+        "card": 2,
+        "note": "Non-metals commonly gain or share electrons and often form covalent compounds."
+      },
+      {
+        "card": 3,
+        "note": "Hydrogen is a diatomic non-metal, H₂, and reacts with oxygen to form water."
+      },
+      {
+        "card": 4,
+        "note": "Oxygen occurs mainly as O₂ and supports respiration and combustion; ozone O₃ is another allotrope."
+      },
+      {
+        "card": 5,
+        "note": "Sulfur is a yellow non-metal found in elemental form and in sulfide and sulfate minerals."
+      },
+      {
+        "card": 6,
+        "note": "Sulfur dioxide forms when sulfur burns; it is an acidic oxide and can be oxidised to sulfur trioxide."
+      },
+      {
+        "card": 7,
+        "note": "Sulfur trioxide reacts with water to form sulfuric acid; industrial production controls rate and conversion."
+      },
+      {
+        "card": 8,
+        "note": "Nitrogen is relatively unreactive because N₂ has a strong triple bond and is essential in proteins and nucleic acids."
+      },
+      {
+        "card": 9,
+        "note": "Ammonia NH₃ is a colourless pungent gas and forms an alkaline solution in water."
+      },
+      {
+        "card": 10,
+        "note": "Ammonia reacts with acids to form ammonium salts used in fertilisers and other products."
+      },
+      {
+        "card": 11,
+        "note": "Nitric acid is a strong acid and oxidising agent used in fertiliser and chemical manufacture."
+      },
+      {
+        "card": 12,
+        "note": "Phosphorus has allotropes including white and red forms with different structures and reactivities."
+      },
+      {
+        "card": 13,
+        "note": "Halogens are Group 17 elements that exist as diatomic molecules and commonly form −1 ions."
+      },
+      {
+        "card": 14,
+        "note": "Halogen reactivity generally decreases down the group as atomic size and electron shielding increase."
+      },
+      {
+        "card": 15,
+        "note": "Chlorine is a reactive gas used in controlled water disinfection and forms chloride ions in many reactions."
+      },
+      {
+        "card": 16,
+        "note": "Hydrogen chloride dissolves in water to form hydrochloric acid."
+      },
+      {
+        "card": 17,
+        "note": "Chloride ions give a white precipitate with silver ions in a suitable qualitative test."
+      },
+      {
+        "card": 18,
+        "note": "Carbon allotropes include diamond, graphite and graphene, with different structures and properties."
+      },
+      {
+        "card": 19,
+        "note": "Diamond has a giant covalent structure with each carbon bonded to four others; it is hard and does not conduct electricity."
+      },
+      {
+        "card": 20,
+        "note": "Graphite has layers of carbon atoms bonded to three neighbours; delocalised electrons allow electrical conduction."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Metals and Their Compounds",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Metals generally conduct heat and electricity, are malleable and ductile and often have lustre."
+      },
+      {
+        "card": 2,
+        "note": "Metallic bonding is attraction between positive metal ions and delocalised electrons."
+      },
+      {
+        "card": 3,
+        "note": "The reactivity series ranks metals by tendency to form positive ions and helps predict displacement and extraction."
+      },
+      {
+        "card": 4,
+        "note": "A more reactive metal can displace a less reactive metal from its salt solution under suitable conditions."
+      },
+      {
+        "card": 5,
+        "note": "Very reactive metals are commonly extracted by electrolysis of molten compounds."
+      },
+      {
+        "card": 6,
+        "note": "Some less reactive metals can be extracted by reduction of their oxides using carbon or carbon monoxide."
+      },
+      {
+        "card": 7,
+        "note": "Aluminium is extracted by electrolysis of alumina dissolved in molten cryolite; cryolite lowers operating temperature."
+      },
+      {
+        "card": 8,
+        "note": "Iron is produced in a blast furnace by reduction of iron oxides, mainly by carbon monoxide."
+      },
+      {
+        "card": 9,
+        "note": "Limestone decomposes in the blast furnace to calcium oxide, which reacts with silica impurities to form slag."
+      },
+      {
+        "card": 10,
+        "note": "Steel is an iron alloy with controlled carbon content and sometimes other elements; composition affects properties."
+      },
+      {
+        "card": 11,
+        "note": "Stainless steel contains chromium and often nickel; a protective surface layer improves corrosion resistance."
+      },
+      {
+        "card": 12,
+        "note": "Copper conducts electricity and heat well, is ductile and resists corrosion, so it is used in wiring."
+      },
+      {
+        "card": 13,
+        "note": "Copper is extracted from suitable ores and purified by electrorefining for high-conductivity uses."
+      },
+      {
+        "card": 14,
+        "note": "Zinc is used to galvanise iron and steel; zinc can protect iron by sacrificial action."
+      },
+      {
+        "card": 15,
+        "note": "Galvanising coats iron or steel with zinc; paint and other coatings provide protective barriers."
+      },
+      {
+        "card": 16,
+        "note": "Alloys are mixtures containing a metal and other elements and often have improved strength or hardness."
+      },
+      {
+        "card": 17,
+        "note": "Brass is mainly copper and zinc; bronze is mainly copper and tin."
+      },
+      {
+        "card": 18,
+        "note": "Duralumin is an aluminium-based alloy with relatively low density and useful strength."
+      },
+      {
+        "card": 19,
+        "note": "Transition metals often show variable oxidation states, coloured ions, complex formation and catalytic activity."
+      },
+      {
+        "card": 20,
+        "note": "Iron(II) and iron(III) ions can be distinguished by suitable qualitative tests that give different observations."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Organic Compounds",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Organic chemistry mainly studies carbon compounds, especially those with carbon-hydrogen bonds."
+      },
+      {
+        "card": 2,
+        "note": "Carbon forms four covalent bonds and bonds to itself, making chains, branches and rings; this is catenation."
+      },
+      {
+        "card": 3,
+        "note": "A homologous series has the same functional group and general formula, similar chemical properties and gradual physical trends."
+      },
+      {
+        "card": 4,
+        "note": "A functional group is the atom or group responsible for characteristic reactions of an organic compound."
+      },
+      {
+        "card": 5,
+        "note": "Alkanes are saturated hydrocarbons with only single C–C bonds; open-chain formula CₙH₂ₙ₊₂."
+      },
+      {
+        "card": 6,
+        "note": "Alkenes contain at least one C=C bond; a simple open-chain monoalkene has formula CₙH₂ₙ."
+      },
+      {
+        "card": 7,
+        "note": "Alkynes contain at least one C≡C bond; a simple open-chain monoalkyne has formula CₙH₂ₙ₋₂."
+      },
+      {
+        "card": 8,
+        "note": "Isomers have the same molecular formula but different atom arrangements; structural isomers differ in connectivity."
+      },
+      {
+        "card": 9,
+        "note": "IUPAC naming selects a suitable parent chain, numbers it and identifies substituents and functional groups."
+      },
+      {
+        "card": 10,
+        "note": "Alkanes undergo combustion and substitution; complete combustion forms carbon dioxide and water when oxygen is sufficient."
+      },
+      {
+        "card": 11,
+        "note": "Alkenes undergo addition reactions across the double bond, including addition of hydrogen or halogens."
+      },
+      {
+        "card": 12,
+        "note": "Bromine water is decolourised by many compounds containing carbon-carbon double bonds, indicating unsaturation."
+      },
+      {
+        "card": 13,
+        "note": "Alcohols contain a hydroxyl group –OH attached to a saturated carbon; ethanol is a common example."
+      },
+      {
+        "card": 14,
+        "note": "Carboxylic acids contain –COOH and react with bases to form salts and water."
+      },
+      {
+        "card": 15,
+        "note": "Esters contain –COO– and are often formed from an alcohol and carboxylic acid."
+      },
+      {
+        "card": 16,
+        "note": "Aldehydes contain –CHO; ketones contain a carbonyl group within the carbon chain."
+      },
+      {
+        "card": 17,
+        "note": "Amines contain nitrogen bonded to carbon and/or hydrogen and are generally basic."
+      },
+      {
+        "card": 18,
+        "note": "Amino acids contain amino and carboxyl groups and are the building blocks of proteins."
+      },
+      {
+        "card": 19,
+        "note": "Polymers are large molecules made from repeating units; addition and condensation polymerisation are major classes."
+      },
+      {
+        "card": 20,
+        "note": "Crude oil is a mixture of hydrocarbons separated into fractions by fractional distillation according to boiling ranges."
+      }
+    ]
+  },
+  {
+    "subject": "Chemistry",
+    "topic": "Chemistry and Industry",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Chemical industries convert raw materials into useful products through physical and chemical processes at scale."
+      },
+      {
+        "card": 2,
+        "note": "Industrial process design considers raw materials, rate, equilibrium yield, energy, safety, environment and cost."
+      },
+      {
+        "card": 3,
+        "note": "The Haber process manufactures ammonia from nitrogen and hydrogen using an iron-based catalyst and controlled conditions."
+      },
+      {
+        "card": 4,
+        "note": "Ammonia is a raw material for nitrogen fertilisers, nitric acid and other industrial chemicals."
+      },
+      {
+        "card": 5,
+        "note": "The Contact process manufactures sulfuric acid through oxidation of sulfur dioxide to sulfur trioxide and subsequent conversion to acid."
+      },
+      {
+        "card": 6,
+        "note": "Sulfuric acid is used in fertilisers, petroleum refining, metal processing and chemical synthesis."
+      },
+      {
+        "card": 7,
+        "note": "The Solvay process produces sodium carbonate using brine, limestone and ammonia with recycling of process materials."
+      },
+      {
+        "card": 8,
+        "note": "Sodium carbonate is used in glass manufacture, detergents and water treatment."
+      },
+      {
+        "card": 9,
+        "note": "The chlor-alkali process electrolyses concentrated sodium chloride solution to produce chlorine, hydrogen and sodium hydroxide."
+      },
+      {
+        "card": 10,
+        "note": "Sodium hydroxide is used in soap, paper, textile processing and chemical manufacture."
+      },
+      {
+        "card": 11,
+        "note": "Cement is made by heating limestone with clay or similar materials to form clinker, then grinding it with gypsum."
+      },
+      {
+        "card": 12,
+        "note": "Glass is commonly made by heating silica with sodium carbonate and calcium carbonate; additives alter its properties."
+      },
+      {
+        "card": 13,
+        "note": "Petroleum is a mixture of hydrocarbons separated into fractions by fractional distillation."
+      },
+      {
+        "card": 14,
+        "note": "Cracking breaks large hydrocarbon molecules into smaller, more useful alkanes and alkenes."
+      },
+      {
+        "card": 15,
+        "note": "Fermentation uses microorganisms to convert sugars into products such as ethanol and carbon dioxide."
+      },
+      {
+        "card": 16,
+        "note": "Industrial catalysts increase reaction rates and may improve selectivity while reducing energy demand."
+      },
+      {
+        "card": 17,
+        "note": "Quality control uses sampling and analysis to ensure raw materials and products meet specifications."
+      },
+      {
+        "card": 18,
+        "note": "Industrial waste management includes minimisation, treatment, recycling and safe disposal."
+      },
+      {
+        "card": 19,
+        "note": "Green chemistry designs products and processes to reduce hazardous substances, waste and unnecessary energy use."
+      },
+      {
+        "card": 20,
+        "note": "Process safety relies on suitable equipment, training, monitoring, risk assessment and emergency planning."
+      }
+    ]
+  }
+]
