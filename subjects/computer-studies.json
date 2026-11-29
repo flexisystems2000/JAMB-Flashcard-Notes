@@ -9,7 +9,7 @@
       },
       {
         "card": 2,
-        "note": "In a worked counting example, beads are moved between columns to show units, tens and hundreds; carrying occurs when a column reaches its base value."
+        "note": "Early counting devices reduced the need to keep every calculation in memory and helped people perform trade and record-keeping."
       },
       {
         "card": 3,
@@ -17,7 +17,7 @@
       },
       {
         "card": 4,
-        "note": "The rods are arranged so that selected number rows can be read together; this turns multiplication into a pattern of addition and helps reduce lengthy written calculations."
+        "note": "An abacus performs arithmetic by moving beads along rods or wires; each column represents a place value."
       },
       {
         "card": 5,
@@ -25,7 +25,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Napier's bones are numbered strips whose aligned entries support multiplication, division and extraction of roots."
       },
       {
         "card": 7,
@@ -33,7 +33,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Pascal's Pascaline used interlocking wheels; carrying from one decimal place to the next occurred mechanically."
       },
       {
         "card": 9,
@@ -41,7 +41,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Leibniz improved mechanical calculation by designing a stepped-drum mechanism for repeated addition and subtraction."
       },
       {
         "card": 11,
@@ -49,7 +49,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Babbage's Analytical Engine included proposed units for calculation, memory, input and output, making it a design for a general-purpose machine."
       },
       {
         "card": 13,
@@ -57,7 +57,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Ada Lovelace explained how the Analytical Engine could follow a sequence of operations, including a method for calculating Bernoulli numbers."
       },
       {
         "card": 15,
@@ -65,7 +65,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Hollerith's punched-card system encoded census responses as holes that machines could sort and count electrically."
       },
       {
         "card": 17,
@@ -73,7 +73,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Vacuum tubes acted as electronic switching components in first-generation computers, but produced considerable heat and required frequent maintenance."
       },
       {
         "card": 19,
@@ -81,7 +81,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Transistors replaced vacuum tubes in second-generation computers, reducing size, power use and heat while improving reliability."
       }
     ]
   },
@@ -95,7 +95,7 @@
       },
       {
         "card": 2,
-        "note": "A measuring instrument that converts temperature into a changing voltage illustrates the analogue principle: the represented value varies continuously rather than in separate steps."
+        "note": "An analogue computer represents a quantity through a continuously varying physical value, such as voltage or rotation."
       },
       {
         "card": 3,
@@ -103,7 +103,7 @@
       },
       {
         "card": 4,
-        "note": "A digital thermometer rounds a measured value into numerical digits, illustrating how a digital system represents information as distinct states."
+        "note": "Digital computers encode information in discrete states; binary digits provide the basic representation used by modern digital systems."
       },
       {
         "card": 5,
@@ -111,7 +111,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A hybrid computer combines analogue sensing or measurement with digital control, calculation or record storage."
       },
       {
         "card": 7,
@@ -119,7 +119,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Microcomputers include desktops, laptops, tablets and many single-user personal computing devices."
       },
       {
         "card": 9,
@@ -127,7 +127,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Minicomputers were historically used as departmental multi-user systems between microcomputers and mainframes in capacity."
       },
       {
         "card": 11,
@@ -135,7 +135,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Mainframes are designed for high-volume input/output and reliable processing of many users' transactions at once."
       },
       {
         "card": 13,
@@ -143,7 +143,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Supercomputers are selected for problems requiring very large numbers of calculations, such as climate and scientific modelling."
       },
       {
         "card": 15,
@@ -151,7 +151,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A general-purpose computer can run different applications, depending on the programs installed and its available resources."
       },
       {
         "card": 17,
@@ -159,7 +159,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A special-purpose computer is built or configured to perform a limited, clearly defined function, such as controlling traffic lights."
       },
       {
         "card": 19,
@@ -167,7 +167,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An embedded computer operates as part of another product, often controlling a washing machine, vehicle system or medical device."
       }
     ]
   },
@@ -181,7 +181,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Input is the entry of raw data or instructions into a computer system through devices such as keyboards, scanners and sensors."
       },
       {
         "card": 3,
@@ -189,7 +189,7 @@
       },
       {
         "card": 4,
-        "note": "A keyboard supplies input, the processor handles instructions, memory holds data and a monitor presents output; these parts work together as one system."
+        "note": "Processing transforms input data according to instructions, for example calculating a student's total and average score."
       },
       {
         "card": 5,
@@ -197,7 +197,7 @@
       },
       {
         "card": 6,
-        "note": "A keyboard supplies input, the processor handles instructions, memory holds data and a monitor presents output; these parts work together as one system."
+        "note": "Output is the information or result produced after processing, such as a displayed report or printed receipt."
       },
       {
         "card": 7,
@@ -205,7 +205,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Storage keeps data and programs for immediate or future use; it may be temporary or permanent."
       },
       {
         "card": 9,
@@ -213,7 +213,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The central processing unit executes instructions and coordinates the activities of the computer."
       },
       {
         "card": 11,
@@ -221,7 +221,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The control unit directs the sequence of operations and manages communication among processor components."
       },
       {
         "card": 13,
@@ -229,7 +229,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The arithmetic and logic unit performs arithmetic calculations and logical comparisons."
       },
       {
         "card": 15,
@@ -237,7 +237,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "RAM holds programs and data currently in use and normally loses its contents when power is removed."
       },
       {
         "card": 17,
@@ -245,7 +245,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "ROM retains essential instructions without normal power and is commonly used for firmware."
       },
       {
         "card": 19,
@@ -253,7 +253,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "System performance depends on the combined capacity of the processor, memory, storage, software and input/output devices."
       }
     ]
   },
@@ -267,7 +267,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Data are raw observations or symbols that have not yet been interpreted for a particular purpose."
       },
       {
         "card": 3,
@@ -275,7 +275,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Information is data processed and presented in a context that makes it useful to a recipient."
       },
       {
         "card": 5,
@@ -283,7 +283,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Data collection gathers facts from sources such as forms, interviews, sensors and transaction records."
       },
       {
         "card": 7,
@@ -291,7 +291,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Validation checks whether entered data obey specified rules, such as an age being within an acceptable range."
       },
       {
         "card": 9,
@@ -299,7 +299,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Verification checks that data entered into a system agrees with the original source document."
       },
       {
         "card": 11,
@@ -307,7 +307,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Classification groups data into categories, while sorting arranges records in a chosen order."
       },
       {
         "card": 13,
@@ -315,7 +315,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Processing may include calculation, comparison, summarising, tabulation and the production of reports."
       },
       {
         "card": 15,
@@ -323,7 +323,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Accuracy concerns correctness; consistency means the same data is represented uniformly across records."
       },
       {
         "card": 17,
@@ -331,7 +331,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Timely information is available when needed, while relevant information directly supports the task or decision."
       },
       {
         "card": 19,
@@ -339,7 +339,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An information system combines people, procedures, data and technology to collect, process and distribute information."
       }
     ]
   },
@@ -353,7 +353,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A word-processing document can contain text, tables, pictures, page numbers, headers and footers."
       },
       {
         "card": 3,
@@ -361,7 +361,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Text selection marks the characters or paragraphs to which an editing or formatting command will apply."
       },
       {
         "card": 5,
@@ -369,7 +369,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Cut removes selected content and places it on the clipboard; Paste inserts clipboard content at the cursor."
       },
       {
         "card": 7,
@@ -377,7 +377,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Undo reverses a recent action, while Redo reapplies an action that was undone."
       },
       {
         "card": 9,
@@ -385,7 +385,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Line spacing controls the vertical distance between lines within a paragraph."
       },
       {
         "card": 11,
@@ -393,7 +393,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Margins define the blank space between the document content and the edges of the page."
       },
       {
         "card": 13,
@@ -401,7 +401,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Page orientation determines whether a page is portrait or landscape."
       },
       {
         "card": 15,
@@ -409,7 +409,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Bullets create an unordered list, whereas numbering indicates an ordered sequence."
       },
       {
         "card": 17,
@@ -417,7 +417,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Mail merge uses a main document and a data source to produce personalised letters, labels or certificates."
       },
       {
         "card": 19,
@@ -425,7 +425,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Print settings allow the user to select a printer, page range, copies, paper size and orientation."
       }
     ]
   },
@@ -439,7 +439,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A workbook is a spreadsheet file that may contain several worksheets."
       },
       {
         "card": 3,
@@ -447,7 +447,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A worksheet is arranged as a grid of columns and rows, and each cell has a unique address."
       },
       {
         "card": 5,
@@ -455,7 +455,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A cell range is a group of cells, commonly written using the first and last cell addresses."
       },
       {
         "card": 7,
@@ -463,7 +463,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An arithmetic formula can use operators such as addition, subtraction, multiplication and division."
       },
       {
         "card": 9,
@@ -471,7 +471,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "SUM adds selected values, while AVERAGE calculates their arithmetic mean."
       },
       {
         "card": 11,
@@ -479,7 +479,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "COUNT counts cells containing numbers; COUNTA counts non-empty cells."
       },
       {
         "card": 13,
@@ -487,7 +487,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "IF returns a result according to whether a stated logical condition is true or false."
       },
       {
         "card": 15,
@@ -495,7 +495,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Relative cell references change position when a formula is copied; absolute references remain fixed."
       },
       {
         "card": 17,
@@ -503,7 +503,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Sorting rearranges rows according to a selected field, while filtering temporarily hides records that do not meet criteria."
       },
       {
         "card": 19,
@@ -511,7 +511,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A chart communicates patterns in worksheet data; the chart type should suit the comparison or trend being shown."
       }
     ]
   },
@@ -525,7 +525,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A relational database organises related information into tables that can be connected through keys."
       },
       {
         "card": 3,
@@ -533,7 +533,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Each table should represent one subject, such as students, courses or payments, rather than mixing unrelated entities."
       },
       {
         "card": 5,
@@ -541,7 +541,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A field defines one attribute of an entity, such as a student's surname or date of birth."
       },
       {
         "card": 7,
@@ -549,7 +549,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A record contains the values for one instance of the entity, usually represented by a table row."
       },
       {
         "card": 9,
@@ -557,7 +557,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A primary key uniquely identifies each record and must contain a value that distinguishes that row."
       },
       {
         "card": 11,
@@ -565,7 +565,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A foreign key stores a reference to a key in another table and helps establish a relationship."
       },
       {
         "card": 13,
@@ -573,7 +573,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Validation rules can restrict a field to a permitted range, list, pattern or required value."
       },
       {
         "card": 15,
@@ -581,7 +581,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A query selects records or fields that satisfy conditions and can combine information from related tables."
       },
       {
         "card": 17,
@@ -589,7 +589,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A form provides labelled controls that make data entry and record navigation easier for users."
       },
       {
         "card": 19,
@@ -597,7 +597,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A report arranges selected database information into a readable format for viewing, printing or distribution."
       }
     ]
   },
@@ -611,7 +611,7 @@
       },
       {
         "card": 2,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "Raster images are made from a grid of pixels, so enlarging them substantially can reveal individual squares."
       },
       {
         "card": 3,
@@ -619,7 +619,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Vector drawings describe objects using paths, lines, curves and shapes rather than a fixed grid of pixels."
       },
       {
         "card": 5,
@@ -627,7 +627,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Image resolution affects the amount of detail represented and the quality possible at a given print size."
       },
       {
         "card": 7,
@@ -635,7 +635,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "RGB combines red, green and blue light and is commonly used by monitors and other display devices."
       },
       {
         "card": 9,
@@ -643,7 +643,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "CMYK uses cyan, magenta, yellow and black inks and is commonly used in colour printing."
       },
       {
         "card": 11,
@@ -651,7 +651,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Layers allow text, shapes and pictures to be edited independently without flattening the whole design."
       },
       {
         "card": 13,
@@ -659,7 +659,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Cropping removes unwanted outer portions of an image without necessarily changing the size of the remaining pixels."
       },
       {
         "card": 15,
@@ -667,7 +667,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "JPEG compression is useful for photographs but may discard image detail when saved at lower quality."
       },
       {
         "card": 17,
@@ -675,7 +675,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "PNG supports lossless image storage and transparency, making it useful for logos and interface graphics."
       },
       {
         "card": 19,
@@ -683,7 +683,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Good graphic design considers contrast, alignment, balance, readable text and the intended audience."
       }
     ]
   },
@@ -697,7 +697,7 @@
       },
       {
         "card": 2,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "A presentation is a sequence of slides used to communicate information to an audience."
       },
       {
         "card": 3,
@@ -705,7 +705,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A slide master stores common design settings so that titles, backgrounds and placeholders remain consistent."
       },
       {
         "card": 5,
@@ -713,7 +713,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Slide layouts provide predefined arrangements for titles, text, pictures, charts and other content."
       },
       {
         "card": 7,
@@ -721,7 +721,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Speaker notes hold reminders or explanations for the presenter without appearing as normal slide content."
       },
       {
         "card": 9,
@@ -729,7 +729,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Transitions control how one slide changes to the next during a slide show."
       },
       {
         "card": 11,
@@ -737,7 +737,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Animations control how objects such as text and pictures appear, move or disappear on a slide."
       },
       {
         "card": 13,
@@ -745,7 +745,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An effective slide uses brief points and readable visuals rather than paragraphs copied from a document."
       },
       {
         "card": 15,
@@ -753,7 +753,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Charts and diagrams can make numerical relationships or processes easier for an audience to understand."
       },
       {
         "card": 17,
@@ -761,7 +761,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Rehearsing timings helps a presenter keep the slide show within the time available."
       },
       {
         "card": 19,
@@ -769,7 +769,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Exporting a presentation to PDF can preserve its page appearance for sharing on devices without the original software."
       }
     ]
   },
@@ -783,7 +783,7 @@
       },
       {
         "card": 2,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "A website is a collection of related web pages commonly organised under one domain name."
       },
       {
         "card": 3,
@@ -791,7 +791,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "HTML marks the structure and meaning of page content using elements such as headings, paragraphs and links."
       },
       {
         "card": 5,
@@ -799,7 +799,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "CSS controls presentation, including colours, spacing, fonts, borders and page layout."
       },
       {
         "card": 7,
@@ -807,7 +807,7 @@
       },
       {
         "card": 8,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "JavaScript can add behaviour such as form validation, interactive menus and content updates."
       },
       {
         "card": 9,
@@ -815,7 +815,7 @@
       },
       {
         "card": 10,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "An HTML hyperlink uses an anchor element to connect a page to another resource or location."
       },
       {
         "card": 11,
@@ -823,7 +823,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An image used on a web page should have suitable alternative text when it conveys meaningful information."
       },
       {
         "card": 13,
@@ -831,7 +831,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Responsive design allows a page layout to adapt to different screen sizes and device orientations."
       },
       {
         "card": 15,
@@ -839,7 +839,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A web browser interprets page resources and presents the website to the user."
       },
       {
         "card": 17,
@@ -847,7 +847,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A web server stores or generates resources and sends responses to browser requests."
       },
       {
         "card": 19,
@@ -855,7 +855,7 @@
       },
       {
         "card": 20,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "Usable web pages need clear navigation, readable contrast, meaningful headings and accessible controls."
       }
     ]
   },
@@ -869,7 +869,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A file is a named collection of information stored on a computer or storage device."
       },
       {
         "card": 3,
@@ -877,7 +877,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A filename helps users identify a file, while its extension often indicates the file format."
       },
       {
         "card": 5,
@@ -885,7 +885,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "File formats determine how information is encoded, for example TXT for plain text and PDF for fixed-layout documents."
       },
       {
         "card": 7,
@@ -893,7 +893,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A folder or directory groups files and other folders to make storage easier to organise."
       },
       {
         "card": 9,
@@ -901,7 +901,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A file path describes the location of a file within a storage hierarchy."
       },
       {
         "card": 11,
@@ -909,7 +909,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Files may contain text, numerical data, images, audio, video, programs or combinations of these."
       },
       {
         "card": 13,
@@ -917,7 +917,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "File properties may include its name, type, size, location and dates of creation or modification."
       },
       {
         "card": 15,
@@ -925,7 +925,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Read-only permission allows a user to view a file without changing its contents."
       },
       {
         "card": 17,
@@ -933,7 +933,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "File compression reduces storage space or transmission size, sometimes with loss of quality."
       },
       {
         "card": 19,
@@ -941,7 +941,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A backup is a separate copy of important files that can be used if the original is lost or damaged."
       }
     ]
   },
@@ -955,7 +955,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Creating a file produces a new item in an application or selected folder."
       },
       {
         "card": 3,
@@ -963,7 +963,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Saving stores the current document or its latest changes in a chosen location."
       },
       {
         "card": 5,
@@ -971,7 +971,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Save As creates a file under a different name, format or storage location."
       },
       {
         "card": 7,
@@ -979,7 +979,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Copy creates another instance of a file while leaving the original in its location."
       },
       {
         "card": 9,
@@ -987,7 +987,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Moving a file changes its location and may remove it from the original folder."
       },
       {
         "card": 11,
@@ -995,7 +995,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Renaming changes a file's name without necessarily changing its contents."
       },
       {
         "card": 13,
@@ -1003,7 +1003,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Deleting usually moves a file to a recycle or trash area before permanent removal."
       },
       {
         "card": 15,
@@ -1011,7 +1011,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Restoring a deleted file returns it from the recycle area to an accessible location."
       },
       {
         "card": 17,
@@ -1019,7 +1019,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Searching by filename, type or date helps locate files in a large collection."
       },
       {
         "card": 19,
@@ -1027,7 +1027,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Organised folders and meaningful filenames reduce confusion and make retrieval faster."
       }
     ]
   },
@@ -1041,7 +1041,7 @@
       },
       {
         "card": 2,
-        "note": "When a user opens a file, the operating system coordinates the application, memory, storage and input/output devices needed to complete the request."
+        "note": "Booting is the process of starting a computer and preparing it to run the operating system."
       },
       {
         "card": 3,
@@ -1049,7 +1049,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A cold boot starts a computer after it has been completely powered off."
       },
       {
         "card": 5,
@@ -1057,7 +1057,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A warm boot restarts a computer without first removing its normal power supply."
       },
       {
         "card": 7,
@@ -1065,7 +1065,7 @@
       },
       {
         "card": 8,
-        "note": "A keyboard supplies input, the processor handles instructions, memory holds data and a monitor presents output; these parts work together as one system."
+        "note": "Firmware performs initial hardware checks and helps locate a device or program from which to boot."
       },
       {
         "card": 9,
@@ -1073,7 +1073,7 @@
       },
       {
         "card": 10,
-        "note": "A keyboard supplies input, the processor handles instructions, memory holds data and a monitor presents output; these parts work together as one system."
+        "note": "The boot loader loads the operating system kernel into memory and transfers control to it."
       },
       {
         "card": 11,
@@ -1081,7 +1081,7 @@
       },
       {
         "card": 12,
-        "note": "When a user opens a file, the operating system coordinates the application, memory, storage and input/output devices needed to complete the request."
+        "note": "The operating system starts essential services and prepares the user environment during startup."
       },
       {
         "card": 13,
@@ -1089,7 +1089,7 @@
       },
       {
         "card": 14,
-        "note": "When a user opens a file, the operating system coordinates the application, memory, storage and input/output devices needed to complete the request."
+        "note": "A successful login gives an authorised user access to the facilities permitted by the account."
       },
       {
         "card": 15,
@@ -1097,7 +1097,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Restarting can complete updates or clear temporary operating problems by loading the system again."
       },
       {
         "card": 17,
@@ -1105,7 +1105,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Shutting down closes applications and services and allows the operating system to finish pending storage operations."
       },
       {
         "card": 19,
@@ -1113,7 +1113,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Switching off power before a proper shutdown can cause unsaved work or file-system problems."
       }
     ]
   },
@@ -1127,7 +1127,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Preventive maintenance is planned care intended to reduce the likelihood of equipment failure."
       },
       {
         "card": 3,
@@ -1135,7 +1135,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Corrective maintenance is performed after a fault has been identified."
       },
       {
         "card": 5,
@@ -1143,7 +1143,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Keeping ventilation openings clear helps prevent heat from accumulating inside a computer."
       },
       {
         "card": 7,
@@ -1151,7 +1151,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Dust should be removed using equipment and procedures suitable for electronic devices."
       },
       {
         "card": 9,
@@ -1159,7 +1159,7 @@
       },
       {
         "card": 10,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "Software updates can correct faults, improve compatibility and address security weaknesses."
       },
       {
         "card": 11,
@@ -1167,7 +1167,7 @@
       },
       {
         "card": 12,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "Antivirus and other security tools should be kept updated so they can recognise current threats."
       },
       {
         "card": 13,
@@ -1175,7 +1175,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Backups should be made regularly and restoration should be tested rather than assumed to work."
       },
       {
         "card": 15,
@@ -1183,7 +1183,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Loose cables, unusual noises and repeated error messages can be signs that equipment needs attention."
       },
       {
         "card": 17,
@@ -1191,7 +1191,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Power protection devices can reduce damage caused by unstable electricity supply."
       },
       {
         "card": 19,
@@ -1199,7 +1199,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Maintenance records help track faults, repairs, replaced components and service dates."
       }
     ]
   },
@@ -1213,7 +1213,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Computer workstations should be arranged to provide safe movement and access to equipment."
       },
       {
         "card": 3,
@@ -1221,7 +1221,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Good ventilation helps remove heat generated by computers and other electrical equipment."
       },
       {
         "card": 5,
@@ -1229,7 +1229,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Suitable lighting reduces glare on screens and makes printed materials easier to read."
       },
       {
         "card": 7,
@@ -1237,7 +1237,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Power sockets and cables should be arranged to reduce trip hazards and accidental disconnection."
       },
       {
         "card": 9,
@@ -1245,7 +1245,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Food and liquids should be kept away from computers to reduce the risk of spills and contamination."
       },
       {
         "card": 11,
@@ -1253,7 +1253,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Users should log out after sessions so that another person cannot access their accounts."
       },
       {
         "card": 13,
@@ -1261,7 +1261,7 @@
       },
       {
         "card": 14,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "Shared equipment should be handled according to laboratory rules and returned after use."
       },
       {
         "card": 15,
@@ -1269,7 +1269,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Fire safety equipment and clearly marked exits are important parts of computer-room planning."
       },
       {
         "card": 17,
@@ -1277,7 +1277,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An inventory records the computers, peripherals, software and other assets in the room."
       },
       {
         "card": 19,
@@ -1285,7 +1285,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Usage schedules and supervision help distribute access fairly and protect shared equipment."
       }
     ]
   },
@@ -1299,7 +1299,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A communication system transfers a message from a source to a destination through a medium."
       },
       {
         "card": 3,
@@ -1307,7 +1307,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The sender originates the information and encodes it into a form suitable for transmission."
       },
       {
         "card": 5,
@@ -1315,7 +1315,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A transmitter prepares a signal for sending through the chosen communication channel."
       },
       {
         "card": 7,
@@ -1323,7 +1323,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The communication channel is the path through which a signal travels, such as cable, fibre or radio."
       },
       {
         "card": 9,
@@ -1331,7 +1331,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A receiver accepts the transmitted signal and converts it into a form the destination can use."
       },
       {
         "card": 11,
@@ -1339,7 +1339,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The destination is the person or device for whom the message is intended."
       },
       {
         "card": 13,
@@ -1347,7 +1347,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Noise is unwanted interference that can distort a signal during transmission."
       },
       {
         "card": 15,
@@ -1355,7 +1355,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Bandwidth describes the range of frequencies a channel can carry or, in digital contexts, its data-carrying capacity."
       },
       {
         "card": 17,
@@ -1363,7 +1363,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Simplex communication permits transmission in one direction only, while duplex permits two-way communication."
       },
       {
         "card": 19,
@@ -1371,7 +1371,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Protocols define agreed rules that allow communicating devices to exchange data correctly."
       }
     ]
   },
@@ -1385,7 +1385,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "In education, ICT supports digital lessons, research, student records and communication between schools and families."
       },
       {
         "card": 3,
@@ -1393,7 +1393,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "In healthcare, information systems can manage appointments, patient records and laboratory results."
       },
       {
         "card": 5,
@@ -1401,7 +1401,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Businesses use ICT for accounting, stock control, payroll, sales and customer communication."
       },
       {
         "card": 7,
@@ -1409,7 +1409,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Banks use computer systems to process transactions, maintain accounts and support electronic banking."
       },
       {
         "card": 9,
@@ -1417,7 +1417,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Government agencies use ICT for records, public information, registration and service delivery."
       },
       {
         "card": 11,
@@ -1425,7 +1425,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Farmers can use mobile services and digital forecasts to obtain market, weather and agricultural information."
       },
       {
         "card": 13,
@@ -1433,7 +1433,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Transport organisations use ICT for ticketing, navigation, scheduling and traffic management."
       },
       {
         "card": 15,
@@ -1441,7 +1441,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Media organisations use digital tools to create, edit, store and distribute news and entertainment."
       },
       {
         "card": 17,
@@ -1449,7 +1449,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Industry uses computer-based control and monitoring to improve consistency in manufacturing processes."
       },
       {
         "card": 19,
@@ -1457,7 +1457,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "ICT access can be limited by cost, connectivity, electricity, skills and availability of suitable devices."
       }
     ]
   },
@@ -1471,7 +1471,7 @@
       },
       {
         "card": 2,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "The Internet is a global network of interconnected networks that communicate using common protocols."
       },
       {
         "card": 3,
@@ -1479,7 +1479,7 @@
       },
       {
         "card": 4,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "An Internet service provider connects customers to Internet access services."
       },
       {
         "card": 5,
@@ -1487,7 +1487,7 @@
       },
       {
         "card": 6,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "An IP address identifies a device or network interface for communication using Internet Protocol."
       },
       {
         "card": 7,
@@ -1495,7 +1495,7 @@
       },
       {
         "card": 8,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "DNS translates human-readable domain names into IP addresses used to locate Internet resources."
       },
       {
         "card": 9,
@@ -1503,7 +1503,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A URL identifies the location of a resource and may include its protocol, domain and path."
       },
       {
         "card": 11,
@@ -1511,7 +1511,7 @@
       },
       {
         "card": 12,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "Routers forward data packets between networks towards their destinations."
       },
       {
         "card": 13,
@@ -1519,7 +1519,7 @@
       },
       {
         "card": 14,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "TCP helps provide reliable, ordered delivery of data between applications."
       },
       {
         "card": 15,
@@ -1527,7 +1527,7 @@
       },
       {
         "card": 16,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "HTTPS protects browser-to-server communication using encryption and digital certificates."
       },
       {
         "card": 17,
@@ -1535,7 +1535,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Search engines index web content and help users find pages matching their queries."
       },
       {
         "card": 19,
@@ -1543,7 +1543,7 @@
       },
       {
         "card": 20,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "Internet access enables services such as email, file transfer, streaming, online learning and web browsing."
       }
     ]
   },
@@ -1557,7 +1557,7 @@
       },
       {
         "card": 2,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "Email is an electronic messaging service used to send messages and attachments over networks."
       },
       {
         "card": 3,
@@ -1565,7 +1565,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An email address contains a local part, the @ symbol and a domain name."
       },
       {
         "card": 5,
@@ -1573,7 +1573,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The To field identifies the main recipients of a message."
       },
       {
         "card": 7,
@@ -1581,7 +1581,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "CC sends a visible copy to additional recipients, while BCC hides those recipients from other viewers."
       },
       {
         "card": 9,
@@ -1589,7 +1589,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The subject line summarises the purpose of the email and helps recipients organise messages."
       },
       {
         "card": 11,
@@ -1597,7 +1597,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An attachment is a file sent with an email, subject to service size and file-type limits."
       },
       {
         "card": 13,
@@ -1605,7 +1605,7 @@
       },
       {
         "card": 14,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "The Inbox stores received messages, while Sent stores copies of messages the user has sent."
       },
       {
         "card": 15,
@@ -1613,7 +1613,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Reply sends a response to the sender; Reply All includes the other visible recipients."
       },
       {
         "card": 17,
@@ -1621,7 +1621,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Spam is unsolicited or unwanted email and may contain misleading links or attachments."
       },
       {
         "card": 19,
@@ -1629,7 +1629,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Email etiquette includes a clear subject, polite language, accurate recipients and careful proofreading."
       }
     ]
   },
@@ -1643,7 +1643,7 @@
       },
       {
         "card": 2,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "A computer network connects two or more devices so they can exchange data or share resources."
       },
       {
         "card": 3,
@@ -1651,7 +1651,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A Local Area Network covers a limited area such as a home, office, school or building."
       },
       {
         "card": 5,
@@ -1659,7 +1659,7 @@
       },
       {
         "card": 6,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "A Wide Area Network connects devices or smaller networks across large geographical distances."
       },
       {
         "card": 7,
@@ -1667,7 +1667,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A Personal Area Network links an individual's nearby devices, such as a phone and wireless headset."
       },
       {
         "card": 9,
@@ -1675,7 +1675,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A network server provides resources or services to other computers called clients."
       },
       {
         "card": 11,
@@ -1683,7 +1683,7 @@
       },
       {
         "card": 12,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "A network switch connects devices within a LAN and forwards frames to the appropriate port."
       },
       {
         "card": 13,
@@ -1691,7 +1691,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A router connects different networks and forwards packets between them."
       },
       {
         "card": 15,
@@ -1699,7 +1699,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Network topology describes the physical or logical arrangement of connected devices."
       },
       {
         "card": 17,
@@ -1707,7 +1707,7 @@
       },
       {
         "card": 18,
-        "note": "A keyboard supplies input, the processor handles instructions, memory holds data and a monitor presents output; these parts work together as one system."
+        "note": "In a star topology, devices connect to a central switch or hub; failure of that central device can disrupt the network."
       },
       {
         "card": 19,
@@ -1715,7 +1715,7 @@
       },
       {
         "card": 20,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "Network protocols establish rules for addressing, formatting, transmitting and receiving data."
       }
     ]
   },
@@ -1729,7 +1729,7 @@
       },
       {
         "card": 2,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "The World Wide Web is a system of linked information resources accessed over the Internet."
       },
       {
         "card": 3,
@@ -1737,7 +1737,7 @@
       },
       {
         "card": 4,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "A web page is an individual document or resource that a browser can display."
       },
       {
         "card": 5,
@@ -1745,7 +1745,7 @@
       },
       {
         "card": 6,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "A website groups related pages and resources under a common domain or site structure."
       },
       {
         "card": 7,
@@ -1753,7 +1753,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A home page is commonly the main introductory page of a website."
       },
       {
         "card": 9,
@@ -1761,7 +1761,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Hypertext links allow users to move between pages or resources by selecting linked content."
       },
       {
         "card": 11,
@@ -1769,7 +1769,7 @@
       },
       {
         "card": 12,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "HTML describes the structure of web documents and identifies elements such as headings and links."
       },
       {
         "card": 13,
@@ -1777,7 +1777,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "HTTP defines how browsers and web servers request and transfer web resources."
       },
       {
         "card": 15,
@@ -1785,7 +1785,7 @@
       },
       {
         "card": 16,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "HTTPS is the secure form of HTTP and protects data exchanged between browser and server."
       },
       {
         "card": 17,
@@ -1793,7 +1793,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A browser can interpret HTML, apply CSS and run JavaScript to display interactive pages."
       },
       {
         "card": 19,
@@ -1801,7 +1801,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The Web is one service that uses the Internet; email and other Internet services are not themselves the Web."
       }
     ]
   },
@@ -1815,7 +1815,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Twisted-pair cable contains insulated copper wire pairs twisted to reduce electromagnetic interference."
       },
       {
         "card": 3,
@@ -1823,7 +1823,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Unshielded twisted pair is widely used in Ethernet networks because it is flexible and relatively inexpensive."
       },
       {
         "card": 5,
@@ -1831,7 +1831,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Shielded twisted pair adds protective screening to reduce interference in electrically noisy environments."
       },
       {
         "card": 7,
@@ -1839,7 +1839,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Coaxial cable has a central conductor, insulation and an outer conductive shield."
       },
       {
         "card": 9,
@@ -1847,7 +1847,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Fibre-optic cable carries information as pulses of light through glass or plastic fibres."
       },
       {
         "card": 11,
@@ -1855,7 +1855,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Fibre links support high bandwidth and are resistant to electromagnetic interference."
       },
       {
         "card": 13,
@@ -1863,7 +1863,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An RJ-45-style modular connector is commonly used to terminate Ethernet twisted-pair cables."
       },
       {
         "card": 15,
@@ -1871,7 +1871,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Fibre connectors align the fibre ends so that light can pass between connected cable segments."
       },
       {
         "card": 17,
@@ -1879,7 +1879,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "USB cables connect peripherals and may carry both data and electrical power."
       },
       {
         "card": 19,
@@ -1887,7 +1887,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Choosing a cable depends on distance, speed, interference, cost and compatibility with the network equipment."
       }
     ]
   },
@@ -1901,7 +1901,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A programming language provides rules and symbols for expressing instructions to a computer."
       },
       {
         "card": 3,
@@ -1909,7 +1909,7 @@
       },
       {
         "card": 4,
-        "note": "In base two, each position represents a power of two, so the place values from right to left are 1, 2, 4, 8 and 16."
+        "note": "Machine language consists of binary instructions executed directly by a processor."
       },
       {
         "card": 5,
@@ -1917,7 +1917,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Assembly language uses mnemonic codes that correspond closely to machine instructions."
       },
       {
         "card": 7,
@@ -1925,7 +1925,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An assembler translates assembly-language instructions into machine code."
       },
       {
         "card": 9,
@@ -1933,7 +1933,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A compiler translates source code into another form, often producing an executable or intermediate code."
       },
       {
         "card": 11,
@@ -1941,7 +1941,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An interpreter executes program instructions through an implementation that reads and processes the source or intermediate form."
       },
       {
         "card": 13,
@@ -1949,7 +1949,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Syntax describes the grammatical rules for writing valid statements in a programming language."
       },
       {
         "card": 15,
@@ -1957,7 +1957,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Semantics concerns the meaning and effect of a valid program statement."
       },
       {
         "card": 17,
@@ -1965,7 +1965,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A logic error allows a program to run but causes it to produce an incorrect result."
       },
       {
         "card": 19,
@@ -1973,7 +1973,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A syntax error occurs when code violates the language's grammatical rules."
       }
     ]
   },
@@ -1987,7 +1987,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "High-level languages use abstractions that make programs easier for people to read and write than machine code."
       },
       {
         "card": 3,
@@ -1995,7 +1995,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Procedural languages organise instructions into procedures or functions that perform defined tasks."
       },
       {
         "card": 5,
@@ -2003,7 +2003,7 @@
       },
       {
         "card": 6,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "Object-oriented languages organise programs around objects that combine data and related operations."
       },
       {
         "card": 7,
@@ -2011,7 +2011,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Declarative languages describe the result or relationship required rather than listing every execution step."
       },
       {
         "card": 9,
@@ -2019,7 +2019,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Python is a high-level language used for general programming, automation, data work and education."
       },
       {
         "card": 11,
@@ -2027,7 +2027,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Java is a high-level, class-based language commonly used for enterprise and cross-platform applications."
       },
       {
         "card": 13,
@@ -2035,7 +2035,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "C is a compiled language that provides relatively direct control over memory and hardware resources."
       },
       {
         "card": 15,
@@ -2043,7 +2043,7 @@
       },
       {
         "card": 16,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "JavaScript is widely used to create interactive behaviour in web pages and web applications."
       },
       {
         "card": 17,
@@ -2051,7 +2051,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Portability means a program can be adapted to run on different systems with limited changes."
       },
       {
         "card": 19,
@@ -2059,7 +2059,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A translator or runtime environment is needed to convert or execute high-level program instructions on a computer."
       }
     ]
   },
@@ -2073,7 +2073,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An algorithm is a finite sequence of clear steps for solving a problem or completing a task."
       },
       {
         "card": 3,
@@ -2081,7 +2081,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A well-defined algorithm specifies the input, the processing required and the expected output."
       },
       {
         "card": 5,
@@ -2089,7 +2089,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Sequence means instructions are carried out in the order in which they are arranged."
       },
       {
         "card": 7,
@@ -2097,7 +2097,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Selection chooses between alternative actions according to a condition."
       },
       {
         "card": 9,
@@ -2105,7 +2105,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Iteration repeats a set of instructions while a condition remains true or for a specified number of times."
       },
       {
         "card": 11,
@@ -2113,7 +2113,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A flowchart represents the steps and decisions of an algorithm using standard symbols."
       },
       {
         "card": 13,
@@ -2121,7 +2121,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The terminal symbol marks the beginning or end of a flowchart."
       },
       {
         "card": 15,
@@ -2129,7 +2129,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A parallelogram represents input or output operations in a conventional flowchart."
       },
       {
         "card": 17,
@@ -2137,7 +2137,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A rectangle represents a processing instruction, while a diamond represents a decision."
       },
       {
         "card": 19,
@@ -2145,7 +2145,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Flow lines and arrowheads show the direction and order in which the process proceeds."
       }
     ]
   },
@@ -2159,7 +2159,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An identifier is a name given to a program element such as a variable, function or constant."
       },
       {
         "card": 3,
@@ -2167,7 +2167,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Keywords are reserved words with predefined meanings and cannot normally be used as ordinary identifiers."
       },
       {
         "card": 5,
@@ -2175,7 +2175,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A variable is a named storage location whose value may change while a program runs."
       },
       {
         "card": 7,
@@ -2183,7 +2183,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A constant represents a value that the program is not intended to change during execution."
       },
       {
         "card": 9,
@@ -2191,7 +2191,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A data type determines the kind of value a variable can hold and the operations permitted on it."
       },
       {
         "card": 11,
@@ -2199,7 +2199,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An expression combines values, variables and operators to produce a result."
       },
       {
         "card": 13,
@@ -2207,7 +2207,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An assignment statement stores the result of an expression in a variable."
       },
       {
         "card": 15,
@@ -2215,7 +2215,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Input statements obtain values from a user, file or another source."
       },
       {
         "card": 17,
@@ -2223,7 +2223,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Output statements display or transmit results so they can be used by people or other programs."
       },
       {
         "card": 19,
@@ -2231,7 +2231,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Comments explain code to human readers and are generally ignored during program execution."
       }
     ]
   },
@@ -2245,7 +2245,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Problem definition states what the program must achieve and identifies the people who will use it."
       },
       {
         "card": 3,
@@ -2253,7 +2253,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Requirements analysis identifies the inputs, outputs, processing rules and constraints of the proposed solution."
       },
       {
         "card": 5,
@@ -2261,7 +2261,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Program design plans the algorithm, data structures and organisation before coding begins."
       },
       {
         "card": 7,
@@ -2269,7 +2269,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Pseudocode describes an algorithm in structured plain language without depending on one programming language's syntax."
       },
       {
         "card": 9,
@@ -2277,7 +2277,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Coding translates the planned solution into statements written in a programming language."
       },
       {
         "card": 11,
@@ -2285,7 +2285,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Testing uses selected inputs to check whether a program behaves as expected."
       },
       {
         "card": 13,
@@ -2293,7 +2293,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Debugging locates, analyses and corrects faults found during testing or use."
       },
       {
         "card": 15,
@@ -2301,7 +2301,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Documentation explains how a program is installed, operated, maintained or modified."
       },
       {
         "card": 17,
@@ -2309,7 +2309,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Implementation makes the completed program available in its intended working environment."
       },
       {
         "card": 19,
@@ -2317,7 +2317,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Maintenance corrects faults, adapts software to changed needs and improves its operation after release."
       }
     ]
   },
@@ -2331,7 +2331,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The SDLC is a structured approach for developing, introducing and maintaining an information system."
       },
       {
         "card": 3,
@@ -2339,7 +2339,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Preliminary investigation examines the problem, its importance and the scope of a proposed system."
       },
       {
         "card": 5,
@@ -2347,7 +2347,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A feasibility study considers whether a project is technically, economically and operationally practical."
       },
       {
         "card": 7,
@@ -2355,7 +2355,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Requirements gathering identifies what users and stakeholders need the system to do."
       },
       {
         "card": 9,
@@ -2363,7 +2363,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "System analysis studies existing processes, problems, data flows and user requirements."
       },
       {
         "card": 11,
@@ -2371,7 +2371,7 @@
       },
       {
         "card": 12,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "System design specifies the proposed system's architecture, data, interfaces and procedures."
       },
       {
         "card": 13,
@@ -2379,7 +2379,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Development or coding creates the software and configures the required system components."
       },
       {
         "card": 15,
@@ -2387,7 +2387,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "System testing checks whether components and the complete system meet stated requirements."
       },
       {
         "card": 17,
@@ -2395,7 +2395,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Implementation introduces the new system through an appropriate changeover method."
       },
       {
         "card": 19,
@@ -2403,7 +2403,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Post-implementation review and maintenance assess performance and address new or continuing needs."
       }
     ]
   },
@@ -2417,7 +2417,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Artificial intelligence is a field of computing concerned with systems that perform tasks associated with intelligent behaviour."
       },
       {
         "card": 3,
@@ -2425,7 +2425,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "AI systems may classify information, recognise patterns, make predictions or generate responses."
       },
       {
         "card": 5,
@@ -2433,7 +2433,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An AI model produces outputs from input data according to patterns or rules represented in the model."
       },
       {
         "card": 7,
@@ -2441,7 +2441,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Training is the process of adjusting a model using examples or feedback so that it performs a defined task."
       },
       {
         "card": 9,
@@ -2449,7 +2449,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Inference occurs when a trained model processes new input to produce a prediction or other output."
       },
       {
         "card": 11,
@@ -2457,7 +2457,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Some AI systems use explicit rules, while others learn statistical patterns from data."
       },
       {
         "card": 13,
@@ -2465,7 +2465,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "AI performance should be assessed against the task, data and conditions for which a system is designed."
       },
       {
         "card": 15,
@@ -2473,7 +2473,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An AI result can be incorrect or biased, so important outputs require appropriate human review."
       },
       {
         "card": 17,
@@ -2481,7 +2481,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "AI is used in fields such as education, agriculture, healthcare, finance, transport and communication."
       },
       {
         "card": 19,
@@ -2489,7 +2489,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Artificial intelligence is a broad field; machine learning is one approach within it, not a synonym for all AI."
       }
     ]
   },
@@ -2503,7 +2503,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Machine learning develops models that learn patterns from data and use them for prediction or classification."
       },
       {
         "card": 3,
@@ -2511,7 +2511,7 @@
       },
       {
         "card": 4,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "Supervised learning trains a model using examples that include the expected answers or labels."
       },
       {
         "card": 5,
@@ -2519,7 +2519,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Unsupervised learning looks for patterns or groupings in data that has no supplied target labels."
       },
       {
         "card": 7,
@@ -2527,7 +2527,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Reinforcement learning trains an agent through actions and feedback expressed as rewards or penalties."
       },
       {
         "card": 9,
@@ -2535,7 +2535,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Deep learning uses neural networks with multiple layers to learn complex representations."
       },
       {
         "card": 11,
@@ -2543,7 +2543,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Natural language processing works with human language, including text analysis, translation and language generation."
       },
       {
         "card": 13,
@@ -2551,7 +2551,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Computer vision enables systems to extract information from images and video."
       },
       {
         "card": 15,
@@ -2559,7 +2559,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Robotics combines computing, sensors, control systems and mechanical components to perform physical tasks."
       },
       {
         "card": 17,
@@ -2567,7 +2567,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Expert systems use stored specialist knowledge and rules to produce advice or conclusions in a defined domain."
       },
       {
         "card": 19,
@@ -2575,7 +2575,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Speech technology includes speech recognition, which converts speech to text, and speech synthesis, which generates speech."
       }
     ]
   },
@@ -2589,7 +2589,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "In healthcare, AI tools may help analyse medical images, organise information or support monitoring under professional oversight."
       },
       {
         "card": 3,
@@ -2597,7 +2597,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "In agriculture, image and sensor analysis can help identify crop conditions and inform farm decisions."
       },
       {
         "card": 5,
@@ -2605,7 +2605,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "In education, adaptive systems can recommend practice activities and provide feedback based on learner responses."
       },
       {
         "card": 7,
@@ -2613,7 +2613,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "In banking, pattern-recognition systems can flag transactions that may require fraud investigation."
       },
       {
         "card": 9,
@@ -2621,7 +2621,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "In transport, AI can help estimate traffic conditions, plan routes and support driver-assistance features."
       },
       {
         "card": 11,
@@ -2629,7 +2629,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "In manufacturing, visual inspection systems can identify product defects on production lines."
       },
       {
         "card": 13,
@@ -2637,7 +2637,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Customer-service systems can answer routine questions and direct more complex enquiries to human staff."
       },
       {
         "card": 15,
@@ -2645,7 +2645,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Speech-to-text tools can create captions and make audio content more accessible."
       },
       {
         "card": 17,
@@ -2653,7 +2653,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Environmental projects can use AI to analyse satellite images, weather observations and sensor readings."
       },
       {
         "card": 19,
@@ -2661,7 +2661,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "AI applications need evaluation for accuracy, privacy, fairness, safety and the consequences of incorrect results."
       }
     ]
   },
@@ -2675,7 +2675,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A robot is a programmable machine that performs tasks by sensing, processing information and acting on its environment."
       },
       {
         "card": 3,
@@ -2683,7 +2683,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "The mechanical structure of a robot includes its frame, links, joints and any tools attached to it."
       },
       {
         "card": 5,
@@ -2691,7 +2691,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Sensors measure conditions such as distance, light, temperature, pressure or position."
       },
       {
         "card": 7,
@@ -2699,7 +2699,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Actuators convert control signals into physical movement or another action."
       },
       {
         "card": 9,
@@ -2707,7 +2707,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A controller processes instructions and sensor readings to determine what the robot should do."
       },
       {
         "card": 11,
@@ -2715,7 +2715,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "An end effector is the tool at the end of a robotic arm, such as a gripper or welding tool."
       },
       {
         "card": 13,
@@ -2723,7 +2723,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Degrees of freedom describe the number of independent movements a robot mechanism can make."
       },
       {
         "card": 15,
@@ -2731,7 +2731,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Industrial robots are used for repetitive tasks such as welding, painting, lifting and assembly."
       },
       {
         "card": 17,
@@ -2739,7 +2739,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Mobile robots move through an environment using wheels, tracks, legs or other movement systems."
       },
       {
         "card": 19,
@@ -2747,7 +2747,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Robot operation requires suitable programming, calibration, maintenance and measures to protect people nearby."
       }
     ]
   },
@@ -2761,7 +2761,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Computer ethics concerns responsible choices and behaviour when creating, accessing and using digital technology."
       },
       {
         "card": 3,
@@ -2769,7 +2769,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Privacy concerns a person's ability to control how information about them is collected and used."
       },
       {
         "card": 5,
@@ -2777,7 +2777,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Confidentiality requires information entrusted to an organisation to be disclosed only to authorised parties."
       },
       {
         "card": 7,
@@ -2785,7 +2785,7 @@
       },
       {
         "card": 8,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "Intellectual property includes legal rights over creations such as software, writing, music and inventions."
       },
       {
         "card": 9,
@@ -2793,7 +2793,7 @@
       },
       {
         "card": 10,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "Software piracy involves unauthorised copying, distribution or use of software."
       },
       {
         "card": 11,
@@ -2801,7 +2801,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Plagiarism occurs when someone presents another person's words or ideas as their own without proper acknowledgement."
       },
       {
         "card": 13,
@@ -2809,7 +2809,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Copyright licences state the permitted ways a digital work may be copied, shared or modified."
       },
       {
         "card": 15,
@@ -2817,7 +2817,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Cyberbullying uses digital communication to harass, threaten or humiliate another person."
       },
       {
         "card": 17,
@@ -2825,7 +2825,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Algorithmic bias can arise when data or design choices produce systematically unfair outcomes."
       },
       {
         "card": 19,
@@ -2833,7 +2833,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Responsible digital citizenship includes respectful communication, source acknowledgement and protection of personal information."
       }
     ]
   },
@@ -2847,7 +2847,7 @@
       },
       {
         "card": 2,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "Computer security protects computer systems, networks and information against unauthorised access, damage or disruption."
       },
       {
         "card": 3,
@@ -2855,7 +2855,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Confidentiality ensures that information is available only to authorised users or systems."
       },
       {
         "card": 5,
@@ -2863,7 +2863,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Integrity protects data from unauthorised or accidental alteration."
       },
       {
         "card": 7,
@@ -2871,7 +2871,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Availability means authorised users can access systems and information when required."
       },
       {
         "card": 9,
@@ -2879,7 +2879,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Authentication verifies the identity claimed by a user or device."
       },
       {
         "card": 11,
@@ -2887,7 +2887,7 @@
       },
       {
         "card": 12,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Authorisation determines what an authenticated user is allowed to view or change."
       },
       {
         "card": 13,
@@ -2895,7 +2895,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Strong, unique passwords reduce the chance that one compromised account exposes other accounts."
       },
       {
         "card": 15,
@@ -2903,7 +2903,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Multi-factor authentication requires additional evidence of identity beyond a password."
       },
       {
         "card": 17,
@@ -2911,7 +2911,7 @@
       },
       {
         "card": 18,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Encryption converts readable data into a protected form that can be recovered using the appropriate key."
       },
       {
         "card": 19,
@@ -2919,7 +2919,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Regular updates, access controls, backups and security monitoring help protect computer systems."
       }
     ]
   },
@@ -2933,7 +2933,7 @@
       },
       {
         "card": 2,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "Malware is software designed to damage, disrupt, spy on or gain unauthorised access to a computer system."
       },
       {
         "card": 3,
@@ -2941,7 +2941,7 @@
       },
       {
         "card": 4,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A computer virus attaches to a host file or program and may spread when the infected host is executed."
       },
       {
         "card": 5,
@@ -2949,7 +2949,7 @@
       },
       {
         "card": 6,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "A worm can copy itself and spread between computers without needing to attach to another program."
       },
       {
         "card": 7,
@@ -2957,7 +2957,7 @@
       },
       {
         "card": 8,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "A Trojan disguises itself as useful or legitimate software while carrying out an unwanted activity."
       },
       {
         "card": 9,
@@ -2965,7 +2965,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Ransomware can block access to files or systems and demand payment for their release."
       },
       {
         "card": 11,
@@ -2973,7 +2973,7 @@
       },
       {
         "card": 12,
-        "note": "A browser requests a resource from a web server and displays the returned page; the browser and the internet are not the same thing."
+        "note": "Phishing uses deceptive messages or websites to trick people into revealing information or taking unsafe actions."
       },
       {
         "card": 13,
@@ -2981,7 +2981,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Social engineering manipulates people into disclosing information or ignoring normal security procedures."
       },
       {
         "card": 15,
@@ -2989,7 +2989,7 @@
       },
       {
         "card": 16,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "A software vulnerability is a weakness that may allow a system to be misused or compromised."
       },
       {
         "card": 17,
@@ -2997,7 +2997,7 @@
       },
       {
         "card": 18,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "A firewall applies traffic rules to help control network connections entering or leaving a device or network."
       },
       {
         "card": 19,
@@ -3005,7 +3005,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Protection includes installing updates, checking unexpected messages, using trusted security tools and keeping tested backups."
       }
     ]
   },
@@ -3019,7 +3019,7 @@
       },
       {
         "card": 2,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Computer science studies computation, algorithms, programming languages and the organisation of data."
       },
       {
         "card": 3,
@@ -3027,7 +3027,7 @@
       },
       {
         "card": 4,
-        "note": "The same computer hardware can perform different tasks when different programs are installed, showing that software directs the use of physical components."
+        "note": "Software engineering focuses on designing, building, testing and maintaining dependable software systems."
       },
       {
         "card": 5,
@@ -3035,7 +3035,7 @@
       },
       {
         "card": 6,
-        "note": "A keyboard supplies input, the processor handles instructions, memory holds data and a monitor presents output; these parts work together as one system."
+        "note": "Computer engineering combines computing with the design of processors, electronic devices and computer hardware."
       },
       {
         "card": 7,
@@ -3043,7 +3043,7 @@
       },
       {
         "card": 8,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Information technology concerns selecting, operating, securing and supporting technology used by organisations."
       },
       {
         "card": 9,
@@ -3051,7 +3051,7 @@
       },
       {
         "card": 10,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Information systems examines how people, procedures, data and technology support organisational activities."
       },
       {
         "card": 11,
@@ -3059,7 +3059,7 @@
       },
       {
         "card": 12,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "Cybersecurity studies methods for protecting devices, networks, applications and information."
       },
       {
         "card": 13,
@@ -3067,7 +3067,7 @@
       },
       {
         "card": 14,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Data science combines computing, statistics and subject knowledge to analyse data and communicate findings."
       },
       {
         "card": 15,
@@ -3075,7 +3075,7 @@
       },
       {
         "card": 16,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Artificial intelligence studies computational methods for tasks such as learning, reasoning, language and perception."
       },
       {
         "card": 17,
@@ -3083,7 +3083,7 @@
       },
       {
         "card": 18,
-        "note": "A school computer laboratory can share a printer and internet connection through a network, reducing the need to attach a separate printer to every computer."
+        "note": "Networking and telecommunications focus on connected systems and the technologies used to transfer information."
       },
       {
         "card": 19,
@@ -3091,7 +3091,7 @@
       },
       {
         "card": 20,
-        "note": "For example, identify the input, processing, storage and output involved in this topic; separating these stages helps explain how a computer system completes a task."
+        "note": "Computing courses benefit from logical reasoning, mathematics, communication, ethical judgement and continuous learning."
       }
     ]
   }
