@@ -108,7 +108,8 @@
     },
     {
       "name": "Physical and Health Education",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/physical-and-health-education.json"
     },
     {
       "name": "Physics",
@@ -116,11 +117,13 @@
     },
     {
       "name": "Principles of Accounts",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/principles-of-accounts.json"
     },
     {
       "name": "Yoruba",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/yoruba.json"
     }
   ],
   "completed_subjects": [
@@ -145,7 +148,10 @@
     "Islamic Religious Studies",
     "Literature in English",
     "Mathematics",
-    "Music"
+    "Music",
+    "Physical and Health Education",
+    "Principles of Accounts",
+    "Yoruba"
   ],
-  "notes": "Third batch uploaded: Islamic Religious Studies, Literature in English, Mathematics and Music. Each topic contains 20 sequential revision notes."
+  "notes": "All 25 JAMB subjects are marked complete. Final batch uploaded: Physical and Health Education, Principles of Accounts and Yoruba. Each topic contains 20 sequential revision notes."
 }
