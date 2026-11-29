@@ -1128,6 +1128,86 @@
       {
         "card": 5,
         "note": "Clinical thermometers are designed for a narrow body-temperature range; laboratory thermometers cover a wider range. Digital thermometers use electrical sensors, while liquid-in-glass thermometers use thermal expansion. Instrument range, sensitivity, response time and calibration affect suitability."
+      },
+      {
+        "card": 6,
+        "note": "Temperature is a measure of the thermal state of a body and determines the direction of heat flow when bodies are in thermal contact."
+      },
+      {
+        "card": 7,
+        "note": "Thermal equilibrium occurs when bodies in contact have the same temperature and there is no net heat transfer between them."
+      },
+      {
+        "card": 8,
+        "note": "The zeroth law of thermodynamics states that if two bodies are each in thermal equilibrium with a third body, they are in thermal equilibrium with each other."
+      },
+      {
+        "card": 9,
+        "note": "A thermometer works by using a physical property that changes predictably with temperature, such as liquid volume, gas pressure, electrical resistance or thermoelectric e.m.f."
+      },
+      {
+        "card": 10,
+        "note": "A thermometric property must change reproducibly with temperature and be measurable. Different thermometers may use different properties and scales."
+      },
+      {
+        "card": 11,
+        "note": "The Celsius scale assigns 0 °C to the ice point and 100 °C to the steam point of pure water at standard atmospheric pressure, with 100 equal divisions between them."
+      },
+      {
+        "card": 12,
+        "note": "The Kelvin scale is an absolute temperature scale. The conversion is T(K) = θ(°C) + 273.15; a temperature interval of 1 K equals an interval of 1 °C."
+      },
+      {
+        "card": 13,
+        "note": "Absolute zero is 0 K, equivalent to −273.15 °C. It is the lower limit of the thermodynamic temperature scale."
+      },
+      {
+        "card": 14,
+        "note": "A linear thermometer scale can be calibrated using fixed points. If the thermometric property varies linearly, the temperature is found by proportional interpolation between the fixed-point readings."
+      },
+      {
+        "card": 15,
+        "note": "A clinical thermometer is designed for measuring human body temperature over a narrow range. A traditional mercury-in-glass clinical thermometer has a constriction that helps retain the reading."
+      },
+      {
+        "card": 16,
+        "note": "A laboratory thermometer is used over a wider range and is read while its bulb remains in thermal contact with the substance being measured."
+      },
+      {
+        "card": 17,
+        "note": "A resistance thermometer uses the change in electrical resistance of a conductor with temperature. It can provide accurate measurements over a broad temperature range."
+      },
+      {
+        "card": 18,
+        "note": "A thermocouple uses the e.m.f. produced at junctions of dissimilar conductors at different temperatures. It is useful for measuring high temperatures and changing temperatures rapidly."
+      },
+      {
+        "card": 19,
+        "note": "Liquid-in-glass thermometers depend on expansion of a liquid relative to its glass container. Mercury and coloured alcohol have different useful ranges and safety considerations."
+      },
+      {
+        "card": 20,
+        "note": "Good thermometric liquids should expand regularly, be visible, not wet the glass excessively, and remain liquid over the required temperature range."
+      },
+      {
+        "card": 21,
+        "note": "Temperature is not the same as heat. Temperature describes thermal condition, whereas heat is energy transferred because of a temperature difference."
+      },
+      {
+        "card": 22,
+        "note": "Thermal contact allows energy transfer between bodies. Heat flows spontaneously from higher temperature to lower temperature until thermal equilibrium is reached."
+      },
+      {
+        "card": 23,
+        "note": "A temperature scale may be calibrated by assigning numerical values to reproducible fixed points and dividing the interval according to the chosen scale."
+      },
+      {
+        "card": 24,
+        "note": "Temperature differences have the same numerical value in kelvin and degrees Celsius, although their zero points are different."
+      },
+      {
+        "card": 25,
+        "note": "Reading a thermometer correctly requires allowing it to reach thermal equilibrium with the object and viewing the scale at eye level to avoid parallax error."
       }
     ]
   },
@@ -1154,6 +1234,86 @@
       {
         "card": 5,
         "note": "Water’s relatively high specific heat capacity moderates temperature changes in coastal climates and makes it useful as a coolant. Metals generally have lower specific heat capacities, so a given heat input can raise their temperature more quickly."
+      },
+      {
+        "card": 6,
+        "note": "Heat is energy transferred from one body to another because of a temperature difference. Its SI unit is the joule (J)."
+      },
+      {
+        "card": 7,
+        "note": "Heat capacity is the quantity of heat required to raise the temperature of a body by 1 K. Its unit is J K⁻¹ and it depends on the mass and material of the body."
+      },
+      {
+        "card": 8,
+        "note": "Specific heat capacity is the heat required to raise the temperature of 1 kg of a substance by 1 K. Its SI unit is J kg⁻¹ K⁻¹."
+      },
+      {
+        "card": 9,
+        "note": "The heat gained or lost without a change of state is Q = mcΔT, where m is mass, c is specific heat capacity and ΔT is temperature change."
+      },
+      {
+        "card": 10,
+        "note": "Specific heat capacity can be determined experimentally by supplying known electrical energy to a measured mass and recording its temperature rise, while accounting for heat losses."
+      },
+      {
+        "card": 11,
+        "note": "Electrical heating energy is E = VIt = I²Rt = V²t/R for a resistor under constant conditions. This energy can be equated to mcΔT in a calorimetry experiment with suitable corrections."
+      },
+      {
+        "card": 12,
+        "note": "Water has a relatively high specific heat capacity, so it heats and cools slowly. This moderates temperatures near large bodies of water and makes water useful in cooling systems."
+      },
+      {
+        "card": 13,
+        "note": "Calorimetry is the measurement of heat transferred. A calorimeter is designed to reduce heat exchange with its surroundings so that an energy balance can be applied."
+      },
+      {
+        "card": 14,
+        "note": "The principle of mixtures states that in an insulated system, heat lost by hotter substances equals heat gained by colder substances until they reach a common final temperature."
+      },
+      {
+        "card": 15,
+        "note": "When mixing substances, the heat balance may include the heat capacity of the calorimeter and any container, not just the liquids or solids."
+      },
+      {
+        "card": 16,
+        "note": "An electrical method of measuring specific heat capacity uses a heater, thermometer, ammeter and voltmeter. Measure current, voltage, heating time, mass and temperature rise."
+      },
+      {
+        "card": 17,
+        "note": "Heat capacity of a body is C = Q/ΔT. For a uniform material of mass m, C = mc; doubling the mass doubles its heat capacity."
+      },
+      {
+        "card": 18,
+        "note": "Specific heat capacity is a material property under stated conditions, whereas heat capacity depends on the amount of material present."
+      },
+      {
+        "card": 19,
+        "note": "During cooling, the heat released by a body is Q = mc(T_initial − T_final), provided its specific heat capacity is approximately constant over the temperature range."
+      },
+      {
+        "card": 20,
+        "note": "Energy calculations must use temperature change, not simply the final Celsius temperature. A rise from 20 °C to 35 °C is ΔT = 15 K."
+      },
+      {
+        "card": 21,
+        "note": "Different materials have different specific heat capacities. Equal masses receiving equal heat may therefore experience different temperature changes."
+      },
+      {
+        "card": 22,
+        "note": "Heat loss to the surroundings makes a measured temperature rise smaller than the ideal value. Insulation, a lid and rapid stirring help reduce experimental error."
+      },
+      {
+        "card": 23,
+        "note": "Stirring a liquid in a calorimeter helps distribute thermal energy evenly so that the thermometer measures a representative temperature."
+      },
+      {
+        "card": 24,
+        "note": "The water equivalent of a calorimeter is the mass of water having the same heat capacity as the calorimeter. It can simplify heat-balance calculations."
+      },
+      {
+        "card": 25,
+        "note": "Food energy is commonly expressed in kilocalories, where 1 kcal = 4184 J approximately. The small calorie is the heat required to raise 1 g of water by about 1 °C."
       }
     ]
   },
@@ -1180,6 +1340,86 @@
       {
         "card": 5,
         "note": "Boiling point depends on external pressure. At high altitudes, lower atmospheric pressure lowers water’s boiling point; in a pressure cooker, higher pressure raises the boiling point and food cooks at a higher temperature."
+      },
+      {
+        "card": 6,
+        "note": "Matter commonly exists as solid, liquid or gas. A change of state is a physical change in which the arrangement and motion of particles change without changing the substance's chemical identity."
+      },
+      {
+        "card": 7,
+        "note": "Melting is the change from solid to liquid when energy is supplied. Freezing or solidification is the reverse change from liquid to solid."
+      },
+      {
+        "card": 8,
+        "note": "Boiling is rapid vaporisation throughout a liquid at its boiling point, when its vapour pressure equals the external pressure."
+      },
+      {
+        "card": 9,
+        "note": "Evaporation occurs at the surface of a liquid and can take place at temperatures below the boiling point because some surface molecules have enough energy to escape."
+      },
+      {
+        "card": 10,
+        "note": "Condensation is the change from gas or vapour to liquid. It occurs when vapour loses energy or when conditions bring it to saturation."
+      },
+      {
+        "card": 11,
+        "note": "Sublimation is the direct change from solid to gas without passing through the liquid state. Deposition is the reverse change from gas directly to solid."
+      },
+      {
+        "card": 12,
+        "note": "During melting of a pure crystalline substance at constant pressure, temperature remains constant until the solid has melted, even though heat continues to be supplied."
+      },
+      {
+        "card": 13,
+        "note": "Latent heat is energy transferred during a change of state without a temperature change. It changes particle arrangement or separation rather than average kinetic energy."
+      },
+      {
+        "card": 14,
+        "note": "Specific latent heat is energy required to change the state of 1 kg of a substance without changing its temperature. Its SI unit is J kg⁻¹."
+      },
+      {
+        "card": 15,
+        "note": "Latent heat is calculated from Q = mL, where m is mass and L is the appropriate specific latent heat of fusion or vaporisation."
+      },
+      {
+        "card": 16,
+        "note": "Specific latent heat of fusion is the energy required per kilogram to change a solid into liquid at its melting point without temperature change."
+      },
+      {
+        "card": 17,
+        "note": "Specific latent heat of vaporisation is the energy required per kilogram to change a liquid into vapour at its boiling point without temperature change."
+      },
+      {
+        "card": 18,
+        "note": "The latent heat of vaporisation is usually much greater than latent heat of fusion because separating liquid particles into gas requires substantially more energy."
+      },
+      {
+        "card": 19,
+        "note": "A heating curve shows temperature against time or heat supplied. Sloping sections represent temperature change within one state; horizontal sections represent changes of state."
+      },
+      {
+        "card": 20,
+        "note": "Cooling curves show the reverse process. A horizontal plateau can indicate freezing or condensation at a constant temperature for a pure substance."
+      },
+      {
+        "card": 21,
+        "note": "Impurities generally alter melting and boiling behaviour. A dissolved non-volatile solute often raises boiling point and lowers freezing point compared with the pure solvent."
+      },
+      {
+        "card": 22,
+        "note": "Evaporation causes cooling because the higher-energy molecules are more likely to escape, reducing the average kinetic energy of those remaining."
+      },
+      {
+        "card": 23,
+        "note": "The rate of evaporation increases with temperature, exposed surface area and air movement, and decreases when the surrounding air is more humid."
+      },
+      {
+        "card": 24,
+        "note": "Pressure affects boiling point. A liquid boils when its vapour pressure equals external pressure, so lowering external pressure lowers its boiling temperature."
+      },
+      {
+        "card": 25,
+        "note": "Steam can cause severe burns because it releases latent heat when it condenses on a cooler surface, in addition to transferring energy as it cools."
       }
     ]
   },
@@ -1206,6 +1446,86 @@
       {
         "card": 5,
         "note": "Thermal stress can develop when expansion or contraction is prevented. Expansion joints, rollers and flexible connections allow structures and pipes to change length safely as temperature varies."
+      },
+      {
+        "card": 6,
+        "note": "Thermal expansion is the increase in dimensions of a substance when its temperature rises, usually because increased particle energy increases average separation."
+      },
+      {
+        "card": 7,
+        "note": "Linear expansion is the change in length of a solid. For a small temperature change, ΔL = αL₀ΔT, where α is the coefficient of linear expansion."
+      },
+      {
+        "card": 8,
+        "note": "The coefficient of linear expansion is fractional increase in length per kelvin temperature rise. Its unit is K⁻¹."
+      },
+      {
+        "card": 9,
+        "note": "Area expansion describes the change in surface area with temperature. For an isotropic solid with small expansion, the area coefficient is approximately twice the linear coefficient."
+      },
+      {
+        "card": 10,
+        "note": "Volume expansion describes the change in volume. For an isotropic solid, the volume expansion coefficient is approximately three times the linear coefficient for small temperature changes."
+      },
+      {
+        "card": 11,
+        "note": "The volume change of a liquid is measured relative to its container. Apparent expansion is the liquid's actual expansion minus the expansion of the vessel."
+      },
+      {
+        "card": 12,
+        "note": "Different solids have different expansion coefficients. A bimetallic strip bends on heating because its two bonded metals expand by different amounts."
+      },
+      {
+        "card": 13,
+        "note": "Bimetallic strips are used in thermostats and thermal switches. Heating causes curvature that can open or close an electrical contact."
+      },
+      {
+        "card": 14,
+        "note": "Expansion joints are provided in bridges, railway tracks and long pipelines to allow dimensional changes and reduce stress caused by temperature variation."
+      },
+      {
+        "card": 15,
+        "note": "Overhead electric cables sag more in hot weather because their length increases, and become tighter in cold weather as they contract."
+      },
+      {
+        "card": 16,
+        "note": "Glass can crack when heated unevenly because different parts expand by different amounts, creating thermal stress. Heat-resistant glass is designed to reduce this problem."
+      },
+      {
+        "card": 17,
+        "note": "Liquid thermometers work because the liquid's volume changes with temperature relative to the glass container. The observed expansion is therefore apparent expansion."
+      },
+      {
+        "card": 18,
+        "note": "Water behaves unusually between 0 °C and 4 °C: it contracts when heated from 0 °C to 4 °C and has maximum density near 4 °C at normal pressure."
+      },
+      {
+        "card": 19,
+        "note": "The anomalous expansion of water helps lakes freeze from the top. Water near 4 °C is denser and sinks, while colder water remains near the surface and can freeze."
+      },
+      {
+        "card": 20,
+        "note": "Thermal stress develops when expansion or contraction is prevented. It can cause bending, cracking or large internal forces in constrained structures."
+      },
+      {
+        "card": 21,
+        "note": "For a freely expanding rod, thermal expansion produces a length change but no thermal stress in the ideal model. If expansion is fully prevented, stress depends on elastic properties and temperature change."
+      },
+      {
+        "card": 22,
+        "note": "Expansion calculations should use the original dimension and the temperature interval. A temperature rise of 20 °C is numerically a rise of 20 K."
+      },
+      {
+        "card": 23,
+        "note": "Solids generally expand less than liquids, and liquids less than gases, for comparable temperature changes, although the exact behaviour depends on the substance."
+      },
+      {
+        "card": 24,
+        "note": "Expansion can be useful in shrink fitting: a metal ring is heated to enlarge it, placed around a component, and allowed to cool and contract tightly."
+      },
+      {
+        "card": 25,
+        "note": "Thermal expansion must be considered in precision instruments, structural design and pipework because dimensional changes can affect alignment, clearances and safety."
       }
     ]
   },
@@ -1232,6 +1552,86 @@
       {
         "card": 5,
         "note": "At constant volume, heating a gas raises its pressure because molecules move faster and collide with the container walls more frequently and more forcefully. Always convert Celsius temperatures to kelvins before using gas-law ratios."
+      },
+      {
+        "card": 6,
+        "note": "Gas pressure is caused by molecules colliding with the walls of their container. The combined momentum changes of countless collisions produce a measurable force per unit area."
+      },
+      {
+        "card": 7,
+        "note": "Boyle's law states that for a fixed mass of gas at constant temperature, pressure is inversely proportional to volume: pV = constant."
+      },
+      {
+        "card": 8,
+        "note": "Boyle's law can be written p₁V₁ = p₂V₂ for two equilibrium states of the same fixed gas mass at constant temperature."
+      },
+      {
+        "card": 9,
+        "note": "Charles's law states that for a fixed mass of gas at constant pressure, volume is directly proportional to absolute temperature: V/T = constant."
+      },
+      {
+        "card": 10,
+        "note": "Pressure law states that for a fixed mass of gas at constant volume, pressure is directly proportional to absolute temperature: p/T = constant."
+      },
+      {
+        "card": 11,
+        "note": "Gas-law temperatures must be expressed in kelvin. Celsius values cannot be substituted directly into ratios involving absolute temperature."
+      },
+      {
+        "card": 12,
+        "note": "The combined gas law for a fixed mass of gas is p₁V₁/T₁ = p₂V₂/T₂, provided the gas behaves ideally in both states."
+      },
+      {
+        "card": 13,
+        "note": "The ideal gas equation is pV = nRT, where n is amount in moles, R is the molar gas constant and T is absolute temperature."
+      },
+      {
+        "card": 14,
+        "note": "An ideal gas is a model whose molecules have negligible volume compared with the container and exert no intermolecular forces except during collisions."
+      },
+      {
+        "card": 15,
+        "note": "Real gases behave most nearly ideally at low pressure and high temperature, where molecules are relatively far apart and intermolecular effects are less important."
+      },
+      {
+        "card": 16,
+        "note": "Avogadro's law states that equal volumes of ideal gases at the same temperature and pressure contain equal numbers of molecules."
+      },
+      {
+        "card": 17,
+        "note": "At constant temperature, compressing a gas reduces its volume and increases its pressure because molecules collide with the container walls more frequently per unit area."
+      },
+      {
+        "card": 18,
+        "note": "Heating a gas at constant pressure increases its volume because the molecules move faster and the gas expands until pressure balances the external pressure."
+      },
+      {
+        "card": 19,
+        "note": "At constant volume, heating a gas increases its pressure because faster molecules transfer greater momentum to the container walls and collisions occur more frequently."
+      },
+      {
+        "card": 20,
+        "note": "A pressure–volume graph for a fixed mass of gas at constant temperature is a rectangular hyperbola under Boyle's law."
+      },
+      {
+        "card": 21,
+        "note": "A graph of pressure against reciprocal volume is a straight line through the origin for a fixed mass of gas at constant temperature."
+      },
+      {
+        "card": 22,
+        "note": "A graph of volume against absolute temperature is a straight line through the origin at constant pressure for an ideal gas."
+      },
+      {
+        "card": 23,
+        "note": "Gas pressure may be measured using a manometer or pressure sensor. The measured pressure should be identified as absolute or gauge before applying gas equations."
+      },
+      {
+        "card": 24,
+        "note": "Gas-law experiments require a fixed mass of gas and controlled conditions. Allow the gas to reach thermal equilibrium and avoid leaks or significant changes in the amount of gas."
+      },
+      {
+        "card": 25,
+        "note": "The kinetic theory links macroscopic gas pressure and temperature to molecular motion. Absolute temperature is proportional to the average translational kinetic energy per molecule in an ideal gas."
       }
     ]
   },
@@ -1258,6 +1658,86 @@
       {
         "card": 5,
         "note": "Condensation occurs when vapour loses energy or air is cooled to its dew point. Condensation on a cold surface is common when the surface temperature is below the surrounding air’s dew point."
+      },
+      {
+        "card": 6,
+        "note": "A vapour is the gaseous form of a substance that can exist as a liquid or solid under suitable conditions of temperature and pressure."
+      },
+      {
+        "card": 7,
+        "note": "Saturated vapour is vapour in dynamic equilibrium with its liquid in a closed container at a given temperature. Evaporation and condensation continue at equal rates."
+      },
+      {
+        "card": 8,
+        "note": "Unsaturated vapour has a pressure below the saturation vapour pressure at the same temperature. More liquid can evaporate into the space before equilibrium is reached."
+      },
+      {
+        "card": 9,
+        "note": "Saturated vapour pressure is the pressure exerted by a vapour in equilibrium with its liquid at a specified temperature. It increases as temperature rises."
+      },
+      {
+        "card": 10,
+        "note": "Relative humidity is the ratio of the actual water-vapour pressure to the saturation vapour pressure at the same temperature, expressed as a percentage."
+      },
+      {
+        "card": 11,
+        "note": "Humidity describes the amount of water vapour in air. High relative humidity reduces the rate of evaporation from wet surfaces because the air is closer to saturation."
+      },
+      {
+        "card": 12,
+        "note": "A hygrometer is an instrument used to measure atmospheric humidity. A wet-and-dry-bulb hygrometer uses the temperature difference between two thermometers to estimate relative humidity."
+      },
+      {
+        "card": 13,
+        "note": "The wet-bulb thermometer is cooled by evaporation from its moist covering. The drier the air, the faster evaporation occurs and the lower the wet-bulb reading becomes."
+      },
+      {
+        "card": 14,
+        "note": "The dew point is the temperature to which air must be cooled at constant pressure for water vapour to become saturated and condensation to begin."
+      },
+      {
+        "card": 15,
+        "note": "Condensation on a cold surface occurs when the adjacent air is cooled below its dew point, causing water vapour to change into liquid droplets."
+      },
+      {
+        "card": 16,
+        "note": "Evaporation rate depends on temperature, exposed surface area, air movement and humidity. Greater air movement removes vapour near the surface and usually speeds evaporation."
+      },
+      {
+        "card": 17,
+        "note": "Boiling occurs when the saturated vapour pressure of a liquid equals the external pressure. This explains why boiling temperature changes with altitude and pressure."
+      },
+      {
+        "card": 18,
+        "note": "At high altitude, atmospheric pressure is lower, so water boils at a temperature below 100 °C. Food may therefore take longer to cook in boiling water."
+      },
+      {
+        "card": 19,
+        "note": "A pressure cooker raises the pressure above the liquid, increasing the boiling temperature of water and allowing food to cook at a higher temperature."
+      },
+      {
+        "card": 20,
+        "note": "Evaporative cooling is used in sweating and cooling systems. Energy is required for molecules to escape the liquid, so the remaining liquid and nearby surface cool."
+      },
+      {
+        "card": 21,
+        "note": "Cloud formation involves moist air rising and cooling. When it reaches saturation, water vapour condenses onto tiny particles to form cloud droplets or ice crystals."
+      },
+      {
+        "card": 22,
+        "note": "Fog forms when air near the ground becomes saturated and water vapour condenses into tiny suspended liquid droplets."
+      },
+      {
+        "card": 23,
+        "note": "Vapour pressure is not the same as total atmospheric pressure. In a mixture of gases, the total pressure is the sum of the partial pressures of its components."
+      },
+      {
+        "card": 24,
+        "note": "Dalton's law of partial pressures states that the total pressure of a mixture of non-reacting gases equals the sum of the pressures each gas would exert alone at the same volume and temperature."
+      },
+      {
+        "card": 25,
+        "note": "Ventilation and dehumidification can lower indoor relative humidity. Removing water vapour helps reduce condensation and dampness on cool surfaces."
       }
     ]
   },
@@ -1284,6 +1764,86 @@
       {
         "card": 5,
         "note": "At a fixed temperature, gas molecules have a distribution of speeds rather than one common speed. Raising temperature shifts the distribution towards higher speeds. Absolute temperature is proportional to mean translational kinetic energy, not to the speed of every individual molecule."
+      },
+      {
+        "card": 6,
+        "note": "Matter is made of atoms, molecules or ions. The arrangement, spacing and motion of these particles help explain the properties of solids, liquids and gases."
+      },
+      {
+        "card": 7,
+        "note": "In a solid, particles are closely packed and vibrate about fixed mean positions. Strong attractive forces help solids retain a definite shape and volume."
+      },
+      {
+        "card": 8,
+        "note": "In a liquid, particles remain close together but can move past one another. Liquids have a definite volume but take the shape of their container."
+      },
+      {
+        "card": 9,
+        "note": "In a gas, particles are far apart and move randomly at high speeds. A gas has no fixed shape or volume and expands to fill its container."
+      },
+      {
+        "card": 10,
+        "note": "The kinetic theory models matter in terms of particle motion. Temperature is related to the average kinetic energy of random molecular motion."
+      },
+      {
+        "card": 11,
+        "note": "Brownian motion is the irregular movement of tiny particles suspended in a fluid, caused by unequal random impacts from the much smaller fluid molecules."
+      },
+      {
+        "card": 12,
+        "note": "Diffusion is the net spreading of particles from a region of higher concentration to lower concentration due to random molecular motion."
+      },
+      {
+        "card": 13,
+        "note": "Diffusion is generally faster in gases than liquids because gas particles move more freely and are farther apart. Increasing temperature usually increases diffusion rate."
+      },
+      {
+        "card": 14,
+        "note": "An atom consists of a small, dense nucleus containing protons and neutrons, with electrons occupying regions around the nucleus."
+      },
+      {
+        "card": 15,
+        "note": "Protons carry positive charge, electrons carry negative charge, and neutrons have no electric charge. In a neutral atom, the number of protons equals the number of electrons."
+      },
+      {
+        "card": 16,
+        "note": "The atomic number is the number of protons in the nucleus. It identifies the element and determines the nuclear charge."
+      },
+      {
+        "card": 17,
+        "note": "The mass number is the total number of protons and neutrons in a nucleus. Neutrons are found by subtracting atomic number from mass number."
+      },
+      {
+        "card": 18,
+        "note": "Isotopes are atoms of the same element with equal proton numbers but different neutron numbers. They have similar chemical properties but different nuclear masses."
+      },
+      {
+        "card": 19,
+        "note": "Brownian motion provides evidence that molecules are in continuous random motion even when the fluid appears stationary."
+      },
+      {
+        "card": 20,
+        "note": "Gas pressure in kinetic theory results from molecular collisions with container walls. Pressure increases when collision rate or momentum transfer per unit area increases."
+      },
+      {
+        "card": 21,
+        "note": "For an ideal gas, the mean translational kinetic energy per molecule is proportional to absolute temperature: average energy = 3kT/2."
+      },
+      {
+        "card": 22,
+        "note": "Absolute zero is the theoretical temperature at which the classical average translational kinetic energy reaches its minimum. Real quantum systems still have zero-point effects."
+      },
+      {
+        "card": 23,
+        "note": "Intermolecular forces are generally attractive at moderate separations and strongly repulsive at very small separations. They influence condensation and deviations from ideal-gas behaviour."
+      },
+      {
+        "card": 24,
+        "note": "Changes of state occur when energy alters particle motion and the balance between particle kinetic energy and intermolecular potential energy."
+      },
+      {
+        "card": 25,
+        "note": "Density and compressibility differ between states of matter because particle spacing and freedom of movement differ. Gases are much more compressible than ordinary liquids and solids."
       }
     ]
   },
@@ -1310,6 +1870,86 @@
       {
         "card": 5,
         "note": "Thermal radiation is mainly infrared for bodies at ordinary temperatures. A hotter body emits more radiation; ideal black-body emission power per unit area is proportional to T⁴. Radiation can transfer energy through a vacuum, unlike conduction and convection."
+      },
+      {
+        "card": 6,
+        "note": "Heat is transferred by conduction, convection or radiation. More than one mechanism may operate at the same time in everyday situations."
+      },
+      {
+        "card": 7,
+        "note": "Conduction is heat transfer through a material without bulk movement of the material as a whole. It occurs through particle interactions and, in metals, mobile electrons."
+      },
+      {
+        "card": 8,
+        "note": "Metals are generally good thermal conductors because mobile electrons transfer energy rapidly. Wood, plastics and trapped air are comparatively poor conductors."
+      },
+      {
+        "card": 9,
+        "note": "Thermal conductivity measures how readily a material conducts heat. Its SI unit is W m⁻¹ K⁻¹; a higher value indicates greater heat flow for a given temperature gradient."
+      },
+      {
+        "card": 10,
+        "note": "For a uniform slab, the rate of heat conduction is proportional to area and temperature difference and inversely proportional to thickness: rate = kAΔT/L."
+      },
+      {
+        "card": 11,
+        "note": "Insulators reduce conduction by having low thermal conductivity. Materials containing trapped air, such as foam, are effective because air is a poor conductor when it cannot circulate freely."
+      },
+      {
+        "card": 12,
+        "note": "Convection is heat transfer by the bulk movement of a fluid. It occurs in liquids and gases because warmer and cooler regions can move relative to one another."
+      },
+      {
+        "card": 13,
+        "note": "When a fluid is heated, it often expands and becomes less dense. The warmer fluid rises while cooler, denser fluid sinks, setting up convection currents."
+      },
+      {
+        "card": 14,
+        "note": "Convection currents help distribute heat in boiling water, room heating and atmospheric circulation. The direction of circulation depends on where heating and cooling occur."
+      },
+      {
+        "card": 15,
+        "note": "Radiation transfers energy by electromagnetic waves and does not require a material medium. Thermal radiation can travel through a vacuum."
+      },
+      {
+        "card": 16,
+        "note": "All bodies above absolute zero emit thermal radiation. The rate and spectrum depend on temperature and surface properties."
+      },
+      {
+        "card": 17,
+        "note": "A black, dull surface is a good absorber and emitter of thermal radiation, while a shiny, light-coloured surface is generally a poor absorber and emitter."
+      },
+      {
+        "card": 18,
+        "note": "A polished silvered surface reduces heat transfer by radiation because it reflects much of the incident thermal radiation and emits relatively little."
+      },
+      {
+        "card": 19,
+        "note": "A vacuum flask reduces conduction and convection through the vacuum between its double walls. Silvered surfaces reduce radiation, while an insulating stopper limits transfer through the neck."
+      },
+      {
+        "card": 20,
+        "note": "Greenhouse warming occurs because incoming short-wave solar radiation passes through the atmosphere and Earth's surface emits longer-wave infrared radiation, some of which is absorbed by greenhouse gases."
+      },
+      {
+        "card": 21,
+        "note": "Sea breezes occur during the day because land heats faster than the sea. Warm air rises over land and cooler air from over the sea moves inland near the surface."
+      },
+      {
+        "card": 22,
+        "note": "Land breezes often occur at night because land cools faster than the sea. Relatively warmer air rises over the sea and cooler air flows from land towards the water near the surface."
+      },
+      {
+        "card": 23,
+        "note": "Heat transfer can be reduced by combining methods: insulation limits conduction, sealed spaces suppress convection, and reflective surfaces reduce radiation."
+      },
+      {
+        "card": 24,
+        "note": "Thermal equilibrium is reached when there is no net heat flow between bodies in thermal contact. Their temperatures are then equal."
+      },
+      {
+        "card": 25,
+        "note": "During an experiment on thermal conductivity, control slab dimensions, temperature difference and contact conditions, and account for heat loss to the surroundings."
       }
     ]
   },
