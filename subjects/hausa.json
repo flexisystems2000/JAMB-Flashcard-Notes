@@ -1,0 +1,862 @@
+[
+  {
+    "subject": "Hausa",
+    "topic": "Fahimtar karatu",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Fahimtar karatu ita ce gane babban sakon rubutu da cikakkun bayanansa."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Fahimtar karatu ita ce gane babban sakon rubutu da cikakkun bayanansa."
+      },
+      {
+        "card": 3,
+        "note": "Babban jigo yana bayyana abin da rubutu ya fi mayar da hankali a kai."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Babban jigo yana bayyana abin da rubutu ya fi mayar da hankali a kai."
+      },
+      {
+        "card": 5,
+        "note": "Karanta rubutu da sauri yana taimakawa gano manufarsa gaba daya."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Karanta rubutu da sauri yana taimakawa gano manufarsa gaba daya."
+      },
+      {
+        "card": 7,
+        "note": "Neman takamaiman bayani yana taimakawa gano suna, lokaci, wuri ko adadi."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Neman takamaiman bayani yana taimakawa gano suna, lokaci, wuri ko adadi."
+      },
+      {
+        "card": 9,
+        "note": "Mahallin jimla yana taimakawa fahimtar kalmar da ba a sani ba."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Mahallin jimla yana taimakawa fahimtar kalmar da ba a sani ba."
+      },
+      {
+        "card": 11,
+        "note": "Sakin layi yana raba tunani zuwa sassa masu ma'ana."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Sakin layi yana raba tunani zuwa sassa masu ma'ana."
+      },
+      {
+        "card": 13,
+        "note": "Kalmomin dangantaka suna nuna dalili, sakamako ko sabani."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin dangantaka suna nuna dalili, sakamako ko sabani."
+      },
+      {
+        "card": 15,
+        "note": "Mai karatu ya bambanta gaskiya da ra'ayin marubuci."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Mai karatu ya bambanta gaskiya da ra'ayin marubuci."
+      },
+      {
+        "card": 17,
+        "note": "Rubutun labari yana bayyana mutane da abubuwan da suka faru."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Rubutun labari yana bayyana mutane da abubuwan da suka faru."
+      },
+      {
+        "card": 19,
+        "note": "Rubutun bayani yana gabatar da hujjoji da bayanai."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin fahimtar karatu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Rubutun bayani yana gabatar da hujjoji da bayanai."
+      }
+    ]
+  },
+  {
+    "subject": "Hausa",
+    "topic": "Kalmomi da ma'anoni",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Kalmomi su ne ginshikan sadarwa da gina jimloli."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomi su ne ginshikan sadarwa da gina jimloli."
+      },
+      {
+        "card": 3,
+        "note": "Sunayen dangi suna bayyana uba, uwa, yaya, kani da sauran alaka."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Sunayen dangi suna bayyana uba, uwa, yaya, kani da sauran alaka."
+      },
+      {
+        "card": 5,
+        "note": "Kalmomin gida sun hada da gida, daki, kofa da taga."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin gida sun hada da gida, daki, kofa da taga."
+      },
+      {
+        "card": 7,
+        "note": "Kalmomin makaranta sun hada da malami, dalibi, littafi da allo."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin makaranta sun hada da malami, dalibi, littafi da allo."
+      },
+      {
+        "card": 9,
+        "note": "Kalmomin kasuwa suna taimakawa wajen tattaunawa kan kaya da farashi."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin kasuwa suna taimakawa wajen tattaunawa kan kaya da farashi."
+      },
+      {
+        "card": 11,
+        "note": "Kalmomin abinci sun hada da shinkafa, tuwo, miya, nama da ruwa."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin abinci sun hada da shinkafa, tuwo, miya, nama da ruwa."
+      },
+      {
+        "card": 13,
+        "note": "Kalmomin sana'a suna bayyana aikin mutum."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin sana'a suna bayyana aikin mutum."
+      },
+      {
+        "card": 15,
+        "note": "Kalmomin lafiya sun hada da asibiti, likita da magani."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin lafiya sun hada da asibiti, likita da magani."
+      },
+      {
+        "card": 17,
+        "note": "Kalmomin lokaci suna bayyana rana, mako, wata da shekara."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin lokaci suna bayyana rana, mako, wata da shekara."
+      },
+      {
+        "card": 19,
+        "note": "Kalmomin sifa suna bayyana girma, launi da hali."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin kalmomi da ma'anoni, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin sifa suna bayyana girma, launi da hali."
+      }
+    ]
+  },
+  {
+    "subject": "Hausa",
+    "topic": "Nau'o'in kalmomi da jimla",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Suna kalma ce da ke kiran mutum, wuri, abu ko tunani."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Suna kalma ce da ke kiran mutum, wuri, abu ko tunani."
+      },
+      {
+        "card": 3,
+        "note": "Aikatau yana nuna aiki ko yanayin da ake ciki."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Aikatau yana nuna aiki ko yanayin da ake ciki."
+      },
+      {
+        "card": 5,
+        "note": "Sifa tana bayyana yadda suna yake."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Sifa tana bayyana yadda suna yake."
+      },
+      {
+        "card": 7,
+        "note": "Wakilin suna yana maye gurbin suna domin rage maimaitawa."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wakilin suna yana maye gurbin suna domin rage maimaitawa."
+      },
+      {
+        "card": 9,
+        "note": "Kalmar dangantaka tana nuna alakar kalmomi a jimla."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmar dangantaka tana nuna alakar kalmomi a jimla."
+      },
+      {
+        "card": 11,
+        "note": "Jimla cikakkiyar magana ce mai isar da ma'ana."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Jimla cikakkiyar magana ce mai isar da ma'ana."
+      },
+      {
+        "card": 13,
+        "note": "Jimlar aiki tana bayyana mai aikatawa da aikin da aka yi."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Jimlar aiki tana bayyana mai aikatawa da aikin da aka yi."
+      },
+      {
+        "card": 15,
+        "note": "Jimlar suna tana bayyana mutum ko abu da halinsa."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Jimlar suna tana bayyana mutum ko abu da halinsa."
+      },
+      {
+        "card": 17,
+        "note": "Jimla mai hade tana hada tunani biyu ko fiye."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Jimla mai hade tana hada tunani biyu ko fiye."
+      },
+      {
+        "card": 19,
+        "note": "Alamar rubutu tana taimakawa wajen rarrabe jimloli."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin nau'o'in kalmomi da jimla, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Alamar rubutu tana taimakawa wajen rarrabe jimloli."
+      }
+    ]
+  },
+  {
+    "subject": "Hausa",
+    "topic": "Sunaye, jinsi da jam'i",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Suna na musamman yana kiran mutum ko wuri na musamman."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Suna na musamman yana kiran mutum ko wuri na musamman."
+      },
+      {
+        "card": 3,
+        "note": "Suna gama-gari yana kiran rukuni na mutane ko abubuwa."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Suna gama-gari yana kiran rukuni na mutane ko abubuwa."
+      },
+      {
+        "card": 5,
+        "note": "Suna na zahiri yana nufin abin da ake iya gani ko tabawa."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Suna na zahiri yana nufin abin da ake iya gani ko tabawa."
+      },
+      {
+        "card": 7,
+        "note": "Suna na tunani yana bayyana ra'ayi ko hali."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Suna na tunani yana bayyana ra'ayi ko hali."
+      },
+      {
+        "card": 9,
+        "note": "Jinsi a nahawu ba koyaushe yake nufin jinsin halittar abu ba."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Jinsi a nahawu ba koyaushe yake nufin jinsin halittar abu ba."
+      },
+      {
+        "card": 11,
+        "note": "Jam'i yana nuna mutane ko abubuwa fiye da daya."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Jam'i yana nuna mutane ko abubuwa fiye da daya."
+      },
+      {
+        "card": 13,
+        "note": "Wasu sunaye suna canza tsari idan aka mayar da su jam'i."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wasu sunaye suna canza tsari idan aka mayar da su jam'i."
+      },
+      {
+        "card": 15,
+        "note": "Sunayen dangi suna bayyana dangantakar iyali."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Sunayen dangi suna bayyana dangantakar iyali."
+      },
+      {
+        "card": 17,
+        "note": "Sunayen sana'a suna bayyana aikin mutum."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Sunayen sana'a suna bayyana aikin mutum."
+      },
+      {
+        "card": 19,
+        "note": "Suna na iya zama mai aikatawa ko abin da aka yi wa aiki."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin sunaye, jinsi da jam'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Suna na iya zama mai aikatawa ko abin da aka yi wa aiki."
+      }
+    ]
+  },
+  {
+    "subject": "Hausa",
+    "topic": "Aikatau da lokutan aiki",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Aikatau yana bayyana aiki ko faruwar abu."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Aikatau yana bayyana aiki ko faruwar abu."
+      },
+      {
+        "card": 3,
+        "note": "Lokacin baya yana bayyana abin da ya riga ya faru."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Lokacin baya yana bayyana abin da ya riga ya faru."
+      },
+      {
+        "card": 5,
+        "note": "Lokacin yanzu yana bayyana abin da ke faruwa ko halin da ake ciki."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Lokacin yanzu yana bayyana abin da ke faruwa ko halin da ake ciki."
+      },
+      {
+        "card": 7,
+        "note": "Lokacin gaba yana bayyana abin da ake sa ran zai faru."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Lokacin gaba yana bayyana abin da ake sa ran zai faru."
+      },
+      {
+        "card": 9,
+        "note": "Mai aikatawa yana nuna wanda ya yi aikin."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Mai aikatawa yana nuna wanda ya yi aikin."
+      },
+      {
+        "card": 11,
+        "note": "Aikatau mai bukatar abin karba yana bukatar karin suna domin cika ma'ana."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Aikatau mai bukatar abin karba yana bukatar karin suna domin cika ma'ana."
+      },
+      {
+        "card": 13,
+        "note": "Aikatau marar bukatar abin karba kan iya samar da cikakkiyar ma'ana shi kadai."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Aikatau marar bukatar abin karba kan iya samar da cikakkiyar ma'ana shi kadai."
+      },
+      {
+        "card": 15,
+        "note": "Umurni yana amfani da aikatau wajen neman a aikata abu."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Umurni yana amfani da aikatau wajen neman a aikata abu."
+      },
+      {
+        "card": 17,
+        "note": "Korau na aikatau yana nuna rashin faruwar aiki."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Korau na aikatau yana nuna rashin faruwar aiki."
+      },
+      {
+        "card": 19,
+        "note": "Kalmomin lokaci suna taimakawa wajen zabar siffar aikatau."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin aikatau da lokutan aiki, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmomin lokaci suna taimakawa wajen zabar siffar aikatau."
+      }
+    ]
+  },
+  {
+    "subject": "Hausa",
+    "topic": "Wakilan suna da mallaka",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Wakilin mutum na farko yana nufin mai magana."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wakilin mutum na farko yana nufin mai magana."
+      },
+      {
+        "card": 3,
+        "note": "Wakilin mutum na biyu yana nufin wanda ake magana da shi."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wakilin mutum na biyu yana nufin wanda ake magana da shi."
+      },
+      {
+        "card": 5,
+        "note": "Wakilin mutum na uku yana nufin wanda ake magana a kansa."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wakilin mutum na uku yana nufin wanda ake magana a kansa."
+      },
+      {
+        "card": 7,
+        "note": "Wakilin suna yana maye gurbin suna a jimla."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wakilin suna yana maye gurbin suna a jimla."
+      },
+      {
+        "card": 9,
+        "note": "Wakilin suna na iya zama mai aikatawa."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wakilin suna na iya zama mai aikatawa."
+      },
+      {
+        "card": 11,
+        "note": "Wakilin suna na iya zama abin da aiki ya shafa."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wakilin suna na iya zama abin da aiki ya shafa."
+      },
+      {
+        "card": 13,
+        "note": "Kalmar mallaka tana nuna wanda abu yake nasa."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kalmar mallaka tana nuna wanda abu yake nasa."
+      },
+      {
+        "card": 15,
+        "note": "Wakilin nuni yana nuna mutum ko abu."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wakilin nuni yana nuna mutum ko abu."
+      },
+      {
+        "card": 17,
+        "note": "Wakilin tambaya yana neman bayani."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wakilin tambaya yana neman bayani."
+      },
+      {
+        "card": 19,
+        "note": "Amfani da wakilan suna yana rage maimaita suna."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin wakilan suna da mallaka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Amfani da wakilan suna yana rage maimaita suna."
+      }
+    ]
+  },
+  {
+    "subject": "Hausa",
+    "topic": "Sifa, karin magana da kwatantawa",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Sifa tana bayyana hali ko yanayin suna."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Sifa tana bayyana hali ko yanayin suna."
+      },
+      {
+        "card": 3,
+        "note": "Sifa na iya bayyana launi, girma ko inganci."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Sifa na iya bayyana launi, girma ko inganci."
+      },
+      {
+        "card": 5,
+        "note": "Karin magana yana bayyana yadda aka yi aiki."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Karin magana yana bayyana yadda aka yi aiki."
+      },
+      {
+        "card": 7,
+        "note": "Karin magana na lokaci yana bayyana lokacin faruwar abu."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Karin magana na lokaci yana bayyana lokacin faruwar abu."
+      },
+      {
+        "card": 9,
+        "note": "Karin magana na wuri yana bayyana inda abu ya faru."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Karin magana na wuri yana bayyana inda abu ya faru."
+      },
+      {
+        "card": 11,
+        "note": "Karin magana na yawa yana bayyana gwargwadon abu."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Karin magana na yawa yana bayyana gwargwadon abu."
+      },
+      {
+        "card": 13,
+        "note": "Kwatantawa tana nuna kamanceceniya ko bambanci."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kwatantawa tana nuna kamanceceniya ko bambanci."
+      },
+      {
+        "card": 15,
+        "note": "Kwatanta fifiko tana nuna cewa abu daya ya fi wani."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kwatanta fifiko tana nuna cewa abu daya ya fi wani."
+      },
+      {
+        "card": 17,
+        "note": "Kwatanta kasa tana nuna cewa abu bai kai wani ba."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kwatanta kasa tana nuna cewa abu bai kai wani ba."
+      },
+      {
+        "card": 19,
+        "note": "Zabin sifa mai dacewa yana sa bayani ya zama takamaimai."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin sifa, karin magana da kwatantawa, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Zabin sifa mai dacewa yana sa bayani ya zama takamaimai."
+      }
+    ]
+  },
+  {
+    "subject": "Hausa",
+    "topic": "Karin magana da adabin baka",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Karin magana gajeriyar magana ce mai dauke da hikima."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Karin magana gajeriyar magana ce mai dauke da hikima."
+      },
+      {
+        "card": 3,
+        "note": "Wasu karin magana suna koyar da hakuri da juriya."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wasu karin magana suna koyar da hakuri da juriya."
+      },
+      {
+        "card": 5,
+        "note": "Wasu karin magana suna jaddada gaskiya da amana."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wasu karin magana suna jaddada gaskiya da amana."
+      },
+      {
+        "card": 7,
+        "note": "Karin magana kan yi amfani da misalin dabba ko abu."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Karin magana kan yi amfani da misalin dabba ko abu."
+      },
+      {
+        "card": 9,
+        "note": "Ma'anar karin magana ba koyaushe take kai tsaye ba."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Ma'anar karin magana ba koyaushe take kai tsaye ba."
+      },
+      {
+        "card": 11,
+        "note": "Tatsuniya kan kunshi jarumai, matsala da darasi."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Tatsuniya kan kunshi jarumai, matsala da darasi."
+      },
+      {
+        "card": 13,
+        "note": "Labaran gargajiya suna kiyaye tunanin al'umma."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Labaran gargajiya suna kiyaye tunanin al'umma."
+      },
+      {
+        "card": 15,
+        "note": "Kirari yana yabon mutum ko iyali."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Kirari yana yabon mutum ko iyali."
+      },
+      {
+        "card": 17,
+        "note": "Gaisuwa tana nuna ladabi da girmama manya."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Gaisuwa tana nuna ladabi da girmama manya."
+      },
+      {
+        "card": 19,
+        "note": "Adabin baka yana yada tarihi da darussan al'umma."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin karin magana da adabin baka, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Adabin baka yana yada tarihi da darussan al'umma."
+      }
+    ]
+  },
+  {
+    "subject": "Hausa",
+    "topic": "Rubutu da alamomin rubutu",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Rubutu yana mayar da magana zuwa alamomin da ake karantawa."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Rubutu yana mayar da magana zuwa alamomin da ake karantawa."
+      },
+      {
+        "card": 3,
+        "note": "Haruffan Hausa suna wakiltar sautukan harshen."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Haruffan Hausa suna wakiltar sautukan harshen."
+      },
+      {
+        "card": 5,
+        "note": "Haruffa ƙ, ɗ da ɓ suna wakiltar sautuka na musamman."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Haruffa ƙ, ɗ da ɓ suna wakiltar sautuka na musamman."
+      },
+      {
+        "card": 7,
+        "note": "Babban harafi yana fara jimla da sunayen musamman."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Babban harafi yana fara jimla da sunayen musamman."
+      },
+      {
+        "card": 9,
+        "note": "Alamar aya tana nuna karshen jimla."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Alamar aya tana nuna karshen jimla."
+      },
+      {
+        "card": 11,
+        "note": "Alamar waƙafi tana nuna dan tsayawa ko rarrabe jerin abubuwa."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Alamar waƙafi tana nuna dan tsayawa ko rarrabe jerin abubuwa."
+      },
+      {
+        "card": 13,
+        "note": "Alamar tambaya tana nuna jimlar tambaya."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Alamar tambaya tana nuna jimlar tambaya."
+      },
+      {
+        "card": 15,
+        "note": "Alamar motsin rai tana nuna mamaki ko karfi a magana."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Alamar motsin rai tana nuna mamaki ko karfi a magana."
+      },
+      {
+        "card": 17,
+        "note": "Sakin layi yana raba tunani zuwa sassa."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Sakin layi yana raba tunani zuwa sassa."
+      },
+      {
+        "card": 19,
+        "note": "Gyaran rubutu yana duba kuskuren harafi da nahawu."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin rubutu da alamomin rubutu, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Gyaran rubutu yana duba kuskuren harafi da nahawu."
+      }
+    ]
+  },
+  {
+    "subject": "Hausa",
+    "topic": "Fassara da insha'i",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Fassara tana kiyaye ma'anar asalin sako a wani harshe."
+      },
+      {
+        "card": 2,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Fassara tana kiyaye ma'anar asalin sako a wani harshe."
+      },
+      {
+        "card": 3,
+        "note": "Tsarin jimla na iya bambanta tsakanin harsuna."
+      },
+      {
+        "card": 4,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Tsarin jimla na iya bambanta tsakanin harsuna."
+      },
+      {
+        "card": 5,
+        "note": "Mai fassara ya gano babban ma'ana kafin zabar kalmomi."
+      },
+      {
+        "card": 6,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Mai fassara ya gano babban ma'ana kafin zabar kalmomi."
+      },
+      {
+        "card": 7,
+        "note": "Lokacin aikatau ya kamata ya dace da lokacin asalin jimla."
+      },
+      {
+        "card": 8,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Lokacin aikatau ya kamata ya dace da lokacin asalin jimla."
+      },
+      {
+        "card": 9,
+        "note": "Karin magana ya kamata a fassara bisa ma'anarsa."
+      },
+      {
+        "card": 10,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Karin magana ya kamata a fassara bisa ma'anarsa."
+      },
+      {
+        "card": 11,
+        "note": "Adadi da kwanan wata dole ne a kiyaye su daidai."
+      },
+      {
+        "card": 12,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Adadi da kwanan wata dole ne a kiyaye su daidai."
+      },
+      {
+        "card": 13,
+        "note": "Insha'i yana bukatar gabatar da batu a fili."
+      },
+      {
+        "card": 14,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Insha'i yana bukatar gabatar da batu a fili."
+      },
+      {
+        "card": 15,
+        "note": "Sakin layi daya ya fi mayar da hankali kan tunani guda."
+      },
+      {
+        "card": 16,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Sakin layi daya ya fi mayar da hankali kan tunani guda."
+      },
+      {
+        "card": 17,
+        "note": "Wasikar sada zumunta tana amfani da salo mai kusanci."
+      },
+      {
+        "card": 18,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wasikar sada zumunta tana amfani da salo mai kusanci."
+      },
+      {
+        "card": 19,
+        "note": "Wasikar hukuma tana amfani da kalmomin girmamawa."
+      },
+      {
+        "card": 20,
+        "note": "A cikin nazarin fassara da insha'i, a kula da yadda wannan ka'ida ke taimakawa wajen fahimtar magana da rubutu: Wasikar hukuma tana amfani da kalmomin girmamawa."
+      }
+    ]
+  }
+]
