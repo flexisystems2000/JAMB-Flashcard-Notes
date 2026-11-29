@@ -30,7 +30,8 @@
     },
     {
       "name": "Commerce",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/commerce.json"
     },
     {
       "name": "Computer Studies",
@@ -109,7 +110,8 @@
     "Physics",
     "Biology",
     "Chemistry",
-    "Christian Religious Studies"
+    "Christian Religious Studies",
+    "Commerce"
   ],
-  "notes": "Christian Religious Studies added: 52 syllabus topics and 1,040 numbered study-note cards."
+  "notes": "Commerce added: 16 JAMB syllabus topic blocks with 20 numbered study notes per topic."
 }
