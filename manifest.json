@@ -10,7 +10,7 @@
     },
     {
       "name": "Arabic",
-      "status": "in_progress",
+      "status": "complete",
       "file": "subjects/arabic.json"
     },
     {
@@ -127,7 +127,8 @@
     "History",
     "Agricultural Science",
     "Art",
-    "English Language"
+    "English Language",
+    "Arabic"
   ],
-  "notes": "Batch 1 files uploaded and checked: Art (13 topics, 260 cards) and English Language (3 syllabus sections, 60 cards) complete. Arabic (5 major sections, 100 cards) and Computer Studies (9 major sections, 180 cards) uploaded at section level and remain in progress pending expansion to all numbered syllabus topics. All uploaded topic groups have 20 sequential, non-empty notes."
+  "notes": "Arabic expanded to 26 syllabus topics with 20 sequential note cards each (520 total). Computer Studies remains in progress pending expansion."
 }
