@@ -1,0 +1,111 @@
+{
+  "source": "JAMB IBASS",
+  "source_url": "https://ibass.jamb.gov.ng/",
+  "format_version": 1,
+  "subjects": [
+    {
+      "name": "Agricultural Science",
+      "status": "planned"
+    },
+    {
+      "name": "Arabic",
+      "status": "planned"
+    },
+    {
+      "name": "Art",
+      "status": "planned"
+    },
+    {
+      "name": "Biology",
+      "status": "planned"
+    },
+    {
+      "name": "Chemistry",
+      "status": "planned"
+    },
+    {
+      "name": "Christian Religious Studies",
+      "status": "planned"
+    },
+    {
+      "name": "Commerce",
+      "status": "planned"
+    },
+    {
+      "name": "Computer Studies",
+      "status": "planned"
+    },
+    {
+      "name": "Economics",
+      "status": "planned"
+    },
+    {
+      "name": "English Language",
+      "status": "planned"
+    },
+    {
+      "name": "French",
+      "status": "planned"
+    },
+    {
+      "name": "Geography",
+      "status": "planned"
+    },
+    {
+      "name": "Government",
+      "status": "planned"
+    },
+    {
+      "name": "Hausa",
+      "status": "planned"
+    },
+    {
+      "name": "History",
+      "status": "planned"
+    },
+    {
+      "name": "Home Economics",
+      "status": "planned"
+    },
+    {
+      "name": "Igbo",
+      "status": "planned"
+    },
+    {
+      "name": "Islamic Religious Studies",
+      "status": "planned"
+    },
+    {
+      "name": "Literature in English",
+      "status": "planned"
+    },
+    {
+      "name": "Mathematics",
+      "status": "planned"
+    },
+    {
+      "name": "Music",
+      "status": "planned"
+    },
+    {
+      "name": "Physical and Health Education",
+      "status": "planned"
+    },
+    {
+      "name": "Physics",
+      "status": "complete"
+    },
+    {
+      "name": "Principles of Accounts",
+      "status": "planned"
+    },
+    {
+      "name": "Yoruba",
+      "status": "planned"
+    }
+  ],
+  "completed_subjects": [
+    "Physics"
+  ],
+  "notes": "Physics covers all 40 syllabus topics in the first release. Other subjects are not yet populated."
+}
