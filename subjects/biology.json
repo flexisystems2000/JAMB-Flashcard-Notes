@@ -1460,5 +1460,607 @@
         "note": "Human population growth is influenced by fertility, mortality, migration, education, healthcare, economic conditions and access to family planning."
       }
     ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Soil",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Soil is the upper layer of the Earth's crust in which many plants grow. It consists of mineral particles, organic matter, water, air and living organisms."
+      },
+      {
+        "card": 2,
+        "note": "Soil formation is influenced by parent rock, climate, organisms, relief and time. Weathering breaks rocks into smaller particles and contributes mineral material."
+      },
+      {
+        "card": 3,
+        "note": "Sand has relatively large particles and drains quickly, while clay has very small particles and retains more water. Loam contains a mixture of sand, silt and clay and is often suitable for cultivation."
+      },
+      {
+        "card": 4,
+        "note": "Soil texture refers to the relative proportions of sand, silt and clay. It affects drainage, aeration, water retention and the ease with which roots penetrate the soil."
+      },
+      {
+        "card": 5,
+        "note": "Soil structure describes how particles are arranged into aggregates. Good structure creates pores for air and water movement and supports root growth."
+      },
+      {
+        "card": 6,
+        "note": "Humus is dark, partly decomposed organic matter. It improves soil structure, water retention and nutrient availability."
+      },
+      {
+        "card": 7,
+        "note": "Soil organisms include bacteria, fungi, earthworms, termites, nematodes and arthropods. They decompose organic matter, recycle nutrients and influence soil structure."
+      },
+      {
+        "card": 8,
+        "note": "Soil horizons are layers in a soil profile. A typical profile may include organic litter, topsoil, subsoil, weathered parent material and bedrock."
+      },
+      {
+        "card": 9,
+        "note": "Topsoil commonly contains much humus, roots and biological activity. It is important for crop growth and is easily lost through erosion."
+      },
+      {
+        "card": 10,
+        "note": "Soil pH measures acidity or alkalinity. It affects nutrient solubility, microbial activity and plant growth; many crops grow best in slightly acidic to neutral soil."
+      },
+      {
+        "card": 11,
+        "note": "Soil water occurs as gravitational, capillary and hygroscopic water. Capillary water is generally the most available to plant roots."
+      },
+      {
+        "card": 12,
+        "note": "Soil air occupies pore spaces not filled with water. Adequate aeration supplies oxygen for root and soil-organism respiration."
+      },
+      {
+        "card": 13,
+        "note": "Percolation is the downward movement of water through soil. Infiltration is the entry of water at the soil surface."
+      },
+      {
+        "card": 14,
+        "note": "Soil fertility is the ability of soil to supply essential nutrients in suitable amounts and forms. It depends on mineral nutrients, organic matter, pH and biological activity."
+      },
+      {
+        "card": 15,
+        "note": "Essential plant nutrients include nitrogen, phosphorus and potassium in relatively large amounts, together with smaller quantities of micronutrients such as iron, zinc and copper."
+      },
+      {
+        "card": 16,
+        "note": "Crop rotation helps maintain soil fertility and can interrupt pest and disease cycles. Including legumes may increase soil nitrogen through biological nitrogen fixation."
+      },
+      {
+        "card": 17,
+        "note": "Organic manure adds organic matter and nutrients to soil. Compost is produced by controlled decomposition of organic materials."
+      },
+      {
+        "card": 18,
+        "note": "Fertilisers supply plant nutrients in concentrated forms. Appropriate application rates and timing reduce nutrient losses and environmental pollution."
+      },
+      {
+        "card": 19,
+        "note": "Soil erosion is the removal of topsoil by water, wind or human activity. It reduces fertility and may cause sedimentation in rivers and reservoirs."
+      },
+      {
+        "card": 20,
+        "note": "Soil conservation methods include contour ploughing, terracing, cover crops, mulching, windbreaks, agroforestry and maintaining vegetation cover."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Humans and the Environment",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The environment includes living and non-living surroundings that affect organisms. Human activities can change environmental quality, natural resources and ecosystem stability."
+      },
+      {
+        "card": 2,
+        "note": "Environmental resources may be renewable, such as sunlight and sustainably managed forests, or non-renewable, such as petroleum and many mineral deposits."
+      },
+      {
+        "card": 3,
+        "note": "Deforestation is the removal of forest cover. It can cause habitat loss, soil erosion, reduced biodiversity, changes in water cycles and increased atmospheric carbon dioxide."
+      },
+      {
+        "card": 4,
+        "note": "Desertification is land degradation in dry regions, often associated with drought, vegetation loss, unsustainable farming, overgrazing and poor land management."
+      },
+      {
+        "card": 5,
+        "note": "Bush burning can destroy vegetation, kill soil organisms, expose soil to erosion and release smoke and greenhouse gases. Carefully managed fire differs from uncontrolled burning."
+      },
+      {
+        "card": 6,
+        "note": "Overgrazing occurs when livestock remove vegetation faster than it can recover. It can compact soil, reduce plant cover and increase erosion."
+      },
+      {
+        "card": 7,
+        "note": "Pollution is the introduction of harmful substances or energy into the environment. Major forms include air, water, soil, noise, thermal and radioactive pollution."
+      },
+      {
+        "card": 8,
+        "note": "Air pollutants include smoke, particulate matter, carbon monoxide, sulfur dioxide and nitrogen oxides. They can harm respiratory health and contribute to smog and acid deposition."
+      },
+      {
+        "card": 9,
+        "note": "Water pollution may result from sewage, industrial waste, oil, agricultural fertilisers, pesticides and plastics. It can reduce water quality and harm aquatic organisms."
+      },
+      {
+        "card": 10,
+        "note": "Eutrophication occurs when excess nutrients, especially nitrates and phosphates, enter water. Algal growth increases, and decomposition of dead algae can reduce dissolved oxygen."
+      },
+      {
+        "card": 11,
+        "note": "Oil spills coat organisms and habitats, reduce insulation in birds and mammals, and damage mangrove and coastal ecosystems. Prevention and prompt, appropriate clean-up are important."
+      },
+      {
+        "card": 12,
+        "note": "Improper disposal of solid waste can block drains, attract disease vectors and pollute land and water. Waste reduction, reuse, recycling and safe disposal help manage the problem."
+      },
+      {
+        "card": 13,
+        "note": "Noise pollution is unwanted or excessive sound that can disturb humans and wildlife. Traffic, machinery and loud entertainment are common sources."
+      },
+      {
+        "card": 14,
+        "note": "Greenhouse gases such as carbon dioxide, methane and nitrous oxide absorb outgoing infrared radiation. Increased concentrations contribute to global warming and climate change."
+      },
+      {
+        "card": 15,
+        "note": "Climate change can alter rainfall patterns, temperature, sea level and extreme weather risks. Ecosystems and agriculture may be affected, especially where adaptive capacity is limited."
+      },
+      {
+        "card": 16,
+        "note": "Conservation is the protection and sustainable management of natural resources and biodiversity. It helps maintain ecosystem services for present and future generations."
+      },
+      {
+        "card": 17,
+        "note": "In-situ conservation protects species in their natural habitats through national parks, game reserves, forest reserves and protected marine areas."
+      },
+      {
+        "card": 18,
+        "note": "Ex-situ conservation protects organisms outside their natural habitats, for example in botanical gardens, seed banks, gene banks and zoological collections."
+      },
+      {
+        "card": 19,
+        "note": "Renewable energy sources such as solar, wind and hydropower can reduce dependence on fossil fuels when properly planned and managed."
+      },
+      {
+        "card": 20,
+        "note": "Environmental impact assessment evaluates likely environmental effects of proposed projects before decisions are made. It can identify risks and recommend measures to avoid or reduce harm."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Variation in Populations",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Variation refers to differences in characteristics among individuals of the same species. It provides the raw material on which natural selection can act."
+      },
+      {
+        "card": 2,
+        "note": "Continuous variation shows a range of values with many intermediate forms, such as height or mass. It is often influenced by many genes and environmental factors."
+      },
+      {
+        "card": 3,
+        "note": "Discontinuous variation has distinct categories with few or no intermediates, such as some blood group systems. It is often controlled by one or a small number of genes."
+      },
+      {
+        "card": 4,
+        "note": "Genetic variation results from differences in DNA. Sources include mutation, crossing over, independent assortment of chromosomes and random fertilisation."
+      },
+      {
+        "card": 5,
+        "note": "Environmental variation results from differences in surroundings, such as nutrition, climate, education or exposure to sunlight. Many traits reflect both genes and environment."
+      },
+      {
+        "card": 6,
+        "note": "Mutations are changes in genetic material. They may occur in genes or chromosomes and can be harmful, neutral or occasionally beneficial in a particular environment."
+      },
+      {
+        "card": 7,
+        "note": "Crossing over occurs during prophase I of meiosis when homologous chromosomes exchange corresponding segments. It creates new combinations of alleles."
+      },
+      {
+        "card": 8,
+        "note": "Independent assortment occurs because homologous chromosome pairs align randomly during meiosis I. It produces different combinations of maternal and paternal chromosomes in gametes."
+      },
+      {
+        "card": 9,
+        "note": "Random fertilisation increases genetic variation because any genetically distinct sperm may fuse with a particular egg."
+      },
+      {
+        "card": 10,
+        "note": "Sexual reproduction generally produces more genetic variation among offspring than asexual reproduction because it combines genetic material from two gametes."
+      },
+      {
+        "card": 11,
+        "note": "Variation can be measured by collecting data from a sample and presenting it in tables, frequency distributions, histograms or scatter graphs as appropriate."
+      },
+      {
+        "card": 12,
+        "note": "The mean is the arithmetic average of measurements, the median is the middle value when data are ordered, and the mode is the most frequent value."
+      },
+      {
+        "card": 13,
+        "note": "Range is the difference between the largest and smallest observations. Standard deviation describes the spread of values around the mean."
+      },
+      {
+        "card": 14,
+        "note": "Sampling should be random and sufficiently large to reduce bias and improve reliability. Measurement methods should be consistent and clearly defined."
+      },
+      {
+        "card": 15,
+        "note": "Human examples of variation include blood groups, fingerprints, height, skin pigmentation, ability to roll the tongue and earlobe attachment; the genetic basis differs among traits."
+      },
+      {
+        "card": 16,
+        "note": "ABO blood groups are determined by alleles that influence antigens on red blood cells. The A and B alleles are codominant, while O is recessive."
+      },
+      {
+        "card": 17,
+        "note": "Sex-linked traits are controlled by genes on sex chromosomes. Some X-linked recessive conditions are more commonly expressed in males because they have one X chromosome."
+      },
+      {
+        "card": 18,
+        "note": "Variation may be advantageous, disadvantageous or neutral depending on environmental conditions. A feature beneficial in one habitat may be less useful in another."
+      },
+      {
+        "card": 19,
+        "note": "Natural selection acts on heritable variation that affects survival or reproductive success. Individuals with advantageous inherited traits may leave more offspring."
+      },
+      {
+        "card": 20,
+        "note": "Genetic diversity within populations can improve the ability of a species to respond to environmental change and reduce risks associated with inbreeding."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Heredity",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Heredity is the transmission of genetic information from parents to offspring. Genes are units of inheritance made of DNA and located at specific positions called loci on chromosomes."
+      },
+      {
+        "card": 2,
+        "note": "DNA is a double-stranded molecule made of nucleotides. Each nucleotide contains deoxyribose sugar, phosphate and one nitrogenous base: adenine, thymine, cytosine or guanine."
+      },
+      {
+        "card": 3,
+        "note": "Complementary base pairing in DNA is specific: adenine pairs with thymine, and cytosine pairs with guanine. The sequence of bases stores genetic information."
+      },
+      {
+        "card": 4,
+        "note": "A gene is a section of DNA that contributes to a functional product, such as a protein or functional RNA. Different forms of a gene are called alleles."
+      },
+      {
+        "card": 5,
+        "note": "Chromosomes are structures made of DNA and proteins. In diploid organisms they occur in homologous pairs, with one chromosome of each pair inherited from each parent."
+      },
+      {
+        "card": 6,
+        "note": "Genotype is the genetic constitution of an organism for a trait, while phenotype is the observable characteristic produced by genotype interacting with the environment."
+      },
+      {
+        "card": 7,
+        "note": "Dominant alleles are expressed in the phenotype of a heterozygote under simple complete dominance. Recessive alleles are expressed in the phenotype only when no dominant allele is present."
+      },
+      {
+        "card": 8,
+        "note": "Homozygous individuals have two identical alleles for a gene, while heterozygous individuals have two different alleles."
+      },
+      {
+        "card": 9,
+        "note": "A monohybrid cross considers inheritance of one gene. A Punnett square can show possible gamete combinations and predicted offspring genotypes."
+      },
+      {
+        "card": 10,
+        "note": "Under complete dominance, a cross between two heterozygotes commonly produces a 3:1 phenotypic ratio and a 1:2:1 genotypic ratio, assuming simple Mendelian inheritance."
+      },
+      {
+        "card": 11,
+        "note": "A test cross involves crossing an individual with a dominant phenotype but unknown genotype with a homozygous recessive individual to infer the unknown genotype."
+      },
+      {
+        "card": 12,
+        "note": "Codominance occurs when both alleles are expressed in a heterozygote. Human AB blood group is an example because both A and B antigens are present."
+      },
+      {
+        "card": 13,
+        "note": "Incomplete dominance occurs when the heterozygote has an intermediate phenotype between the two homozygotes. The heterozygote is not identical to either homozygous form."
+      },
+      {
+        "card": 14,
+        "note": "Multiple alleles occur when a gene has more than two alternative forms in a population, although a diploid individual carries only two alleles at that locus."
+      },
+      {
+        "card": 15,
+        "note": "Sex determination in humans usually involves XX chromosomes in females and XY chromosomes in males. The sperm contributes either an X or a Y chromosome."
+      },
+      {
+        "card": 16,
+        "note": "Meiosis produces haploid gametes, each carrying one allele for each gene on a homologous chromosome pair. Fertilisation restores the diploid chromosome number."
+      },
+      {
+        "card": 17,
+        "note": "Sex-linked inheritance involves genes located on sex chromosomes. X-linked recessive alleles may be expressed in males with only one X chromosome."
+      },
+      {
+        "card": 18,
+        "note": "Pedigree charts trace the inheritance of traits through generations. Standard symbols distinguish males, females, affected individuals and relationships."
+      },
+      {
+        "card": 19,
+        "note": "Mutations can introduce new alleles and may be inherited if they occur in cells that contribute to offspring. Mutations in ordinary body cells are generally not passed to the next generation."
+      },
+      {
+        "card": 20,
+        "note": "Genes influence protein production, and proteins contribute to cell structure and function. Environmental conditions can modify how a genotype is expressed, so phenotype is not always determined by genes alone."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Biotechnology is the use of living organisms, cells or biological molecules to develop products and processes that benefit people, agriculture, industry or medicine."
+      },
+      {
+        "card": 2,
+        "note": "Traditional biotechnology includes fermentation by microorganisms to make foods such as bread, yoghurt and some fermented beverages. Microbial enzymes transform raw materials."
+      },
+      {
+        "card": 3,
+        "note": "Genetic engineering involves deliberately changing an organism's genetic material, for example by inserting a selected gene to give a desired characteristic."
+      },
+      {
+        "card": 4,
+        "note": "Recombinant DNA is DNA formed by joining genetic material from different sources. Restriction enzymes can cut DNA at specific sequences, and DNA ligase can join DNA fragments."
+      },
+      {
+        "card": 5,
+        "note": "Plasmids are small circular DNA molecules found in many bacteria. They can act as vectors for transferring selected genes into bacterial cells in some genetic engineering methods."
+      },
+      {
+        "card": 6,
+        "note": "Genetically modified organisms contain genetic changes introduced using biotechnology. Their assessment considers intended benefits, possible risks, environmental effects and ethical issues."
+      },
+      {
+        "card": 7,
+        "note": "Recombinant microorganisms can produce useful substances such as human insulin and certain enzymes. Production requires controlled growth conditions and product purification."
+      },
+      {
+        "card": 8,
+        "note": "Tissue culture grows cells, tissues or organs under sterile conditions on a nutrient medium. Plant tissue culture can rapidly produce many plants from a small amount of starting material."
+      },
+      {
+        "card": 9,
+        "note": "Micropropagation is a form of plant tissue culture used to produce large numbers of genetically similar plants, often from shoot tips or other explants."
+      },
+      {
+        "card": 10,
+        "note": "Cloning produces genetically similar copies of a gene, cell or organism. The term describes different techniques and does not mean every clone will have identical traits in all environments."
+      },
+      {
+        "card": 11,
+        "note": "Selective breeding involves choosing parents with desirable inherited traits and breeding them over generations. It has been used to improve crops and domesticated animals."
+      },
+      {
+        "card": 12,
+        "note": "Artificial insemination and embryo transfer are reproductive technologies used in animal breeding. They can increase the use of selected genetic lines under appropriate welfare standards."
+      },
+      {
+        "card": 13,
+        "note": "DNA profiling compares selected regions of DNA that vary among individuals. It can be used in identification, relationship analysis and biological research."
+      },
+      {
+        "card": 14,
+        "note": "Polymerase chain reaction (PCR) amplifies a selected DNA region, producing many copies for analysis. It uses primers, nucleotides and a heat-stable DNA polymerase."
+      },
+      {
+        "card": 15,
+        "note": "Biotechnology is used in medicine for vaccine development, diagnostic testing, production of therapeutic proteins and investigation of inherited conditions."
+      },
+      {
+        "card": 16,
+        "note": "In agriculture, biotechnology may support disease-resistant crops, improved nutritional quality and production of useful biological products. Outcomes depend on the trait and local conditions."
+      },
+      {
+        "card": 17,
+        "note": "Bioremediation uses organisms or their enzymes to break down or remove pollutants. It can be applied to certain contaminated soils and waters under suitable conditions."
+      },
+      {
+        "card": 18,
+        "note": "Fermentation industries depend on selected microorganisms and controlled temperature, pH, oxygen and nutrient supply to achieve consistent product quality."
+      },
+      {
+        "card": 19,
+        "note": "Potential concerns about biotechnology include unintended ecological effects, gene flow, resistance development, unequal access, labelling and ethical questions."
+      },
+      {
+        "card": 20,
+        "note": "Responsible biotechnology requires evidence-based risk assessment, appropriate regulation, containment where needed, monitoring and consideration of human and environmental welfare."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Theories of Evolution",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Evolution is the change in heritable characteristics of populations over successive generations. It explains both the diversity of life and the shared features of organisms."
+      },
+      {
+        "card": 2,
+        "note": "Lamarck proposed that organisms change through use and disuse of organs and that acquired characteristics are inherited. This historical explanation is not supported as a general mechanism of inheritance."
+      },
+      {
+        "card": 3,
+        "note": "Darwin and Wallace independently developed the idea of evolution by natural selection. They recognised that individuals vary and that some inherited variations improve reproductive success."
+      },
+      {
+        "card": 4,
+        "note": "Natural selection occurs when individuals with heritable traits that suit their environment leave more surviving offspring on average than others."
+      },
+      {
+        "card": 5,
+        "note": "Over generations, advantageous alleles may become more common in a population. Natural selection acts on individuals, but evolution is observed as changes in populations."
+      },
+      {
+        "card": 6,
+        "note": "Overproduction of offspring and limited resources can lead to competition. Not all individuals survive and reproduce, creating differences in reproductive success."
+      },
+      {
+        "card": 7,
+        "note": "Adaptation is a heritable feature that increases reproductive success in a particular environment. Adaptations are shaped over many generations rather than acquired because an individual needs them."
+      },
+      {
+        "card": 8,
+        "note": "Mutation creates new genetic variants, while recombination reshuffles existing alleles. These processes provide variation on which natural selection and other evolutionary forces act."
+      },
+      {
+        "card": 9,
+        "note": "Genetic drift is a random change in allele frequencies, especially influential in small populations. It can reduce genetic variation regardless of whether an allele is advantageous."
+      },
+      {
+        "card": 10,
+        "note": "Gene flow occurs when individuals or gametes move between populations and transfer alleles. It can make populations more genetically similar."
+      },
+      {
+        "card": 11,
+        "note": "Natural selection may be directional, favouring one extreme of a trait; stabilising, favouring intermediate values; or disruptive, favouring both extremes."
+      },
+      {
+        "card": 12,
+        "note": "Sexual selection is a form of natural selection related to differences in mating success. Traits such as displays, ornaments or competition behaviours may influence mate choice."
+      },
+      {
+        "card": 13,
+        "note": "Speciation is the formation of new species. It commonly involves reproductive isolation and genetic divergence between populations."
+      },
+      {
+        "card": 14,
+        "note": "Geographical isolation occurs when physical barriers separate populations, reducing gene flow and allowing them to diverge over time."
+      },
+      {
+        "card": 15,
+        "note": "Reproductive isolation prevents populations from producing fertile offspring together. It may arise through differences in mating behaviour, breeding time, anatomy or genetic compatibility."
+      },
+      {
+        "card": 16,
+        "note": "Artificial selection occurs when humans choose which organisms reproduce based on desired traits. It can change populations rapidly compared with many natural processes."
+      },
+      {
+        "card": 17,
+        "note": "Antibiotic resistance in bacteria is an example of evolution by natural selection. Resistant variants survive treatment more successfully and can become more common."
+      },
+      {
+        "card": 18,
+        "note": "Evolution does not mean that every organism becomes more complex or that individuals evolve during their lifetimes. It describes changes in inherited population characteristics over generations."
+      },
+      {
+        "card": 19,
+        "note": "Modern evolutionary theory combines natural selection with genetics and population biology. It recognises mutation, recombination, gene flow, genetic drift and selection as important processes."
+      },
+      {
+        "card": 20,
+        "note": "Evolutionary explanations are tested using evidence from fossils, comparative anatomy, embryology, molecular biology, biogeography and observed changes in populations."
+      }
+    ]
+  },
+  {
+    "subject": "Biology",
+    "topic": "Evidence of Evolution",
+    "cards": [
+      {
+        "card": 1,
+        "note": "The fossil record provides preserved evidence of organisms that lived in the past. Fossils occur mainly in sedimentary rocks and can reveal changes in life through geological time."
+      },
+      {
+        "card": 2,
+        "note": "Fossil succession shows that different groups of organisms appeared, diversified and became extinct at different times. The sequence supports the history of biological change."
+      },
+      {
+        "card": 3,
+        "note": "Transitional fossils show combinations of features associated with ancestral and later groups. They help illustrate evolutionary relationships, although the fossil record is incomplete."
+      },
+      {
+        "card": 4,
+        "note": "Radiometric dating estimates the age of rocks or fossils using predictable rates of radioactive decay. Different isotopes are useful over different time ranges."
+      },
+      {
+        "card": 5,
+        "note": "Comparative anatomy examines similarities and differences in body structures. Homologous structures share an underlying origin, even when they perform different functions."
+      },
+      {
+        "card": 6,
+        "note": "The forelimbs of humans, whales, bats and other mammals have a similar basic bone arrangement. Their different functions illustrate modification from a common ancestral pattern."
+      },
+      {
+        "card": 7,
+        "note": "Analogous structures perform similar functions but evolved independently from different ancestral structures. Similar environmental pressures can produce convergent evolution."
+      },
+      {
+        "card": 8,
+        "note": "Vestigial structures are reduced features inherited from ancestors in which they had a more important function. Their presence can provide clues to evolutionary history."
+      },
+      {
+        "card": 9,
+        "note": "Comparative embryology studies similarities in early development among organisms. Shared developmental patterns can support relationships, but embryos should be interpreted with other evidence."
+      },
+      {
+        "card": 10,
+        "note": "Molecular evidence compares DNA and protein sequences. More closely related species generally have more similar sequences because they share a more recent common ancestor."
+      },
+      {
+        "card": 11,
+        "note": "Universal features of the genetic code and shared basic cellular processes support the common ancestry of living organisms."
+      },
+      {
+        "card": 12,
+        "note": "Biogeography examines the geographical distribution of organisms. Island species often resemble species on nearby mainland areas while showing adaptations to local conditions."
+      },
+      {
+        "card": 13,
+        "note": "Continental drift and the separation of land masses help explain why related fossils and organisms may occur on continents now far apart."
+      },
+      {
+        "card": 14,
+        "note": "Artificial selection demonstrates that inherited characteristics in populations can change when certain individuals are chosen to reproduce over generations."
+      },
+      {
+        "card": 15,
+        "note": "Direct observations of changes in allele frequencies, such as the spread of pesticide resistance, provide evidence that evolution occurs in present-day populations."
+      },
+      {
+        "card": 16,
+        "note": "Comparative physiology examines similarities in biological processes, such as oxygen transport, metabolism and hormone function, which can reflect shared ancestry."
+      },
+      {
+        "card": 17,
+        "note": "Phylogenetic trees represent hypotheses about evolutionary relationships. Branch points indicate common ancestors, and the length or arrangement of branches must be interpreted using the tree's scale and conventions."
+      },
+      {
+        "card": 18,
+        "note": "Cladistics groups organisms using shared derived characteristics. It aims to identify groups that include a common ancestor and all its descendants."
+      },
+      {
+        "card": 19,
+        "note": "Evidence from fossils, anatomy, embryology, molecules and geographical distribution is strongest when different independent lines of evidence support the same evolutionary explanation."
+      },
+      {
+        "card": 20,
+        "note": "Evolution is a scientific explanation supported by multiple testable lines of evidence. It explains patterns of similarity, diversity, adaptation and the historical relationships among organisms."
+      }
+    ]
   }
 ]
