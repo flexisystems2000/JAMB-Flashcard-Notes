@@ -1202,5 +1202,263 @@
         "note": "Propagation method depends on crop biology, cost, speed, material availability and desired uniformity."
       }
     ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Cropping Systems, Planting Patterns and Plant Densities",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Monocropping is the cultivation of one crop species on a field during a growing season."
+      },
+      {
+        "card": 2,
+        "note": "Mixed cropping grows two or more crops on the same land at the same time without a distinct row arrangement."
+      },
+      {
+        "card": 3,
+        "note": "Intercropping grows two or more crops together in a planned row or strip arrangement."
+      },
+      {
+        "card": 4,
+        "note": "Multiple cropping means growing more than one crop on the same land within a year, simultaneously or in sequence."
+      },
+      {
+        "card": 5,
+        "note": "Relay cropping plants a second crop before the first is harvested, so their growth periods overlap briefly."
+      },
+      {
+        "card": 6,
+        "note": "Strip cropping grows crops in alternating strips, often to reduce erosion and manage field operations."
+      },
+      {
+        "card": 7,
+        "note": "Crop rotation is the planned sequence of different crops on the same field over successive seasons."
+      },
+      {
+        "card": 8,
+        "note": "Legumes in a rotation can contribute nitrogen through biological fixation when suitable nodules develop."
+      },
+      {
+        "card": 9,
+        "note": "Monocropping simplifies field operations but repeated cultivation can encourage pest build-up and nutrient depletion."
+      },
+      {
+        "card": 10,
+        "note": "Mixed cropping can spread weather and market risks, although competition may reduce the yield of individual crops."
+      },
+      {
+        "card": 11,
+        "note": "Intercropping can use light, water and nutrients efficiently when crops differ in growth habit and resource needs."
+      },
+      {
+        "card": 12,
+        "note": "A good crop combination should minimise competition and have compatible maturity periods, spacing and nutrient needs."
+      },
+      {
+        "card": 13,
+        "note": "Broadcasting scatters seeds over the soil surface and may be used for small seeds or pasture establishment."
+      },
+      {
+        "card": 14,
+        "note": "Drilling places seeds in continuous rows at a controlled depth and spacing."
+      },
+      {
+        "card": 15,
+        "note": "Row planting makes weeding, fertiliser placement and crop monitoring easier than random placement."
+      },
+      {
+        "card": 16,
+        "note": "Plant spacing is the distance between plants within a row and between adjacent rows."
+      },
+      {
+        "card": 17,
+        "note": "Plant population is the number of plants established per unit area, commonly expressed as plants per hectare."
+      },
+      {
+        "card": 18,
+        "note": "For rectangular spacing, plants per hectare equals 10,000 divided by row spacing multiplied by within-row spacing in metres."
+      },
+      {
+        "card": 19,
+        "note": "Excessively high plant density increases competition for light, water and nutrients and may produce weak plants."
+      },
+      {
+        "card": 20,
+        "note": "Low plant density leaves land underused and may encourage weeds; optimum density depends on crop and environment."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Crop Husbandry",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Crop husbandry covers practices used to establish, manage, harvest and handle crops for good yield and quality."
+      },
+      {
+        "card": 2,
+        "note": "Cereals are grasses cultivated mainly for carbohydrate-rich grains; examples include maize, rice, millet and sorghum."
+      },
+      {
+        "card": 3,
+        "note": "Maize is a monoecious cereal with separate male tassels and female ears on the same plant."
+      },
+      {
+        "card": 4,
+        "note": "Rice is grown in lowland or upland systems, and water management differs between these systems."
+      },
+      {
+        "card": 5,
+        "note": "Sorghum and millet are important in drier areas because many varieties tolerate heat and limited rainfall."
+      },
+      {
+        "card": 6,
+        "note": "Legumes such as cowpea, groundnut and soybean produce seeds rich in protein and often contain oil."
+      },
+      {
+        "card": 7,
+        "note": "Legume root nodules may contain Rhizobium bacteria that fix atmospheric nitrogen under suitable conditions."
+      },
+      {
+        "card": 8,
+        "note": "Cassava is propagated mainly by stem cuttings and stores starch in enlarged roots."
+      },
+      {
+        "card": 9,
+        "note": "Yam is commonly propagated with setts or minisetts from tubers, depending on the production system."
+      },
+      {
+        "card": 10,
+        "note": "Sweet potato is commonly propagated using vine cuttings and develops storage roots."
+      },
+      {
+        "card": 11,
+        "note": "Tomato is commonly raised in a nursery and transplanted; fruits are harvested at a market-suitable maturity stage."
+      },
+      {
+        "card": 12,
+        "note": "Okra is usually established by direct seeding and harvested repeatedly while pods are tender."
+      },
+      {
+        "card": 13,
+        "note": "Citrus crops are often propagated by budding or grafting to maintain desirable fruit traits and rootstocks."
+      },
+      {
+        "card": 14,
+        "note": "Pineapple is commonly propagated vegetatively using crowns, slips or suckers."
+      },
+      {
+        "card": 15,
+        "note": "Cocoa is a tropical tree crop whose beans are fermented and dried before further processing."
+      },
+      {
+        "card": 16,
+        "note": "Oil palm produces bunches of fruits from which palm oil and palm kernel products are obtained."
+      },
+      {
+        "card": 17,
+        "note": "Cotton is a fibre crop; its seed hairs are separated from seeds during ginning."
+      },
+      {
+        "card": 18,
+        "note": "Sugarcane is propagated using stem setts containing viable buds and harvested for sucrose-rich stalks."
+      },
+      {
+        "card": 19,
+        "note": "Timely weeding, suitable spacing and balanced nutrition reduce competition and support crop development."
+      },
+      {
+        "card": 20,
+        "note": "Harvesting at the correct maturity stage reduces losses and preserves grain, root, fruit and fibre quality."
+      }
+    ]
+  },
+  {
+    "subject": "Agricultural Science",
+    "topic": "Pasture and Forage Crops",
+    "cards": [
+      {
+        "card": 1,
+        "note": "Pasture is land covered with grasses and legumes used for grazing livestock."
+      },
+      {
+        "card": 2,
+        "note": "Forage crops are plants harvested or grazed as feed, including grasses, legumes and fodder trees."
+      },
+      {
+        "card": 3,
+        "note": "Guinea grass is a productive tropical pasture grass that can be cut for stall feeding or grazed."
+      },
+      {
+        "card": 4,
+        "note": "Elephant grass produces large quantities of forage and is commonly cut and carried to housed livestock."
+      },
+      {
+        "card": 5,
+        "note": "Star grass is a creeping grass used in pasture establishment and grazing systems in suitable environments."
+      },
+      {
+        "card": 6,
+        "note": "Leguminous forages such as Centrosema and Calopogonium can provide protein-rich feed and contribute nitrogen."
+      },
+      {
+        "card": 7,
+        "note": "Pasture grasses generally provide fibre and energy, while forage legumes often contain higher protein levels."
+      },
+      {
+        "card": 8,
+        "note": "Natural grasslands contain indigenous vegetation influenced by rainfall, soil, grazing and fire."
+      },
+      {
+        "card": 9,
+        "note": "Savanna grasslands support seasonal grazing, but forage quality and quantity vary between wet and dry seasons."
+      },
+      {
+        "card": 10,
+        "note": "Pasture establishment involves selecting species, preparing land, planting and protecting young plants from grazing."
+      },
+      {
+        "card": 11,
+        "note": "Rotational grazing moves livestock between paddocks to allow grazed pasture time to recover."
+      },
+      {
+        "card": 12,
+        "note": "Continuous grazing leaves animals on the same pasture and can cause overgrazing if stocking pressure is excessive."
+      },
+      {
+        "card": 13,
+        "note": "Carrying capacity is the number of animals a pasture can support without long-term degradation."
+      },
+      {
+        "card": 14,
+        "note": "Stocking rate is the number of animals grazing a given area for a specified period."
+      },
+      {
+        "card": 15,
+        "note": "Overgrazing reduces plant cover, exposes soil, encourages erosion and allows less desirable species to dominate."
+      },
+      {
+        "card": 16,
+        "note": "Hay is forage cut and dried to a low moisture content for storage and later feeding."
+      },
+      {
+        "card": 17,
+        "note": "Silage is moist forage preserved by fermentation under airtight conditions, usually in a silo or sealed structure."
+      },
+      {
+        "card": 18,
+        "note": "Haymaking requires suitable weather and careful drying to reduce mould and nutrient losses."
+      },
+      {
+        "card": 19,
+        "note": "Range management aims to use grazing land productively while maintaining vegetation, soil and water resources."
+      },
+      {
+        "card": 20,
+        "note": "Pasture conservation helps provide feed during dry seasons when fresh forage is scarce."
+      }
+    ]
   }
 ]
