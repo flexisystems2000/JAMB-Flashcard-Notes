@@ -66,7 +66,8 @@
     },
     {
       "name": "History",
-      "status": "planned"
+      "status": "complete",
+      "file": "subjects/history.json"
     },
     {
       "name": "Home Economics",
@@ -117,7 +118,8 @@
     "Commerce",
     "Economics",
     "Government",
-    "Geography"
+    "Geography",
+    "History"
   ],
-  "notes": "Geography added: 24 official JAMB syllabus topic headings with 20 numbered study notes per topic."
+  "notes": "History added: 42 JAMB syllabus topic headings with 20 numbered note cards per topic."
 }
